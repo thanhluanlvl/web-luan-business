@@ -1,14 +1,21 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
-import { Megaphone, Menu, Phone, Wrench, X } from 'lucide-react';
+import { ChevronDown, Megaphone, Menu, Phone, Wrench, X } from 'lucide-react';
 import { PHONE_DISPLAY, PHONE_TEL } from '../lib/contact';
+import { SERVICE_GROUPS } from '../data/serviceGroups';
 import './Navbar.css';
 
+// Đường dẫn thuộc mục "Dịch vụ" — để tô sáng mục khi đang ở trang con.
+const SERVICE_PATHS = ['/dich-vu', ...SERVICE_GROUPS.map((g) => g.to)];
+const isDesktop = () => window.matchMedia('(min-width: 981px)').matches;
+
 const Navbar = () => {
-  const navigate = useNavigate();
   const location = useLocation();
+  const navigate = useNavigate();
   const [open, setOpen] = useState(false);
+  const [subOpen, setSubOpen] = useState(false);
   const [scrolled, setScrolled] = useState(() => typeof window !== 'undefined' && window.scrollY > 8);
+  const subRef = useRef(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -17,40 +24,27 @@ const Navbar = () => {
   }, []);
 
   useEffect(() => {
-    if (!open) return undefined;
+    if (!open && !subOpen) return undefined;
     const onKey = (event) => {
-      if (event.key === 'Escape') setOpen(false);
+      if (event.key === 'Escape') { setOpen(false); setSubOpen(false); }
+    };
+    const onDown = (event) => {
+      if (isDesktop() && subRef.current && !subRef.current.contains(event.target)) setSubOpen(false);
     };
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [open]);
+    document.addEventListener('mousedown', onDown);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      document.removeEventListener('mousedown', onDown);
+    };
+  }, [open, subOpen]);
 
-  const close = () => setOpen(false);
+  const close = () => { setOpen(false); setSubOpen(false); };
 
   // Trang chủ có ảnh lớn ngay dưới thanh menu, nên menu nằm đè lên ảnh khi chưa cuộn.
   const isHome = location.pathname === '/';
   const overlay = isHome && !scrolled;
-
-  const handleDownloadClick = (event) => {
-    event.preventDefault();
-    setOpen(false);
-    navigate('/#downloads');
-
-    const revealDownloads = (attempt = 0) => {
-      const section = document.getElementById('downloads');
-      if (section) {
-        // Nhảy thẳng: cuộn mượt trên trang dài hay dừng lệch khi ảnh còn đang nạp.
-        section.scrollIntoView({ block: 'start', behavior: 'instant' });
-        return;
-      }
-
-      if (attempt < 10) {
-        window.setTimeout(() => revealDownloads(attempt + 1), 25);
-      }
-    };
-
-    window.setTimeout(revealDownloads, 0);
-  };
+  const inServices = SERVICE_PATHS.includes(location.pathname);
 
   const className = [
     'site-header',
@@ -88,12 +82,42 @@ const Navbar = () => {
         <div className="nav-menu" id="site-menu">
           <ul className="nav-links">
             <li><NavLink to="/" end onClick={close}>Trang chủ</NavLink></li>
-            <li><NavLink to="/dich-vu-sua-chua-thiet-bi-an-duong" onClick={close}>Sửa chữa</NavLink></li>
-            <li><NavLink to="/dich-vu-in-an-quang-cao-an-duong" onClick={close}>In ấn</NavLink></li>
-            <li><NavLink to="/do-the-thao-giai-bong-da" onClick={close}>Thể thao</NavLink></li>
-            <li><a href="/#downloads" onClick={handleDownloadClick}>Download</a></li>
+            <li
+              className={`nav-has-sub${subOpen ? ' is-sub-open' : ''}`}
+              ref={subRef}
+              onMouseEnter={() => isDesktop() && setSubOpen(true)}
+              onMouseLeave={() => isDesktop() && setSubOpen(false)}
+            >
+              <button
+                type="button"
+                className={`nav-sub-toggle${inServices ? ' active' : ''}`}
+                aria-expanded={subOpen}
+                aria-controls="nav-sub-services"
+                onClick={() => {
+                  // Máy tính: rê chuột đã mở bảng, bấm thì vào trang Dịch vụ. Điện thoại: bấm để mở/đóng.
+                  if (isDesktop()) { close(); navigate('/dich-vu'); } else setSubOpen((v) => !v);
+                }}
+              >
+                Dịch vụ <ChevronDown size={16} className="nav-sub-caret" />
+              </button>
+              <div className="nav-sub" id="nav-sub-services">
+                <ul>
+                  {SERVICE_GROUPS.map((g) => (
+                    <li key={g.to}>
+                      <NavLink to={g.to} onClick={close} className="nav-sub-item">
+                        <img src={g.image} alt="" loading="lazy" />
+                        <span><b>{g.label}</b><small>{g.note}</small></span>
+                      </NavLink>
+                    </li>
+                  ))}
+                </ul>
+                <Link to="/dich-vu" className="nav-sub-all" onClick={close}>Xem tất cả dịch vụ →</Link>
+              </div>
+            </li>
+            <li><NavLink to="/kien-thuc" onClick={close}>Kiến thức</NavLink></li>
+            <li><NavLink to="/download" onClick={close}>Download</NavLink></li>
             <li><NavLink to="/pdf-tools" onClick={close}>Công cụ PDF</NavLink></li>
-            <li><Link to="/#contact" onClick={close}>Liên hệ</Link></li>
+            <li><NavLink to="/lien-he" onClick={close}>Liên hệ</NavLink></li>
           </ul>
           <div className="nav-actions">
             <Link to="/admin" className="nav-admin" onClick={close}>Quản lý</Link>

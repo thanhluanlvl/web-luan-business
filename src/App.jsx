@@ -1,5 +1,10 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import Home from './pages/Home';
+import ServicesPage from './pages/ServicesPage';
+import KnowledgePage from './pages/KnowledgePage';
+import DownloadsPage from './pages/DownloadsPage';
+import ContactPage from './pages/ContactPage';
+import './components/PageHero.css';
 import Admin from './pages/Admin';
 import PdfTools from './pages/PdfTools';
 import PhotocopierRental from './pages/PhotocopierRental';
@@ -26,13 +31,24 @@ const advertisingArticleContext = {
   pageClass: 'advertising-article-page',
 };
 
+// Mỗi lần đổi trang, nội dung hiện lên nhẹ nhàng (đổi key → chạy lại hiệu ứng).
+const RouteFade = ({ children }) => {
+  const { pathname } = useLocation();
+  return <div className="route-fade" key={pathname}>{children}</div>;
+};
+
 function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
       <Navbar />
+      <RouteFade>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/dich-vu" element={<ServicesPage />} />
+        <Route path="/kien-thuc" element={<KnowledgePage />} />
+        <Route path="/download" element={<DownloadsPage />} />
+        <Route path="/lien-he" element={<ContactPage />} />
         <Route path="/admin" element={<Admin />} />
         <Route path="/pdf-tools" element={<PdfTools />} />
         <Route path="/cho-thue-may-photocopy-an-duong" element={<PhotocopierRental />} />
@@ -48,6 +64,7 @@ function App() {
           <Route key={article.slug} path={`/${article.slug}`} element={<PrinterArticle article={article} context={advertisingArticleContext} />} />
         ))}
       </Routes>
+      </RouteFade>
       <Footer />
       <Chatbot />
     </BrowserRouter>
