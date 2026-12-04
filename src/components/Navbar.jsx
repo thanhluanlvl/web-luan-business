@@ -117,6 +117,7 @@ const Navbar = () => {
             <li><NavLink to="/kien-thuc" onClick={close}>Kiến thức</NavLink></li>
             <li><NavLink to="/download" onClick={close}>Download</NavLink></li>
             <li><NavLink to="/pdf-tools" onClick={close}>Công cụ PDF</NavLink></li>
+            <li><NavLink to="/tai-tai-lieu" onClick={close}>Công cụ tải</NavLink></li>
             <li><NavLink to="/lien-he" onClick={close}>Liên hệ</NavLink></li>
           </ul>
           <div className="nav-actions">

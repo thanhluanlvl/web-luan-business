@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from 'react';
-import { Download, HardDriveDownload, Search, ShieldCheck } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Download, HardDriveDownload, ShieldCheck } from 'lucide-react';
 import useSeoMeta from '../lib/useSeoMeta';
 import PageHero from '../components/PageHero';
 import './Home.css';
@@ -35,9 +35,6 @@ const driveLabels = (type) => {
   return { type: 'Link Google Drive', action: 'Mở Drive' };
 };
 
-const matches = (keyword) => (item) =>
-  `${item.name} ${item.description || ''}`.toLocaleLowerCase('vi').includes(keyword);
-
 const DownloadsPage = () => {
   useSeoMeta({
     title: 'Download phần mềm cài đặt máy tính, máy in | Nguyễn Thành Luân',
@@ -48,7 +45,6 @@ const DownloadsPage = () => {
   const [downloads, setDownloads] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
-  const [search, setSearch] = useState('');
 
   useEffect(() => {
     fetch(`${API_BASE}/api/downloads`)
@@ -62,9 +58,8 @@ const DownloadsPage = () => {
       .finally(() => setLoading(false));
   }, []);
 
-  const keyword = search.trim().toLocaleLowerCase('vi');
-  const shop = useMemo(() => (keyword ? SHOP_SOFTWARE.filter(matches(keyword)) : SHOP_SOFTWARE), [keyword]);
-  const more = useMemo(() => (keyword ? downloads.filter(matches(keyword)) : downloads), [keyword, downloads]);
+  const shop = SHOP_SOFTWARE;
+  const more = downloads;
 
   return (
     <div className="inner-page">
@@ -73,18 +68,7 @@ const DownloadsPage = () => {
         title="Download phần mềm"
         lead="Công cụ của tiệm và các phần mềm cần thiết đã chọn lọc, tải về cài nhanh trên mọi máy tính."
         crumb="Download"
-      >
-        <label className="downloads-search page-search">
-          <Search size={18} />
-          <input
-            type="search"
-            placeholder="Tìm phần mềm…"
-            value={search}
-            onChange={(e) => setSearch(e.target.value)}
-            aria-label="Tìm phần mềm"
-          />
-        </label>
-      </PageHero>
+      />
 
       <section id="downloads" className="section downloads-section">
         <div className="container">
@@ -132,9 +116,6 @@ const DownloadsPage = () => {
                 ))}
               </div>
             </>
-          )}
-          {!loading && keyword && shop.length === 0 && more.length === 0 && (
-            <div className="downloads-state">Không tìm thấy phần mềm phù hợp.</div>
           )}
         </div>
       </section>

@@ -7,6 +7,7 @@ import ContactPage from './pages/ContactPage';
 import './components/PageHero.css';
 import Admin from './pages/Admin';
 import PdfTools from './pages/PdfTools';
+import TaiTaiLieu from './pages/TaiTaiLieu';
 import PhotocopierRental from './pages/PhotocopierRental';
 import PrinterKnowledge from './pages/PrinterKnowledge';
 import PrinterArticle from './pages/PrinterArticle';
@@ -51,6 +52,7 @@ function App() {
         <Route path="/lien-he" element={<ContactPage />} />
         <Route path="/admin" element={<Admin />} />
         <Route path="/pdf-tools" element={<PdfTools />} />
+        <Route path="/tai-tai-lieu" element={<TaiTaiLieu />} />
         <Route path="/cho-thue-may-photocopy-an-duong" element={<PhotocopierRental />} />
         <Route path={`/${repairLanding.slug}`} element={<SegmentLanding landing={repairLanding} />} />
         <Route path={`/${advertisingLanding.slug}`} element={<SegmentLanding landing={advertisingLanding} />} />
