@@ -71,7 +71,7 @@ const NutKeo = ({ cc }) => {
   );
 };
 
-const NutChep = ({ ma }) => {
+const NutChep = ({ ma, nhan = 'Chép mã F12', daXong = 'Đã chép mã', phu = false }) => {
   const [daChep, setDaChep] = useState(false);
   const chep = async () => {
     try {
@@ -84,8 +84,8 @@ const NutChep = ({ ma }) => {
     setTimeout(() => setDaChep(false), 2500);
   };
   return (
-    <button type="button" className="btn-primary ttl-copy" onClick={chep}>
-      {daChep ? <><Check size={18} /> Đã chép mã</> : <><Copy size={18} /> Chép mã F12</>}
+    <button type="button" className={phu ? 'ttl-copy-link' : 'btn-primary ttl-copy'} onClick={chep}>
+      {daChep ? <><Check size={18} /> {daXong}</> : <><Copy size={18} /> {nhan}</>}
     </button>
   );
 };
@@ -118,6 +118,20 @@ const TaiTaiLieu = () => {
             <div className="ttl-drag-wrap">
               {CONG_CU.map((cc) => <NutKeo key={cc.id} cc={cc} />)}
               <span className="ttl-drag-hint"><MousePointerClick size={16} /> giữ chuột và kéo lên</span>
+            </div>
+            <div className="ttl-fallback">
+              <p><b>Kéo không được?</b> Cài tay, trình duyệt nào cũng làm được:</p>
+              <ol className="ttl-steps">
+                <li>Bấm nút chép link của công cụ cần dùng:
+                  <span className="ttl-copy-row">
+                    {CONG_CU.map((cc) => (
+                      <NutChep key={cc.id} ma={'javascript:' + encodeURIComponent(cc.gon.trim())} nhan={`Chép link “${cc.nut}”`} daXong="Đã chép — dán vào ô URL" phu />
+                    ))}
+                  </span>
+                </li>
+                <li><b>Chuột phải</b> vào thanh dấu trang → chọn <b>Thêm trang…</b> (Add page…).</li>
+                <li>Ô <b>Tên</b>: gõ <i>Tải tài liệu</i> (hoặc <i>Tải bài hát</i>). Ô <b>URL</b>: bấm <kbd>Ctrl</kbd> + <kbd>V</kbd> dán link vừa chép → <b>Lưu</b>.</li>
+              </ol>
             </div>
           </div>
 

@@ -124,3 +124,31 @@
   .ttl-card { padding: 22px; }
   .ttl-drag-wrap { margin-left: 0; }
 }
+
+.ttl-fallback {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px dashed var(--line-strong);
+}
+.ttl-fallback > p { margin: 0 0 10px; color: var(--ink-2); }
+.ttl-copy-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 8px 0 4px;
+}
+.ttl-copy-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--accent);
+  background: var(--accent-50);
+  color: var(--accent-text);
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+.ttl-copy-link:hover { background: var(--accent-200); }
