@@ -1,4 +1,4 @@
-/* Sáu nhóm việc chính — dùng cho ô tổ ong trang chủ, trang Dịch vụ và menu thả xuống. */
+/* Bảy nhóm việc chính — dùng cho ô tổ ong trang chủ, trang Dịch vụ và menu thả xuống. */
 export const SERVICE_GROUPS = [
   {
     to: '/sua-may-in-an-duong',
@@ -47,6 +47,14 @@ export const SERVICE_GROUPS = [
     image: '/the-thao/trao-giai-04.webp',
     alt: 'Cúp, huy chương, bóng và cờ lưu niệm cho giải bóng đá',
     note: 'Cúp, huy chương, áo đấu, trọn gói giải',
+  },
+  {
+    to: '/thiet-ke-ho-so-nang-luc',
+    label: 'Hồ sơ năng lực',
+    cta: 'Xem dịch vụ',
+    image: '/ho-so-nang-luc/ho-so-nang-luc-2-nho.webp',
+    alt: 'Các trang hồ sơ năng lực: bìa, biểu đồ số liệu, sơ đồ tổ chức, ảnh nhà xưởng',
+    note: 'Profile, hồ sơ dự thầu, brochure, in đóng quyển',
   },
 ];
 

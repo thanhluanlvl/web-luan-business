@@ -7,6 +7,7 @@ const serviceLinks = [
   { to: '/dich-vu', label: 'Tất cả dịch vụ' },
   { to: '/dich-vu-sua-chua-thiet-bi-an-duong', label: 'Sửa chữa thiết bị tại An Dương' },
   { to: '/dich-vu-in-an-quang-cao-an-duong', label: 'In ấn & quảng cáo tại An Dương' },
+  { to: '/thiet-ke-ho-so-nang-luc', label: 'Thiết kế & in hồ sơ năng lực' },
   { to: '/do-the-thao-giai-bong-da', label: 'Đồ thể thao & giải bóng đá' },
   { to: '/cho-thue-may-photocopy-an-duong', label: 'Cho thuê máy photocopy' },
   { to: '/kien-thuc-may-in-an-duong', label: 'Kiến thức xử lý lỗi máy in' },

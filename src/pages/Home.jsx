@@ -106,24 +106,24 @@ const Home = () => {
       {/* Dải cam kết */}
       <section className="stat-band" aria-label="Cam kết dịch vụ">
         <div className="container stat-band-grid">
-          <div><b>6</b><span>nhóm dịch vụ{" "}<br />văn phòng &amp; quảng cáo</span></div>
+          <div><b>7</b><span>nhóm dịch vụ{" "}<br />văn phòng &amp; quảng cáo</span></div>
           <div><b>Tận nơi</b><span>quanh An Dương,{" "}<br />cơ quan, trường học</span></div>
           <div><b>Báo trước</b><span>phương án &amp; chi phí{" "}<br />rồi mới làm</span></div>
           <div><b>Hóa đơn</b><span>đủ chứng từ{" "}<br />cho đơn vị</span></div>
         </div>
       </section>
 
-      {/* Sáu nhóm việc chính */}
+      {/* Bảy nhóm việc chính */}
       <section id="nhom-viec" className="section comb-section">
         <div className="container">
           <div className="section-heading">
             <span className="eyebrow">Chọn việc bạn đang cần</span>
-            <h2>Sáu nhóm việc nhận nhiều nhất</h2>
+            <h2>Bảy nhóm việc nhận nhiều nhất</h2>
             <p>Bấm vào từng ô để xem cách làm, cam kết và chi phí dự kiến của nhóm việc đó.</p>
           </div>
           <div className="comb">
-            <div className="comb-row">{SERVICE_GROUPS.slice(0, 3).map(renderTile)}</div>
-            <div className="comb-row comb-row-2">{SERVICE_GROUPS.slice(3, 5).map(renderTile)}</div>
+            <div className="comb-row">{SERVICE_GROUPS.slice(0, 2).map(renderTile)}</div>
+            <div className="comb-row comb-row-2">{SERVICE_GROUPS.slice(2, 5).map(renderTile)}</div>
             <div className="comb-row comb-row-2">{SERVICE_GROUPS.slice(5).map(renderTile)}</div>
           </div>
           <div className="section-more">

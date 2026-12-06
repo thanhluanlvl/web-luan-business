@@ -31,7 +31,7 @@ const ServicesPage = () => {
       <section className="section">
         <div className="container">
           <div className="section-heading">
-            <span className="eyebrow">Sáu nhóm việc chính</span>
+            <span className="eyebrow">Bảy nhóm việc chính</span>
             <h2>Chọn đúng việc bạn cần</h2>
             <p>Mỗi nhóm có trang riêng ghi rõ cách làm, cam kết và chi phí dự kiến.</p>
           </div>
