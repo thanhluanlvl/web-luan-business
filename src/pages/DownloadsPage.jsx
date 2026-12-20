@@ -10,6 +10,13 @@ const API_BASE = import.meta.env.DEV ? 'http://localhost:3001' : '';
 // Phần mềm của tiệm: link tải ngắn trên VPS, file nén .zip (EXE trần hay bị chặn).
 const SHOP_SOFTWARE = [
   {
+    id: 'ai-tro-ly-linh',
+    name: 'Trợ lý AI cho máy',
+    description: 'Cài và đăng nhập 1 lần để trợ lý AI của tiệm dùng chính tài khoản Claude / ChatGPT sẵn có trên máy bạn xử lý công việc giúp bạn. Cần tài khoản AI trả phí.',
+    url: 'https://rustdesk.suamayinanduong.com/ai',
+    tag: 'Cài 1 lần',
+  },
+  {
     id: 'ricoh-scan-setup',
     name: 'Ricoh Scan Setup',
     description: 'Tự cài Scan về máy tính và cài máy in cho máy photocopy Ricoh, chỉ cần nhập IP máy. Miễn phí.',
@@ -84,7 +91,7 @@ const DownloadsPage = () => {
                       <p>{item.description}</p>
                     </div>
                     <div className="software-card-footer">
-                      <span><ShieldCheck size={15} /> File nén .zip</span>
+                      <span><ShieldCheck size={15} /> {item.tag || 'File nén .zip'}</span>
                       <a href={item.url} target="_blank" rel="noopener noreferrer">Tải về <Download size={17} /></a>
                     </div>
                   </article>
