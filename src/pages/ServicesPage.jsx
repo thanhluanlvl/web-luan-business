@@ -10,8 +10,8 @@ import './Pages.css';
 
 const ServicesPage = () => {
   useSeoMeta({
-    title: 'Dịch vụ sửa chữa, đổ mực, in ấn quảng cáo tại An Dương | Nguyễn Thành Luân',
-    description: 'Sửa máy tính, máy in, đổ mực tận nơi, cho thuê photocopy, in bạt, biển hiệu và đồ thể thao tại An Dương, Hải Phòng. Báo phương án trước khi làm.',
+    title: 'Dịch vụ sửa máy, in ấn An Dương, thiết kế hồ sơ năng lực tại Hải Phòng',
+    description: 'Sửa máy in, máy tính, đổ mực, in bạt, biển hiệu tại An Dương; thiết kế hồ sơ năng lực và tự động hóa doanh nghiệp tại Hải Phòng. Báo phương án trước khi làm.',
     url: 'https://suamayinanduong.com/dich-vu',
   });
 
@@ -31,7 +31,7 @@ const ServicesPage = () => {
       <section className="section">
         <div className="container">
           <div className="section-heading">
-            <span className="eyebrow">Bảy nhóm việc chính</span>
+            <span className="eyebrow">Tám nhóm việc chính</span>
             <h2>Chọn đúng việc bạn cần</h2>
             <p>Mỗi nhóm có trang riêng ghi rõ cách làm, cam kết và chi phí dự kiến.</p>
           </div>

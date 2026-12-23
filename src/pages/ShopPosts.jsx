@@ -7,7 +7,7 @@ import './Pages.css';
 
 const ShopPosts = () => {
   useSeoMeta({
-    title: 'Bài viết: in bạt, hồ sơ năng lực, tự động hóa doanh nghiệp | An Dương, Hải Phòng',
+    title: 'Hồ sơ năng lực, tự động hóa doanh nghiệp, in bạt tại Hải Phòng | Bài viết',
     description: 'Công trình bạt, decal tiệm vừa thi công, mẫu hồ sơ năng lực và giải pháp tự động hóa cho doanh nghiệp tại An Dương, Hải Phòng. Gọi, Zalo 0966.228.133.',
     url: 'https://suamayinanduong.com/bai-viet',
   });

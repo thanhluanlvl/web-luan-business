@@ -1,9 +1,10 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import theTimKiem from './scripts/the-tim-kiem.mjs'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), theTimKiem()],
   server: {
     proxy: {
       // Khung chat (Linh trả lời): chạy thử trên máy đi thẳng tới webhook n8n như api/chat.js trên Vercel

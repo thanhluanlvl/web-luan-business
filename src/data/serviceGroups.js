@@ -1,4 +1,4 @@
-/* Bảy nhóm việc chính — dùng cho ô tổ ong trang chủ, trang Dịch vụ và menu thả xuống. */
+/* Tám nhóm việc chính — dùng cho ô tổ ong trang chủ, trang Dịch vụ và menu thả xuống. */
 export const SERVICE_GROUPS = [
   {
     to: '/sua-may-in-an-duong',
@@ -50,11 +50,19 @@ export const SERVICE_GROUPS = [
   },
   {
     to: '/thiet-ke-ho-so-nang-luc',
-    label: 'Hồ sơ năng lực',
+    label: 'Thiết kế hồ sơ năng lực',
     cta: 'Xem dịch vụ',
     image: '/ho-so-nang-luc/ho-so-nang-luc-2-nho.webp',
     alt: 'Các trang hồ sơ năng lực: bìa, biểu đồ số liệu, sơ đồ tổ chức, ảnh nhà xưởng',
-    note: 'Profile, hồ sơ dự thầu, brochure, in đóng quyển',
+    note: 'HSNL Hải Phòng: profile, hồ sơ dự thầu, brochure',
+  },
+  {
+    to: '/tu-dong-hoa-doanh-nghiep-hai-phong',
+    label: 'Tự động hóa doanh nghiệp',
+    cta: 'Xem giải pháp',
+    image: '/tu-dong-hoa/tdh_nhan_tin_khach.webp',
+    alt: 'Trợ lý AI nhận tin khách và tạo việc cho doanh nghiệp tại Hải Phòng',
+    note: 'Trợ lý AI nhận tin, nhắc việc, đối chiếu tiền, báo cáo',
   },
 ];
 

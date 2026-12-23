@@ -16,6 +16,7 @@ import { advertisingArticles } from '../data/advertisingArticles';
 import { SERVICE_GROUPS, WORK_STEPS } from '../data/serviceGroups';
 import PrinterArticleCard from '../components/PrinterArticleCard';
 import { PHONE_DISPLAY, PHONE_TEL, ZALO_URL } from '../lib/contact';
+import useSeoMeta from '../lib/useSeoMeta';
 import './Home.css';
 import './Pages.css';
 
@@ -61,11 +62,21 @@ const EXPLORE = [
   },
 ];
 
+const HAI_PHONG = SERVICE_GROUPS.slice(-2);
+
 const latestArticles = [printerArticles[0], advertisingArticles[0], printerArticles[1]].filter(Boolean);
 
 const Home = () => {
   const { hash } = useLocation();
   const navigate = useNavigate();
+
+  // Vào thẳng trang con rồi bấm về trang chủ: phải trả lại thẻ của trang chủ.
+  useSeoMeta({
+    title: 'Cho thuê máy photocopy giá rẻ An Dương | Đổ mực tận nơi',
+    description: 'Cho thuê máy photocopy, sửa máy in, đổ mực tận nơi tại An Dương; thiết kế hồ sơ năng lực và tự động hóa doanh nghiệp tại Hải Phòng. Hotline 0966 228 133.',
+    url: 'https://suamayinanduong.com/',
+    image: 'https://suamayinanduong.com/og.png',
+  });
 
   useEffect(() => {
     if (OLD_ANCHORS[hash]) navigate(OLD_ANCHORS[hash], { replace: true });
@@ -106,19 +117,41 @@ const Home = () => {
       {/* Dải cam kết */}
       <section className="stat-band" aria-label="Cam kết dịch vụ">
         <div className="container stat-band-grid">
-          <div><b>7</b><span>nhóm dịch vụ{" "}<br />văn phòng &amp; quảng cáo</span></div>
+          <div><b>8</b><span>nhóm dịch vụ{" "}<br />văn phòng &amp; quảng cáo</span></div>
           <div><b>Tận nơi</b><span>quanh An Dương,{" "}<br />cơ quan, trường học</span></div>
           <div><b>Báo trước</b><span>phương án &amp; chi phí{" "}<br />rồi mới làm</span></div>
           <div><b>Hóa đơn</b><span>đủ chứng từ{" "}<br />cho đơn vị</span></div>
         </div>
       </section>
 
-      {/* Bảy nhóm việc chính */}
+      {/* Hai dịch vụ nhận khắp Hải Phòng */}
+      <section className="section" aria-labelledby="khap-hai-phong">
+        <div className="container">
+          <div className="section-heading">
+            <span className="eyebrow">Nhận khách khắp Hải Phòng</span>
+            <h2 id="khap-hai-phong">Thiết kế hồ sơ năng lực và tự động hóa doanh nghiệp tại Hải Phòng</h2>
+          </div>
+          <div className="group-grid group-grid-2">
+            {HAI_PHONG.map((g) => (
+              <Link to={g.to} className="group-card" key={g.to}>
+                <span className="group-card-media"><img src={g.image} alt={g.alt} loading="lazy" /></span>
+                <span className="group-card-body">
+                  <b>{g.label} tại Hải Phòng</b>
+                  <span>{g.note}</span>
+                  <em>{g.cta} <ArrowRight size={16} /></em>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Tám nhóm việc chính */}
       <section id="nhom-viec" className="section comb-section">
         <div className="container">
           <div className="section-heading">
             <span className="eyebrow">Chọn việc bạn đang cần</span>
-            <h2>Bảy nhóm việc nhận nhiều nhất</h2>
+            <h2>Tám nhóm việc của tiệm</h2>
             <p>Bấm vào từng ô để xem cách làm, cam kết và chi phí dự kiến của nhóm việc đó.</p>
           </div>
           <div className="comb">

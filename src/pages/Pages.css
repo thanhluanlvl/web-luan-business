@@ -490,3 +490,7 @@ a.contact-card:hover {
     grid-template-columns: 1fr;
   }
 }
+
+.group-grid.group-grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}

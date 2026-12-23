@@ -39,7 +39,7 @@ const SegmentLanding = ({ landing }) => {
         description: landing.metaDescription,
         url: pageUrl,
         image: imageUrl,
-        areaServed: { '@type': 'Place', name: 'An Dương, Hải Phòng' },
+        areaServed: { '@type': 'Place', name: landing.areaServed || 'An Dương, Hải Phòng' },
         provider: {
           '@type': 'LocalBusiness',
           name: 'Hộ kinh doanh Nguyễn Thành Luân',
