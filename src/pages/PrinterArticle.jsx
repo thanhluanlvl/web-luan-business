@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import PrinterArticleCard from '../components/PrinterArticleCard';
 import { printerArticles } from '../data/printerArticles';
 import useSeoMeta from '../lib/useSeoMeta';
+import { ADDRESS, EMAIL, FACEBOOK_URL, MAP_URL, PHONE_DISPLAY, PHONE_TEL, ZALO_URL } from '../lib/contact';
 import './PrinterArticles.css';
 
 const PUBLISHED_DATE = '2026-08-03';
@@ -18,6 +19,7 @@ const defaultContext = {
 };
 
 const PrinterArticle = ({ article, context = defaultContext }) => {
+  const publishedDate = article.date || PUBLISHED_DATE;
   const articleContext = { ...defaultContext, ...context };
   const pageUrl = `https://suamayinanduong.com/${article.slug}`;
   const imageUrl = `https://suamayinanduong.com${article.image}`;
@@ -38,8 +40,8 @@ const PrinterArticle = ({ article, context = defaultContext }) => {
         headline: article.title,
         description: article.metaDescription,
         image: imageUrl,
-        datePublished: PUBLISHED_DATE,
-        dateModified: PUBLISHED_DATE,
+        datePublished: publishedDate,
+        dateModified: publishedDate,
         mainEntityOfPage: pageUrl,
         author: {
           '@type': 'Organization',
@@ -77,7 +79,7 @@ const PrinterArticle = ({ article, context = defaultContext }) => {
             <h1>{article.title}</h1>
             <p>{article.excerpt}</p>
             <div className="printer-article-byline">
-              <span><CalendarDays size={16} /> 03/08/2026</span>
+              <span><CalendarDays size={16} /> {publishedDate.split('-').reverse().join('/')}</span>
               <span><Clock3 size={16} /> {article.readingTime}</span>
               <span><MapPin size={16} /> 296 Đặng Cương</span>
             </div>
@@ -107,6 +109,20 @@ const PrinterArticle = ({ article, context = defaultContext }) => {
             </section>
           ))}
 
+          {article.gallery && (
+            <section>
+              <h2>{article.galleryTitle || 'Hình ảnh'}</h2>
+              <div className="shop-post-gallery">
+                {article.gallery.map((photo) => (
+                  <figure key={photo.src}>
+                    <a href={photo.src} target="_blank" rel="noopener noreferrer"><img src={photo.src} alt={photo.alt} loading="lazy" /></a>
+                    <figcaption>{photo.alt}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            </section>
+          )}
+
           <section className="printer-article-faq">
             <h2>Câu hỏi thường gặp</h2>
             {article.faqs.map((faq) => (
@@ -116,6 +132,20 @@ const PrinterArticle = ({ article, context = defaultContext }) => {
               </details>
             ))}
           </section>
+
+          {article.date && (
+            <section className="shop-post-contact">
+              <h2>Liên hệ đặt làm</h2>
+              <ul>
+                <li>Gọi: <a href={PHONE_TEL}>{PHONE_DISPLAY}</a></li>
+                <li>Zalo: <a href={ZALO_URL} target="_blank" rel="noopener noreferrer">{PHONE_DISPLAY}</a></li>
+                <li>Địa chỉ: <a href={MAP_URL} target="_blank" rel="noopener noreferrer">{ADDRESS} (Chợ Đặng Cương)</a></li>
+                <li>Facebook: <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer">facebook.com/inananduong</a></li>
+                <li>Email: <a href={`mailto:${EMAIL}`}>{EMAIL}</a></li>
+              </ul>
+              {article.serviceLink && <p><Link to={article.serviceLink.to}>{article.serviceLink.label}</Link></p>}
+            </section>
+          )}
         </div>
 
         <aside className="printer-local-card">

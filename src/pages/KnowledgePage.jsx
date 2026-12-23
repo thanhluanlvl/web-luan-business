@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { printerArticles } from '../data/printerArticles';
 import { advertisingArticles } from '../data/advertisingArticles';
+import { shopPosts } from '../data/shopPosts';
 import PrinterArticleCard from '../components/PrinterArticleCard';
 import useSeoMeta from '../lib/useSeoMeta';
 import PageHero from '../components/PageHero';
@@ -24,6 +25,24 @@ const KnowledgePage = () => {
         image="/article_printer_paper_jam.png"
         crumb="Kiến thức"
       />
+
+      <section className="section knowledge-section">
+        <div className="container">
+          <div className="knowledge-heading">
+            <div>
+              <span className="eyebrow">Mới từ tiệm</span>
+              <h2>Công trình, hồ sơ năng lực, tự động hóa</h2>
+              <p>Việc tiệm vừa làm và những giải pháp giúp doanh nghiệp đỡ tốn người, đỡ sót việc.</p>
+            </div>
+            <Link className="knowledge-all-link" to="/bai-viet">
+              Xem tất cả <ArrowRight size={18} />
+            </Link>
+          </div>
+          <div className="knowledge-grid">
+            {shopPosts.slice(0, 3).map((a) => <PrinterArticleCard article={a} key={a.slug} />)}
+          </div>
+        </div>
+      </section>
 
       <section className="section knowledge-section">
         <div className="container">

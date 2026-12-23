@@ -18,6 +18,8 @@ import { advertisingArticles } from './data/advertisingArticles';
 import { advertisingLanding, repairLanding } from './data/segmentLandings';
 import { sportsLanding } from './data/sportsLanding';
 import { profileLanding } from './data/profileLanding';
+import { shopPosts } from './data/shopPosts';
+import ShopPosts from './pages/ShopPosts';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Chatbot from './components/Chatbot';
@@ -30,6 +32,16 @@ const advertisingArticleContext = {
   localTitle: 'Cần in ấn hoặc làm biển hiệu?',
   localDescription: 'Gửi kích thước, nội dung và ảnh mặt bằng qua Zalo để được gợi ý vật liệu, bố cục và phương án thi công phù hợp trước khi sản xuất.',
   relatedTitle: 'Bài viết in ấn và biển hiệu liên quan',
+  pageClass: 'advertising-article-page',
+};
+
+const shopPostContext = {
+  articles: shopPosts,
+  collectionPath: '/bai-viet',
+  collectionLabel: 'Bài viết của tiệm',
+  localTitle: 'Cần làm việc tương tự?',
+  localDescription: 'Gửi nội dung, kích thước hoặc tài liệu sẵn có qua Zalo để được tư vấn cách làm và báo chi phí trước.',
+  relatedTitle: 'Bài viết khác của tiệm',
   pageClass: 'advertising-article-page',
 };
 
@@ -61,6 +73,10 @@ function App() {
           <Route path={`/${profileLanding.slug}`} element={<SegmentLanding landing={profileLanding} />} />
         <Route path="/kien-thuc-may-in-an-duong" element={<PrinterKnowledge />} />
         <Route path="/kien-thuc-in-an-quang-cao-an-duong" element={<AdvertisingKnowledge />} />
+        <Route path="/bai-viet" element={<ShopPosts />} />
+        {shopPosts.map((article) => (
+          <Route key={article.slug} path={`/${article.slug}`} element={<PrinterArticle article={article} context={shopPostContext} />} />
+        ))}
         {printerArticles.map((article) => (
           <Route key={article.slug} path={`/${article.slug}`} element={<PrinterArticle article={article} />} />
         ))}

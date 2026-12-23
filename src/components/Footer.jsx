@@ -10,6 +10,7 @@ const serviceLinks = [
   { to: '/thiet-ke-ho-so-nang-luc', label: 'Thiết kế & in hồ sơ năng lực' },
   { to: '/do-the-thao-giai-bong-da', label: 'Đồ thể thao & giải bóng đá' },
   { to: '/cho-thue-may-photocopy-an-duong', label: 'Cho thuê máy photocopy' },
+  { to: '/bai-viet', label: 'Bài viết mới của tiệm' },
   { to: '/kien-thuc-may-in-an-duong', label: 'Kiến thức xử lý lỗi máy in' },
   { to: '/kien-thuc-in-an-quang-cao-an-duong', label: 'Kiến thức in ấn & biển hiệu' },
   { to: '/download', label: 'Download phần mềm' },
