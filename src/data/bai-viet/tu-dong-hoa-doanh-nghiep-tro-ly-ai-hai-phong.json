@@ -1,0 +1,65 @@
+{
+  "slug": "tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong",
+  "title": "Doanh nghiệp tự vận hành: việc nào giao được cho máy?",
+  "category": "Tự động hóa doanh nghiệp",
+  "readingTime": "4 phút đọc",
+  "metaTitle": "Tự động hóa doanh nghiệp bằng trợ lý AI tại Hải Phòng | 0966 228 133",
+  "metaDescription": "Giải pháp tự động hóa cho doanh nghiệp nhỏ: nhận tin khách, giao và nhắc việc, đối chiếu chuyển khoản, báo cáo cuối ngày. Tư vấn tại An Dương, Hải Phòng.",
+  "excerpt": "Trả lời tin nhắn, nhắc việc, đối chiếu tiền về, làm báo cáo: những việc lặp lại mỗi ngày có thể để máy chạy. Người chủ chỉ còn quyết những việc cần quyết.",
+  "intro": [
+    "Nhiều chủ doanh nghiệp nhỏ mất cả buổi cho những việc giống hệt hôm qua: đọc tin khách, chép vào sổ, nhắc thợ, dò tiền chuyển khoản, cộng công nợ. Đích đến là một doanh nghiệp tự vận hành phần việc đó mà không cần người ngồi canh.",
+    "Tiệm đang dùng chính hệ thống như vậy hằng ngày, nên bài này chỉ nói những việc đã chạy thật."
+  ],
+  "sections": [
+    {
+      "heading": "Những việc máy làm được",
+      "bullets": [
+        "Đọc tin khách nhắn Zalo, trả lời bước đầu, hỏi thêm thông tin còn thiếu.",
+        "Biến tin nhắn thành việc, báo nhóm nhân viên và nhắc lại khi chưa xong.",
+        "Đối chiếu tiền chuyển khoản với công nợ của từng khách.",
+        "Đọc số máy photocopy cho thuê, tính phần vượt định mức.",
+        "Tổng hợp báo cáo cuối ngày: thu bao nhiêu, còn nợ ai, việc nào dở.",
+        "Kết nối vào máy tính ở xa để kiểm tra và xử lý lỗi thường gặp."
+      ]
+    },
+    {
+      "heading": "Việc nào vẫn cần người?",
+      "paragraphs": [
+        "Chốt giá lớn, duyệt chi tiền, việc thi công ngoài hiện trường và những chuyện khách cần gặp trực tiếp. Hệ thống tốt là hệ thống biết lúc nào phải dừng lại hỏi chủ."
+      ]
+    },
+    {
+      "heading": "Nên bắt đầu từ đâu?",
+      "paragraphs": [
+        "Chọn một việc lặp lại nhiều nhất và hay bị sót nhất, làm cho nó chạy ổn rồi mới sang việc khác. Làm một lúc tất cả thường rối và tốn tiền."
+      ],
+      "bullets": [
+        "Ghi lại một tuần: việc nào lặp lại mỗi ngày, mất bao nhiêu phút.",
+        "Chọn việc có quy tắc rõ ràng.",
+        "Chạy song song với cách cũ một thời gian để đối chiếu.",
+        "Đúng rồi mới giao hẳn cho máy."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Doanh nghiệp vài người có làm được không?",
+      "answer": "Được. Nơi ít người càng dễ thấy lợi vì mỗi người đang kiêm nhiều việc."
+    },
+    {
+      "question": "Có thay được hết nhân viên không?",
+      "answer": "Không nên nghĩ vậy. Máy thay phần việc lặp lại, còn quyết định, thi công và chăm khách khó vẫn cần người."
+    },
+    {
+      "question": "Chi phí bao nhiêu?",
+      "answer": "Tùy số việc và phần mềm đang dùng. Nhắn Zalo 0966.228.133 kể việc đang mất thời gian nhất để được tư vấn."
+    }
+  ],
+  "serviceLink": {
+    "to": "/lien-he",
+    "label": "Liên hệ tư vấn tự động hóa"
+  },
+  "image": "/bai-viet/tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong/1.webp",
+  "imageAlt": "Minh họa doanh nghiệp tự vận hành với trợ lý AI",
+  "date": "2026-12-23"
+}
