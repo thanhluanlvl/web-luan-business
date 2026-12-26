@@ -29,6 +29,13 @@ const SHOP_SOFTWARE = [
     url: 'https://rustdesk.suamayinanduong.com/counter',
   },
   {
+    id: 'chuyen-so-thanh-chu',
+    name: 'Chuyển số thành chữ cho Excel',
+    description: 'Hàm =VND() đọc số tiền thành chữ tiếng Việt, thay vnTools: chạy được Office 32-bit và 64-bit, hết lỗi regAPI và #NAME?. Bảng tính cũ không phải sửa.',
+    url: 'https://rustdesk.suamayinanduong.com/chuyenso',
+    tag: 'Thay vnTools',
+  },
+  {
     id: 'it-helpdesk',
     name: 'IT HelpDesk',
     description: 'Cài để tiệm hỗ trợ sửa máy tính, máy in từ xa nhanh chóng.',
