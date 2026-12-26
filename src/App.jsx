@@ -19,6 +19,7 @@ import { advertisingLanding, repairLanding } from './data/segmentLandings';
 import { sportsLanding } from './data/sportsLanding';
 import { profileLanding } from './data/profileLanding';
 import { automationLanding } from './data/automationLanding';
+import { printingLanding } from './data/printingLanding';
 import { shopPosts } from './data/shopPosts';
 import ShopPosts from './pages/ShopPosts';
 import Navbar from './components/Navbar';
@@ -73,6 +74,7 @@ function App() {
           <Route path={`/${sportsLanding.slug}`} element={<SegmentLanding landing={sportsLanding} />} />
           <Route path={`/${profileLanding.slug}`} element={<SegmentLanding landing={profileLanding} />} />
           <Route path={`/${automationLanding.slug}`} element={<SegmentLanding landing={automationLanding} />} />
+          <Route path={`/${printingLanding.slug}`} element={<SegmentLanding landing={printingLanding} />} />
         <Route path="/kien-thuc-may-in-an-duong" element={<PrinterKnowledge />} />
         <Route path="/kien-thuc-in-an-quang-cao-an-duong" element={<AdvertisingKnowledge />} />
         <Route path="/bai-viet" element={<ShopPosts />} />

@@ -33,12 +33,12 @@ export const SERVICE_GROUPS = [
     note: 'Trọn gói mực, bảo trì, tính theo counter',
   },
   {
-    to: '/dich-vu-in-an-quang-cao-an-duong',
+    to: '/in-bat-hai-phong',
     label: 'In bạt & biển hiệu',
     cta: 'Xem dịch vụ',
     image: '/article_banner_printing.png',
     alt: 'Máy in khổ lớn đang in bạt quảng cáo',
-    note: 'In bạt, decal, phông, biển hiệu, pano',
+    note: 'Nhận khắp Hải Phòng: băng rôn, phông, pano, decal',
   },
   {
     to: '/do-the-thao-giai-bong-da',

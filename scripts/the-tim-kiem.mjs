@@ -14,10 +14,10 @@ export async function dsTrang(root) {
   const ds = [];
   const themBai = (b) => ds.push({ slug: b.slug, title: b.metaTitle, description: b.metaDescription, image: b.heroImage || b.image });
 
-  const [doan, theThao, hoSo, tuDong, mayIn, quangCao] = await Promise.all(
-    ['segmentLandings.js', 'sportsLanding.js', 'profileLanding.js', 'automationLanding.js', 'printerArticles.js', 'advertisingArticles.js'].map(nap),
+  const [doan, theThao, hoSo, tuDong, mayIn, quangCao, inBat] = await Promise.all(
+    ['segmentLandings.js', 'sportsLanding.js', 'profileLanding.js', 'automationLanding.js', 'printerArticles.js', 'advertisingArticles.js', 'printingLanding.js'].map(nap),
   );
-  [doan.repairLanding, doan.advertisingLanding, theThao.sportsLanding, hoSo.profileLanding, tuDong.automationLanding].forEach(themBai);
+  [doan.repairLanding, doan.advertisingLanding, theThao.sportsLanding, hoSo.profileLanding, tuDong.automationLanding, inBat.printingLanding].forEach(themBai);
   mayIn.printerArticles.forEach(themBai);
   quangCao.advertisingArticles.forEach(themBai);
   const thuMuc = path.join(root, 'src/data/bai-viet');

@@ -62,7 +62,7 @@ const EXPLORE = [
   },
 ];
 
-const HAI_PHONG = SERVICE_GROUPS.slice(-2);
+const HAI_PHONG = SERVICE_GROUPS.filter((g) => ['/in-bat-hai-phong', '/thiet-ke-ho-so-nang-luc', '/tu-dong-hoa-doanh-nghiep-hai-phong'].includes(g.to));
 
 const latestArticles = [printerArticles[0], advertisingArticles[0], printerArticles[1]].filter(Boolean);
 
@@ -124,12 +124,12 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Hai dịch vụ nhận khắp Hải Phòng */}
+      {/* Ba dịch vụ nhận khắp Hải Phòng */}
       <section className="section" aria-labelledby="khap-hai-phong">
         <div className="container">
           <div className="section-heading">
             <span className="eyebrow">Nhận khách khắp Hải Phòng</span>
-            <h2 id="khap-hai-phong">Thiết kế hồ sơ năng lực và tự động hóa doanh nghiệp tại Hải Phòng</h2>
+            <h2 id="khap-hai-phong">In bạt, thiết kế hồ sơ năng lực và tự động hóa doanh nghiệp tại Hải Phòng</h2>
           </div>
           <div className="group-grid group-grid-2">
             {HAI_PHONG.map((g) => (

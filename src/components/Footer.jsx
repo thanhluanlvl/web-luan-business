@@ -6,6 +6,7 @@ import './Footer.css';
 const serviceLinks = [
   { to: '/dich-vu', label: 'Tất cả dịch vụ' },
   { to: '/dich-vu-sua-chua-thiet-bi-an-duong', label: 'Sửa chữa thiết bị tại An Dương' },
+  { to: '/in-bat-hai-phong', label: 'In bạt tại Hải Phòng' },
   { to: '/dich-vu-in-an-quang-cao-an-duong', label: 'In ấn & quảng cáo tại An Dương' },
   { to: '/thiet-ke-ho-so-nang-luc', label: 'Thiết kế hồ sơ năng lực tại Hải Phòng' },
   { to: '/tu-dong-hoa-doanh-nghiep-hai-phong', label: 'Tự động hóa doanh nghiệp tại Hải Phòng' },
