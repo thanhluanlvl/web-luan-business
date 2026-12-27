@@ -8,7 +8,7 @@
   "excerpt": "Một đơn quảng cáo bằng bạt đi qua các khâu: lên maket, dựng phối cảnh 3D, in, gia công, thi công. Bài này kể cách bên em làm cho cơ quan, trường học, cửa hàng và lễ hội ở Hải Phòng, kèm ảnh 3D và ảnh thật vừa lắp.",
   "intro": [
     "In bạt thì nhiều nơi in được, nhưng tấm bạt đẹp hay không lại nằm ở khâu sau: căng có phẳng không, khung có chắc không, treo có đúng tầm nhìn không. Vì vậy bên em nhận trọn từ thiết kế, in đến thi công quảng cáo tại chỗ, cho khách ở An Dương và khắp Hải Phòng.",
-    "Ảnh trong bài gồm phối cảnh 3D bên em dựng cho khách duyệt và ảnh thật đội thi công vừa làm cuối tháng 12/2026: hộp bạt bốn mặt đặt vỉa hè, dãy nhà bạt khung sắt dựng làm gian hàng lễ hội."
+    "Ảnh trong bài là một đơn gian hàng lễ hội cuối tháng 12/2026: phối cảnh 3D bên em dựng cho ban tổ chức duyệt, rồi ảnh thật dãy gian hàng sau khi thi công xong, đúng như bản 3D."
   ],
   "sections": [
     {
@@ -43,7 +43,7 @@
       "heading": "Dựng nhà bạt, gian hàng cho lễ hội, hội chợ",
       "paragraphs": [
         "Với lễ hội, hội chợ, bên em làm phối cảnh 3D cả dãy gian hàng trước: mỗi gian một màu, một băng tên, phông hậu và hai cột bạt, để ban tổ chức duyệt tổng thể một lần cho đồng bộ.",
-        "Duyệt xong mới in cả bộ bạt cùng lúc cho đồng màu, rồi đội thi công dựng khung sắt, phủ mái bạt trắng, treo băng tên và bạt cột theo đúng ảnh 3D. Dãy nhà bạt trong ảnh thật dựng sát tường di tích, gồm nhiều khoang khung sắt mái bạt trắng.",
+        "Duyệt xong mới in cả bộ bạt cùng lúc cho đồng màu, rồi đội thi công dựng khung sắt, phủ mái bạt, treo băng tên và bạt cột theo đúng ảnh 3D. So ảnh 3D với ảnh thật trong bài là thấy dãy gian hàng lên đúng như bản đã duyệt.",
         "Đơn kiểu này cần hẹn sớm vì phải đo mặt bằng, chốt số khoang, lên maket, dựng 3D rồi mới in."
       ]
     },
@@ -101,27 +101,27 @@
   },
   "galleryTitle": "Từ phối cảnh 3D đến thi công thật",
   "image": "/bai-viet/in-bat-thi-cong-quang-cao-hai-phong/1.webp",
-  "imageAlt": "Dãy nhà bạt khung sắt dựng làm gian hàng lễ hội, thi công quảng cáo tại Hải Phòng",
+  "imageAlt": "Phối cảnh 3D dãy gian hàng nhà bạt lễ hội, lên maket và dựng 3D trước khi in bạt, thi công quảng cáo tại Hải Phòng",
   "gallery": [
     {
-      "src": "/bai-viet/in-bat-thi-cong-quang-cao-hai-phong/5.webp",
-      "alt": "Phối cảnh 3D dãy nhà bạt gian hàng lễ hội, dựng từ maket trước khi thi công"
-    },
-    {
-      "src": "/bai-viet/in-bat-thi-cong-quang-cao-hai-phong/6.webp",
+      "src": "/bai-viet/in-bat-thi-cong-quang-cao-hai-phong/2.webp",
       "alt": "Phối cảnh 3D gian hàng nhà bạt nhìn chéo, đủ băng tên, phông hậu, cột bạt"
     },
     {
-      "src": "/bai-viet/in-bat-thi-cong-quang-cao-hai-phong/2.webp",
-      "alt": "Hộp bạt bốn mặt chúc mừng năm mới đặt trên vỉa hè"
-    },
-    {
       "src": "/bai-viet/in-bat-thi-cong-quang-cao-hai-phong/3.webp",
-      "alt": "Hộp bạt quảng cáo đặt góc vỉa hè, nhìn chính diện"
+      "alt": "Dãy gian hàng nhà bạt thi công xong, treo đủ băng tên và cột bạt như ảnh 3D"
     },
     {
       "src": "/bai-viet/in-bat-thi-cong-quang-cao-hai-phong/4.webp",
-      "alt": "Bên trong nhà bạt khung sắt mái bạt trắng"
+      "alt": "Gian hàng ẩm thực và nông sản sau khi thi công, lên đèn buổi tối"
+    },
+    {
+      "src": "/bai-viet/in-bat-thi-cong-quang-cao-hai-phong/5.webp",
+      "alt": "Cận cảnh gian hàng sản phẩm OCOP: băng tên và hai cột bạt"
+    },
+    {
+      "src": "/bai-viet/in-bat-thi-cong-quang-cao-hai-phong/6.webp",
+      "alt": "Hộp bạt bốn mặt chúc mừng năm mới đặt trên vỉa hè"
     }
   ],
   "date": "2026-12-27"
