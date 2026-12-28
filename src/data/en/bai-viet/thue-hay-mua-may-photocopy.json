@@ -1,0 +1,270 @@
+{
+  "slug": "thue-hay-mua-may-photocopy",
+  "duongDan": "rent-or-buy-a-photocopier",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "Rent or buy a photocopier: count your copies before you decide",
+  "excerpt": "Count three months of copies, fill in the table and compare the cost per copy. Plus what to ask the seller of a used machine and what to look for in a rental contract.",
+  "metaTitle": "Rent or buy a photocopier: a table to compare cost per copy",
+  "metaDescription": "Rent or buy a photocopier? Count three months of copies and compare the cost per copy: rent plus extra copies, or the machine plus toner, drum and repairs.",
+  "date": "2026-12-28",
+  "image": "/anh/hai-may-photocopy-ricoh.webp",
+  "imageAlt": "Two white Ricoh photocopiers standing side by side in a corridor with a wood-effect floor. The one in front has a touchscreen",
+  "imageCaption": "Two A3 photocopiers. With machines this size, count your copies before you decide whether to buy or rent.",
+  "readingTime": "7 min read",
+  "intro": [
+    "Whether to rent or buy a photocopier depends on two things: how many copies you really make each month, and whether anyone in the office can look after the machine. If you don't print much, and only on A4, a desktop all-in-one printer is usually enough. You don't need a big photocopier yet.",
+    "Think about buying if you print a lot, will keep the machine for a long time and have someone to look after it. Think about renting if you print steadily but nobody in the office knows their way around a photocopier. If you're somewhere in between, put three months of copies into the table below and compare the cost per copy before you decide."
+  ],
+  "tomTat": [
+    "Use the number of copies from three months, one of them a busy month. If you don't have a photocopier yet, count reams of paper.",
+    "The cost of buying has to include toner, drums and repair work. Don't write down only the price of the machine.",
+    "If you go over the maker's stated volume for a desktop machine every month, think about a bigger one.",
+    "Before you plug in a second-hand machine, ask whether it runs on 110 V or 220 V."
+  ],
+  "sections": [
+    {
+      "heading": "First, count the copies you really make",
+      "paragraphs": [
+        "Of the offices whose machines we keep track of, some make fewer than a thousand copies a month and others make tens of thousands. Even in the same office, a month when paperwork piles up can take several times as many copies as an ordinary one, so guesses are often wrong.",
+        "If you already have a photocopier, note the \"Total\" line in the \"Counter\" menu at the start and end of the month, then subtract. In the picture below, 128,450 minus 121,300 gives 7,150 copies. These are example figures. Which buttons to press depends on the model and the language selected, and it's explained in [how to read the copy counter](/xem-so-dem-may-photocopy).",
+        "Do this for three months, including a busy one. If you don't have a photocopier yet, count the reams of paper you've used. A ream is 500 sheets. If you print on both sides, double it, because the machine counts printed sides, not sheets. Write down colour copies and A3 separately, because they call for different kinds of machine."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-chot-so-dem-en.webp",
+        "alt": "Photocopier counter screen with the Total line highlighted in yellow, next to a table that subtracts last month's figure from this month's",
+        "caption": "This month's Total minus last month's Total gives the number of copies made. The last two rows are for a rented machine: the monthly allowance is the number of copies the rent covers, and extra copies are the ones over it. Redrawn and translated screen, the figures are made up."
+      }
+    },
+    {
+      "heading": "Cost per copy: a blank table to fill in",
+      "paragraphs": [
+        "Get prices for both renting and buying, then copy this table onto paper and fill it in, with everything worked out per month. The rent usually includes a set number of copies each month, called the monthly allowance (định mức). Anything over that is an extra copy (bản vượt), and you pay for each one. Paper and electricity are left out of the table, because you usually pay for them yourself whether you buy or rent."
+      ],
+      "table": {
+        "head": [
+          "Cost for one month",
+          "If you rent",
+          "If you buy"
+        ],
+        "rows": [
+          [
+            "Machine",
+            "Rent: …",
+            "Price of the machine, including delivery and installation, divided by the number of months you plan to use it: …"
+          ],
+          [
+            "Extra copies",
+            "Number of extra copies times the price of one: …",
+            "None"
+          ],
+          [
+            "Toner",
+            "Write 0 if the contract includes it. If not: …",
+            "Price of one cartridge divided by the number of months it lasts: …"
+          ],
+          [
+            "Drum, wiper blade, fuser, feed rollers",
+            "Write 0 if the contract includes them. If not: …",
+            "Cost of one replacement divided by the number of months between replacements: …"
+          ],
+          [
+            "Repair labour, moving the machine",
+            "Whatever the contract doesn't include: …",
+            "Estimate for the whole year divided by 12: …"
+          ],
+          [
+            "Total",
+            "…",
+            "…"
+          ],
+          [
+            "Divided by that month's copies",
+            "… VND per copy",
+            "… VND per copy"
+          ]
+        ]
+      },
+      "after": [
+        "The drum is the cylinder that carries toner onto the paper. The wiper blade is a rubber edge that scrapes off leftover toner, and the fuser is the hot part that makes the toner stick. How fast all three wear out depends on how many copies you make.",
+        "Fill the table in twice, once for an ordinary month and once for your busiest. On a rental, a busy month costs more in extra copies, and in a quiet month you usually still pay the full rent. On a machine you've bought, each copy carries more of the purchase price in a month when you print little. If you plan to sell the machine later, take what you expect to get for it off the price first."
+      ],
+      "sub": [
+        {
+          "heading": "How long before buying works out cheaper",
+          "paragraphs": [
+            "Take the total cost of renting for one month. Subtract what toner, parts and repair work would cost each month on a machine you'd bought. Then divide the price of the machine by what's left, and you have the number of months it takes to break even. Keep the machine longer than that and buying is cheaper. Stop using it sooner and renting is cheaper. If what's left is 0 or less, buying never breaks even."
+          ],
+          "mau": [
+            "Copies in one month: [number of copies]\nRenting, one month: [rent] + [extra copies] + [toner and repairs you pay for yourself] = [total cost of renting]\nBuying, running cost for one month: [toner] + [parts] + [repair work] = [total running cost]\nBreak-even: [price of the machine] divided by ([total cost of renting] minus [total running cost]) = [number of months] months"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "If the costs are close, look at who handles breakdowns",
+      "paragraphs": [
+        "If you buy, you have to find a technician and buy the toner yourself. When a part has to be ordered, the machine stands idle until it arrives. If someone in the office can keep on top of that, buying still works well. The machine is yours, and you can sell it later.",
+        "If you rent, there's someone to call, but the contract has to say how many days a repair may take. The counter has to be read every month, and somebody has to check the bill. In a government office, ask the accountant first, because the choice also depends on which budget the money comes from."
+      ]
+    },
+    {
+      "heading": "All-in-one printer or photocopier: which to buy",
+      "paragraphs": [
+        "An all-in-one is a desktop machine that prints, copies and scans, usually on A4 only. For a small office that prints anything from a few sheets to a few dozen at a time, it can do all the daily work.",
+        "To find out whether one can cope, open the maker's page and look for the monthly print volume. Brother calls it \"Recommended Monthly Print Volume\" and Ricoh calls it \"Maximum Monthly Volume\". Don't use the \"Duty Cycle\" figure by mistake. That's the most the machine can stand, and it's four or five times as high."
+      ],
+      "image": {
+        "src": "/anh/may-in-brother-mfc-l2701dw.webp",
+        "alt": "Brother MFC-L2701DW all-in-one printer on a desk, with fax, scan and copy keys and a document feeder on top",
+        "caption": "A desktop all-in-one, the Brother MFC-L2701DW, with copy, scan and fax keys right on the control panel."
+      },
+      "sub": [
+        {
+          "heading": "When you do need a full-size photocopier",
+          "bullets": [
+            "You often copy or scan A3.",
+            "Several people send print jobs at once, or you often make several sets of a thick document.",
+            "You print more than a desktop machine's stated volume every month."
+          ],
+          "after": [
+            "A big machine also needs room. Ricoh's manual for the IM 2500 to 6000 asks for at least 75 cm in front, and at least 10 cm behind and on both sides. The machine has to stand near enough to a wall socket to be plugged straight in, without an extension lead or multi-way adaptor."
+          ]
+        }
+      ],
+      "table": {
+        "head": [
+          "Machine",
+          "Monthly print volume",
+          "\"Duty Cycle\""
+        ],
+        "rows": [
+          [
+            "Brother DCP-L2520DW, desktop, A4",
+            "250 to 2,000 pages",
+            "10,000"
+          ],
+          [
+            "Ricoh IM 2510, full-size, A3",
+            "up to 10,000 copies",
+            "40,000"
+          ],
+          [
+            "Ricoh IM 4510, full-size, A3",
+            "up to 50,000 copies",
+            "200,000"
+          ]
+        ]
+      },
+      "after": [
+        "The figures come from the Brother USA and Ricoh Latin America websites, and machines sold in Vietnam may be listed differently. According to Brother, a machine can cope if you go over the figure now and then. If you go over it every month, the prints may get worse and the machine wears out sooner."
+      ]
+    },
+    {
+      "heading": "What to ask when buying a second-hand photocopier",
+      "paragraphs": [
+        "Send this message to the seller first, and go to see the machine only once you have the photos and the answers. The message is in Vietnamese. The English version under it is there for you to check what it says."
+      ],
+      "mau": [
+        "Cho mình hỏi về máy [đời máy]:\n1. Máy chạy điện 110V hay 220V, đã đổi nguồn chưa? Chụp giúp mình tem ghi điện áp.\n2. Máy đã chạy bao nhiêu bản? Chụp giúp mình tờ Counter.\n3. Máy còn nguyên hay đã làm lại, đã thay những món gì?\n4. Có đủ bộ làm thẳng giấy và bộ đỡ ở chỗ giấy ra không?\n5. Giá đã gồm chở, lắp, cài in và cài scan chưa? Có bảo hành không, hỏng thì ai tới?\n6. Linh kiện đời này còn dễ kiếm không? Hộp mực, bộ trống giá bao nhiêu, chạy được chừng bao nhiêu bản?\nMình muốn xem máy photo hai mặt, photo A3, scan và chạy liền một lúc rồi mới chốt."
+      ],
+      "mauNghia": [
+        "I'd like to ask about the [model]:\n1. Does it run on 110 V or 220 V, and has the power supply been converted? Please send me a photo of the label that shows the voltage.\n2. How many copies has it made? Please send me a photo of the Counter sheet.\n3. Is the machine still original or has it been rebuilt, and which parts have been replaced?\n4. Does it have both the part that straightens the paper and the support where the paper comes out?\n5. Does the price include delivery, installation, and setting up printing and scanning? Is there a warranty, and who comes if it breaks down?\n6. Are parts for this model still easy to find? How much are a toner cartridge and a drum unit, and roughly how many copies does each last?\nI'd like to see it copy on both sides, copy A3, scan, and run for a while without stopping before I decide."
+      ],
+      "sub": [
+        {
+          "heading": "110 V or 220 V: check the voltage first",
+          "paragraphs": [
+            "Don't plug the machine in until you know which voltage it takes. Ricoh warns that the wrong voltage can cause a fire or an electric shock.",
+            "Second-hand machines come in both kinds, so read the label on the machine first. On the Ricoh IM 2500 to 6000 it's on the back. If it says 220 to 240 V, it's a 220 V machine. If it says 120 to 127 V, it's the kind usually called a 110 V machine in Vietnam.",
+            "If the power supply has been converted, the label may no longer be right, so you have to ask the seller. We once took on a machine that we assumed ran on 110 V, and we were about to bring a transformer. When we called to check, the seller said it had already been converted to 220 V."
+          ]
+        },
+        {
+          "heading": "Let it run for a while before you judge it",
+          "paragraphs": [
+            "A good first sheet doesn't tell you anything. Let the machine run a few dozen sheets without stopping, some of them two-sided, and see whether the pile comes out flat or curled. Big machines usually have a part that straightens the paper and a support where the paper comes out. If either is missing, the sheets curl easily. There's more about this in [photocopier creasing or curling paper](/may-photocopy-bi-nhan-giay)."
+          ],
+          "image": {
+            "src": "/anh/giay-quan-o-khay-ra-may-photocopy.webp",
+            "alt": "Printed sheets rolled into tubes and packed tight in the output tray of a photocopier",
+            "caption": "The sheets have rolled up and filled the output tray. When you go to see a second-hand machine, look here after it has been running for a while."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "What to look for in a photocopier rental contract",
+      "paragraphs": [
+        "If any of the points below isn't in the contract, ask about it, then have it written in."
+      ],
+      "bullets": [
+        "The counter reading when the machine is delivered. Which day it's read each month, and which line is used.",
+        "Whether the rent includes tax, and whether you get an invoice.",
+        "How many copies the monthly allowance covers, how extra copies are charged, and whether copies you don't use in a quiet month carry over to the next.",
+        "How two-sided sheets, A3, colour copies and scans are counted.",
+        "Who supplies what: toner, drum, fuser, paper.",
+        "If the machine is installed partway through a month, whether that first month is charged in full or by the day. Many people forget to ask this.",
+        "Whether you get another machine to use if yours is out of order for a long time, and what happens to the rent for those days.",
+        "Whether the contract renews itself when it ends. If you want to return or change the machine, how much notice you have to give, who takes it away and who erases the data stored in it."
+      ],
+      "after": [
+        "Sample wording for each of these, along with the handover and settlement records, is in the [photocopier rental contract template](/mau-hop-dong-thue-may-photocopy).",
+        "We rent out photocopiers ourselves, so get prices from a few other places too, including one that sells them, and compare them in the table. If you already have a machine that has broken down, ask about [photocopier repair](/sua-may-photocopy-an-duong) first. If it can be fixed, you don't need to rent. We cover the four wards of An Duong, An Hai, An Phong and Hong An (Hai Phong). Message us on Zalo 0966.228.133 (Zalo is Vietnam's most used messaging app)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I rent for a few months and then buy?",
+      "answer": "Yes, if the contract lets you return the machine early or you sign for a short term. When you sign, ask how many days' notice you have to give, and whether the rental company would sell you the machine you've been using."
+    },
+    {
+      "question": "Is the calculation different for a colour photocopier?",
+      "answer": "A colour machine counts black and white copies and colour copies separately, and the price of each is usually different too. In the table, split the extra copies line and the toner line in two. Count the cost of the machine only once."
+    },
+    {
+      "question": "Can I use a second-hand photocopier that runs on 110 V?",
+      "answer": "Yes, if you have a transformer powerful enough for the machine, or if its power supply has been converted to 220 V. Have a technician look at the label before you choose a transformer. Don't plug it in just to see."
+    },
+    {
+      "question": "Our rented machine keeps breaking down. Should we ask for a different one?",
+      "answer": "Ask the technician first whether the cause has been found. An office in An Duong once messaged us asking for a different machine. After the real fault was found, they no longer needed one. If exactly the same fault comes back after a repair, open the contract and find the line about changing the machine."
+    }
+  ],
+  "serviceLink": {
+    "to": "/cho-thue-may-photocopy-an-duong",
+    "label": "Photocopier rental in An Duong"
+  },
+  "lienQuan": [
+    "mau-hop-dong-thue-may-photocopy",
+    "xem-so-dem-may-photocopy",
+    "cai-may-photocopy-in-qua-mang"
+  ],
+  "nguon": [
+    {
+      "ten": "Brother USA, DCP-L2520DW product page: maximum and recommended monthly print volume",
+      "url": "https://www.brother-usa.com/p/laser-printers/DCPL2520DW"
+    },
+    {
+      "ten": "Ricoh Latin America, IM 2510 product page: Maximum Monthly Volume, Duty Cycle",
+      "url": "https://www.ricoh-americalatina.com/en/products/pd/equipment/printers-and-copiers/multifunction-printers-copiers/im-2510-black-and-white-laser-multifunction-printer"
+    },
+    {
+      "ten": "Ricoh Latin America, IM 4510 product page: Maximum Monthly Volume, Duty Cycle",
+      "url": "https://www.ricoh-americalatina.com/en/products/pd/equipment/printers-and-copiers/multifunction-printers-copiers/im-4510-black-and-white-laser-multifunction-printer"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Checking the Counter of the Machine (each printed side counts as one)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/counter.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Model-Specific Information (voltage label on the back)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/spec/int/region.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Installation Requirements After Moving the Machine (space and power supply)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/requirement.htm"
+    }
+  ]
+}

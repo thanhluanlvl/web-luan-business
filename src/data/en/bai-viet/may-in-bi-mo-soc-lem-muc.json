@@ -1,0 +1,210 @@
+{
+  "slug": "may-in-bi-mo-soc-lem-muc",
+  "duongDan": "faded-streaky-smudged-prints",
+  "linhVuc": "sua-may-in",
+  "category": "Printers",
+  "title": "Faded, streaky or smudged prints: read the marks to find the fault",
+  "excerpt": "Eight common marks, with a drawing to compare your page against. Each one comes with its usual cause and what to try before you call a technician.",
+  "metaTitle": "Faded, streaky or smudged prints: what each mark means",
+  "metaDescription": "Compare your page with eight common marks. Evenly faint usually means low toner, black lines point to the blade or the drum, and smudging points to the paper.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-vet-loi-tren-giay-en.webp",
+  "imageAlt": "The same notice drawn eight times and numbered 1 to 8: evenly faint, black line, white line, repeated dots, black edges, smears, grey background, blank page",
+  "readingTime": "6 min read",
+  "intro": [
+    "When prints come out faded, streaky or smudged, the page itself shows you where to look. Evenly faint usually means the toner is running low. Black lines down the page point to the wiper blade and the drum. If the print smears when you rub it, look at the paper and the fuser roller.",
+    "The drawing on this page shows eight common marks. Find the one that looks like your page, note its number and look it up in the table. Before you take out a cartridge or a drum unit, switch the printer off and let it cool."
+  ],
+  "tomTat": [
+    "Print a page from the printer itself first. If that looks good, the printer is fine, so check the cable, the file and the print settings.",
+    "Don't add toner to get rid of black lines or repeated dots. It won't cure them.",
+    "When dots repeat at even intervals, measure the gap with a ruler. A technician uses it to work out which roller has the mark.",
+    "The table is for laser printers, which use toner powder. With an inkjet, look at the print head."
+  ],
+  "sections": [
+    {
+      "heading": "First, print a page from the printer itself",
+      "paragraphs": [
+        "Brother says to print a test page before you decide the printer is faulty. If the test page looks good, check the cable, then print a different file. The buttons to press on common models are listed in [printer not responding](/may-in-khong-nhan-lenh-in).",
+        "If your machine has a glass for copying, make a copy as well. When prints are clean but copies have marks, the dirt is in the scanning section and there's nothing wrong with the toner cartridge. For an office photocopier, see [black lines on photocopies](/may-photocopy-bi-soc-den) or [faint photocopies](/may-photocopy-bi-mo)."
+      ]
+    },
+    {
+      "heading": "Faded, streaky or smudged: look up the number",
+      "table": {
+        "head": [
+          "Mark on the page",
+          "Often caused by",
+          "Try first"
+        ],
+        "rows": [
+          [
+            "1. Evenly faint",
+            "Toner running low, or toner save switched on",
+            "Turn toner save off, hold the cartridge level and rock it gently, then print again"
+          ],
+          [
+            "2. Black line down the page",
+            "Worn wiper blade, scratched drum, dirty drum unit",
+            "Brother: slide the green tab on the drum unit, then put it back where it was. Other makes: send a technician a photo of the page"
+          ],
+          [
+            "3. White line down the page",
+            "A scrap of paper caught beside the toner cartridge, toner running low, a worn drum",
+            "Take the cartridge out and look for the scrap, rock the cartridge gently, refit it"
+          ],
+          [
+            "4. Repeated dots, evenly spaced",
+            "A mark on the drum or on one of the rollers",
+            "Measure the distance between two dots"
+          ],
+          [
+            "5. Black edges on both sides",
+            "Dirty drum unit",
+            "Brother: slide the green tab, then put it back where it was"
+          ],
+          [
+            "6. Smears when rubbed",
+            "Damp paper, thick paper, a fuser roller that isn't hot enough",
+            "Load dry paper, and choose the right paper type when you print"
+          ],
+          [
+            "7. Grey background",
+            "A hot, humid room, print density set too high, toner that doesn't suit the printer",
+            "Turn the density down, load dry paper, print again"
+          ],
+          [
+            "8. Blank page",
+            "Sealing tape not pulled out, toner cartridge not seated properly",
+            "Check whether the sealing tape is still on the cartridge, then refit it. The steps are in [printer printing blank pages](/may-in-ra-giay-trang)"
+          ]
+        ]
+      },
+      "after": [
+        "If the mark appeared straight after a toner refill, start by asking whoever did the refill. What to check in that case is in [faded prints after a toner refill](/do-muc-xong-in-van-mo)."
+      ]
+    },
+    {
+      "heading": "Black lines: adding toner won't cure them",
+      "paragraphs": [
+        "A black line is leftover toner that has stayed on the drum. One-piece cartridges like Canon's and HP's have a wiper blade to clean it off. Where the blade is chipped, a line appears in exactly that place, and it's still there when the cartridge is full.",
+        "On a Brother, try the green tab on the drum unit first. If the tab isn't back in its home position, a line can appear down the page even though the toner and the drum are both good.",
+        "If you've tried that and the line is still in the same place, something in the cartridge has to be replaced. To work out which part, see [replace the drum, the blade or the whole cartridge](/thay-trong-gat-hay-thay-hop-muc)."
+      ]
+    },
+    {
+      "heading": "Repeated dots: measure the gap",
+      "paragraphs": [
+        "The drum and the rollers are all round. If one of them has a mark, it leaves a dot on the paper with every full turn. Measure from one dot to the next, along the direction the paper travels, and write down the distance in mm.",
+        "On the Brother DCP-L2520D, dots 94 mm apart come from a mark on the drum. Sometimes it's only glue from sticky labels that has got onto the drum. Brother says to run 10 to 15 blank sheets first, clean the drum if the dots are still there, and replace it only if cleaning doesn't work. To clean it, switch the printer off, let it cool and take out the drum unit. Wipe the drum very gently with a dry cotton bud. If you're not used to this, leave it to a technician, because a scratched drum has to be replaced.",
+        "The figure is different on other models. Send the measurement with a photo of the label on the machine, and a technician can trace which roller it is."
+      ]
+    },
+    {
+      "heading": "Black edges: slide the green tab",
+      "paragraphs": [
+        "We've come across this on Brother printers. Switch the printer off, let it cool and take out the drum unit. Hold the green tab and slide it from side to side a few times, which wipes the dust off the corona wire running along the inside. Then put the tab back exactly where it was. If it's out of place, your prints will have a line down the page instead."
+      ],
+      "image": {
+        "src": "/anh/hop-muc-va-cum-trong-may-in.webp",
+        "alt": "Black drum unit of a Brother DCP-L2520D printer with a grey toner cartridge fitted in it, and a green tab with an arrow on it at the bottom right corner",
+        "caption": "The drum unit of a Brother DCP-L2520D. The arrow on the green tab must line up with the arrow on the black casing right next to it."
+      },
+      "after": [
+        "If the edges are still black after you've done this twice, message a technician. The drum unit may be due for replacement."
+      ]
+    },
+    {
+      "heading": "Smears when rubbed: change the paper first",
+      "paragraphs": [
+        "The fuser roller melts the toner powder so that it sticks to the paper. When paper is damp or too thick, the heat doesn't get through and the toner just sits on the surface.",
+        "The fuser roller is very hot after printing. Don't touch it, and don't take it out yourself. If you smell burning or see smoke, unplug the printer at once."
+      ],
+      "bullets": [
+        "Load dry paper from a freshly opened pack and print one page again.",
+        "For thick paper or card, open the print settings, find \"Media Type\" and choose a thick paper type.",
+        "Brother DCP-L2520D: let the printer cool, open the back cover, push the two green levers up as far as they go, then close the cover. The levers only go down for printing envelopes.",
+        "Brother printers also have \"Improve Toner Fixing\" in the print settings. Turn it on to make the toner hold better."
+      ],
+      "after": [
+        "If it still smudges, don't print the whole stack. Loose toner sticks to the rollers and dirties the pages that follow."
+      ]
+    },
+    {
+      "heading": "Marks that aren't in the drawing",
+      "bullets": [
+        "Faint on one side: the toner has often settled at one end of the cartridge. Hold the cartridge level, rock it gently, refit it and print a test page.",
+        "The whole page is black: take the toner cartridge out and refit it, and on a Brother slide the green tab as well, then put the tab back where it was. If the page is still black, stop printing, because the drum may have failed.",
+        "Black specks, and the back of the paper is dirty too: the Canon LBP2900 can clean its own fuser roller. Put a blank A4 sheet in the tray, open \"Printer Status Window\", go to \"Options\" > \"Cleaning\" and wait about three minutes. Don't stop it halfway.",
+        "Black lines across the page: the corona wire or the drum surface is dirty.",
+        "White lines across the page: if the printer hasn't been used for a long time, run a few blank sheets. Sometimes that's enough to clear it.",
+        "A faint ghost of the text appears again on the page: check that you've chosen the right paper type. If the ghost is still there, suspect the drum or the fuser roller.",
+        "Creased or curled paper: turn the stack over in the tray, and turn it round so that the other end goes in first. If the paper has been sitting in there for a long time, load a new pack."
+      ]
+    },
+    {
+      "heading": "How to photograph the page for a technician",
+      "paragraphs": [
+        "Lay the page flat on a table in even light and photograph it from directly above, with the whole sheet in the picture. Take a second photo close to the mark. Keep the faulty page, and don't crumple it.",
+        "Send both photos to 0966.228.133 on Zalo, Vietnam's most used messaging app, with a picture of the label on the machine. Say when the mark first appeared, and whether you'd just had the toner refilled or something replaced. We do [printer repair in An Duong](/sua-may-in-an-duong), and in the wards of An Hai, An Phong and Hong An (Hai Phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "I've just had the toner refilled and prints are still faint. What now?",
+      "answer": "Don't add any more yet. A cartridge that isn't seated properly, leftover sealing tape and toner save mode all give you faint print. Go through them one by one with [faded prints after a toner refill](/do-muc-xong-in-van-mo)."
+    },
+    {
+      "question": "Do black lines go away by themselves?",
+      "answer": "If it's only a light coating of dust, they may fade after a few pages. A line in the same place on every page won't go away by itself, and a lot of printing can make it darker."
+    },
+    {
+      "question": "Copies through the feeder have a line, but copies off the glass are clean. Why?",
+      "answer": "Wipe the narrow strip of glass beside the main glass with a soft, dry, lint-free cloth. Paper going through the feeder is read at that strip, so one speck of dirt there draws a line down the whole page."
+    },
+    {
+      "question": "My prints smudge but I'm in a hurry. Can I keep printing?",
+      "answer": "A few pages, yes. Handle them lightly and don't stack them. If you print a whole batch, toner sticks to the rollers and there's more to clean up."
+    },
+    {
+      "question": "My inkjet prints have lines or weak colours. Can I use this table?",
+      "answer": "No. An inkjet has no drum or fuser roller. Print a nozzle check pattern first. Wherever a line in the pattern is broken, the nozzle at that point is blocked."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-in-an-duong",
+    "label": "Printer repair in An Duong"
+  },
+  "lienQuan": [
+    "do-muc-xong-in-van-mo",
+    "thay-trong-gat-hay-thay-hop-muc",
+    "may-in-ra-giay-trang"
+  ],
+  "nguon": [
+    {
+      "ten": "Brother DCP-L2520D: table of print faults and what to do about them",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-EEC1EE16-C8ED-4BC3-B3C4-27B0AACF0D44_510.html"
+    },
+    {
+      "ten": "Brother HL-B2080DW: Improve the print quality (in Vietnamese)",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hlb2080dw/vnm/html/GUID-EEC1EE16-C8ED-4BC3-B3C4-27B0AACF0D44_44.html"
+    },
+    {
+      "ten": "Brother DCP-L2520D: cleaning the corona wire with the green tab",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-F406D846-93AB-4C32-ABE0-C31497BAAAE0_525.html"
+    },
+    {
+      "ten": "Brother DCP-L2520D: dots at 94 mm intervals, wiping the drum",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-2C9FB259-6CCB-4E3A-9957-2D2B68EFD062_526.html"
+    },
+    {
+      "ten": "Brother: black lines down the page, wiping the scanner glass strip",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpl2520d_as&faqid=faq00000006_029"
+    },
+    {
+      "ten": "Canon LBP2900 User's Guide: cleaning the printer, print quality problems (PDF)",
+      "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF"
+    }
+  ]
+}

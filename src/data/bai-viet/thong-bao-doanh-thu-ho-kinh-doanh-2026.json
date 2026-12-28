@@ -1,0 +1,309 @@
+{
+  "slug": "thong-bao-doanh-thu-ho-kinh-doanh-2026",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Hộ kinh doanh",
+  "title": "Thông báo doanh thu hộ kinh doanh dưới 1 tỷ: cộng năm 2026 thế nào",
+  "excerpt": "Gửi cơ quan thuế chậm nhất 31/1/2027, mẫu 01/TKN-CNKD. Khoản nào tính, khoản nào để riêng, và bảng ba tháng chỉ ra chỗ hay đếm một lần bán thành hai.",
+  "metaTitle": "Thông báo doanh thu hộ kinh doanh dưới 1 tỷ: hạn, cách cộng",
+  "metaDescription": "Hộ từ 1 tỷ đồng trở xuống gửi mẫu 01/TKN-CNKD, chậm nhất 31/1/2027. Cộng tiền mặt, chuyển khoản, khách nợ rồi bỏ khoản đếm hai lần. Có bảng số ví dụ.",
+  "date": "2026-12-27",
+  "image": "/anh/man-han-thong-bao-doanh-thu.webp",
+  "imageAlt": "Ba mốc thời gian: 31/12/2026 khóa sổ, tháng 1/2027 dò sổ với sao kê, 31/01/2027 là hạn cuối gửi mẫu 01/TKN-CNKD",
+  "readingTime": "7 phút đọc",
+  "intro": [
+    "Hộ kinh doanh có doanh thu từ 1 tỷ đồng trở xuống vẫn phải thông báo doanh thu năm 2026 cho cơ quan thuế, chậm nhất ngày 31/1/2027, trên mẫu 01/TKN-CNKD. Tờ này chủ yếu ghi doanh thu. Thuế giá trị gia tăng và thuế thu nhập cá nhân thì không phải khai, không phải nộp.",
+    "Chỗ dễ sai là phép cộng. Một lần bán chịu rất hay bị đếm hai lần: lúc ghi sổ, rồi lúc khách chuyển tiền trả. Ngày 27/12/2026 tiệm đã đối chiếu lại với văn bản gốc, còn trường hợp riêng của từng nhà thì phải hỏi thuế cơ sở."
+  ],
+  "tomTat": [
+    "Doanh thu tính lúc giao hàng, làm xong việc. Khách chưa trả tiền vẫn phải tính.",
+    "Tiền vay, tiền người nhà gửi, tiền chuyển giữa hai tài khoản của mình thì không tính.",
+    "Khách trả nợ cũ và tiền mặt đem nộp vào ngân hàng là hai chỗ hay đếm trùng.",
+    "Hộ mở từ trước năm 2026 mà tháng 7 đã gửi một lần thì hỏi thuế cơ sở trước khi chọn kỳ."
+  ],
+  "sections": [
+    {
+      "heading": "Ai phải gửi, hạn nào, mẫu nào",
+      "paragraphs": [
+        "Việc này nằm ở Nghị định 68/2026/NĐ-CP. Sau đó Nghị định 141/2026/NĐ-CP nâng ngưỡng từ 500 triệu đồng lên 1 tỷ đồng một năm. Mẫu 01/TKN-CNKD đang dùng là bản kèm theo Thông tư 89/2026/TT-BTC."
+      ],
+      "table": {
+        "head": [
+          "Hộ của mình",
+          "Báo doanh thu nào, hạn nào"
+        ],
+        "rows": [
+          [
+            "Mở từ trước năm 2026, cả năm từ 1 tỷ đồng trở xuống",
+            "Doanh thu thực tế trong năm 2026, chậm nhất 31/1/2027"
+          ],
+          [
+            "Mới mở trong sáu tháng đầu năm 2026",
+            "Hai lần: tính tới 30/6 thì hạn 31/7/2026, sáu tháng cuối năm thì hạn 31/1/2027"
+          ],
+          [
+            "Mới mở trong sáu tháng cuối năm 2026",
+            "Một lần, từ ngày mở tới hết 31/12, hạn 31/1/2027"
+          ],
+          [
+            "Nghỉ hẳn giữa năm",
+            "Từ đầu năm tới ngày nghỉ, gửi cùng hồ sơ chấm dứt hoạt động"
+          ],
+          [
+            "Trong năm đã vượt 1 tỷ đồng",
+            "Khai và nộp thuế kể từ quý vượt, xem mục riêng ở dưới"
+          ]
+        ]
+      },
+      "after": [
+        "Ngày 31/1/2027 là Chủ nhật. Nghị định 252/2026/NĐ-CP cho hồ sơ khai thuế có hạn trùng ngày nghỉ được lùi sang ngày làm việc kế tiếp. Tiệm chưa thấy văn bản nào nói rõ thông báo doanh thu cũng được lùi, nên cứ gửi sớm trong tháng 1.",
+        "Có dùng tài khoản ngân hàng hay ví điện tử để bán hàng thì cũng phải báo số cho cơ quan thuế, trên mẫu 01/BK-STK. Hộ mới mở gửi kèm thông báo doanh thu đầu tiên. Hộ cũ từ 1 tỷ đồng trở xuống thì hạn cuối là 31/7/2026, ai chưa gửi thì hỏi thuế cơ sở.",
+        "Cho thuê nhà, đất thì có mẫu riêng là 01/BĐS, bài này không nói tới."
+      ]
+    },
+    {
+      "heading": "Hộ cũ đã báo hồi tháng 7 thì hỏi trước khi chọn kỳ",
+      "paragraphs": [
+        "Trên mẫu có ba kỳ: “Năm”, “6 tháng đầu năm”, “6 tháng cuối năm”. Hộ mở từ trước năm 2026 mà tháng 7 đã gửi số sáu tháng đầu năm thì chưa rõ giờ phải chọn kỳ nào.",
+        "Theo Điều 8 và Điều 17 Nghị định 68, hộ cũ báo doanh thu của cả năm 2026, hạn 31/1 năm sau. Điều 9 chỉ bắt hộ mới mở trong sáu tháng đầu năm báo hai lần. Thuế tỉnh Quảng Trị và Thuế cơ sở 3 thành phố Huế cũng hướng dẫn hộ cũ báo cả năm.",
+        "Nhưng tờ tuyên truyền của Hải Phòng hồi tháng 3, lúc ngưỡng còn là 500 triệu đồng, lại ghi riêng năm 2026 báo hai lần. Tiệm chưa tìm được văn bản nào trả lời thẳng cho người đã gửi một lần.",
+        "Gọi thuế cơ sở quản lý mình, nói rõ đã gửi ngày nào, số bao nhiêu, rồi chọn kỳ theo lời họ. Ghi lại ngày hỏi và tên người trả lời. Trong lúc chờ thì cứ cộng sẵn số của cả mười hai tháng."
+      ]
+    },
+    {
+      "heading": "Khoản nào tính vào doanh thu, khoản nào để riêng",
+      "paragraphs": [
+        "Bán hàng thì tính vào ngày giao hàng, làm dịch vụ thì tính vào ngày xong việc, tiền về sớm hay muộn cũng vậy. Bán ở cửa hàng, trên sàn hay livestream đều cộng chung, không phải mỗi nơi một ngưỡng 1 tỷ đồng."
+      ],
+      "table": {
+        "head": [
+          "Khoản tiền",
+          "Có tính không",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Bán hàng, làm dịch vụ thu tiền mặt",
+            "Có",
+            "Là tiền bán hàng, dù khách không lấy hóa đơn"
+          ],
+          [
+            "Khách còn nợ",
+            "Có",
+            "Nghị định 68 ghi không phân biệt đã thu hay chưa thu được tiền"
+          ],
+          [
+            "Thưởng doanh số, tiền hãng hỗ trợ",
+            "Có",
+            "Điều 5 của nghị định kể tên cả khoản này"
+          ],
+          [
+            "Hàng khách trả lại, tiền giảm giá cho khách",
+            "Không",
+            "Điều 5 cho bỏ ra"
+          ],
+          [
+            "Vay mượn, người nhà gửi, chuyển giữa hai tài khoản của mình",
+            "Không",
+            "Không phải tiền bán hàng, nhớ ghi chú ngay cạnh"
+          ],
+          [
+            "Khách chuyển trả khoản nợ đã ghi",
+            "Không tính thêm",
+            "Đã tính từ hôm giao hàng"
+          ],
+          [
+            "Làm đại lý, bán đúng giá hãng quy định",
+            "Chỉ phần hoa hồng",
+            "Khoản 2 Điều 5"
+          ]
+        ]
+      },
+      "after": [
+        "Vừa bán hàng vừa làm dịch vụ thì cộng riêng từng loại, vì trên mẫu mỗi nhóm ngành nghề là một dòng."
+      ]
+    },
+    {
+      "heading": "Cộng từ ba chỗ rồi bỏ khoản đếm hai lần",
+      "paragraphs": [
+        "Ba chỗ đó là sổ bán tiền mặt, sao kê ngân hàng và sổ khách nợ. Bán trên sàn thì cộng theo giá bán trong bảng đơn, vì tiền sàn chuyển về thường đã trừ phí. Khoản sàn chuyển về trên sao kê khi đó phải bỏ ra.",
+        "Mỗi tháng kẻ một dòng. Dưới đây là số ví dụ, đơn vị triệu đồng."
+      ],
+      "table": {
+        "head": [
+          "Tháng",
+          "Cộng thẳng",
+          "Phải bỏ ra",
+          "Doanh thu"
+        ],
+        "rows": [
+          [
+            "Tháng 3",
+            "38 tiền mặt + 42 chuyển khoản + 6 bán chịu = 86",
+            "0",
+            "86"
+          ],
+          [
+            "Tháng 4",
+            "35 tiền mặt + 47 chuyển khoản = 82",
+            "10, tiền mặt đem nộp vào tài khoản",
+            "72"
+          ],
+          [
+            "Tháng 5",
+            "40 tiền mặt + 51 chuyển khoản = 91",
+            "6, khách trả nợ tháng 3",
+            "85"
+          ],
+          [
+            "Cả ba tháng",
+            "259",
+            "16",
+            "243"
+          ]
+        ]
+      },
+      "after": [
+        "Tháng 4, 10 triệu đồng tiền mặt đã nằm trong sổ bán hàng, đem gửi ngân hàng thì lại hiện thêm lần nữa trên sao kê. Tháng 5, khách chuyển 6 triệu đồng trả cho chỗ hàng đã tính từ tháng 3. Cứ thế cộng thẳng thì ba tháng thừa ra 16 triệu đồng.",
+        "Dò xong nhớ giữ tệp sao kê đã đánh dấu. Cách tìm xem khoản nào của ai có ở bài [đối chiếu sao kê ngân hàng với công nợ](/doi-chieu-chuyen-khoan-cong-no). Ở tiệm, máy dò trước một lượt rồi người mới chốt số, phần này có ở trang [tự động hóa công việc văn phòng](/tu-dong-hoa-doanh-nghiep-hai-phong)."
+      ]
+    },
+    {
+      "heading": "Gửi thông báo doanh thu hộ kinh doanh trên eTax Mobile",
+      "paragraphs": [
+        "Các bước này theo hướng dẫn của Thuế tỉnh Quảng Trị, báo đăng ngày 24/12/2026. Ứng dụng hay đổi chữ, nên tên mục trên máy anh chị có thể khác chút ít.",
+        "Chỉ cài eTax Mobile từ App Store hoặc Google Play, đừng cài theo đường dẫn ai gửi tới. Mã OTP chỉ gõ vào ứng dụng hoặc trang của cơ quan thuế. Ai gọi điện xưng cán bộ thuế rồi hỏi mã này thì cúp máy."
+      ],
+      "steps": [
+        {
+          "title": "Đăng nhập",
+          "text": "Mở eTax Mobile, vào bằng tài khoản thuế điện tử hoặc VNeID."
+        },
+        {
+          "title": "Tìm đúng tờ",
+          "text": "Chọn “Tất cả chức năng”, “Khai thuế”, rồi mục tờ khai doanh thu năm dành cho hộ dưới 1 tỷ. Tích dòng có mã 1.011022, bấm “Đồng ý”."
+        },
+        {
+          "title": "Chọn kỳ",
+          "text": "Hộ mở từ năm 2025 trở về trước chọn “Kỳ năm”. Hộ mới mở trong năm 2026 thì lần này chọn “Kỳ 6 tháng cuối năm”, theo Điều 9 Nghị định 68. Mở trong sáu tháng đầu năm mà hồi tháng 7 chưa gửi thì gửi thêm “Kỳ 6 tháng đầu năm”. Hộ cũ mà tháng 7 cũng đã gửi thì hỏi xong hãy chọn."
+        },
+        {
+          "title": "Chọn loại hộ và ngành nghề",
+          "text": "Tích ô đầu tiên, “Hộ kinh doanh, cá nhân kinh doanh có doanh thu năm từ 01 tỷ đồng trở xuống”, bấm “Tiếp tục”. Tích ngành nghề đang làm rồi bấm “Đồng ý”. Hộ mới mở trong năm để ý thêm, trên mẫu có ô riêng ghi “mới ra kinh doanh”."
+        },
+        {
+          "title": "Nhập doanh thu",
+          "text": "Vào “Kê khai doanh thu”, nhập số đã cộng, bấm “Thêm”, xem lại rồi bấm “Tiếp tục”. Phần thuế tiêu thụ đặc biệt, tài nguyên, môi trường chỉ điền khi có phát sinh."
+        },
+        {
+          "title": "Nộp",
+          "text": "Đọc lại cả tờ, bấm “Nộp tờ khai”, nhập mã OTP gửi về điện thoại. Chụp màn hình báo đã nộp để giữ."
+        }
+      ],
+      "after": [
+        "Quen dùng máy tính thì gõ địa chỉ dichvucong.gdt.gov.vn, đăng nhập, chọn “Hộ, cá nhân kinh doanh”. Ở mục “Chính thức” bấm “Tiếp tục”, rồi chọn “Khai thuế”, “Thông báo doanh thu”."
+      ]
+    },
+    {
+      "heading": "Cộng ra quá 1 tỷ đồng",
+      "paragraphs": [
+        "Hộ vượt ngưỡng phải khai và nộp thuế kể từ quý có doanh thu vượt. Hóa đơn điện tử thì Nghị định 141 cho đăng ký trong 30 ngày, tính từ ngày cuối của kỳ tính thuế có số cộng dồn trên 1 tỷ đồng. Thấy sắp chạm ngưỡng là hỏi thuế cơ sở luôn, đừng đợi tới tháng 1.",
+        "Ngược lại, có hộ đã nộp thuế hồi đầu năm theo ngưỡng 500 triệu đồng, hoặc bị sàn bán hàng trừ thuế từng đơn, mà cả năm không quá 1 tỷ đồng. Điều 12 Nghị định 68 cho bù trừ hoặc hoàn lại phần đã nộp thừa."
+      ]
+    },
+    {
+      "heading": "Năm 2027 ghi theo ngày cho đỡ dồn",
+      "paragraphs": [
+        "Mỗi tối ghi tiền mặt, chuyển khoản và khoản bán chịu thành từng dòng, tháng 1 năm sau chỉ còn cộng lại. Mở riêng một tài khoản để bán hàng thì sao kê đỡ lẫn tiền nhà, mở xong nhớ báo số cho cơ quan thuế."
+      ],
+      "image": {
+        "src": "/anh/man-so-s1a.webp",
+        "alt": "Trang sổ doanh thu mẫu S1a-HKD tháng 1 năm 2027 có năm dòng bán hàng, bán chịu, tiền công và dòng tổng cộng 6.920.000",
+        "caption": "Một phần trang sổ mẫu S1a-HKD, ghi theo số ví dụ."
+      },
+      "after": [
+        "Cách ghi từng dòng có ở bài [sổ S1a, S2a cho hộ kinh doanh](/so-s1a-s2a-ho-kinh-doanh)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Doanh thu từ 1 tỷ trở xuống có phải nộp thuế gì không?",
+      "answer": "Thuế giá trị gia tăng và thuế thu nhập cá nhân thì không. Hộ nào có phát sinh thuế tiêu thụ đặc biệt, thuế tài nguyên hay thuế bảo vệ môi trường thì vẫn phải kê phần đó trên cùng mẫu."
+    },
+    {
+      "question": "Gửi thông báo doanh thu chậm có bị phạt không?",
+      "answer": "Cục Thuế trả lời về hộ mới mở đầu năm (Công văn 7404/CT-PC ngày 6/10/2026): chỉ phải thông báo doanh thu mà gửi chậm thì hiện chưa có quy định phạt, nhưng vẫn phải gửi. Có thêm thuế tiêu thụ đặc biệt, tài nguyên hay môi trường mà nộp chậm thì bị phạt như chậm nộp tờ khai thuế. Báo Hà Tĩnh ngày 23/12/2026 lại đăng bảng mức phạt cho việc gửi chậm, nên cứ gửi đúng hạn cho chắc."
+    },
+    {
+      "question": "Gửi nhầm số thì sửa thế nào?",
+      "answer": "Gửi lại mẫu đó với số đúng, đánh dấu ô “Bổ sung lần thứ” thay cho ô “Lần đầu”. Sửa sớm, lúc sổ và sao kê còn dễ tìm."
+    },
+    {
+      "question": "Không dùng được điện thoại thông minh thì nộp ở đâu?",
+      "answer": "Người cao tuổi, người khuyết tật và vài trường hợp khó khăn khác không làm được trên mạng thì nộp giấy tại Trung tâm Phục vụ hành chính công cấp xã, hoặc gửi bưu điện tới đó. Còn lại thì nộp điện tử."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Trang tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng"
+  },
+  "lienQuan": [
+    "so-s1a-s2a-ho-kinh-doanh",
+    "doi-chieu-chuyen-khoan-cong-no",
+    "bao-cao-cuoi-ngay-cua-hang"
+  ],
+  "nguon": [
+    {
+      "ten": "Nghị định 68/2026/NĐ-CP về thuế của hộ kinh doanh, Công báo số 152 ngày 19/3/2026",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/3/18/469047-1773796836_v1_1773803477_signed.pdf"
+    },
+    {
+      "ten": "Nghị định 141/2026/NĐ-CP nâng ngưỡng doanh thu lên 1 tỷ đồng, Cổng Thông tin điện tử Chính phủ",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-so-141-2026-nd-cp-nang-nguong-doanh-thu-khong-phai-chiu-thue-len-1-ty-dong-119260504154326455.htm"
+    },
+    {
+      "ten": "Văn bản hợp nhất 24/2026/VBHN-TT-BTC về hồ sơ, thủ tục thuế của hộ kinh doanh",
+      "url": "https://xaydungchinhsach.chinhphu.vn/van-ban-hop-nhat-24-2026-vbhn-tt-btc-ve-ho-so-thu-tuc-quan-ly-thue-119260814155824299.htm"
+    },
+    {
+      "ten": "Nghị định 252/2026/NĐ-CP, hạn nộp hồ sơ thuế trùng ngày nghỉ, Công báo số 401 ngày 16/7/2026",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/16/469958-1784169386_v1_1784170386_signed.pdf"
+    },
+    {
+      "ten": "Cục Thuế nói về việc chậm nộp thông báo doanh thu, Cổng Thông tin điện tử Chính phủ, 15/10/2026",
+      "url": "https://xaydungchinhsach.chinhphu.vn/nhan-dien-hanh-vi-cham-nop-khong-nop-thong-bao-doanh-thu-thuc-te-phat-sinh-voi-ho-kinh-doanh-co-doanh-thu-1-ty-dong-tro-xuong-119261014100626873.htm"
+    },
+    {
+      "ten": "Báo Hà Tĩnh đăng mức phạt theo lỗi chậm nộp hồ sơ khai thuế, 23/12/2026",
+      "url": "https://baohatinh.vn/infographic-huong-dan-ho-kinh-doanh-thong-bao-doanh-thu-nam-2026-online-post323206.html"
+    },
+    {
+      "ten": "Hướng dẫn từng bước của Thuế tỉnh Quảng Trị, CafeF đăng lại ngày 24/12/2026",
+      "url": "https://cafef.vn/ho-kinh-doanh-ca-nhan-kinh-doanh-co-doanh-thu-duoi-1-ty-dong-nam-chu-y-thong-bao-tu-co-quan-thue-188261224145140293.chn"
+    },
+    {
+      "ten": "Hướng dẫn của Thuế cơ sở 3 thành phố Huế, Soha đăng lại ngày 15/12/2026",
+      "url": "https://soha.vn/ca-nhan-ho-kinh-doanh-co-doanh-thu-duoi-1-ty-dong-nam-chu-y-thong-bao-quan-trong-tu-co-quan-thue-198261214164702172.htm"
+    },
+    {
+      "ten": "Tờ tuyên truyền thuế hộ kinh doanh của Hải Phòng, tháng 3/2026",
+      "url": "https://cdn.haiphong.gov.vn/gov-hpg/6793/tintuc/2026/3/tuyen-truyen-thue639096010650491096.pdf"
+    },
+    {
+      "ten": "VOV dẫn Công văn 7404/CT-PC ngày 6/10/2026 của Cục Thuế về chậm nộp thông báo doanh thu, 18/10/2026",
+      "url": "https://vov.vn/kinh-te/cham-thong-bao-doanh-thu-ho-kinh-doanh-nao-chua-bi-phat-post1342399.vov"
+    },
+    {
+      "ten": "Thuế cơ sở 17 Thành phố Hồ Chí Minh trả lời về việc báo số tài khoản, dẫn Thông tư 50/2026/TT-BTC, Báo Điện tử Chính phủ, 28/7/2026",
+      "url": "https://baochinhphu.vn/doanh-thu-duoi-1-ty-ho-kinh-doanh-co-phai-thong-bao-so-tai-khoan-10226072716500486.htm"
+    },
+    {
+      "ten": "Cục Thuế doanh nghiệp lớn nhắc nơi tải eTax Mobile chính thức, Thời báo Tài chính Việt Nam, 25/10/2024",
+      "url": "https://thoibaotaichinhvietnam.vn/nguoi-nop-thue-nen-cai-dat-etax-mobile-de-thuc-hien-thu-tuc-thue-tranh-bi-lua-dao-162504.html"
+    },
+    {
+      "ten": "Mẫu 01/TKN-CNKD kèm Thông tư 89/2026/TT-BTC ngày 30/6/2026, LuatVietnam đăng ngày 18/7/2026",
+      "url": "https://luatvietnam.vn/bieu-mau/mau-so-01-tkn-cnkdthong-bao-doanh-thu-to-khai-thue-nam-doi-voi-ho-ca-nhan-kinh-doanh-571-107502-article.html"
+    }
+  ]
+}

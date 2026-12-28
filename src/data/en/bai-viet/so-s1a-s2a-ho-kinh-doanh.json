@@ -1,0 +1,265 @@
+{
+  "slug": "so-s1a-s2a-ho-kinh-doanh",
+  "duongDan": "s1a-s2a-household-business-books",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Household business",
+  "title": "Household business books S1a-HKD and S2a-HKD: which to use, what to write",
+  "excerpt": "Revenue books for tax: which day a credit sale goes under, whether to enter cash paid into the bank, how to fix a mistake. Eight events in one shop and the line for each.",
+  "metaTitle": "S1a-HKD and S2a-HKD books: buy or print, how to fill them in",
+  "metaDescription": "Keep book S1a-HKD if you owe no VAT or income tax, S2a-HKD if you pay a percentage of revenue. You can print your own. With sample entries and corrections.",
+  "date": "2026-12-28",
+  "image": "/anh/man-so-s1a-en.webp",
+  "imageAlt": "Page from revenue book S1a-HKD with three columns, date, description and amount, showing five entries for January 2027 and a total of 6,920,000 VND",
+  "readingTime": "6 min read",
+  "intro": [
+    "Book S1a-HKD is for household businesses that don't have to pay value added tax (VAT) or personal income tax, which means revenue of 1 billion VND or less a year. A household business (hộ kinh doanh) is a shop or trade registered to one person or a family rather than as a company. If yours pays these two taxes as a percentage of revenue, use book S2a-HKD.",
+    "Both have the same title, “Sổ doanh thu bán hàng hóa, dịch vụ” (Book of revenue from goods and services), and both come from Circular 152/2025/TT-BTC. You can keep them on paper or on a computer, and you don't have to buy a printed one. We checked this article against the original circular on 27 December 2026."
+  ],
+  "tomTat": [
+    "S1a has three columns: date (ngày tháng), description (diễn giải) and amount (số tiền). You can enter each sale or one total for the day.",
+    "A sale on credit goes in on the day you deliver. When the customer pays later, you don't add a line to this book.",
+    "S2a also has the number and date of the supporting document, and two tax lines at the end of each business activity.",
+    "Keep the books for at least 5 years. Correct a mistake by crossing it out or adding an adjustment line, never by erasing it."
+  ],
+  "sections": [
+    {
+      "heading": "Which book your business should use",
+      "table": {
+        "head": [
+          "Your household business",
+          "Book to use"
+        ],
+        "rows": [
+          [
+            "Has no VAT or personal income tax to pay",
+            "S1a-HKD"
+          ],
+          [
+            "Pays both taxes as a percentage of revenue",
+            "S2a-HKD"
+          ],
+          [
+            "Pays personal income tax on profit, meaning revenue minus costs",
+            "S2b, S2c, S2d and S2e-HKD"
+          ],
+          [
+            "Also owes another tax, such as special consumption tax or natural resource tax",
+            "S3a-HKD as well"
+          ]
+        ]
+      },
+      "after": [
+        "Circular 152 divides the books by whether you have tax to pay. The figure of 1 billion VND a year comes from Decree 141/2026/ND-CP. If you aren't sure which row is yours, ask your local tax office (thuế cơ sở) before you start your 2027 book.",
+        "Both S1a and S2a start with the name of the business (hộ kinh doanh), its address (địa chỉ) and tax code (mã số thuế), the place of business (địa điểm kinh doanh), the declaration period (kỳ kê khai) and the unit the amounts are in (đơn vị tính). In S1a the total line is “Tổng cộng”. At the bottom are the date and the signature of the person who represents the business (người đại diện hộ kinh doanh)."
+      ]
+    },
+    {
+      "heading": "Filling in S1a: eight events in one shop",
+      "paragraphs": [
+        "The shop in the table is a retailer and also takes in repairs. The first five events became the five lines on the page at the top of this article, shown there in English, and the last three are not entered. In the table, the wording in quotes is what goes in the real book, in Vietnamese, with the meaning in brackets. All the figures are examples."
+      ],
+      "table": {
+        "head": [
+          "What happened",
+          "What goes in the book",
+          "Amount (VND)"
+        ],
+        "rows": [
+          [
+            "2 January, cash from the day's retail sales",
+            "02/01, “Bán hàng trong ngày, tiền mặt” (Sales for the day, cash)",
+            "1,850,000"
+          ],
+          [
+            "2 January, customers paying by bank transfer",
+            "02/01, “Bán hàng trong ngày, chuyển khoản” (Sales for the day, bank transfer)",
+            "2,340,000"
+          ],
+          [
+            "3 January, cash from retail sales",
+            "03/01, “Bán hàng trong ngày, tiền mặt” (Sales for the day, cash)",
+            "1,420,000"
+          ],
+          [
+            "3 January, Ms Nga takes goods and promises to pay at the end of the month",
+            "03/01, “Bán chịu cho cô Nga, chưa thu” (Sold on credit to Ms Nga, not yet paid)",
+            "960,000"
+          ],
+          [
+            "4 January, a repair for a customer, labour charged",
+            "04/01, “Tiền công sửa đồ” (Labour for a repair)",
+            "350,000"
+          ],
+          [
+            "5 January, 2,000,000 VND in cash paid into the bank account",
+            "Nothing. That money is already in the earlier lines",
+            "0"
+          ],
+          [
+            "6 January, a family member transfers 5,000,000 VND to you",
+            "Nothing. It doesn't come from sales",
+            "0"
+          ],
+          [
+            "30 January, Ms Nga pays her 960,000 VND by bank transfer",
+            "Nothing. It went in on 3 January, when the goods were delivered",
+            "0"
+          ]
+        ]
+      },
+      "after": [
+        "A credit sale goes under the day of delivery because Decree 68/2026/ND-CP counts revenue from the moment the goods pass to the buyer, paid for or not. Keep track of who owes what in a separate debt book. How to trace incoming payments is covered in [matching bank transfers to customers](/doi-chieu-chuyen-khoan-cong-no).",
+        "In the description, say clearly whether the money is for goods or for labour. When you report revenue to the tax authority, each group of activities has to go on its own line."
+      ]
+    },
+    {
+      "heading": "S2a adds documents and two tax lines",
+      "paragraphs": [
+        "Form S2a has four columns: document number (số hiệu chứng từ), document date (ngày tháng chứng từ), description and amount. A document here means an invoice or any other paper used to work out revenue. Each business activity is totalled separately, because the tax percentage differs from one to another.",
+        "The table below uses example figures. To save space, it runs the first three columns of the form together into one."
+      ],
+      "table": {
+        "head": [
+          "Line in book S2a",
+          "Amount (VND)"
+        ],
+        "rows": [
+          [
+            "“1. Ngành nghề: bán lẻ hàng hóa” (Business activity 1: retail sale of goods)",
+            "Name of the activity, no amount"
+          ],
+          [
+            "“Hóa đơn 12, ngày 05/01, bán hàng cho chị Hạnh” (Invoice 12, 5 January, goods sold to Ms Hanh)",
+            "2,300,000"
+          ],
+          [
+            "“Hóa đơn 13, ngày 06/01, bán hàng cho anh Nam” (Invoice 13, 6 January, goods sold to Mr Nam)",
+            "1,750,000"
+          ],
+          [
+            "“Tổng cộng (1)” (Total for activity 1)",
+            "4,050,000"
+          ],
+          [
+            "“Thuế GTGT” (VAT)",
+            "At the percentage for retail"
+          ],
+          [
+            "“Thuế TNCN” (Personal income tax)",
+            "At the tax rate for retail"
+          ],
+          [
+            "“2. Ngành nghề: sửa chữa” (Business activity 2: repairs)",
+            "Carry on in the same way as activity 1"
+          ],
+          [
+            "“Tổng số thuế GTGT phải nộp” (Total VAT payable)",
+            "Add up the VAT lines of all activities"
+          ],
+          [
+            "“Tổng số thuế TNCN phải nộp” (Total personal income tax payable)",
+            "Add up the personal income tax lines of all activities"
+          ]
+        ]
+      },
+      "after": [
+        "GTGT means value added tax and TNCN means personal income tax. We haven't worked out the tax here, because part of the revenue is deducted before personal income tax is calculated. If the tax authority has already done the calculation and sent you the figure, use this book to check it."
+      ]
+    },
+    {
+      "heading": "Buy S1a, print it yourself or use Excel",
+      "paragraphs": [
+        "The circular doesn't say where to buy the book, and it doesn't ask for a bound one. All three of these work."
+      ],
+      "bullets": [
+        "A printed book: look in the right-hand corner for “Mẫu số S1a-HKD” (Form No. S1a-HKD) and “Thông tư 152/2025/TT-BTC” (Circular 152). A book printed under Circular 88/2021 is the old form, which has not been valid since 1 January 2026.",
+        "Your own A4 pages: draw three columns, leave a left margin for the binding and number the pages. With two lines a day and a few credit sales, a month takes about three pages. The whole year comes to about 36 pages, or 18 sheets printed on both sides.",
+        "Excel: set up columns A, B and C exactly as on the form, and type the full date with the year in column A. Copy the file somewhere else once a week, because if the hard drive fails you lose the whole year."
+      ],
+      "after": [
+        "In Excel, type this formula into a cell outside those three columns to get the total for January: `=SUMIFS(C:C; A:A; \">=\"&DATE(2027; 1; 1); A:A; \"<\"&DATE(2027; 2; 1))`. Change the `2; 1` near the end to `4; 1` and you get the first quarter. If your computer uses commas in formulas, replace every semicolon with a comma."
+      ]
+    },
+    {
+      "heading": "Cross out mistakes, never erase them",
+      "paragraphs": [
+        "Circular 152 doesn't say how to correct the book. The Law on Accounting 88/2015/QH13 does, and it applies to household businesses too. Article 27 doesn't let you erase a wrong figure so that no trace of it is left.",
+        "Say the labour on 4 January was 350,000 VND and you wrote 530,000 VND by mistake:"
+      ],
+      "bullets": [
+        "On paper: draw one straight line through 530,000, write 350,000 above it and sign right beside it.",
+        "On a computer: leave the old line as it is and write an adjustment note (chứng từ điều chỉnh) giving the reason. Then add the line “Điều chỉnh tiền công ngày 04/01, ghi thừa” (Adjustment to labour of 4 January, overstated), with the amount -180,000."
+      ],
+      "after": [
+        "The law says the chief accountant signs beside the correction. A small household business doesn't have one, so we take it to mean the person who represents the business. If you need to be certain, ask your local tax office."
+      ]
+    },
+    {
+      "heading": "Who can do the books and how long to keep them",
+      "paragraphs": [
+        "You can do the books yourself, get help from a parent, your husband or wife, a child, a brother or a sister, or hire a bookkeeping service. Keep the books and documents for at least 5 years, on paper or on a computer. Invoices are different: keep those for as long as tax law requires.",
+        "You may add columns for cash, transfers or notes. A book with a changed layout must still show its title, the date it was drawn up, and the name and signature of the person who represents the business."
+      ]
+    },
+    {
+      "heading": "Write it up each evening, add up at year end",
+      "paragraphs": [
+        "Books often get abandoned because people wait until the weekend and then try to remember. Before you close, count the cash, open the transfer history and ask who took goods on credit today. Then write it all in. There is a template for closing off each item in [the end-of-day shop report](/bao-cao-cuoi-ngay-cua-hang).",
+        "At the end of the year, add up the twelve months, check the total against your bank statements and [send the revenue notice](/thong-bao-doanh-thu-ho-kinh-doanh-2026). The 2026 figure has to be in by 31 January 2027."
+      ],
+      "image": {
+        "src": "/anh/man-han-thong-bao-doanh-thu-en.webp",
+        "alt": "Timeline: books closed on 31 December 2026, checked against bank statements in January 2027, revenue notice for 2026 due by 31 January 2027",
+        "caption": "Close the book at the end of December, check it against the statements in January, and file by 31 January 2027."
+      },
+      "after": [
+        "At our shop, software checks incoming money against the debt book and clears the debt when the two match. A payment nobody can place is set aside for a person to sort out. Which jobs can go to software and which should stay with people is covered on our [office and shop automation](/tu-dong-hoa-doanh-nghiep-hai-phong) page."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I enter the whole day as one line?",
+      "answer": "In book S1a, yes. The circular lets you enter each sale separately or enter sales at regular intervals. It is better to split cash and transfers into two lines, because they are then easier to check against the bank statement."
+    },
+    {
+      "question": "Can I carry on with a book bought in 2025?",
+      "answer": "That book follows Circular 88/2021, which has not been valid since 1 January 2026. Start a new one on the form from Circular 152/2025, and keep the old one until its storage period is over."
+    },
+    {
+      "question": "When do I have to move from S1a to S2a?",
+      "answer": "When your business starts having to pay tax, which means from the quarter in which the year's revenue goes over 1 billion VND. The circular says nothing specific about changing books in the middle of a year, so ask your local tax office before you switch."
+    },
+    {
+      "question": "Do I have to hand S1a in to the tax authority?",
+      "answer": "The circular says the book is the basis for your declarations and for checking figures with the tax authority. What you have to send every year is the revenue notice. The book stays in your shop, so that you have it to show when someone asks for it."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Office and shop automation in Hai Phong"
+  },
+  "lienQuan": [
+    "thong-bao-doanh-thu-ho-kinh-doanh-2026",
+    "bao-cao-cuoi-ngay-cua-hang",
+    "chuyen-so-thanh-chu-excel"
+  ],
+  "nguon": [
+    {
+      "ten": "Circular 152/2025/TT-BTC, accounting guidance for household businesses, Official Gazette No. 51, 23 January 2026 (in Vietnamese)",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/28/final-152signed-17695739990221209521402.pdf"
+    },
+    {
+      "ten": "Decree 141/2026/ND-CP raising the revenue threshold to 1 billion VND, Government Portal (in Vietnamese)",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-so-141-2026-nd-cp-nang-nguong-doanh-thu-khong-phai-chiu-thue-len-1-ty-dong-119260504154326455.htm"
+    },
+    {
+      "ten": "Decree 68/2026/ND-CP, Article 5 on revenue and when it is recorded (in Vietnamese)",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/3/18/469047-1773796836_v1_1773803477_signed.pdf"
+    },
+    {
+      "ten": "Law on Accounting 88/2015/QH13, Articles 2 and 27, LuatVietnam (in Vietnamese)",
+      "url": "https://luatvietnam.vn/ke-toan/luat-ke-toan-2015-101336-d1.html"
+    }
+  ]
+}

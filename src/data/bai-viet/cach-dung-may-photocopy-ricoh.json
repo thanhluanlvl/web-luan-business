@@ -1,0 +1,297 @@
+{
+  "slug": "cach-dung-may-photocopy-ricoh",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Cách dùng máy photocopy Ricoh: photo 2 mặt, chia bộ, lưu kiểu hay dùng",
+  "excerpt": "Bảng tra nhanh từng việc trên hai dòng IM và MP: photo hai mặt, chia bộ, photo sách, chen việc gấp, kèm cách lưu sẵn kiểu cả phòng hay dùng.",
+  "metaTitle": "Cách dùng máy photocopy Ricoh: 2 mặt, chia bộ, photo sách",
+  "metaDescription": "Máy photocopy Ricoh: bấm \"1 Sided 2 Sided\" để photo hai mặt, \"Sort\" để chia bộ. Lưu kiểu hay dùng làm mặc định thì nhấn \"Reset\" là máy về đúng kiểu đó.",
+  "date": "2026-12-27",
+  "image": "/anh/so-do-man-hinh-copier-ricoh.webp",
+  "imageAlt": "Hình vẽ màn hình Copier của máy photocopy Ricoh, đánh số sáu chỗ: khay giấy, đậm nhạt, hai mặt, thu phóng, chia bộ, phím Reset",
+  "imageCaption": "1 khay giấy, 2 đậm nhạt và loại bản gốc, 3 hai mặt và gộp trang, 4 thu phóng, 5 chia bộ, 6 \"Reset\". Hình vẽ giản lược, chỗ của nút tùy đời máy.",
+  "readingTime": "7 phút đọc",
+  "intro": [
+    "Dùng máy photocopy Ricoh thì nhấn \"Reset\" trước để bỏ chỗ người trước vừa chỉnh, rồi đặt bản gốc. Muốn photo hai mặt thì bấm \"1 Sided 2 Sided\", muốn chia bộ thì bấm \"Sort\", gõ số bản rồi bấm \"Start\".",
+    "Phòng anh chị hay dùng một kiểu thì lưu hẳn kiểu đó làm mặc định. Về sau có ai chỉnh khác đi thì nhấn \"Reset\" là máy về đúng kiểu của phòng."
+  ],
+  "tomTat": [
+    "Khay nạp phía trên đặt ngửa mặt chữ, mặt kính đặt úp. Sách và giấy còn ghim thì đặt trên mặt kính.",
+    "Photo nhiều bộ thì bấm \"Sample Copy\" chạy thử một bộ, xem đúng rồi mới cho chạy hết.",
+    "Chỉnh mà không lưu thì để yên chừng một phút là máy quên, tắt bật lại cũng vậy."
+  ],
+  "sections": [
+    {
+      "heading": "Dùng máy photocopy Ricoh, việc nào bấm nút nào",
+      "paragraphs": [
+        "Bảng dưới gồm hai dòng máy photo Ricoh tiệm hay gặp là IM và MP, tên máy dán ở mặt trước, gần màn hình. MP màn cảm ứng (2555 tới 6055) có cả màn \"Copy\" lẫn \"Copier (Classic)\". Phần dòng MP ghi theo \"Copier (Classic)\", màn này hiện đủ nút và giống các máy MP cũ.",
+        "Trên nút thật, giữa \"1 Sided\" và \"2 Sided\" có hình mũi tên. Máy MP ghi thêm \"TtoT\" là lật ngang như lật sách, \"TtoB\" là lật lên như lịch treo tường."
+      ],
+      "table": {
+        "head": [
+          "Muốn làm",
+          "Dòng IM, màn \"Copy\"",
+          "Dòng MP, màn \"Copier\""
+        ],
+        "rows": [
+          [
+            "Bỏ chỗ người trước chỉnh",
+            "\"Reset\"",
+            "\"Reset\", riêng MP 6001 ghi \"Clear Modes\""
+          ],
+          [
+            "Gốc một mặt, ra hai mặt",
+            "\"1 Sided 2 Sided\"",
+            "\"1 Sided 2 Sided\""
+          ],
+          [
+            "Gốc hai mặt, ra hai mặt",
+            "\"2 Sided 2 Sided\"",
+            "\"2 Sided 2 Sided\""
+          ],
+          [
+            "Hai trang gốc lên một mặt giấy",
+            "\"1 sided Comb 2 orig\"",
+            "\"1 sided Comb 2 orig\""
+          ],
+          [
+            "Chia từng bộ",
+            "\"Sort/Stack\" rồi \"Sort\", có máy chỉ ghi \"Sort\"",
+            "\"Sort\", không thấy thì \"Finishing\", \"Finisher\" rồi \"Sort\" rồi \"OK\""
+          ],
+          [
+            "Chạy thử một bộ",
+            "\"Sample Copy\"",
+            "\"Sample Copy\""
+          ],
+          [
+            "Photo sách ra hai mặt",
+            "\"Open Book 2 Sided\"",
+            "\"Dup./Combine/Series\" rồi \"Spread Dplx.\""
+          ],
+          [
+            "Xóa vệt đen ở gáy sách",
+            "\"Erase Center/Border\"",
+            "\"Edit / Stamp\", \"Erase\" rồi \"Erase Center / Border\""
+          ],
+          [
+            "Chen việc gấp",
+            "\"Interrupt\"",
+            "\"Interrupt mode\" hoặc phím \"Interrupt\""
+          ]
+        ]
+      },
+      "after": [
+        "Dòng IM không thấy nút cần tìm thì vuốt màn hình lên, nút khuất ở dưới. Dòng MP chỉ còn vài nút to là đang ở màn đơn giản, bấm \"Simplified Scrn.\" ở góc dưới bên phải cho hiện đủ (máy viết thiếu một chữ i). Tên nút và chỗ của nút có thể khác theo đời máy và ngôn ngữ đang chọn."
+      ]
+    },
+    {
+      "heading": "Lưu kiểu cả phòng hay dùng, nhấn \"Reset\" là về",
+      "paragraphs": [
+        "Ví dụ phòng luôn lấy giấy A4 ở khay 1 và photo hai mặt. Các bước dưới là của máy MP màn cảm ứng, dòng IM và máy có phím cứng ghi ngay sau. Thợ của tiệm đã làm theo cách này, lưu xong nhấn \"Reset\" thử thì máy về đúng kiểu đã lưu."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-copier-may-photocopy-ricoh.webp",
+        "alt": "Màn hình Copier (Classic) trên máy photocopy Ricoh, cạnh dưới bên trái có nút Recall/Program/Change Program",
+        "caption": "Màn \"Copier (Classic)\" trên máy thật. Cạnh dưới, từ trái sang: \"Recall/Program/Change Program\", \"Interrupt mode\", \"Simplified Scrn.\". Ô \"TtoB\" nằm cuối hàng nút hai mặt."
+      },
+      "steps": [
+        {
+          "title": "Tắt chế độ chen ngang nếu đang bật",
+          "text": "Nút \"Interrupt mode\" ở cạnh dưới màn hình đang bật thì bấm lại cho tắt."
+        },
+        {
+          "title": "Vào \"Copier (Classic)\", cho hiện đủ nút",
+          "text": "Ô \"Simplified Scrn.\" đang bật thì bấm cho tắt. Màn đơn giản và màn đủ nút nhớ hai kiểu riêng, lưu ở màn nào chỉ màn đó nhớ. Vuốt ngang màn hình chính mà không thấy \"Copier (Classic)\" thì lưu ở màn \"Copy\", cách làm ở ngay dưới."
+        },
+        {
+          "title": "Chỉnh đúng kiểu muốn dùng",
+          "text": "Chọn khay, hai mặt, chia bộ, đậm nhạt. Số bản cũng bị lưu theo nên để về 1."
+        },
+        {
+          "title": "Bấm \"Recall/Program/Change Program\"",
+          "text": "Đây là nút lưu và gọi lại kiểu dùng, nằm ở cạnh dưới, phía bên trái màn hình."
+        },
+        {
+          "title": "Bấm \"Program as Defaults\", \"Program\" rồi \"Yes\"",
+          "text": "\"Program as Defaults\" là đặt làm mặc định, nút nằm bên phải, dưới nút \"Exit\". Không thấy nút này thì bấm thẻ \"Program\" trước."
+        },
+        {
+          "title": "Nhấn \"Reset\" thử",
+          "text": "Máy phải về đúng kiểu vừa lưu. Không về thì xem lại bước 2."
+        }
+      ],
+      "after": [
+        "Kiểu scan hay dùng cũng đặt mặc định được y như vậy, làm ở màn \"Scanner (Classic)\". Muốn trở lại như máy mới thì vào lại \"Recall/Program/Change Program\", \"Program as Defaults\", bấm \"Restore Factory Defaults\" rồi \"Yes\".",
+        "Muốn giữ thêm vài kiểu khác thì trong \"Recall/Program/Change Program\" bấm \"Program\", chọn số còn trống, đặt tên rồi \"OK\". Lần sau để ở \"Recall\", bấm đúng số là ra."
+      ],
+      "sub": [
+        {
+          "heading": "Dòng IM, và màn \"Copy\" của dòng MP",
+          "paragraphs": [
+            "Chỉnh xong thì nhìn hàng dưới cùng của màn hình, cạnh hình ngôi nhà: dòng IM có nút bánh răng, dòng MP có nút ba gạch ngang. Bấm nút đó, chọn \"Set Current Settings as Default\" (máy MP viết \"Setting\"), bấm \"Program\" rồi \"Exit\".",
+            "Không bấm được thì có thể người quản trị máy đã khóa phần này, hỏi người đó. Riêng chiều giấy của bản hai mặt thì dòng IM không lưu được, lúc cần phải chọn lại.",
+            "Dòng IM muốn giữ thêm kiểu khác thì chọn \"Set Current Settings to Program\", lần sau gọi ra bằng \"Recall Program\"."
+          ]
+        },
+        {
+          "heading": "Máy MP có phím cứng cạnh màn hình",
+          "paragraphs": [
+            "Các máy như MP 6001, 6002, 6054, 7502 thì bấm phím \"Program\", rồi chọn trên màn hình \"Program as Defaults\", \"Program\", \"Yes\". Màn đơn giản bật tắt bằng phím \"Simple Screen\", riêng MP 6001 là phím \"Simplified Display\"."
+          ],
+          "image": {
+            "src": "/anh/phim-user-tools-counter-ricoh.webp",
+            "alt": "Bảng phím cứng của máy photocopy Ricoh: Reset, Program, Interrupt ở hàng trên, dãy phím số, Sample Copy, Stop, Start, cột bên phải có Energy Saver, User Tools/Counter, Simple Screen",
+            "caption": "\"Reset\", \"Program\", \"Interrupt\" nằm trên dãy phím số, \"Sample Copy\" nằm trên phím \"Start\", \"Simple Screen\" ở cuối cột bên phải."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Đặt bản gốc: khay nạp ngửa, mặt kính úp",
+      "paragraphs": [
+        "Xấp giấy rời thì cho vào khay nạp bản gốc ở phía trên (ADF): mặt chữ quay lên, trang đầu trên cùng, không xếp quá vạch. Gỡ hết ghim trước, bút xóa còn ướt thì đợi khô kẻo dính vào kính.",
+        "Sách, giấy rách, giấy dính băng keo thì úp xuống mặt kính, góc giấy về dấu ở góc trên bên trái. Đặt lần lượt nhiều tờ thì quét xong tờ cuối phải báo cho máy: dòng IM bấm \"Finish Scn\", dòng MP bấm phím #."
+      ]
+    },
+    {
+      "heading": "Photo hai mặt, lật ngang hay lật lên",
+      "paragraphs": [
+        "Photo hai mặt, có người gọi là ghép mặt, là in lên cả hai mặt của một tờ giấy. Muốn hai mặt thẻ nằm chung trên một mặt giấy thì xem [photo căn cước hai mặt một tờ](/photo-can-cuoc-hai-mat-mot-to).",
+        "Bản gốc sẵn hai mặt thì phải bấm \"2 Sided 2 Sided\". Bấm nhầm \"1 Sided 2 Sided\" là máy bỏ qua mặt sau của bản gốc.",
+        "Để nguyên như máy mới thì bản ra lật ngang, hợp với văn bản đóng gáy bên trái. Muốn bản ra lật lên như lịch treo tường:"
+      ],
+      "bullets": [
+        "Dòng MP: màn chính có ô ghi \"TtoB\" thì bấm luôn ô đó. Không có thì vào \"Dup./Combine/Series\", \"Duplex\", chọn \"1 Sided 2 Sided\" rồi bấm \"Orientation\", phần \"Copy:\" chọn \"Top to Bottom\", xong bấm \"OK\" tới khi về màn chính.",
+        "Dòng IM: vào \"2 Sided/Combine\", cột \"Print Side Setting\" chọn \"Open to Top\" rồi \"OK\"."
+      ],
+      "after": [
+        "Xấp gồm nhiều văn bản in một mặt thì thử chèn một tờ trắng sau văn bản nào lẻ trang, văn bản sau sẽ sang tờ mới."
+      ]
+    },
+    {
+      "heading": "Chia bộ, chạy thử một bộ bằng \"Sample Copy\"",
+      "paragraphs": [
+        "Photo từ hai bộ trở lên thì bật \"Sort\", máy ra đủ trang từng bộ, cầm lên là ghim được. Để \"Stack\" thì máy gom hết các bản của trang đầu rồi mới tới trang sau, phải ngồi xếp tay.",
+        "Photo vài chục bộ thì chạy thử một bộ trước, sai cũng chỉ bỏ một bộ."
+      ],
+      "steps": [
+        {
+          "title": "Bật \"Sort\", gõ số bộ, đặt bản gốc",
+          "text": "Chưa bật chia bộ thì \"Sample Copy\" không chạy."
+        },
+        {
+          "title": "Bấm \"Sample Copy\" thay cho \"Start\"",
+          "text": "Nút này nằm gần nút \"Start\". Máy ra đúng một bộ rồi dừng chờ."
+        },
+        {
+          "title": "Lật bộ đó ra xem",
+          "text": "Thứ tự trang, mặt sau, đậm nhạt, chữ sát mép có mất không."
+        },
+        {
+          "title": "Được thì bấm \"Continue\"",
+          "text": "Máy chạy nốt các bộ còn lại, đã trừ bộ chạy thử. Chưa được thì bấm \"Suspend\" rồi chỉnh."
+        }
+      ]
+    },
+    {
+      "heading": "Photo sách, tách từng trang",
+      "paragraphs": [
+        "Sách phải đặt trên mặt kính, mở ra rồi úp xuống, đừng đè mạnh kẻo vỡ kính. Để hai trang nằm cạnh nhau trên một mặt giấy thì photo như tờ thường. Muốn tách từng trang thì có hai kiểu:"
+      ],
+      "bullets": [
+        "Hai trang thành hai mặt của một tờ: dòng IM bấm \"Open Book 2 Sided\" rồi \"OK\". Dòng MP vào \"Dup./Combine/Series\", \"Spread Dplx.\", chọn \"Spread 2 Sided\" rồi \"OK\".",
+        "Mỗi trang ra một tờ riêng: dòng IM bấm \"Series\", phần \"Original\" chọn \"Book\" rồi \"OK\". Dòng MP vào \"Dup./Combine/Series\", \"Series/Poster\" (máy cũ ghi \"Series\"), chọn \"Spread 1 Sided\" rồi \"OK\"."
+      ],
+      "after": [
+        "Dòng IM không hiện hai nút này thì vào \"Series/Book\". MP 6001 không có nút \"Spread\". Ra hai mặt thì vào \"Book\" chọn \"Book 2 Sided\", mỗi trang một tờ thì vào \"Series\" chọn \"Book 1 Sided\".",
+        "Photo đúng cỡ 100% thì giấy lấy bằng nửa khổ hai trang mở: sách mở ra bằng tờ A4 thì chọn khay A5, bằng tờ A3 thì chọn khay A4. Sách dày hay ra một vệt đen ở gáy, cách bớt có ở bài [bản photo bị đen](/may-photocopy-bi-den)."
+      ]
+    },
+    {
+      "heading": "Máy đang chạy xấp dày, cần chen vài tờ gấp",
+      "steps": [
+        {
+          "title": "Bấm \"Interrupt\"",
+          "text": "MP màn cảm ứng ghi \"Interrupt mode\", máy có phím cứng thì là phím \"Interrupt\"."
+        },
+        {
+          "title": "Lấy bản gốc đang photo dở ra",
+          "text": "Đợi máy ngừng quét rồi mới lấy, để riêng một bên cho khỏi lẫn."
+        },
+        {
+          "title": "Đặt bản gấp, cho chạy",
+          "text": "Dòng IM bấm \"InterruptStart\", dòng MP bấm \"Start\"."
+        },
+        {
+          "title": "Lấy giấy ra, tắt chen ngang",
+          "text": "Dòng IM bấm \"Cancel Interrupt\", dòng MP bấm lại đúng nút lúc nãy."
+        },
+        {
+          "title": "Đặt lại phần dở, bấm \"Start\"",
+          "text": "Máy chạy tiếp từ chỗ dừng, giữ nguyên kiểu đã chỉnh."
+        }
+      ]
+    },
+    {
+      "heading": "Thu phóng, số đếm, tắt máy có bài riêng",
+      "paragraphs": [
+        "Thu A3 về A4 hoặc phóng A4 lên A3 thì xem [cách photo A3 sang A4](/cach-photo-a3-sang-a4). Cuối tháng cần số bản đã in thì xem [cách đọc số đếm trên máy photo](/xem-so-dem-may-photocopy). Muốn tắt hẳn máy thì xem trước [cách tắt máy photocopy Ricoh](/may-photocopy-khong-len-nguon). MP 6001 có hai nút tắt, sai thứ tự có thể hỏng ổ cứng.",
+        "Không tìm ra nút trên máy của mình thì chụp cả màn hình lẫn nhãn tên máy, gửi Zalo 0966.228.133. Tiệm nhận sửa máy trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Photo hai mặt mà mặt sau bị ngược đầu thì chỉnh ở đâu?",
+      "answer": "Dòng MP vào \"Dup./Combine/Series\", \"Duplex\", chọn \"1 Sided 2 Sided\" (bản gốc hai mặt thì \"2 Sided 2 Sided\"). Bấm \"Orientation\", phần \"Copy:\" chọn \"Top to Top\", xong bấm \"OK\" tới khi về màn chính. Dòng IM vào \"2 Sided/Combine\", cột \"Print Side Setting\" chọn \"Open to Right/Left\" rồi \"OK\". Đã đúng mà vẫn ngược thì bản gốc đang đặt khác chiều đã khai trên máy, đặt lại xuôi chiều đọc rồi thử một tờ."
+    },
+    {
+      "question": "Chỉnh xong đi lấy giấy, quay lại thấy máy về như cũ là sao?",
+      "answer": "Máy đặt sẵn là để yên 60 giây thì tự xóa chỗ vừa chỉnh. Kiểu đã lưu làm mặc định thì vẫn còn, kể cả khi tắt máy bật lại."
+    },
+    {
+      "question": "Bấm nhầm, máy đang chạy thì dừng thế nào?",
+      "answer": "Bấm \"Stop\", riêng MP 6001 là phím \"Clear/Stop\". Máy dừng hẳn thì nhấn \"Reset\" (MP 6001 là \"Clear Modes\") rồi chỉnh lại từ đầu."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Trang sửa máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "cach-photo-a3-sang-a4",
+    "photo-can-cuoc-hai-mat-mot-to",
+    "xem-so-dem-may-photocopy"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh MP 2555 đến 6055: Changing the Default Functions of the Initial Screen (lưu kiểu mặc định)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/intro/int/default.htm"
+    },
+    {
+      "ten": "Ricoh MP 2554 đến 6054: Changing the Default Functions of the Initial Screen (máy có phím cứng)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001053/0001053552/view/intro/int/default.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Changing the Default Value of Each Function (lưu mặc định trên dòng IM)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/intro/int/default.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Basic Procedure for Copying Documents (photo, chen việc)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/copy/int/basic.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: Sample Copy (chạy thử một bộ)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/copy/int/0057.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Copying Facing Pages of a Book Type Original (photo sách)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/copy/int/spread.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001 đến 9001: Series Copies (photo sách trên máy cũ)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037578/view/copy/int/0136.htm"
+    }
+  ]
+}

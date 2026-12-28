@@ -1,0 +1,276 @@
+{
+  "slug": "loi-may-in-chia-se-windows-11",
+  "duongDan": "shared-printer-error-windows-11",
+  "linhVuc": "sua-may-in",
+  "category": "Printers",
+  "title": "Shared printer error in Windows 11: 0x0000011b and 0x00000709",
+  "excerpt": "Your shared printer shows 0x0000011b or 0x00000709 after a Windows update. Check five things first, then put the printer on the network or install its driver locally.",
+  "metaTitle": "Windows 11 shared printer error 0x0000011b: what to check",
+  "metaDescription": "Don't remove the Windows update. Check that the computer with the printer is on and that the two can see each other, then install the driver on the other PC.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-loi-0x0000011b.webp",
+  "imageAlt": "Connect to Printer box in Windows with the message Windows cannot connect to the printer and the error code 0x0000011b",
+  "readingTime": "7 min read",
+  "intro": [
+    "When a shared printer shows an error in Windows 11, the printer itself is usually fine. The computer it's plugged into still prints, and only the others show the error. Don't remove the Windows update, and don't edit the registry because of a tip you found online. Check that the computer with the printer is switched on, that the two computers can find each other by name, and which account the other one uses to get in.",
+    "On this page, computer A is the one the printer is plugged into. Computer B is the one that prints through it over the network."
+  ],
+  "tomTat": [
+    "Print a test page on the computer the printer is plugged into. If that one can't print either, it isn't a sharing fault.",
+    "Update Windows on both computers and restart them before you change anything else.",
+    "The longest-lasting fix is to connect the printer straight to the network. If it only has USB, install the driver on the computer that needs to print.",
+    "Removing updates or editing the registry weakens Windows' protection. If something is urgent, copy the file to the computer with the printer and print it there."
+  ],
+  "sections": [
+    {
+      "heading": "Shared printer error codes and where to look",
+      "paragraphs": [
+        "The wording under \"Windows says\" is the message built into Windows for each code."
+      ],
+      "table": {
+        "head": [
+          "Code",
+          "Windows says",
+          "Where to look first"
+        ],
+        "rows": [
+          [
+            "0x0000011b",
+            "No explanation given",
+            "Update Windows on both computers"
+          ],
+          [
+            "0x00000709",
+            "\"The printer name is invalid.\"",
+            "Type computer A's real name and the share name exactly as they are"
+          ],
+          [
+            "0x00000bc4",
+            "\"No printers were found.\"",
+            "Whether computer A is still sharing the printer, and the firewall on computer A"
+          ],
+          [
+            "0x00000bcb",
+            "\"The specified printer driver was not found on the system and needs to be downloaded.\"",
+            "Install the driver on computer B first"
+          ],
+          [
+            "0x00000040",
+            "\"The specified network name is no longer available.\"",
+            "Computer A is off or asleep, or the two are on different networks"
+          ],
+          [
+            "0x0000052e",
+            "\"The user name or password is incorrect.\"",
+            "The account computer B uses to get into computer A"
+          ]
+        ]
+      },
+      "after": [
+        "People often link 0x0000011b to the layer of authentication that Windows has required for shared printers since the update of 14 September 2021. Microsoft's documents describe that authentication, but they don't mention this code by name."
+      ]
+    },
+    {
+      "heading": "Check these five things before you change anything",
+      "steps": [
+        {
+          "title": "Print from computer A",
+          "text": "Print one page on computer A itself. If nothing comes out, go to [printer not responding](/may-in-khong-nhan-lenh-in)."
+        },
+        {
+          "title": "Keep computer A awake",
+          "text": "When computer A is off or asleep, computer B can't print. Set A so that it doesn't go to sleep during working hours."
+        },
+        {
+          "title": "Put both on the same network",
+          "text": "Plug in an extra Wi-Fi router and you can easily end up with two networks, where one computer can't see the other. Connect both to the same router and try again."
+        },
+        {
+          "title": "Update both computers",
+          "text": "Go to \"Settings\" > \"Windows Update\" on both A and B, install everything, then restart the two of them. Microsoft states that if computer B is missing the updates from January 2021 onwards, printing through computer A will fail."
+        },
+        {
+          "title": "Open computer A from computer B",
+          "text": "On computer B, press Windows + R, type `\\\\PC-A` (with computer A's real name in place of PC-A) and press Enter. If the printer shows up, the network and the account are both fine. If it won't open, go to \"Computer B can't open computer A\" further down."
+        }
+      ],
+      "after": [
+        "If Windows on computer A has just been reinstalled, or the computer has been renamed, take the old printer off computer B with \"Remove\" and connect it again from the beginning."
+      ]
+    },
+    {
+      "heading": "The lasting fix: put the printer on the network",
+      "paragraphs": [
+        "If the printer has a network port or Wi-Fi, connect it straight to the router. You install the driver once on each computer, and from then on each one prints directly. Nothing goes through another computer, so you don't run into the sharing errors in the table."
+      ],
+      "image": {
+        "src": "/anh/so-do-in-qua-may-khac-en.webp",
+        "alt": "Diagram of two ways to share a printer: plugged into computer A by USB and shared with computers B and C, or connected straight to the network router",
+        "caption": "Top: the printer is plugged into one computer and shared, so when that computer is off, nobody in the room can print. Bottom: the printer is on the network itself and doesn't depend on any one computer."
+      },
+      "after": [
+        "Running the cable and giving the printer a fixed address are part of our [network and Wi-Fi work](/lap-camera-mang-wifi-an-duong). The Canon LBP2900 and many other small printers only have a USB port. For those, follow the next section."
+      ]
+    },
+    {
+      "heading": "USB-only printer: install the driver on computer B",
+      "paragraphs": [
+        "Computer B uses a driver installed on itself, then sends the pages to the share name on computer A. That way you don't have to remove an update or edit the registry. It suits 0x00000bcb best, and it's worth trying for 0x0000011b and 0x00000709 as well. This is how we once got a Windows 11 computer to print on a Canon LBP2900 plugged into the computer next to it. The driver went onto the Windows 11 computer itself."
+      ],
+      "steps": [
+        {
+          "title": "Pick a short share name",
+          "text": "On computer A, open \"Printer properties\" for the printer, go to the \"Sharing\" tab and tick \"Share this printer\". In \"Share name\", put something short with no accents and no spaces, for example `LBP2900`."
+        },
+        {
+          "title": "Download the driver to computer B",
+          "text": "Get it from the maker's support site, for exactly your model of printer, and unzip it into a folder."
+        },
+        {
+          "title": "Add the printer by hand",
+          "text": "On computer B, go to \"Printers & scanners\" and click \"Add device\". Wait until \"Add manually\" appears and click that. On some computers it says \"Add a new device manually\". Choose \"Add a local printer or network printer with manual settings\"."
+        },
+        {
+          "title": "Create a port that points to computer A",
+          "text": "Choose \"Create a new port\" with the type \"Local Port\", click \"Next\" and type `\\\\PC-A\\LBP2900`. Use computer A's real name in place of PC-A, and the share name you picked in place of LBP2900."
+        },
+        {
+          "title": "Choose the driver and print a test page",
+          "text": "Pick the right make and the right model, or click \"Have Disk\" and point it to the folder you've just unzipped. On the last page, click \"Print a test page\"."
+        }
+      ],
+      "after": [
+        "This port only works if computer B can open `\\\\PC-A`, as in the five checks earlier on this page. You need administrator rights on computer B to install the driver."
+      ]
+    },
+    {
+      "heading": "Computer B can't open computer A",
+      "sub": [
+        {
+          "heading": "Windows asks for an account or refuses access",
+          "paragraphs": [
+            "Since version 24H2, Windows 11 Pro no longer accepts connections without an account the way it used to. If the message includes \"block unauthenticated guest access\", this is where the problem is.",
+            "This is how we've done it. On computer A, create a standard account that's only for printing, with its own hard-to-guess password and no administrator rights. On computer B, open \"Credential Manager\" > \"Windows Credentials\" > \"Add a Windows credential\", then enter computer A's name with the user name and password of that account. Connect by computer name, not by IP address."
+          ]
+        },
+        {
+          "heading": "Both computers share a name or were cloned",
+          "paragraphs": [
+            "Offices that set up several computers from one copy of Windows often end up with two that have the same name. On one of them, go to \"Settings\" > \"System\" > \"About\", click \"Rename this PC\", restart it and connect the printer again.",
+            "A computer cloned from another can also have the same internal ID (SID). Since the update at the end of August 2025, Windows 11 24H2 and 25H2 don't let two computers like that sign in to each other. You type the right password and it still says it's wrong. The only real cure is to reinstall one of them properly, so have a technician look at it."
+          ]
+        },
+        {
+          "heading": "The firewall is blocking the connection",
+          "paragraphs": [
+            "For shared printers in Windows 11, Microsoft says the most common problem is a firewall blocking the path between the two computers: port 135 and the range 49152 to 65535. On computer A, set your office network to \"Private network\". Then open \"Advanced sharing settings\" and turn on \"File and printer sharing\" under \"Private networks\". Windows opens the ports the printer needs by itself. Do this only on your own office network, and leave public Wi-Fi set to \"Public network\".",
+            "To test it from computer B, open PowerShell and run `Test-NetConnection PC-A -Port 135`, again with computer A's real name in place of PC-A. If you see \"TcpTestSucceeded : True\", the path is clear. If your antivirus has a firewall of its own, check that as well. Don't switch the Windows firewall off completely."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Fixes found online that are best avoided",
+      "paragraphs": [
+        "On some computers these get you printing straight away, but each one takes away a layer of Windows' protection. We don't recommend them."
+      ],
+      "table": {
+        "head": [
+          "Fix",
+          "What you lose"
+        ],
+        "rows": [
+          [
+            "Removing the Windows update",
+            "The security fixes in the same update go too, and when Windows installs it again the error comes back"
+          ],
+          [
+            "Editing the registry to drop the authentication for shared printers",
+            "It reopens the hole in the print service that the 2021 update closed"
+          ],
+          [
+            "Letting ordinary users install printer drivers",
+            "A bad driver can get in too, and nobody is asked for administrator rights"
+          ],
+          [
+            "Allowing access to computer A without an account",
+            "A stranger's computer can pose as computer A, so you're open to eavesdropping and malware"
+          ]
+        ]
+      },
+      "after": [
+        "If a computer has already been changed in one of these ways, have a technician put it back as it was. If you need to print something urgently, copy the file to computer A and print it there."
+      ],
+      "note": "Don't run a \"printer sharing fix tool\", and don't download .reg files from sites you don't know. They change a lot of things at once without telling you what, and that's very hard to trace later."
+    },
+    {
+      "heading": "What to send so we can fix it remotely",
+      "paragraphs": [
+        "Most of the time this can be put right remotely, as long as computer A and computer B are both switched on. Send these to 0966.228.133 on Zalo, Vietnam's most used messaging app:"
+      ],
+      "bullets": [
+        "A picture of the whole error box, with the code easy to read.",
+        "Which Windows each computer runs: press Windows + R, type `winver` and take a picture.",
+        "The name of the printer, and whether it's connected by USB or network cable.",
+        "When it last printed, and whether there's been an update, a reinstall or a new router since then."
+      ],
+      "after": [
+        "If the fault is in a cable or the router, someone has to come to you. We do [printer repair in An Duong](/sua-may-in-an-duong), and in the wards of An Hai, An Phong and Hong An (Hai Phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "It printed yesterday but shows an error today. What happened?",
+      "answer": "Often one computer updated itself overnight and the other one didn't, or the computer with the printer is asleep. Update the one that's behind, restart both and try again."
+    },
+    {
+      "question": "Can a Windows 10 computer share a printer with Windows 11?",
+      "answer": "Yes, when both are fully updated and the driver is already installed on the Windows 11 computer. If you have a choice, plug the printer into the computer running Windows 11, because support for Windows 10 ended on 14 October 2025."
+    },
+    {
+      "question": "Can a Canon LBP2900 be shared with a Windows 11 computer?",
+      "answer": "We've done it on one computer, by installing the driver on that Windows 11 computer itself. Canon's 64-bit driver package only lists Windows versions up to Windows 10, so print a test page after you install it to be certain."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-in-an-duong",
+    "label": "Printer repair in An Duong"
+  },
+  "lienQuan": [
+    "may-in-khong-nhan-lenh-in",
+    "scan-ricoh-ve-may-tinh",
+    "may-in-bao-het-giay"
+  ],
+  "nguon": [
+    {
+      "ten": "Microsoft KB4599464: authentication for shared printers",
+      "url": "https://support.microsoft.com/en-us/topic/managing-deployment-of-printer-rpc-binding-changes-for-cve-2021-1678-kb4599464-12a69652-30b9-3d61-d9f7-7201623a8b25"
+    },
+    {
+      "ten": "Microsoft: fix shared printer connection problems in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/printer/fix-shared-printer-connection-problems-in-windows"
+    },
+    {
+      "ten": "Microsoft: how computers connect when printing through another PC, from Windows 11 22H2",
+      "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/printing/windows-11-rpc-connection-updates-for-print"
+    },
+    {
+      "ten": "Microsoft KB5005652: who may install printer drivers",
+      "url": "https://support.microsoft.com/en-us/topic/kb5005652-manage-new-point-and-print-default-driver-installation-behavior-cve-2021-34481-873642bf-2634-49c5-a23b-6d8e9a302872"
+    },
+    {
+      "ten": "Microsoft: SMB signing and guest access in Windows 11 24H2",
+      "url": "https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing"
+    },
+    {
+      "ten": "Microsoft: sign-in failures between two computers with the same SID",
+      "url": "https://support.microsoft.com/en-us/topic/kerberos-and-ntlm-authentication-failures-due-to-duplicate-sids-76f7394d-c460-4882-9ed1-d27e0960f949"
+    },
+    {
+      "ten": "Canon Asia: 64-bit driver for the LBP2900",
+      "url": "https://asia.canon/en/support/0100278201"
+    }
+  ],
+  "imageCaption": "The error box you get when connecting to a shared printer. Redrawn screen."
+}

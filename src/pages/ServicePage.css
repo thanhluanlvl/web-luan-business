@@ -1,0 +1,87 @@
+/* Hai khối nền trắng liền nhau chỉ cần một khoảng thở */
+.block:not(.section-tint) + .block:not(.section-tint) { padding-top: 0; }
+
+.block-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 1rem clamp(2rem, 5vw, 5rem);
+  align-items: end;
+  margin-bottom: clamp(2rem, 4vw, 3.25rem);
+}
+
+.block-head p { max-width: 38rem; color: var(--ink-2); }
+.block-foot { max-width: 46rem; margin-top: 1.75rem; color: var(--ink-2); }
+
+/* Việc nhận làm: danh sách hai cột, tên việc trước, giải thích sau */
+.jobs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: clamp(2rem, 5vw, 5rem);
+}
+
+.jobs li { padding-block: 1.5rem; border-top: 1px solid var(--line-strong); }
+.jobs h3 a { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.jobs h3 a:hover { color: var(--son); }
+.jobs p { margin-top: 0.45rem; color: var(--ink-2); font-size: 1rem; line-height: 1.65; }
+
+/* Các bước nằm ngang trên màn hình rộng, đọc từ trái sang phải */
+.steps-row .steps { grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 2rem clamp(1.5rem, 2.6vw, 2.5rem); }
+.steps-row .steps li { align-content: start; padding: 1.25rem 0 0; border-top: 3px solid var(--gold); }
+.steps-row .steps li::before { position: static; font-size: 2.3rem; line-height: 1; margin-bottom: 0.5rem; }
+.steps-row .steps strong { font-size: 1.1rem; }
+.steps-row .steps span { color: var(--ink-2); font-size: 1rem; }
+
+/* Tin nhắn mẫu đi kèm các bước */
+.tin-mau-kem { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 0.85rem clamp(2rem, 5vw, 5rem); align-items: start; margin-top: clamp(2rem, 3.5vw, 3rem); padding-top: 1.5rem; border-top: 1px solid var(--line-strong); }
+.tin-mau-kem > p { max-width: 24rem; color: var(--ink-2); }
+.section-tint .mau-tin { background: var(--paper); }
+
+.block .table-wrap thead th { background: transparent; }
+@media (min-width: 861px) { .block .table-wrap .ngan { white-space: nowrap; } }
+
+/* Bảng tra có hình đi kèm: hình bên trái, bảng bên phải */
+.bang-hinh { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 2rem clamp(2rem, 4vw, 4rem); align-items: start; }
+.bang-hinh img { width: 100%; }
+
+.prose p { max-width: 42rem; }
+.prose p + p { margin-top: 1.1rem; }
+.prose.has-image { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2rem clamp(2rem, 5vw, 5rem); align-items: start; }
+.prose img { width: 100%; max-height: 32rem; object-fit: cover; }
+.prose figcaption, .bang-hinh figcaption { padding-top: 0.65rem; color: var(--ink-2); font-size: var(--step--1); line-height: 1.5; }
+
+.area ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0 clamp(1.5rem, 3vw, 2.75rem); }
+.area li { display: grid; align-content: start; gap: 0.2rem; padding-block: 1.1rem; border-top: 1px solid var(--line-strong); }
+.area li span { color: var(--ink-2); font-size: 1rem; line-height: 1.55; }
+.area p { max-width: 46rem; margin-top: 1.5rem; }
+
+.split { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(3rem, 6vw, 6rem); align-items: start; }
+.split h2 { margin-bottom: 1.5rem; }
+
+@media (max-width: 1100px) {
+  .bang-hinh { grid-template-columns: 1fr; }
+}
+
+/* Máy tính bảng: bốn bước, bốn phường chia hai cột cho khỏi lẻ một ô */
+@media (min-width: 521px) and (max-width: 1000px) {
+  .steps-row.is-bon .steps, .area ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Năm bước ở máy tính bảng nằm ngang: ba bước rồi hai bước, khỏi lẻ một bước ở hàng dưới */
+@media (min-width: 900px) and (max-width: 1219px) {
+  .steps-row.is-nam .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 860px) {
+  .block-head, .prose.has-image, .split, .tin-mau-kem { grid-template-columns: 1fr; }
+  .jobs { grid-template-columns: 1fr; }
+  .jobs h3 a { display: block; padding-block: 0.5rem; margin-block: -0.5rem; }
+}
+
+/* Điện thoại: số thứ tự nằm cạnh chữ, danh sách bài chỉ giữ năm bài đầu, cho trang bớt dài */
+@media (max-width: 520px) {
+  .steps-row .steps { grid-template-columns: 1fr; gap: 0; }
+  .steps-row .steps li { padding: 1rem 0 1.05rem 3rem; border-top: 1px solid var(--line); }
+  .steps-row .steps li:first-child { border-top: 3px solid var(--gold); }
+  .steps-row .steps li::before { position: absolute; top: 1.05rem; margin: 0; font-size: 1.9rem; }
+  .split .article-list.is-gon > li:nth-child(n + 6) { display: none; }
+}

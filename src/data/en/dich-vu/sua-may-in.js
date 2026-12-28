@@ -1,0 +1,108 @@
+import { ANH_MAY_IN } from '../anhViec.js';
+import { VUNG_AN_DUONG } from './chung.js';
+
+/* Bản tiếng Anh của trang sửa máy in tại An Dương (src/data/dich-vu/sua-may-in.js). Đổi nội dung bản tiếng Việt thì đổi cả ở đây. */
+export default {
+  slug: 'sua-may-in-an-duong',
+  updated: '2026-12-28',
+  crumb: 'Printer repair',
+  linhVuc: 'sua-may-in',
+  vung: 'an-duong',
+  tenDichVu: 'Printer repair in An Duong, Hai Phong',
+  tomTat: 'Not responding, paper jams, several sheets at once, faint prints, black lines, error messages. We repair the printer at your place, or you bring it to our shop.',
+  metaTitle: 'Printer repair in An Duong, Hai Phong: we come to you',
+  metaDescription: 'Printer repair in An Duong, An Hai, An Phong and Hong An: jams, faint prints, no response, several sheets at once. We check and quote first. Zalo 0966.228.133.',
+  title: 'Printer repair in An\u00a0Duong, Hai\u00a0Phong',
+  lead: "We repair printers in the four wards of An Duong, An Hai, An Phong and Hong An. If yours has jammed, prints faintly, shows a red light or has lost its network connection, take a photo of the bad page and note the model number. Send both on Zalo, Vietnam's most used messaging app. We look at those first and tell you what needs doing. Then we come to you, or you bring the printer to our shop at 296 Dang Cuong.",
+  image: '/anh/canon-lbp2900-mo-nap.webp',
+  imageAlt: 'Canon LBP2900 printer with its top cover open, the toner cartridge visible inside and paper in the front tray',
+  imagePosition: 'center 40%',
+  baiViet: ['may-in-khong-nhan-lenh-in', 'may-in-keo-nhieu-giay', 'may-in-bao-het-giay', 'may-in-bi-ket-giay-an-duong', 'may-in-bi-mo-soc-lem-muc', 'loi-may-in-chia-se-windows-11'],
+  soBai: 7,
+  blocks: [
+    {
+      kind: 'viec',
+      title: "What's wrong with your printer",
+      intro: "Click on the fault that matches yours and try a few safe steps first. If they don't work, send us a photo. If prints are fading evenly across the whole page, see [toner refills in An Duong](/do-muc-may-in-an-duong).",
+      items: [
+        { ten: 'You press print and nothing comes out', moTa: 'The job sits in the queue, the computer says the printer is "Offline", or the job has gone to a different printer.', to: '/may-in-khong-nhan-lenh-in' },
+        { ten: 'Paper jams and the "Paper Jam" message', moTa: 'Paper is caught in the tray, at the fuser roller (where heat and pressure fix the toner to the paper) or in the two-sided printing tray. Sometimes the paper is out and the message is still there.', to: '/may-in-bi-ket-giay-an-duong' },
+        { ten: 'Pulls in a whole stack, or no paper at all', moTa: "These are two different faults, and a different part is worn in each. Replace the wrong one and the fault won't go away.", to: '/may-in-keo-nhieu-giay' },
+        { ten: 'Faint prints, black lines, smudges', moTa: 'The marks on the page give you a good idea of where the fault is. It may be the toner, the drum (the tube that takes the image), the wiper blade (which scrapes off leftover toner) or the fuser roller.', to: '/may-in-bi-mo-soc-lem-muc' },
+        { ten: 'Says it is out of paper with paper still in the tray', moTa: "Usually the print job is asking for a different paper size or a different tray, and the printer itself isn't broken.", to: '/may-in-bao-het-giay' },
+        { ten: 'Shared printer gives error 0709 or 011b', moTa: 'It printed yesterday. Today, after a Windows update, the other computers get an error.', to: '/loi-may-in-chia-se-windows-11' },
+        { ten: 'Just refilled, but still says out of toner', moTa: "The printer counts pages. It doesn't measure the toner that is really there. On some models you press a few buttons to reset the counter, and on others the chip has to be replaced.", to: '/may-in-brother-bao-replace-toner' },
+        { ten: "New printer, or Windows just reinstalled, and it won't print yet", moTa: 'We set up printers and connect them to the network so that the whole office can share one. We install the right driver (the software a computer uses to control the printer) for your model, then print a test page from every computer before we hand the printer over.' },
+        { ten: "Photocopier shows an SC error code, or scans don't reach the computer", moTa: 'Photocopiers have a page of their own, with tests that narrow down where the fault is.', to: '/sua-may-photocopy-an-duong' },
+      ],
+    },
+    {
+      kind: 'bang',
+      title: 'What the marks on the page tell you',
+      intro: 'Lay the bad page on a well-lit table, photograph it, and send it with a photo of the label on the machine. The marks tell the technician what to bring.',
+      table: {
+        head: ['Marks on the page', 'Usual cause', 'Try this first'],
+        rows: [
+          ['Evenly faint across the whole page', 'Toner running low, or toner save switched on', 'Turn off toner save, take the cartridge out, shake it gently and print again'],
+          ['A white or faint band down the page', 'Toner running low, or it has settled on one side', 'Take the cartridge out and shake it gently. Check the space it sits in for scraps of paper'],
+          ['Thin black lines down the page', 'Worn wiper blade, scratched drum', "Don't add toner yet. Send us a photo of the page"],
+          ['Dots or streaks repeating at even intervals', 'A mark on the drum or a roller, which prints once on every turn', 'Measure the distance between two marks and message us'],
+          ['Black down both edges of the paper', 'Dirty drum unit', 'On a Brother printer, switch it off, let it cool and take out the drum unit. Slide the green tab back and forth a few times, then return it to where it was'],
+          ['Grey background, specks of toner', 'Density set too high, or a worn wiper blade and drum', 'Lower the density, load paper from a freshly opened pack and print again'],
+          ['The whole page is solid black', 'Toner cartridge not seated properly, or a failed drum', "Take the cartridge out and refit it. If the page is still black, stop printing so that you don't dirty the fuser roller"],
+          ['Smudges when you rub it', 'Fuser roller not hot enough, damp paper, or the wrong paper type selected', 'Use paper from a freshly opened pack. For thick paper, choose the right paper type when you print'],
+          ['The whole page is blank', 'Sealing tape still on a new cartridge, or cartridge not seated properly', 'Take the cartridge out, check that the sealing tape has been removed, then push the cartridge back in as far as it goes'],
+        ],
+      },
+      ghiChu: "Switch the printer off and let it cool before you take out the cartridge or the drum unit. If you notice a burning smell, smoke or a hot power cable, unplug the printer at once and don't try anything else.",
+    },
+    { kind: 'anh', title: 'Inside the printers we work on', photos: ANH_MAY_IN },
+    {
+      kind: 'bang',
+      title: 'Printer models we often see in An Duong',
+      table: {
+        head: ['Make', 'Common models', 'Common faults'],
+        rows: [
+          ['Canon', 'LBP2900, LBP6030, LBP24x series', 'Pulls in a whole stack of paper, not recognised by newer versions of Windows, asks for a different paper size'],
+          ['Brother', 'HL-L2321D, DCP-L2520D, DCP-B7535DW', '"Replace Toner" even straight after a refill, jams in the two-sided printing tray, black edges'],
+          ['HP', 'M402, M404, M406, LaserJet 1010, 1020', 'Paper jams with code 13, asks for a different paper size, low toner messages'],
+          ['Ricoh', 'SP 230, MP series photocopiers', '"Replace Toner" message, paper jams, SC codes, scans that don\'t reach the computer'],
+        ],
+      },
+      ghiChu: "For any other make or model, send a photo of the label on the machine and we'll tell you whether we can take it on.",
+    },
+    {
+      kind: 'buoc',
+      title: 'Printer repair in four steps',
+      steps: [
+        { title: 'Send three photos', text: 'The label on the machine, the display or the warning light, and the bad page. Add your address.' },
+        { title: 'Try a few things yourself first', text: 'The technician messages you a few safe steps to try. Settings and network faults can sometimes be fixed remotely.' },
+        { title: 'We come to you, or you bring it in', text: 'If the fault is inside the printer, a technician comes out. If a part has to be replaced, we tell you first and fit it only when you agree.' },
+        { title: 'Test prints before we hand it back', text: 'We print a few of your own pages and look at how sharp the text is and how the paper feeds. We also show you how to look after the printer so that it breaks down less.' },
+      ],
+    },
+    {
+      kind: 'chu',
+      title: 'Repair the printer or replace it',
+      paragraphs: [
+        'An older laser printer is still worth repairing if its frame is sound and parts are easy to find. The Canon LBP2900 is one example. Give it a new feed roller, separation pad and drum, and it keeps going.',
+        'Think about replacing it when several things have failed at once, when parts are hard to find, or when you print far more than it was built for. An office that prints steadily every month could consider [renting a photocopier](/cho-thue-may-photocopy-an-duong), so that someone else looks after the machine.',
+        "If you can't decide, send a photo of the label and tell us roughly how much you print each month. We'll give you an honest answer on whether to keep it or replace it.",
+      ],
+      image: { src: '/anh/may-in-hp-laserjet.webp', alt: 'Front of an HP LaserJet P2035 printer with its name plate', caption: 'A clear photo of the name, like this one, is enough to tell us the model.' },
+    },
+    { kind: 'vung', title: 'Where our technicians come to you', intro: 'We come to you in these four wards, which take in the former An Duong district and Quan Toan.', items: VUNG_AN_DUONG },
+  ],
+  faqs: [
+    { question: 'Do you repair printers at homes and offices?', answer: "Yes, in the four wards of An Duong, An Hai, An Phong and Hong An. Send your address and a photo of the printer on Zalo 0966.228.133. We'll arrange a technician and let you know what time they will come." },
+    { question: 'How much does a printer repair cost?', answer: 'It depends on the fault and the model. Some faults only need a change of settings or a clean, and others need a new part. Once we have looked at the printer we tell you the cost, and we start only when you agree.' },
+    { question: 'Can you set up a printer and connect it to our network?', answer: 'Yes, in the four wards of An Duong, An Hai, An Phong and Hong An. Send a photo of the label on the printer, and tell us which version of Windows you have and how many computers need to print. For a single computer it can sometimes be done remotely. If several rooms share one printer, a technician has to come.' },
+    { question: 'My printer shows "Offline". Is it broken?', answer: 'Usually not. The most common causes are a loose cable, a lost network connection, a change of default printer on the computer, or an old print job that is stuck. If you can print a test page with the buttons on the printer itself, the printer is still fine.' },
+    { question: 'Why does my printer pull in several sheets at once?', answer: "Either the paper is damp and sticking together, or the separation pad is worn. If the printer can't pick up any paper at all, the usual cause is a feed roller whose rubber has hardened." },
+    { question: 'Do you repair colour inkjets and dot matrix printers?', answer: "We see fewer of these than laser printers, so send a photo of the label first and we'll tell you whether we can take it on. If an inkjet is missing a colour or leaves white horizontal lines, the usual cause is ink that has dried in the print head. Epson says to clean the print head no more than three times. If that doesn't help, switch the printer off, leave it for at least 12 hours and try again." },
+    { question: 'Should I bring the printer in or wait for a technician?', answer: 'If it is small and you are close by, bringing it in is quicker. If it is large, or connected to several computers, leave it for the technician, because it has to be tested on the network where it stands.' },
+    { question: 'Do you repair printers outside An Duong?', answer: 'We take on repairs and toner refills only in the four wards of An Duong, An Hai, An Phong and Hong An. For banner printing, company profiles and automation, we work anywhere in Hai Phong.' },
+    { question: 'Can our office get an invoice for the repair?', answer: "Yes. Right from the start, tell us your organisation's name, its tax code (mã số thuế) and which documents you need. We can then prepare all the paperwork." },
+  ],
+  band: { title: 'If your printer is giving you trouble', text: 'Send a photo of the label on the machine and of the bad page on Zalo 0966.228.133, or call us.' },
+};

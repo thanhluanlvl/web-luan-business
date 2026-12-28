@@ -1,0 +1,232 @@
+{
+  "slug": "may-photocopy-bi-den",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Máy photocopy bị đen cả tờ, đen mép, xám nền: làm gì trước",
+  "excerpt": "Bốn kiểu đen hay gặp khi photo và việc nên làm với từng kiểu. Kèm chỗ bấm xóa vệt đen ở gáy sách trên máy Ricoh, Canon, Konica, Toshiba.",
+  "metaTitle": "Máy photo bị đen toàn bộ, đen mép, đen nền: xem gì trước",
+  "metaDescription": "Chỉ photo mới đen thì đậy kín nắp, giảm \"Density\", bật \"Auto Density\". Sách đen gáy thì bật xóa viền giữa. In từ máy tính cũng đen thì dừng in, gọi thợ.",
+  "date": "2026-12-27",
+  "image": "/anh/so-do-bon-kieu-den-khi-photo.webp",
+  "imageAlt": "Hình vẽ bốn tờ photo: đen cả tờ, đen quanh mép, đen một dải ở gáy sách, nền xám lấm tấm. Dưới mỗi tờ ghi một việc nên làm trước",
+  "imageCaption": "Bốn kiểu đen hay gặp, dưới mỗi tờ là việc nên làm trước. Hình vẽ.",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy photocopy bị đen thì dừng photo, in một tờ từ máy tính để so. Tờ in sạch là lỗi ở phần photo: đậy kín nắp, giảm độ đậm (\"Density\"), bật \"Auto Density\" để máy tự bỏ màu nền.",
+    "Tờ in cũng đen như vậy thì dừng in, để thợ xem phần bên trong. Đừng cho chạy thêm vài chục tờ để chờ nó sạch dần."
+  ],
+  "tomTat": [
+    "Nền đen mà chữ trắng thì nhấn \"Reset\" trước, có thể máy đang bật kiểu đảo màu.",
+    "Đen mép hay gặp khi nắp hở, hoặc tờ gốc nhỏ hơn giấy trong khay.",
+    "Photo sách bị đen gáy thì xóa viền giữa 10 mm trước, còn đen mới tăng thêm.",
+    "Tờ gốc có lớp chống sao chép thì photo ra nền xám, không phải máy hỏng."
+  ],
+  "sections": [
+    {
+      "heading": "Máy photocopy bị đen kiểu nào, làm gì trước",
+      "paragraphs": [
+        "Tìm kiểu đen giống tờ photo của mình, rồi xem tờ in từ máy tính sạch hay cũng bị. Máy chưa nối máy tính thì in tờ số đếm để so (Ricoh ghi \"Print Counter List\"), chỗ bấm có ở bài [xem số đếm máy photocopy](/xem-so-dem-may-photocopy)."
+      ],
+      "table": {
+        "head": [
+          "Tờ photo bị",
+          "Tờ in vẫn sạch",
+          "Tờ in cũng bị"
+        ],
+        "rows": [
+          [
+            "Đen cả tờ",
+            "Nhấn \"Reset\", đậy kín nắp, photo lại một tờ chữ thường",
+            "Dừng in, gọi thợ"
+          ],
+          [
+            "Đen mép",
+            "Đậy kín nắp, chọn đúng khổ bản gốc",
+            "Giữ hai tờ, chụp gửi thợ"
+          ],
+          [
+            "Đen gáy sách",
+            "Ấn nhẹ cho phẳng gáy, bật xóa viền giữa",
+            "Kiểu này chỉ photo mới gặp"
+          ],
+          [
+            "Nền xám, lấm tấm",
+            "Giảm \"Density\", bật \"Auto Density\"",
+            "Giữ hai tờ, chụp gửi thợ"
+          ]
+        ]
+      },
+      "after": [
+        "Vết kéo thành sọc, thành vạch thì sang bài [máy photocopy bị sọc đen](/may-photocopy-bi-soc-den). Tên nút và chỗ của nút có thể khác theo đời máy và ngôn ngữ đang chọn."
+      ]
+    },
+    {
+      "heading": "Máy photo bị đen toàn bộ tờ giấy",
+      "paragraphs": [
+        "Nền đen mà chữ hiện ra màu trắng thì có thể máy đang bật \"Positive / Negative\" (đảo màu đen trắng). Nhấn \"Reset\" để bỏ, trên MP 6001 phím này ghi \"Clear Modes\".",
+        "Đen kịt không thấy chữ mà tờ in vẫn sạch thì đậy kín nắp, photo lại một tờ chữ thường. Vẫn đen thì nhiều khả năng phần quét có trục trặc, để thợ xem.",
+        "Tờ in cũng đen thì chỗ hỏng nằm trong máy, thường ở cụm trống (ống tròn nhận hình rồi chuyển mực sang giấy). Tiệm từng gặp một máy Ricoh MP 6055 in ra đen xì, thay trục nhỏ nạp điện cho trống thì hết. Lần khác tờ in bẩn đen, sửa một lần vẫn bẩn, đổi cả cụm trống mới sạch.",
+        "Hai lần cùng ra giấy đen mà hỏng hai món khác nhau, nên đừng đoán rồi mua sẵn đồ. Cũng đừng tự tháo trống ra lau."
+      ]
+    },
+    {
+      "heading": "Photo bị đen mép",
+      "paragraphs": [
+        "Chỗ mặt kính không có giấy che mà nắp lại hở thì ra đen. Hay gặp khi tờ gốc nhỏ hơn giấy trong khay, tờ gốc cong, hoặc đặt vật dày làm nắp kênh lên."
+      ],
+      "steps": [
+        {
+          "title": "Đặt lại tờ gốc",
+          "text": "Mở nắp lên cao cho máy nhận đúng khổ giấy, úp tờ gốc sát góc có dấu ở phía trong bên trái. Để tay xa bản lề rồi đậy kín nắp."
+        },
+        {
+          "title": "Chọn đúng khổ bản gốc",
+          "text": "Ricoh dòng IM: chọn khay giấy bằng khổ tờ gốc ở \"Paper Select\". Dòng MP, màn \"Copier\": \"Original Settings\" > \"Original Size\" > chọn khổ > \"OK\" hai lần. MP 6001, 6002 để mục này trong \"Special Original\", riêng MP 6001 phải bấm \"Regular Size\" (khổ có sẵn) rồi mới chọn khổ."
+        },
+        {
+          "title": "Che phần kính còn hở",
+          "text": "Nắp vẫn kênh thì thử phủ một tờ giấy trắng, cỡ bằng giấy trong khay, lên lưng tờ gốc rồi đậy nắp."
+        },
+        {
+          "title": "Lau tấm trắng dưới nắp",
+          "text": "Tấm này bẩn thì vết bẩn hiện ra quanh tờ gốc. Tắt máy, chờ đèn nguồn tắt hẳn rồi mới rút phích, lau bằng khăn mềm khô. Xong cắm phích, bật máy. Tắt máy là mất khổ đã chọn ở bước 2, nên chọn lại rồi photo lại một tờ."
+        }
+      ],
+      "after": [
+        "Còn viền thì bật xóa viền quanh tờ, đường bấm giống bảng bên dưới. Ricoh chọn \"Erase Border\", Canon chọn \"Original Frame Erase\" hoặc \"Original Frame\", Konica chọn \"Frame Erase\". Để dải xóa hẹp thôi, chữ nằm trong dải đó cũng mất theo."
+      ]
+    },
+    {
+      "heading": "Photo sách bị đen gáy",
+      "paragraphs": [
+        "Gáy sách cong lên, không chạm mặt kính, nên giữa hai trang có một vệt đen. Đừng đè mạnh kẻo vỡ kính, chỉ ấn nhẹ cho gáy phẳng bớt. Rồi bật xóa viền giữa, máy sẽ bỏ trắng dải đó."
+      ],
+      "table": {
+        "head": [
+          "Máy",
+          "Bấm lần lượt"
+        ],
+        "rows": [
+          [
+            "Ricoh dòng IM",
+            "\"Copy\" > \"Erase Center/Border\" > \"Erase Center\" > \"Next\" > gõ độ rộng > \"OK\". Không thấy nút thì tìm trong \"Edit / Stamp\""
+          ],
+          [
+            "Ricoh dòng MP, màn \"Copier\"",
+            "\"Edit / Stamp\" > \"Erase\" > \"Erase Center / Border\" > \"Erase Center\" > chỉnh độ rộng > \"OK\" hai lần"
+          ],
+          [
+            "Canon iR 2520, 2525, 2530",
+            "\"Special Features\" > \"Frame Erase\" > \"Book Frame Erase\" > \"Next\" > khổ sách lúc mở > \"Next\" > độ rộng > \"OK\" > \"Done\""
+          ],
+          [
+            "Canon iR 2206, 2224",
+            "\"Erase Frame\" > \"Book Frame\" > độ rộng > \"Apply\" > khổ sách lúc mở"
+          ],
+          [
+            "Konica Minolta bizhub C224 tới C554",
+            "\"Application\" > \"No. of Originals\" > \"Book Original\" > \"ON\" > \"Center Erase\" > độ rộng"
+          ],
+          [
+            "Toshiba e-STUDIO 2018A tới 5018A",
+            "Chọn khay giấy, vào \"Edit\" > \"Book Center Erase\" > độ rộng > \"OK\". Có máy không có mục này"
+          ]
+        ]
+      },
+      "after": [
+        "Để 10 mm trước, photo thử một tờ, còn đen thì tăng thêm vài mm. Máy bỏ trắng cả dải, để rộng quá là mất chữ sát gáy.",
+        "Sách dày hơn 1 cm thì máy có thể nhận sai khổ, nên chọn khay giấy bằng tay. Muốn mỗi trang sách ra riêng một tờ thì xem bài [cách dùng máy photocopy Ricoh](/cach-dung-may-photocopy-ricoh)."
+      ]
+    },
+    {
+      "heading": "Máy photocopy bị đen nền, xám nền, lấm tấm",
+      "paragraphs": [
+        "Giấy báo, giấy màu có sẵn màu nền, máy chụp luôn cả màu đó. Bật \"Auto Density\" (tự bỏ màu nền) trước. Nền vẫn xám thì giảm \"Density\" từng nấc, mỗi nấc thử một tờ."
+      ],
+      "image": {
+        "src": "/anh/to-photo-nen-lam-tam.webp",
+        "alt": "Cận cảnh mép một tờ giấy trắng lấm tấm hạt mực xám, đặt trên mặt bàn gỗ",
+        "caption": "Nền giấy lấm tấm hạt mực. Bấm vào hình để xem to."
+      },
+      "bullets": [
+        "Ricoh dòng IM: vào \"Copy\", bấm \"Density\", đánh dấu ô \"Auto Density\". Cần nhạt thêm thì kéo thanh trượt sang trái, ô đó mất dấu thì đánh dấu lại.",
+        "Ricoh dòng MP, màn \"Copier\": nút \"Auto Density\" ở bên trái màn hình, sáng màu cam là đang bật. Mũi tên bên trái nút này để nhạt bớt.",
+        "Giấy mỏng bị hiện chữ mặt sau thì cũng giảm độ đậm như trên.",
+        "Nền xám kín hoặc nổi lên chữ lạ thì xem lại tờ gốc. Có loại giấy tờ in sẵn lớp chống sao chép, chỉnh kiểu gì cũng vậy.",
+        "Tờ gốc là ảnh mà ra đen thì thử đổi \"Original Type\" (loại bản gốc) sang \"Photo\". Căn cước ra đen thì xem bài [photo căn cước hai mặt](/photo-can-cuoc-hai-mat-mot-to)."
+      ],
+      "after": [
+        "In từ máy tính cũng xám, cũng lấm tấm thì để thợ. Có lần máy đang nhạt, thợ sửa xong, hôm sau nền lại lấm tấm, phải tới làm tiếp. Máy vừa sửa thì để ý tờ in vài hôm, thấy lạ là chụp gửi đúng người vừa sửa."
+      ]
+    },
+    {
+      "heading": "Nhắn thợ kèm hai tờ để so",
+      "paragraphs": [
+        "Chụp tờ photo và tờ in từ máy tính vào chung một tấm ảnh, gửi Zalo 0966.228.133 kèm tin:"
+      ],
+      "mau": [
+        "Máy photo đời: [tên dán ở mặt trước máy]\nTờ photo: đen cả tờ / đen mép / nền xám\nTờ in từ máy tính: sạch / cũng bị\nMàn hình đang báo: [chép nguyên chữ, không có thì ghi không]\nBị từ: [hôm nào], trước đó vừa [thay mực, kẹt giấy, sửa máy]"
+      ],
+      "after": [
+        "Tiệm nhận sửa máy trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Photo sách dày, không đậy được nắp có sao không?",
+      "answer": "Máy vẫn photo được, chỉ là quanh sách dễ có viền đen. Đừng cố ấn nắp xuống, cũng đừng nhìn vào mặt kính lúc đèn chạy. Bật xóa viền rồi thử một tờ."
+    },
+    {
+      "question": "Để \"Auto Density\" bật luôn được không?",
+      "answer": "Được, giấy tờ chữ đen bình thường thì cứ để bật. Tờ gốc cần giữ màu nền thì tắt đi. Bật mà chữ sát mép bị nhạt thì xem bài [máy photocopy bị mờ](/may-photocopy-bi-mo)."
+    },
+    {
+      "question": "Quệt tay vào chữ thấy lem đen có phải máy bị đen không?",
+      "answer": "Không, đó là mực chưa bám chặt vào giấy. Thử giấy khô ở ram mới bóc. Giấy dày thì chọn đúng loại giấy trên máy. Vẫn lem thì gọi thợ."
+    },
+    {
+      "question": "Máy in để bàn photo ra đen hai mép thì làm sao?",
+      "answer": "In từ máy tính cũng đen hai mép thì hay do cụm trống bẩn, máy Brother có lẫy xanh lá để tự kéo lau. Cách kéo có ở bài [máy in bị mờ, sọc đen, lem mực](/may-in-bi-mo-soc-lem-muc)."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Trang sửa máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "may-photocopy-bi-soc-den",
+    "may-photocopy-bi-mo",
+    "photo-can-cuoc-hai-mat-mot-to"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 đến 6000: When the Copied Image Does Not Appear as Desired (nền bẩn, lộ chữ mặt sau, giấy chống sao chép)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/copy_01.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Erasing Shadow and Border When Copying a Book-type Original (xóa viền, xóa giữa)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/copy/int/erase.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: Procedure for Erase Center (classic) (xóa giữa trên màn Copier)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/copy/int/0120.htm"
+    },
+    {
+      "ten": "Canon iR 2520, 2525, 2530: Erasing Shadows / Frame Lines (viền đen khi tờ gốc nhỏ hơn giấy, khi photo sách)",
+      "url": "https://oip.manual.canon/USRMA-0620-zz-CS-enUS/contents/CS2545_copy_0215_erasingshadowsframelinesframeerase.html"
+    },
+    {
+      "ten": "Canon iR 2224: Additional Copying Features (xóa viền, xóa giữa bằng \"Erase Frame\")",
+      "url": "https://oip.manual.canon/USRMA-7979-zz-CS-enGB/contents/devu-copy-various.html"
+    },
+    {
+      "ten": "Konica Minolta bizhub C224 đến C554: Book Original (xóa viền, xóa giữa khi photo sách)",
+      "url": "https://manuals.konicaminolta.eu/bizhub-C554-C454-C364-C284-C224/EN/contents/id04-0097_S.html"
+    },
+    {
+      "ten": "Toshiba e-STUDIO 2018A đến 5018A: Copying Guide, trang 94 đến 100 (PDF)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/18226/eS5018A_OM_EN_0002.pdf"
+    }
+  ]
+}

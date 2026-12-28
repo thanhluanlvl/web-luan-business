@@ -1,0 +1,282 @@
+{
+  "slug": "may-in-brother-bao-replace-toner",
+  "linhVuc": "sua-may-in",
+  "category": "Máy in",
+  "title": "Máy in Brother báo Replace Toner khi vẫn còn mực",
+  "excerpt": "Vừa đổ mực, bản in còn đậm mà máy vẫn đòi thay hộp: các bước đặt lại trên DCP-L2520D và cách đọc đèn trên máy không có màn hình.",
+  "metaTitle": "Máy in Brother báo Replace Toner: đặt lại bộ đếm mực",
+  "metaDescription": "Máy in Brother báo Replace Toner mà bản in còn đậm thì đặt lại bộ đếm là in tiếp. Các bước trên DCP-L2520D, nghĩa đèn HL-L2321D, lúc nào phải đổ mực.",
+  "date": "2026-12-27",
+  "image": "/anh/rut-cum-trong-khoi-may-in-brother.webp",
+  "imageAlt": "Máy in Brother HL-L2321D nhìn từ trên: cụm trống và hộp mực đã rút ra, bên trái là dãy đèn Toner, Drum, Paper, Ready và nút Go",
+  "imagePosition": "center 10%",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy in Brother báo Replace Toner chưa chắc đã cạn mực. Máy tự đếm theo việc đã in rồi báo tới hạn, chứ không cân được mực còn trong hộp.",
+    "Bản in còn đậm thì đặt lại bộ đếm là in tiếp được. Bản in đã nhạt thì phải đổ mực, đặt lại cũng không đậm lên."
+  ],
+  "tomTat": [
+    "DCP-L2520D: mở nắp trước, bấm \"Clear\", bấm \"Start\", chọn số \"00\", bấm \"OK\".",
+    "Máy hỏi \"Replace Drum?\" thì đừng chọn Yes hay No. Câu đó dành cho lúc thay trống.",
+    "HL-L2321D, DCP-B7535DW, DCP-B7640DW làm kiểu khác, đừng bấm theo bài này. Gửi ảnh tem máy để tiệm xem.",
+    "\"No Toner\" nghĩa là hộp mực lắp chưa đúng, không phải hết mực."
+  ],
+  "sections": [
+    {
+      "heading": "Nhìn bản in để biết nên đặt lại hay đổ mực",
+      "paragraphs": [
+        "Máy đã báo \"Replace Toner\" thì thường ngừng in, nên lấy tờ in gần nhất ra xem."
+      ],
+      "bullets": [
+        "Chữ đậm đều từ đầu tới cuối trang: mực còn, đặt lại bộ đếm.",
+        "Vừa đổ mực xong, lắp vào đã báo: cũng đặt lại bộ đếm.",
+        "Nhạt cả trang: mực cạn thật. [Đổ mực](/do-muc-may-in-an-duong) trước, đặt lại bộ đếm sau.",
+        "Có sọc, có chấm, mờ một bên: bệnh khác, tra ở [bảng nhìn vết trên giấy](/may-in-bi-mo-soc-lem-muc)."
+      ]
+    },
+    {
+      "heading": "Đặt lại bộ đếm mực trên DCP-L2520D",
+      "paragraphs": [
+        "Cách này không có trong sách của Brother, nhưng đã bấm trên máy thật và máy in lại được. Đọc hết các bước rồi hãy bấm, vì bước 3 dễ chọn nhầm.",
+        "Tới câu \"Replace Drum?\" mà bấm \"Yes\" là đặt lại bộ đếm trống. Trống chưa thay mà đếm lại từ đầu thì về sau máy báo sai tuổi trống."
+      ],
+      "steps": [
+        {
+          "title": "Mở nắp trước, máy vẫn bật",
+          "text": "Đừng tắt nguồn. Hộp mực để nguyên trong máy, không phải rút ra."
+        },
+        {
+          "title": "Bấm \"Clear\"",
+          "text": "Màn hình hỏi \"Replace Drum?\", nghĩa là có thay trống không."
+        },
+        {
+          "title": "Đừng chọn Yes hay No, bấm \"Start\"",
+          "text": "Câu đó hỏi về trống. Việc đang làm là đặt lại mực nên bỏ qua nó."
+        },
+        {
+          "title": "Bấm mũi tên lên hoặc xuống tới số \"00\"",
+          "text": "Bấm chậm từng nhát, thấy 00 trên màn hình thì dừng."
+        },
+        {
+          "title": "Bấm \"OK\" rồi đóng nắp",
+          "text": "In thử một tờ. Dòng \"Replace Toner\" mất là xong."
+        }
+      ]
+    },
+    {
+      "heading": "HL-L2321D, DCP-B7535DW, DCP-B7640DW bấm kiểu khác",
+      "paragraphs": [
+        "Ba đời này tiệm chưa bấm kiểm từng nút nên chưa ghi các bước ra đây. Riêng HL-L2321D, trên mạng mỗi chỗ ghi một số lần bấm nút \"Go\" khác nhau.",
+        "Dòng DCP-B tiệm từng gặp máy bấm đặt lại xong vẫn báo, thợ phải mở hộp mực ra chỉnh mới hết. HL-L5210DN thì hộp gắn chip, đổ mực xong là thay chip chứ không bấm nút.",
+        "Brother có hướng dẫn thay hộp mực mới cho DCP-B7535DW và DCP-B7640DW, đường dẫn ở cuối bài. Còn hộp đổ lại thì hãng không nói cách đặt lại. Chụp tem máy, chụp màn hình hoặc dãy đèn, rồi chép mấy dòng này gửi Zalo 0966.228.133:"
+      ],
+      "mau": [
+        "Máy Brother đời: …\nĐang báo: … (gửi kèm ảnh)\nVừa đổ mực hay vừa thay hộp: có / không\nTờ in gần nhất: đậm / nhạt"
+      ]
+    },
+    {
+      "heading": "Màn hình hiện chữ nào thì làm gì",
+      "paragraphs": [
+        "Bảng này theo sách của DCP-L2520D. DCP-B7640DW cũng hiện \"Replace Toner\", \"No Toner\" như vậy."
+      ],
+      "image": {
+        "src": "/anh/may-in-bao-replace-toner.webp",
+        "alt": "Bảng điều khiển máy in Ricoh SP 230DNw, màn hình một dòng hiện chữ Replace Toner",
+        "caption": "Máy Ricoh SP 230DNw cũng báo đúng dòng này. Khác hãng thì cách đặt lại cũng khác, đừng bấm theo bài này."
+      },
+      "table": {
+        "head": [
+          "Màn hình ghi",
+          "Nghĩa là",
+          "Nên làm"
+        ],
+        "rows": [
+          [
+            "\"Toner Low\"",
+            "Sắp tới hạn, máy vẫn in",
+            "In tiếp, hẹn trước ngày đổ mực"
+          ],
+          [
+            "\"Replace Toner\"",
+            "Tới hạn, máy ngừng in",
+            "Nhìn bản in rồi chọn đặt lại hay đổ mực"
+          ],
+          [
+            "\"Toner Ended\"",
+            "Hết hẳn, máy ngừng in",
+            "Đổ mực hoặc thay hộp"
+          ],
+          [
+            "\"No Toner\", \"Cartridge Error\"",
+            "Hộp mực lắp chưa đúng",
+            "Lấy hộp khỏi cụm trống, lắp lại cho khớp"
+          ],
+          [
+            "\"Replace Drum\"",
+            "Tới hạn thay trống, không phải mực",
+            "Đọc bài [khi nào thay trống](/thay-trong-gat-hay-thay-hop-muc)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Máy không có màn hình thì đọc đèn",
+      "paragraphs": [
+        "HL-L2321D báo bằng bốn đèn \"Toner\", \"Drum\", \"Paper\", \"Ready\". Trên mặt máy, ngay phía trên dãy đèn, có tem in sẵn nghĩa của từng kiểu sáng. Tem mờ hoặc bong rồi thì xem bảng này."
+      ],
+      "table": {
+        "head": [
+          "Đèn",
+          "Nghĩa là",
+          "Nên làm"
+        ],
+        "rows": [
+          [
+            "\"Toner\" nháy, \"Ready\" sáng",
+            "Toner Low, vẫn in được",
+            "In tiếp, hẹn ngày đổ mực"
+          ],
+          [
+            "\"Toner\" sáng liền, \"Ready\" tắt",
+            "Replace Toner, máy ngừng in",
+            "Nhìn bản in, đặt lại hoặc đổ mực"
+          ],
+          [
+            "\"Toner\" nháy, \"Ready\" tắt",
+            "Hộp mực lắp chưa đúng",
+            "Tháo hộp khỏi cụm trống, lắp lại"
+          ],
+          [
+            "\"Toner\" và \"Paper\" sáng, \"Ready\" tắt",
+            "Toner Ended, hết hẳn",
+            "Đổ mực hoặc thay hộp"
+          ],
+          [
+            "\"Drum\" và \"Ready\" cùng sáng liền",
+            "Replace Drum, tới hạn thay trống",
+            "Bản in còn sạch thì chưa vội thay"
+          ],
+          [
+            "\"Drum\" nháy, \"Ready\" sáng",
+            "Trống sắp tới hạn, vẫn in được",
+            "In tiếp, hẹn mua cụm trống"
+          ],
+          [
+            "\"Drum\" nháy, \"Ready\" tắt",
+            "Dây corona bẩn hoặc cụm trống lắp chưa đúng",
+            "Kéo lẫy xanh lá trên cụm trống qua lại vài lần, trả về đúng mũi tên rồi lắp lại"
+          ]
+        ]
+      },
+      "after": [
+        "Đèn nháy và đèn sáng liền là hai nghĩa khác nhau. Đứng nhìn vài giây rồi hãy tra."
+      ]
+    },
+    {
+      "heading": "Vì sao vừa đổ mực mà máy in Brother vẫn báo Replace Toner",
+      "paragraphs": [
+        "Brother ghi rõ: muốn máy tự đếm lại thì phải lắp hộp mực mới, chưa dùng lần nào. Hộp dùng dở hoặc chuyển từ máy khác sang thì máy tính sai lượng mực đã dùng.",
+        "Hộp đổ lại cũng rơi vào cảnh đó. Nhiều hộp Brother có một bánh răng nhỏ ở hông để báo cho máy biết là hộp mới, lắp vào nó quay một lần rồi thôi. Mực đã đầy mà bánh răng không quay nữa thì máy vẫn đếm nối số cũ.",
+        "Nơi đổ mực lo luôn việc này thì mang hộp về lắp vào là in. Lúc nhận hộp nên hỏi một câu cho chắc."
+      ]
+    },
+    {
+      "heading": "Hay phải in gấp thì bật sẵn chế độ Continue",
+      "paragraphs": [
+        "Brother có chế độ cho in tiếp sau khi báo \"Replace Toner\". Phải bật từ trước, máy đang báo rồi thì không đổi được nữa."
+      ],
+      "bullets": [
+        "DCP-L2520D: \"Menu\" > \"General Setup\" > \"Replace Toner\" > \"Continue\", bấm \"OK\" rồi bấm \"Stop/Exit\".",
+        "HL-L2321D: đóng nắp trước, chờ chỉ còn đèn \"Ready\" sáng, bấm \"Go\" bảy lần. Cả dãy đèn nháy hai lần là đã bật, nháy một lần là đã tắt."
+      ],
+      "after": [
+        "Bật rồi thì máy in tới lúc báo \"Toner Ended\" mới dừng hẳn. Brother nói trước là chữ có thể nhạt, nên đừng trông vào chế độ này để in giấy tờ phải nộp. Trên DCP-L2520D, lắp hộp mới vào thì máy tự trở về \"Stop\"."
+      ]
+    },
+    {
+      "heading": "Đặt lại rồi mà vẫn báo",
+      "paragraphs": [
+        "Máy vừa in thì bên trong còn nóng, chờ nguội đã. Cụm rút ra đặt lên tờ báo cũ cho khỏi rơi mực ra bàn."
+      ],
+      "image": {
+        "src": "/anh/hop-muc-va-cum-trong-may-in.webp",
+        "alt": "Hộp mực màu xám nằm trong cụm trống màu đen của máy in Brother DCP-L2520D, lẫy xanh lá ở góc dưới",
+        "caption": "Hộp mực xám nằm trong cụm trống đen của DCP-L2520D. Hộp phải khớp hẳn vào cụm rồi mới lắp vào máy."
+      },
+      "bullets": [
+        "Rút cả cụm ra, ấn chốt xanh lá lấy hộp mực, lắp lại tới khi nghe tiếng khớp.",
+        "Đóng nắp trước cho kín. Nắp hở thì máy hiện \"Cover is Open\".",
+        "Làm lại từ bước 1. Tới câu \"Replace Drum?\" nhớ bấm \"Start\".",
+        "Máy hết báo mà chữ nhạt dần thì đó là cạn mực thật."
+      ],
+      "after": [
+        "Vẫn chưa được thì cầm hộp mực kèm cụm trống ra 296 Đặng Cương. Tiệm nhận [sửa máy in tại An Dương](/sua-may-in-an-duong), An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đặt lại bộ đếm mực có hại máy không?",
+      "answer": "Không động tới bộ phận nào của máy, chỉ đổi con số đang đếm. Từ lúc đó máy không biết mực sắp cạn, nên thấy chữ nhạt thì dừng in và đổ mực."
+    },
+    {
+      "question": "Đặt lại xong bao lâu thì máy báo lại?",
+      "answer": "Brother ghi hộp TN-2385 in được khoảng 2.600 trang theo cách đo của hãng. Hộp đổ lại thì tùy nạp bao nhiêu mực, trang in kín hay thưa, nên không có số chung."
+    },
+    {
+      "question": "Máy còn bảo hành có nên đổ mực không?",
+      "answer": "Hỏi nơi bán trước đã. Brother khuyên không đổ lại hộp, và không bảo hành những hỏng hóc do mực ngoài gây ra."
+    },
+    {
+      "question": "Máy báo Replace Drum thì đặt lại thế nào?",
+      "answer": "Chỉ đặt lại khi đã thay trống mới, và bấm khác hẳn cách đặt lại mực ở trên. Các bước nằm ở bài [thay trống, thay gạt hay thay hộp mực](/thay-trong-gat-hay-thay-hop-muc)."
+    },
+    {
+      "question": "Máy in hãng khác báo hết mực có bấm như vậy được không?",
+      "answer": "Không. Có máy đặt lại bằng nút theo cách riêng, có máy phải thay con chip trên hộp mực. Gửi ảnh tem máy để tiệm xem."
+    }
+  ],
+  "serviceLink": {
+    "to": "/do-muc-may-in-an-duong",
+    "label": "Trang đổ mực máy in tại An Dương"
+  },
+  "lienQuan": [
+    "do-muc-xong-in-van-mo",
+    "thay-trong-gat-hay-thay-hop-muc",
+    "may-in-bi-mo-soc-lem-muc"
+  ],
+  "nguon": [
+    {
+      "ten": "Brother DCP-L2520D: thông báo lỗi và bảo trì trên màn hình",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-8FFDB66A-4F2F-4590-95E9-4ABFBD051B2E_494.html"
+    },
+    {
+      "ten": "Brother DCP-L2520D: thay hộp mực rồi vẫn báo Toner Low, Replace Toner",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpl2520d_as&faqid=faq00002517_003"
+    },
+    {
+      "ten": "Brother DCP-L2520D: chế độ Toner Continue",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpl2520d_as&faqid=faq00002828_005"
+    },
+    {
+      "ten": "Brother DCP-L2520D: đặt lại bộ đếm trống sau khi thay trống",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpl2520d_as&faqid=faq00002837_025"
+    },
+    {
+      "ten": "Brother HL-L2321D: ý nghĩa các đèn báo",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hll2300d/asoce/manual/html/GUID-DA7FBF71-4B46-40B2-83D5-BCE4CE0E07B0_202.html"
+    },
+    {
+      "ten": "Brother HL-L2321D: bật chế độ Continue bằng nút Go",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hll2300d/asoce/manual/html/GUID-8B39B876-5680-4422-B948-CDB36FC79C72_233.html"
+    },
+    {
+      "ten": "Brother DCP-B7535DW: thay hộp mực",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpb7535dw_as_cn&faqid=faq00000065_509"
+    },
+    {
+      "ten": "Brother DCP-B7640DW: thay hộp mực",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpb7640dw_us_as&faqid=faq00000065_530"
+    }
+  ]
+}

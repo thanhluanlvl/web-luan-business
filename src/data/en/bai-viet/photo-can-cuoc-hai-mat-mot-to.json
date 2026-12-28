@@ -1,0 +1,286 @@
+{
+  "slug": "photo-can-cuoc-hai-mat-mot-to",
+  "duongDan": "copy-both-sides-of-id-card-on-one-page",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "How to copy both sides of an ID card on one page: Ricoh, Canon, Brother, HP",
+  "excerpt": "The steps on a Ricoh, the buttons on Canon, Brother, HP, Toshiba and Fujifilm, where to lay the card and how to turn it so both sides come out the same way up.",
+  "metaTitle": "Copy both sides of an ID card on one page: Ricoh, Canon, HP",
+  "metaDescription": "Lay the card face down on the glass, press \"ID Card Copy\", then \"Start\". Turn it over in the same spot, press \"Start\" again, then \"Finish\" if it appears.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-dat-can-cuoc-tren-mat-kinh-en.webp",
+  "imageAlt": "Drawing of a photocopier's glass with a card lying landscape in the middle of a frame half the size of an A4 sheet, front side down first, then back side down, giving one A4 sheet that shows both sides",
+  "imageCaption": "Where to place the card on a Ricoh with A4 loaded portrait. The side being copied goes against the glass, and the drawing shows that side so it's easier to follow.",
+  "readingTime": "6 min read",
+  "intro": [
+    "To copy both sides of an ID card on one page, lay it front side down on the main glass. Press the ID copy button, then \"Start\". When the scan is finished, turn the card over, put it back in exactly the same spot and press \"Start\" again. The machine puts the front and the back together on one side of the paper.",
+    "That button is usually labelled \"ID Card Copy\" on Ricoh and Canon, \"2 in 1 (ID) Copy\" on Brother, and \"ID Copy\" or \"ID Card\" on HP. Don't mistake it for the two-sided copy button, which prints on the front and the back of the sheet."
+  ],
+  "tomTat": [
+    "Always lay the card on the glass. Don't put it in the document feeder on top.",
+    "On a Ricoh with A4 loaded portrait, lay the card landscape, centred in an area half the size of an A4 sheet, measured from the corner with the arrow.",
+    "The second time, put the card in the same spot and the same way round. Make one test copy before you run off more.",
+    "The Ricoh MP 6001, 6002 and 7502 have no ID copy button. Try combining two originals, or scan the card to a computer and arrange both sides in Word."
+  ],
+  "sections": [
+    {
+      "heading": "Copying ID cards on the Ricoh IM 2500 to 6000",
+      "paragraphs": [
+        "If two-sided copying is on, turn it off first, because the ID copy button won't work alongside it. Driving licences and staff cards are copied in exactly the same way as a Vietnamese citizen ID card (CCCD)."
+      ],
+      "steps": [
+        {
+          "title": "Press \"Copy\", then \"ID Card Copy\"",
+          "text": "On some machines \"ID Card Copy\" is already there on the home screen."
+        },
+        {
+          "title": "Press \"ID Card Copy To Next\"",
+          "text": "It's the blue button on the right of the screen, and it takes you to the next step."
+        },
+        {
+          "title": "Lay the card front side down, press \"Start\"",
+          "text": "Position it as in the drawing at the top of this page. Lower the lid gently so the card doesn't shift."
+        },
+        {
+          "title": "Turn the card over, press \"Start\"",
+          "text": "The back now faces the glass. Put the card in exactly the spot where you scanned the front."
+        },
+        {
+          "title": "Press \"Finish\"",
+          "text": "That tells the machine this card is done. If you have another person's card to copy, press \"Continue Copying\" instead and begin again with the front."
+        }
+      ],
+      "after": [
+        "If you can't see \"ID Card Copy\", it's usually because the screen type in use doesn't show it. Tap the gear at the bottom edge of the screen (the manual calls it \"Menu\") > \"Screen Settings\" > \"Switch Screen Type\" to switch to the other type. If it isn't there either, tap the arrow at the end of the row of buttons to see the rest.",
+        "The machine switches paper trays by itself once you press the ID copy button. To use different paper, change it under \"Paper Select\"."
+      ]
+    },
+    {
+      "heading": "Ricoh MP 2555 to MP 6055: where the button is",
+      "paragraphs": [
+        "These machines have two copy screens. In \"Copier (Classic)\", \"ID Card Copy\" is at the right-hand end of the row of shortcut buttons, next to \"Create Margin\". Press it, choose the A4 tray, lay the card front side down and press \"Start\". Turn the card over, press \"Start\" again and the machine prints. The MP 2553 to 3353 and MP 2554 to 6054 have the button in the same place.",
+        "In \"Copy\", you have to swipe up before the button comes into view. After that it's two scans, as before. The name and position of the button can vary with the model and the language selected. On some machines the two-sided copy button sits in that very spot."
+      ],
+      "image": {
+        "src": "/anh/may-photocopy-van-phong.webp",
+        "alt": "Ricoh MP 6055 photocopier in an office, with the Classic copy screen open on its touchscreen",
+        "caption": "An MP 6055 with the \"Copier (Classic)\" screen open. The round green button at the bottom right is \"Start\"."
+      }
+    },
+    {
+      "heading": "ID copy buttons on Canon, Brother, HP, Toshiba and Fujifilm",
+      "paragraphs": [
+        "The button names are copied from each maker's manual. Find your exact model, then press the buttons in the order given. If a row doesn't say when to place the card, lay it front side down on the glass before you press anything. \"Turn the card\" means turn it over and put it back exactly where it was scanned."
+      ],
+      "table": {
+        "head": [
+          "Machine",
+          "Press in this order"
+        ],
+        "rows": [
+          [
+            "Canon iR 2224, MF264dw II, MF272dw, MF275dw, MF284dw",
+            "\"ID Card Copy\" > number of copies > Start. When \"Scan Next: Press Start\" appears, turn the card > Start"
+          ],
+          [
+            "Canon iR 2520, 2525, 2530",
+            "\"Special Features\" > \"ID Card Copy\" > layout > \"Next\" > paper tray > \"OK\" > \"Done\" > Start > place the card > Start > turn the card > Start"
+          ],
+          [
+            "Canon iR-ADV C3525i III, C3530i III",
+            "\"Copy\" > \"Options\" > \"Copy ID Card\" > \"Change\" (to choose the paper) > \"OK\" > \"OK\" > \"Close\" > Start > turn the card > Start"
+          ],
+          [
+            "Brother DCP-L2520D, L2510D, L2530DW, L2550DW, MFC-L2710DW",
+            "On the MFC, press \"COPY\" first. \"2 in 1 (ID) Copy\" key on the control panel > number of copies > \"Start\" > turn the card > \"Start\""
+          ],
+          [
+            "Brother MFC-L2730DW, L2750DW",
+            "\"Copy\" > \"2 in 1 ID Copy\" > \"Start\" > turn the card > \"Continue\""
+          ],
+          [
+            "HP M329, M428, M429",
+            "\"Copy\" > \"ID Card\" > paper orientation, paper tray > \"Copy\". Turn the card when the screen prompts you"
+          ],
+          [
+            "HP M232 to M237",
+            "The button with a card on it. When the number display shows P2, turn the card and close the lid > \"Resume\" (green arrow pointing down)"
+          ],
+          [
+            "HP M139 to M142",
+            "\"ID Copy\". When the \"Attention\" light flashes, turn the card > \"ID Copy\""
+          ],
+          [
+            "Toshiba e-STUDIO2329A, 2829A",
+            "Choose the paper tray first. Press the right arrow key marked \"ID CARD COPY\" or, if there isn't one, \"COPY\" > \"ID CARD\" > \"ON\" > \"OK\". When \"SET FRONT OF ID CARD\" appears, lay the card front side down > \"START\". When \"SET BACK OF ID CARD\" appears, turn the card > \"START\""
+          ],
+          [
+            "Fujifilm Apeos 4570, 5570",
+            "\"Copy (ID Card)\" on the home screen > Start. When the scan is finished, turn the card > Start"
+          ],
+          [
+            "Fuji Xerox ApeosPort-VII C3321, C4421",
+            "\"ID Card Copy\" > \"Scan\" > turn the card > \"Scan\""
+          ],
+          [
+            "Konica Minolta bizhub C224 to C554",
+            "Choose a tray, and don't leave it on \"Auto\". Press \"Application\" > \"Others\" > \"Card Shot\" > \"ON\", enter the card size as 86 × 54 mm, set \"Zoom\" to \"x1.0\" > \"OK\". Start > turn the card > Start > \"Finish\" > Start"
+          ]
+        ]
+      },
+      "after": [
+        "If your copier isn't in the table, look for \"ID\", \"Card\" or a picture of a card, both on the control panel and on the copy screen. If you still can't find it, photograph the screen and the row of buttons and send us the pictures on Zalo, Vietnam's most used messaging app. We'll take a look for you."
+      ],
+      "sub": [
+        {
+          "heading": "Brother: the key is on the control panel",
+          "paragraphs": [
+            "On the DCP-L2520D, \"2 in 1 (ID) Copy\" is the middle one of the three \"COPY\" keys, to the left of the display."
+          ],
+          "image": {
+            "src": "/anh/phim-2-in-1-id-copy-brother.webp",
+            "alt": "Control panel of a Brother DCP-L2520D with the Options, 2 in 1 (ID) Copy and 2-sided keys above the word COPY, and a small display to the right of them",
+            "caption": "Control panel of the Brother DCP-L2520D. The ID copy key is between \"Options\" and \"2-sided\"."
+          }
+        },
+        {
+          "heading": "Canon touchscreens: the button with a card on it",
+          "paragraphs": [
+            "Some machines have \"ID Card Copy\" right on the home screen, so there's no need to go into \"Copy\". The \"Passport Copy\" button beside it is for copying passports."
+          ],
+          "image": {
+            "src": "/anh/man-hinh-id-card-copy-canon.webp",
+            "alt": "Canon home screen with Copy, Scan, Memory Media Print and Secure Print in the top row, and ID Card Copy and Passport Copy in the row below",
+            "caption": "Home screen of a Canon machine, with \"ID Card Copy\" at the left of the lower row."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Where to lay the card and how to turn it",
+      "paragraphs": [
+        "On a Ricoh with A4 loaded portrait, the card lies landscape, about 6 cm from the left edge of the glass and just under 5 cm from the back edge. If that's hard to judge by eye, fold an A4 sheet in half and lay it landscape in the corner with the arrow. Note where its centre is, then take the paper away.",
+        "When the paper in the tray is landscape, the card has to be portrait and those two measurements swap over. The small sheet drawn on the tray button shows you which way the paper lies.",
+        "For other makes, place the card where the manual says:"
+      ],
+      "bullets": [
+        "Right into the top left corner: Canon iR 2520, 2525, 2530, iR-ADV C3525i III, C3530i III, Konica Minolta C224 to C554.",
+        "Top left corner, with a gap of about 5 mm along both edges: Brother, Fujifilm Apeos, Fuji Xerox C3321 and C4421, Toshiba 2329A and 2829A, HP M329, M428, M429.",
+        "Same corner, also clear of the edges, but with the card portrait: Canon iR 2224 and the MF models in the table.",
+        "The left half of the glass: HP M232 to M237, M139 to M142. The picture in the M232 manual shows the card portrait."
+      ],
+      "after": [
+        "Turn a landscape card like the page of a book. For a portrait card, lift the edge nearest you and flip it away from you. Either way, the top of the card should still point in the same direction afterwards. If the first sheet comes out with one side upside down, start again and turn the card the other way."
+      ]
+    },
+    {
+      "heading": "If your machine has no ID copy button",
+      "paragraphs": [
+        "The Ricoh MP 6001, 6002 and 7502 don't have one. The method below borrows the button that combines two originals, so treat it as something to try. Make a test copy first, and only do the real one once the size and position are right."
+      ],
+      "image": {
+        "src": "/anh/so-do-man-hinh-copier-ricoh-en.webp",
+        "alt": "Drawing of a Ricoh Copier screen with its rows of buttons numbered: paper tray, original type and density, two-sided and combined pages, reduce and enlarge",
+        "caption": "The third button in the row marked 3 is the one that combines two originals. This is a simplified drawing of the \"Copier (Classic)\" screen. Older machines have much the same layout, but \"Original Settings\" is labelled \"Special Original\"."
+      },
+      "steps": [
+        {
+          "title": "Set the original size to A5",
+          "text": "Press \"Special Original\" at the bottom left of the screen, then \"Original Size\". Find and press the \"A5\" button with a landscape sheet on it, then press \"OK\" twice. On the MP 6001 you have to press \"Regular Size\" first, then look for that button. Two A5 pages fit exactly on one A4 sheet, so the card isn't reduced."
+        },
+        {
+          "title": "Press \"1 sided Comb 2 orig\", choose the A4 tray",
+          "text": "This combines two one-sided originals on one side of the paper."
+        },
+        {
+          "title": "Scan the two sides of the card in turn",
+          "text": "Lay the card front side down as in the drawing at the top of this page and press \"Start\". Turn it over, put it back in the same place and press \"Start\"."
+        },
+        {
+          "title": "Press the # key if the machine is still waiting",
+          "text": "This key tells the machine there are no more originals. Printing starts only after you press it."
+        }
+      ],
+      "after": [
+        "There's one more way. Scan both sides of the card to a computer, crop each picture to the edge of the card and insert it into Word. Set each one to 8.56 cm wide and it will match the real card. If the scan never arrives, see [scanning from a Ricoh to a computer](/scan-ricoh-ve-may-tinh)."
+      ]
+    },
+    {
+      "heading": "When an ID card copy comes out dark",
+      "paragraphs": [
+        "The card has a faint pattern in its background. If the machine is set to copy dark, or the original type is set to text, it darkens the pattern too, and the person's face turns into one dark patch."
+      ],
+      "bullets": [
+        "Lower \"Density\" by one or two steps and make a test copy.",
+        "Change the \"Original Type\" to \"Photo\" or \"Text / Photo\". The \"Copier\" screen shows these buttons in a column down the left. If you can't see them on an IM model, open \"Original Setting\".",
+        "If the whole area around the card is black, the lid usually isn't closed properly.",
+        "If there are smears or fingerprints, [clean the glass](/ve-sinh-may-photocopy) with a soft, dry cloth."
+      ],
+      "after": [
+        "If other documents come out dark as well, the card isn't to blame. See [black or grey copies](/may-photocopy-bi-den)."
+      ]
+    },
+    {
+      "heading": "If you only have phone photos of the card",
+      "paragraphs": [
+        "Send photos of both sides to us on Zalo 0966.228.133. We crop each side, set it to the size of the real card, put both on one A4 sheet and print it. If you'd rather not send pictures of personal documents, take the card to a copy shop near your home.",
+        "To take the photos, lay the card on a dark surface, hold the phone directly above it, turn the flash off and get all four corners in. Send this message with them:"
+      ],
+      "mau": [
+        "Please print the ID card in the attached photos. Number of copies: [how many]. Colour or black and white: [say which]. Both sides of the card on one A4 sheet."
+      ]
+    },
+    {
+      "heading": "Take the card off the glass when you finish",
+      "paragraphs": [
+        "A card lying face down under the lid is easily forgotten. When you pick up your copy, open the lid and check the glass. If you've copied cards for several people, count them to be sure you have them all. On a shared machine, press \"Reset\" so the next person doesn't get stuck with your ID copy setting.",
+        "If the button is there but does nothing, or everything you copy comes out dark, ask us to look at the machine. We do [photocopier repair](/sua-may-photocopy-an-duong) in the four wards of An Duong, An Hai, An Phong and Hong An (Hai Phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put an ID card through the document feeder?",
+      "answer": "No. The card is small and stiff, and the feeder is only for loose sheets of paper. Canon iR-ADV machines won't even copy a card while there is paper in the feeder."
+    },
+    {
+      "question": "Can I copy two people's ID cards onto one A4 sheet?",
+      "answer": "The ID copy button makes one sheet per card. On a Ricoh you can try laying two cards side by side inside the half-A4 area and turning each one over where it lies. For more cards than that, scan them to a computer and arrange them in Word."
+    },
+    {
+      "question": "Is the copy the same size as the real card?",
+      "answer": "Yes, as long as you don't change the zoom: Ricoh, Brother and many Canon machines stay at 100%. Konica Minolta is different. You have to choose \"x1.0\" there, because \"Full Size\" enlarges the card."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "cach-dung-may-photocopy-ricoh",
+    "cach-photo-a3-sang-a4",
+    "may-photocopy-bi-den"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 to 6000: Copying Both Sides of an ID Card onto a Single Page",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/copy/int/idcard.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: ID Card Copy",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/copy/int/0116.htm"
+    },
+    {
+      "ten": "Canon iR 2224: copying a card with \"ID Card Copy\"",
+      "url": "https://oip.manual.canon/USRMA-7979-zz-CS-enGB/contents/devu-copy-idcard.html"
+    },
+    {
+      "ten": "Brother DCP-L2510D and related models: copying a card with \"2 in 1 (ID) Copy\"",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=eu_ot&lang=en&prod=dcpl2512d_eu&faqid=faq00003017_508"
+    },
+    {
+      "ten": "HP LaserJet MFP M232 to M237: Reference Guide, page 2 in English, page 10 in Vietnamese (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c07140819.pdf"
+    }
+  ]
+}

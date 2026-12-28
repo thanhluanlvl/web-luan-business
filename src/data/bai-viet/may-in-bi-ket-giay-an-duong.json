@@ -1,0 +1,253 @@
+{
+  "slug": "may-in-bi-ket-giay-an-duong",
+  "linhVuc": "sua-may-in",
+  "category": "Máy in",
+  "title": "Máy in bị kẹt giấy: cách lấy ra, báo kẹt mà không thấy giấy",
+  "excerpt": "Gỡ giấy theo từng bước để khỏi rách, đọc chữ máy báo để biết mở nắp nào, và chỗ cần soi khi hết giấy mà máy vẫn báo kẹt.",
+  "metaTitle": "Máy in bị kẹt giấy, báo kẹt nhưng không thấy giấy",
+  "metaDescription": "Máy in bị kẹt giấy thì hủy lệnh in, chờ cụm sấy nguội, cầm hai mép giấy kéo đều tay. Vẫn báo kẹt mà không thấy giấy: soi mảnh vụn, đóng lại nắp sau cho khít.",
+  "date": "2026-08-03",
+  "updated": "2026-12-27",
+  "image": "/anh/rut-giay-khoi-khay-may-in.webp",
+  "imageAlt": "Bàn tay cầm mép tập giấy kéo ngược ra khay trước của máy in Canon LBP2900 đang mở nắp khay",
+  "imagePosition": "center 45%",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy in bị kẹt giấy thì hủy lệnh in, chờ cụm sấy nguội, rồi cầm hai mép tờ giấy kéo từ từ, thường là xuôi chiều giấy chạy. Giật mạnh là dễ rách, mà mảnh sót lại trong máy mới là thứ khó lấy.",
+    "Gỡ hết giấy rồi máy vẫn báo kẹt thì thường còn mảnh vụn, hoặc nắp sau chưa đóng khít. Chỗ này có mục riêng ở dưới."
+  ],
+  "tomTat": [
+    "Chưa cần rút điện: Brother bảo để máy bật chừng mười phút cho quạt thổi nguội.",
+    "Giấy rách thì ghép lại trên bàn. Thiếu góc nào là góc đó còn trong máy.",
+    "Máy in hết báo mà Windows vẫn ghi \"Paper Jam\" thì chạy lại dịch vụ in trên máy tính.",
+    "Có khói hoặc mùi khét thì rút điện ngay, đừng gỡ tiếp."
+  ],
+  "sections": [
+    {
+      "heading": "Đọc chữ máy báo trước khi mở nắp",
+      "paragraphs": [
+        "Máy in nhỏ chỉ hiện một dòng chữ. Bảng dưới là chữ trên máy Brother. Trừ kẹt ở khay giấy, ba chỗ kia đều phải để máy nguội chừng mười phút rồi mới mở."
+      ],
+      "image": {
+        "src": "/anh/may-in-brother-bao-jam.webp",
+        "alt": "Màn hình nhỏ của máy in Brother DCP-L2520D hiện dòng Jam 2-sided, báo kẹt giấy ở đường in hai mặt",
+        "caption": "Brother DCP-L2520D báo \"Jam 2-sided\": giấy kẹt ở khay in hai mặt hoặc phía sau nắp lưng."
+      },
+      "table": {
+        "head": [
+          "Máy báo",
+          "Kẹt ở đâu",
+          "Mở chỗ nào"
+        ],
+        "rows": [
+          [
+            "\"Jam Tray 1\"",
+            "Khay giấy",
+            "Rút hẳn khay rồi kéo giấy ra"
+          ],
+          [
+            "\"Jam Inside\"",
+            "Trong thân máy",
+            "Mở nắp trước, nhấc cụm trống và hộp mực ra"
+          ],
+          [
+            "\"Jam Rear\"",
+            "Phía sau, sát cụm sấy",
+            "Chờ nguội, mở nắp lưng, kéo hai móc xanh dương"
+          ],
+          [
+            "\"Jam 2-sided\"",
+            "Khay in hai mặt, hoặc sau nắp lưng",
+            "Rút khay in hai mặt ở lưng máy, xem cả gầm máy. Không thấy giấy thì mở nắp lưng"
+          ]
+        ]
+      },
+      "after": [
+        "Canon LBP2900 không có màn hình nên báo trên máy tính. Còn máy đang kẹt là máy photocopy, màn hình vẽ sẵn chỗ kẹt bằng chữ A, B, C, thì xem bài [máy photocopy báo kẹt giấy](/may-photocopy-bao-ket-giay)."
+      ]
+    },
+    {
+      "heading": "Lấy giấy kẹt ra theo thứ tự này",
+      "paragraphs": [
+        "Tháo nhẫn, vòng tay, vòng cổ trước khi thò tay vào máy, trong đó có chỗ điện cao áp. Đừng lấy dao, kéo, tua vít chọc vào đường giấy."
+      ],
+      "image": {
+        "src": "/anh/canon-lbp2900-mo-nap.webp",
+        "alt": "Máy in Canon LBP2900 mở nắp trên, thấy hộp mực nằm bên trong, khay trước đang hạ xuống và có giấy",
+        "caption": "Canon LBP2900 mở nắp trên là thấy hộp mực. Nhấc hộp mực ra trước, rồi mới kéo giấy."
+      },
+      "steps": [
+        {
+          "title": "Hủy lệnh in",
+          "text": "Xóa lệnh trên máy tính, kẻo vừa đóng nắp là máy kéo tờ tiếp theo vào."
+        },
+        {
+          "title": "Chờ cụm sấy nguội",
+          "text": "Brother bảo để máy bật chừng mười phút cho quạt thổi nguội rồi mới thò tay vào. Cụm sấy là chỗ nóng nhất, nằm sát phía sau máy."
+        },
+        {
+          "title": "Mở nắp, nhấc hộp mực ra",
+          "text": "Máy in nhỏ thì nhấc hộp mực ra, bọc lại hoặc để chỗ tối vì trống sợ ánh sáng mạnh. Canon LBP2900 phải nhấc hộp mực trước rồi mới kéo giấy, kể cả khi tờ giấy đã thò ở khay ra."
+        },
+        {
+          "title": "Cầm hai mép, kéo đều tay",
+          "text": "Kéo từ từ theo hướng hình trong máy chỉ, thường là chiều giấy chạy. Thấy nặng thì dừng, tìm nắp khác gần chỗ đó hơn."
+        },
+        {
+          "title": "Ghép lại tờ giấy",
+          "text": "Rách thì ghép các mảnh trên bàn, thiếu góc nào thì soi lại trong máy tìm góc đó."
+        },
+        {
+          "title": "Đóng nắp, in thử một tờ",
+          "text": "Lắp lại hộp mực trước, đẩy vào hết cữ. Nắp nào mở ra cũng phải đóng tới khi khớp. Tay và tay áo tránh xa con lăn ở khay ra, nó có thể quay bất chợt."
+        }
+      ]
+    },
+    {
+      "heading": "Báo kẹt nhưng không thấy giấy",
+      "paragraphs": [
+        "Mở ra không thấy tờ nào mà máy vẫn báo thì làm lần lượt mấy việc này."
+      ],
+      "steps": [
+        {
+          "title": "Mở nắp hết cỡ rồi đóng lại một lần",
+          "text": "Canon LBP2900 là nắp trên. Sách của máy này ghi rõ: gỡ xong mà dòng báo còn đó thì mở nắp ra, đóng lại."
+        },
+        {
+          "title": "Soi mảnh vụn",
+          "text": "Chờ cụm sấy nguội, tắt máy, rút điện. Lấy đèn pin soi khoang khay giấy, dưới các con lăn, quanh cụm sấy, rồi xem cả gầm máy. Một mẩu nhỏ che cảm biến là máy tưởng còn kẹt."
+        },
+        {
+          "title": "Đóng lại nắp lưng và khay in hai mặt",
+          "text": "Ấn tới khi khớp. Brother có hẳn dòng \"2-sided Disabled\" để báo một trong hai chỗ này chưa vào hết."
+        },
+        {
+          "title": "Xem lại bên Windows",
+          "text": "Máy in đã sẵn sàng mà máy tính vẫn ghi \"Paper Jam\" thì Windows đang giữ dòng báo cũ. Dừng rồi chạy lại \"Print Spooler\", cách làm có ở bài [bấm in mà máy không in](/may-in-khong-nhan-lenh-in)."
+        }
+      ],
+      "after": [
+        "Làm hết mà vẫn báo thì nghi cảm biến bẩn, hoặc lẫy cảm biến không bật về. Hai thứ này nằm sâu trong máy, để thợ."
+      ]
+    },
+    {
+      "heading": "Kẹt lúc nào, nghi chỗ nào",
+      "paragraphs": [
+        "Kẹt một lần thì gỡ ra là xong. Kẹt đi kẹt lại một kiểu thì tìm trong bảng này."
+      ],
+      "image": {
+        "src": "/anh/con-lan-keo-giay-may-in.webp",
+        "alt": "Bàn tay cầm bánh cao su kéo giấy vừa tháo khỏi máy",
+        "caption": "Bánh kéo giấy tháo ra để xem. Cao su chai, nhẵn thì trượt, giấy vào xiên hoặc vào không hết."
+      },
+      "table": {
+        "head": [
+          "Kẹt lúc nào",
+          "Hay do",
+          "Thử trước"
+        ],
+        "rows": [
+          [
+            "Vừa vào máy đã kẹt",
+            "Giấy ẩm, nạp quá đầy, kéo hai ba tờ một lúc",
+            "Đổi xấp giấy mới, bớt giấy"
+          ],
+          [
+            "Kẹt giữa máy",
+            "Mảnh vụn, hộp mực lắp chưa khớp",
+            "Soi mảnh vụn, tháo hộp mực lắp lại"
+          ],
+          [
+            "Kẹt ở cụm sấy, giấy ra nhăn",
+            "Giấy quá mỏng hoặc cong, cụm sấy mòn",
+            "Đổi giấy, vẫn nhăn thì gọi thợ"
+          ],
+          [
+            "Dồn lại ở khay ra",
+            "Giấy quăn, khay ra đầy",
+            "Lấy bớt giấy, lật mặt xấp giấy trong khay"
+          ],
+          [
+            "Chỉ kẹt khi in hai mặt",
+            "Nắp lưng, khay in hai mặt chưa khít",
+            "Đóng lại hai chỗ đó, in tạm một mặt"
+          ],
+          [
+            "Chỉ kẹt ở một khay",
+            "Khổ giấy khai trên máy khác giấy trong khay, nạp sai chiều",
+            "Khai lại khổ giấy, xoay lại giấy"
+          ]
+        ]
+      },
+      "after": [
+        "Kẹt vì máy kéo nhiều tờ thì gỡ xong vẫn kẹt lại, phải chữa cả chuyện kéo giấy. Cách chữa và cách giữ giấy ngày nồm nằm ở bài [máy in kéo nhiều tờ một lúc](/may-in-keo-nhieu-giay)."
+      ]
+    },
+    {
+      "heading": "Mấy việc nhỏ cho máy đỡ kẹt",
+      "bullets": [
+        "Đang in thì đừng đút thêm hay rút bớt giấy ở khay tay, HP dặn riêng điều này.",
+        "Đẩy khay vào từ từ. Đóng mạnh là thanh chặn xô lệch, giấy đi xiên.",
+        "Đổi từ A4 sang A5 hay A3 thì khai lại khổ giấy trên máy luôn.",
+        "In giấy bìa hay giấy mỏng thì chọn lại loại giấy trên máy trước khi bấm in."
+      ]
+    },
+    {
+      "heading": "Lúc nào nên gọi thợ",
+      "paragraphs": [
+        "Giấy cuốn chặt vào cụm sấy, kéo nhẹ không nhúc nhích thì để nguyên đó. Mảnh vụn nằm sâu, tay không với tới cũng vậy. Còn đã đổi giấy mà vẫn kẹt đúng một chỗ thì thường có món đã mòn.",
+        "Anh chị chụp chỗ kẹt, dòng chữ đang báo và tem máy, gửi Zalo 0966.228.133. Tiệm nhận [sửa máy in tại An Dương](/sua-may-in-an-duong), An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Có nên dùng lại tờ giấy vừa bị kẹt không?",
+      "answer": "Không. Tờ đã nhăn vào máy lần nữa dễ kẹt tiếp, lại để thêm vụn giấy trong máy."
+    },
+    {
+      "question": "Mực dây ra tay, ra áo thì rửa thế nào?",
+      "answer": "Rửa ngay bằng nước lạnh. Canon dặn không dùng nước nóng, mực gặp nóng là bám chặt, không tẩy được nữa."
+    },
+    {
+      "question": "Kéo giấy kẹt ra theo hướng nào?",
+      "answer": "Theo hình trên màn hình hoặc nhãn dán trong máy, thường là xuôi chiều giấy chạy. Giấy mới vào được một đoạn thì rút khay ra, kéo từ phía khay. Canon dặn giật mạnh dễ rách giấy và hỏng bộ phận bên trong."
+    },
+    {
+      "question": "Kẹt giấy liên tục có phải thay máy khác không?",
+      "answer": "Thường chưa cần. Hay gặp là giấy ẩm, mảnh vụn sót lại hoặc bánh kéo giấy mòn, mấy thứ này sửa được."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-in-an-duong",
+    "label": "Trang sửa máy in tại An Dương"
+  },
+  "lienQuan": [
+    "may-in-keo-nhieu-giay",
+    "may-in-bao-het-giay",
+    "may-in-khong-nhan-lenh-in"
+  ],
+  "nguon": [
+    {
+      "ten": "Brother HL-B2080DW: Các thông báo lỗi và bảo trì (tiếng Việt)",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hlb2080dw/vnm/html/GUID-D508418E-CC5B-42EE-8001-EFFA0AFD6A51_37.html"
+    },
+    {
+      "ten": "Brother HL-B2080DW: Giấy bị kẹt ở phía sau máy (tiếng Việt)",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hlb2080dw/vnm/html/GUID-38CE579F-FE93-4C0F-9771-22365CB42492_40.html"
+    },
+    {
+      "ten": "Brother HL-B2080DW: Giấy bị kẹt trong khay in 2 mặt (tiếng Việt)",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hlb2080dw/vnm/html/GUID-B1BDD306-D4CC-4ECE-92A0-10016B97CCB4_42.html"
+    },
+    {
+      "ten": "Canon LBP2900 User's Guide, phần Paper Jams",
+      "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF"
+    },
+    {
+      "ten": "HP LaserJet Enterprise M406, M407 User Guide",
+      "url": "https://kaas.hpcloud.hp.com/pdf-public/pdf_2968165_en-US-1.pdf"
+    }
+  ],
+  "imageCaption": "Canon LBP2900 cuốn cả tập giấy: mở nắp trên, nhấc hộp mực ra trước, rồi mới kéo từ từ ngược ra khay, đều tay."
+}

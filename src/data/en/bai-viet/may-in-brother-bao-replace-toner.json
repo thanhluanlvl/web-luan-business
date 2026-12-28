@@ -1,0 +1,283 @@
+{
+  "slug": "may-in-brother-bao-replace-toner",
+  "duongDan": "brother-printer-replace-toner-message",
+  "linhVuc": "sua-may-in",
+  "category": "Printers",
+  "title": "Brother printer says Replace Toner when there is still toner left",
+  "excerpt": "The toner has just been refilled and prints are dark, yet the printer wants a new cartridge. How to reset a DCP-L2520D and read the lights on a model with no display.",
+  "metaTitle": "Brother Replace Toner message: reset the toner counter",
+  "metaDescription": "If your Brother says Replace Toner but prints are still dark, reset the toner counter and carry on. DCP-L2520D steps, HL-L2321D lights, and when to refill.",
+  "date": "2026-12-28",
+  "image": "/anh/rut-cum-trong-khoi-may-in-brother.webp",
+  "imageAlt": "Brother HL-L2321D printer seen from above, with the drum unit and toner cartridge taken out, and the Toner, Drum, Paper and Ready lights and the Go button on the left",
+  "imagePosition": "center 10%",
+  "readingTime": "6 min read",
+  "intro": [
+    "A Brother printer that says Replace Toner isn't necessarily out of toner. It keeps count of what it has printed and tells you when the cartridge is due for replacement. It has no way of measuring how much toner is still in there.",
+    "If your prints are still dark, reset the toner counter and you can carry on. If they've gone faint, the cartridge needs a refill, and resetting the counter won't make them any darker."
+  ],
+  "tomTat": [
+    "DCP-L2520D: open the front cover, press \"Clear\", press \"Start\", choose \"00\", press \"OK\".",
+    "When it asks \"Replace Drum?\", don't choose Yes or No. That question is for when you've fitted a new drum.",
+    "The HL-L2321D, DCP-B7535DW and DCP-B7640DW are reset another way, so don't press these buttons on them. Send us a photo of the label on the machine.",
+    "\"No Toner\" means the cartridge isn't fitted properly. It doesn't mean the toner has run out."
+  ],
+  "sections": [
+    {
+      "heading": "Look at your last print: reset or refill",
+      "paragraphs": [
+        "Once a Brother says \"Replace Toner\" it usually stops printing, so take the last page it printed and look at that."
+      ],
+      "bullets": [
+        "Text is evenly dark from top to bottom: there's toner left, so reset the counter.",
+        "You've just had the toner refilled, and the message came up as soon as the cartridge went in: reset the counter here too.",
+        "The whole page is faint: the toner really is low. Get a [toner refill](/do-muc-may-in-an-duong) first and reset the counter afterwards.",
+        "There are lines or dots, or one side is faint: that's a different fault. Look it up in the [table of marks on the page](/may-in-bi-mo-soc-lem-muc)."
+      ]
+    },
+    {
+      "heading": "Reset the toner counter on a DCP-L2520D",
+      "paragraphs": [
+        "This isn't in Brother's manual, but it has been tried on a real machine, which then went back to printing. Read all the steps before you press anything, because step 3 is easy to get wrong.",
+        "If you press \"Yes\" at \"Replace Drum?\", you reset the drum counter instead. The drum is still the old one but the count starts again from the beginning, so later on the printer gets the drum's age wrong."
+      ],
+      "steps": [
+        {
+          "title": "Open the front cover with the printer on",
+          "text": "Don't switch it off. Leave the toner cartridge where it is. There's no need to take it out."
+        },
+        {
+          "title": "Press \"Clear\"",
+          "text": "The display asks \"Replace Drum?\"."
+        },
+        {
+          "title": "Don't choose Yes or No, press \"Start\"",
+          "text": "That question is about the drum. You're resetting the toner, so skip it."
+        },
+        {
+          "title": "Press the up or down arrow until you get to \"00\"",
+          "text": "Press slowly, one step at a time, and stop when you see 00 on the display."
+        },
+        {
+          "title": "Press \"OK\" and close the cover",
+          "text": "Print one page. If \"Replace Toner\" has gone, you're done."
+        }
+      ]
+    },
+    {
+      "heading": "HL-L2321D, DCP-B7535DW and DCP-B7640DW are different",
+      "paragraphs": [
+        "We haven't yet tested the buttons one by one on these three models, so we don't give the steps here. For the HL-L2321D, websites disagree on how many times to press the \"Go\" button.",
+        "In the DCP-B series, we've had a printer that still showed the message after a reset. It only went away when a technician opened up the toner cartridge and adjusted it. On the HL-L5210DN the cartridge has a chip. After a refill you replace the chip, and there are no buttons to press.",
+        "Brother has instructions for fitting a new toner cartridge in the DCP-B7535DW and the DCP-B7640DW, and the links are at the end of this page. Brother doesn't say how to reset the printer for a refilled cartridge. Photograph the label on the machine, and the display or the row of lights. Then copy these lines and send them to 0966.228.133 on Zalo, Vietnam's most used messaging app:"
+      ],
+      "mau": [
+        "Brother model: [model name on the label]\nIt's showing: [message, or which lights] (photo attached)\nToner just refilled or cartridge just replaced: yes / no\nLast page printed: dark / faint"
+      ]
+    },
+    {
+      "heading": "What each message means and what to do",
+      "paragraphs": [
+        "This table follows the DCP-L2520D manual. The DCP-B7640DW shows \"Replace Toner\" and \"No Toner\" in the same way."
+      ],
+      "image": {
+        "src": "/anh/may-in-bao-replace-toner.webp",
+        "alt": "Control panel of a Ricoh SP 230DNw printer, with Replace Toner on its one-line display",
+        "caption": "A Ricoh SP 230DNw shows exactly the same message. It's a different make, so the reset is different too. Don't use the steps on this page for it."
+      },
+      "table": {
+        "head": [
+          "Message",
+          "What it means",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "\"Toner Low\"",
+            "Nearly due for replacement, but it still prints",
+            "Keep printing, and arrange a refill ahead of time"
+          ],
+          [
+            "\"Replace Toner\"",
+            "Due for replacement, and printing stops",
+            "Look at a print, then choose between a reset and a refill"
+          ],
+          [
+            "\"Toner Ended\"",
+            "Completely out, and printing stops",
+            "Refill the toner or replace the cartridge"
+          ],
+          [
+            "\"No Toner\", \"Cartridge Error\"",
+            "The toner cartridge isn't fitted properly",
+            "Take the cartridge out of the drum unit and refit it so that it's fully seated"
+          ],
+          [
+            "\"Replace Drum\"",
+            "The drum is due for replacement, not the toner",
+            "Read [when to replace the drum](/thay-trong-gat-hay-thay-hop-muc)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "No display on the printer: read the lights",
+      "paragraphs": [
+        "The HL-L2321D has four lights: \"Toner\", \"Drum\", \"Paper\" and \"Ready\". On top of the machine, just above the row of lights, there's a label with the meaning of each pattern. If the label has faded or peeled off, use this table."
+      ],
+      "table": {
+        "head": [
+          "Lights",
+          "What it means",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "\"Toner\" blinking, \"Ready\" on",
+            "Toner Low, but it still prints",
+            "Keep printing, and arrange a refill"
+          ],
+          [
+            "\"Toner\" on and steady, \"Ready\" off",
+            "Replace Toner, and printing stops",
+            "Look at a print, then reset or refill"
+          ],
+          [
+            "\"Toner\" blinking, \"Ready\" off",
+            "The toner cartridge isn't fitted properly",
+            "Take the cartridge out of the drum unit and refit it"
+          ],
+          [
+            "\"Toner\" and \"Paper\" on, \"Ready\" off",
+            "Toner Ended, completely out",
+            "Refill the toner or replace the cartridge"
+          ],
+          [
+            "\"Drum\" and \"Ready\" both on and steady",
+            "Replace Drum, the drum is due for replacement",
+            "If prints are still clean, there's no hurry to replace it"
+          ],
+          [
+            "\"Drum\" blinking, \"Ready\" on",
+            "The drum is nearly due for replacement, but the printer still prints",
+            "Keep printing, and arrange to buy a drum unit"
+          ],
+          [
+            "\"Drum\" blinking, \"Ready\" off",
+            "The corona wire is dirty, or the drum unit isn't fitted properly",
+            "Slide the green tab on the drum unit from side to side a few times, return it to the arrow, then refit the unit"
+          ]
+        ]
+      },
+      "after": [
+        "Blinking and steady mean two different things. Watch the lights for a few seconds before you look them up."
+      ]
+    },
+    {
+      "heading": "Why Brother printers still say Replace Toner after a refill",
+      "paragraphs": [
+        "Brother is clear about this. For the printer to start a new count by itself, you have to fit a brand-new toner cartridge that has never been used. With a part-used cartridge, or one moved over from another printer, it gets the amount of toner used wrong.",
+        "A refilled cartridge is in the same position. Many Brother cartridges have a small gear on the side that tells the printer the cartridge is new. It turns once when you fit the cartridge, and that's all. The cartridge can be full, but if the gear doesn't turn again, the printer carries on from the old count.",
+        "If the place that refills your toner takes care of this too, you just fit the cartridge and print. Ask about it when you collect the cartridge."
+      ]
+    },
+    {
+      "heading": "For urgent printing, turn on Continue mode in advance",
+      "paragraphs": [
+        "Brother has a mode that lets you go on printing after \"Replace Toner\" appears. You have to turn it on beforehand. Once the message is showing, it's too late to change it."
+      ],
+      "bullets": [
+        "DCP-L2520D: \"Menu\" > \"General Setup\" > \"Replace Toner\" > \"Continue\", press \"OK\", then press \"Stop/Exit\".",
+        "HL-L2321D: close the front cover, wait until only the \"Ready\" light is on, then press \"Go\" seven times. If all the lights blink twice, the mode is on. If they blink once, it's off."
+      ],
+      "after": [
+        "With the mode on, the printer keeps going until it says \"Toner Ended\", and only then stops completely. Brother warns that text may be faint, so don't count on this mode for paperwork you have to hand in. On the DCP-L2520D, the setting goes back to \"Stop\" by itself when you fit a new cartridge."
+      ]
+    },
+    {
+      "heading": "The message is still there after a reset",
+      "paragraphs": [
+        "A printer that has just been working is hot inside, so let it cool first. When you take the drum unit and cartridge out, lay them on an old newspaper so that toner doesn't fall on the table."
+      ],
+      "image": {
+        "src": "/anh/hop-muc-va-cum-trong-may-in.webp",
+        "alt": "Grey toner cartridge sitting in the black drum unit of a Brother DCP-L2520D printer, with a green tab in the bottom corner",
+        "caption": "The grey toner cartridge of a DCP-L2520D in its black drum unit. It has to be fully seated in the drum unit before you put the two back in the printer."
+      },
+      "bullets": [
+        "Take the drum unit out with the cartridge in it. Press the green lock lever to free the cartridge, then push it back in until you hear it click.",
+        "Shut the front cover properly. If it's even slightly open, the display says \"Cover is Open\".",
+        "Do the reset again from step 1. When you get to \"Replace Drum?\", remember to press \"Start\".",
+        "If the message goes away but text keeps getting fainter, the toner really is running out."
+      ],
+      "after": [
+        "If that doesn't work either, bring the toner cartridge and drum unit to our shop at 296 Đặng Cương, An Dương, Hải Phòng. We do [printer repair in An Duong](/sua-may-in-an-duong) and in three other wards of Hai Phong: An Hai, An Phong and Hong An."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does resetting the toner counter harm the printer?",
+      "answer": "It doesn't touch any part of the printer. It only changes the number being counted. From then on the printer can't tell when toner is getting low, so when text turns faint, stop printing and get a refill."
+    },
+    {
+      "question": "How long after a reset will the message come back?",
+      "answer": "Brother rates the TN-2385 cartridge at about 2,600 pages, by its own way of measuring. With a refilled cartridge, it depends on how much toner was put in and how much text is on each page, so there's no single figure."
+    },
+    {
+      "question": "My printer is still under warranty. Should I refill the toner?",
+      "answer": "Ask the shop that sold it to you first. Brother advises against refilling cartridges, and its warranty doesn't cover damage caused by third-party toner."
+    },
+    {
+      "question": "How do I reset the Replace Drum message?",
+      "answer": "Reset it only when you've fitted a new drum. The buttons are completely different from the toner reset described here. The steps are in [replace the drum, the blade or the whole cartridge](/thay-trong-gat-hay-thay-hop-muc)."
+    },
+    {
+      "question": "My printer is another make and says it's out of toner. Will the same buttons work?",
+      "answer": "No. Some printers have their own button sequence, and on others you have to replace the chip on the toner cartridge. Send us a photo of the label on the machine."
+    }
+  ],
+  "serviceLink": {
+    "to": "/do-muc-may-in-an-duong",
+    "label": "Toner refills in An Duong"
+  },
+  "lienQuan": [
+    "do-muc-xong-in-van-mo",
+    "thay-trong-gat-hay-thay-hop-muc",
+    "may-in-bi-mo-soc-lem-muc"
+  ],
+  "nguon": [
+    {
+      "ten": "Brother DCP-L2520D: error and maintenance messages on the display",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-8FFDB66A-4F2F-4590-95E9-4ABFBD051B2E_494.html"
+    },
+    {
+      "ten": "Brother DCP-L2520D: still says Toner Low or Replace Toner with a new cartridge",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpl2520d_as&faqid=faq00002517_003"
+    },
+    {
+      "ten": "Brother DCP-L2520D: Toner Continue mode",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpl2520d_as&faqid=faq00002828_005"
+    },
+    {
+      "ten": "Brother DCP-L2520D: resetting the drum counter after fitting a new drum",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpl2520d_as&faqid=faq00002837_025"
+    },
+    {
+      "ten": "Brother HL-L2321D: what the lights mean",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hll2300d/asoce/manual/html/GUID-DA7FBF71-4B46-40B2-83D5-BCE4CE0E07B0_202.html"
+    },
+    {
+      "ten": "Brother HL-L2321D: turning on Continue mode with the Go button",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hll2300d/asoce/manual/html/GUID-8B39B876-5680-4422-B948-CDB36FC79C72_233.html"
+    },
+    {
+      "ten": "Brother DCP-B7535DW: replacing the toner cartridge",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpb7535dw_as_cn&faqid=faq00000065_509"
+    },
+    {
+      "ten": "Brother DCP-B7640DW: replacing the toner cartridge",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpb7640dw_us_as&faqid=faq00000065_530"
+    }
+  ]
+}

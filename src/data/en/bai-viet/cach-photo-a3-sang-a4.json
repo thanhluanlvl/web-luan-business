@@ -1,0 +1,298 @@
+{
+  "slug": "cach-photo-a3-sang-a4",
+  "duongDan": "copy-a3-to-a4",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "How to copy A3 to A4 and A4 to A3 on Ricoh and Toshiba copiers",
+  "excerpt": "A table of copy ratios, where the buttons are on Ricoh, Toshiba, Canon, Sharp and Fujifilm, and why a machine loaded with A3 still gives you A4.",
+  "metaTitle": "Copy A3 to A4 at 71%, A4 to A3 at 141%: which button to use",
+  "metaDescription": "Press 71% for A3 to A4 or 141% for A4 to A3, with the tray on auto. Or press \"Fit to Paper Size\" or \"Auto Reduce / Enlarge\" and pick a tray to skip the numbers.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-ti-le-a3-a4-en.webp",
+  "imageAlt": "Drawing of A3, A4 and A5 sheets to scale, with arrows marked 71%, 71% and 50% for reducing and 141%, 141% and 200% for enlarging",
+  "imageCaption": "Three paper sizes drawn to scale. Red arrows reduce, brown arrows enlarge.",
+  "readingTime": "6 min read",
+  "intro": [
+    "To copy A3 to A4 on a Ricoh, lay the A3 sheet face down on the glass, choose 71%, leave the paper selection on \"Auto\" and press \"Start\". To go the other way, from A4 to A3, choose 141%. The machine finds a tray with the right size and rotates the image to suit the paper.",
+    "If you can't remember the number, or want to pick the tray yourself, press the button that fits the copy to the paper. The machine then works out the ratio. On the Ricoh IM series it's labelled \"Fit to Paper Size\", on the MP series \"Auto Reduce / Enlarge\". Toshiba calls it \"AMS\", Canon and Fujifilm \"Auto\", and Sharp \"Auto Image\"."
+  ],
+  "tomTat": [
+    "Down one size is 71%, up one size is 141%. The same two numbers work between A4 and A5.",
+    "Fujifilm and Sharp show 70% for A3 to A4. It's still the right button.",
+    "If you press 71% or 141% and then choose the tray yourself as well, a Ricoh doesn't rotate the image. If the paper then lies a different way from the original, part of the text is cut off.",
+    "If A3 is loaded and the machine still gives you A4, set that tray's paper size again on the machine's screen."
+  ],
+  "sections": [
+    {
+      "heading": "What percentage to use for A3 to A4",
+      "paragraphs": [
+        "The ratio goes by the sides of the sheet, not its area. An A3 sheet is two A4 sheets put together, but each side is only 1.41 times as long, so the reduction is 71% and not 50%. At 50% the image shrinks to the size of an A5 sheet."
+      ],
+      "table": {
+        "head": [
+          "Paper sizes",
+          "Reduce",
+          "Enlarge"
+        ],
+        "rows": [
+          [
+            "A3 and A4",
+            "71%",
+            "141%"
+          ],
+          [
+            "A4 and A5",
+            "71%",
+            "141%"
+          ],
+          [
+            "A3 and A5",
+            "50%",
+            "200%"
+          ],
+          [
+            "B4 and A4",
+            "82%",
+            "122%"
+          ]
+        ]
+      },
+      "after": [
+        "For an original in an odd size, work it out yourself. Divide the width of the paper you're copying onto by the width of the original, then multiply by 100. If the original is 25 cm wide and A4 is 21 cm wide, enter 84%. Do the same for the height and use the smaller of the two numbers, so no text is lost. A Ricoh lets you type anything from 25% to 400%."
+      ]
+    },
+    {
+      "heading": "How to copy A3 to A4 on a Ricoh",
+      "paragraphs": [
+        "Press \"Reset\" to clear any ratio the last person left behind. Lay the original face down on the glass, tight into the corner with the arrow. Button names and positions can vary with the model and the language selected."
+      ],
+      "image": {
+        "src": "/anh/so-do-man-hinh-copier-ricoh-en.webp",
+        "alt": "Redrawn Ricoh copy screen with the paper trays in the top row and, below them, the resizing buttons for full size, automatic fit, A3 to A4 and A4 to A3",
+        "caption": "The \"Copier (Classic)\" screen, with the paper trays in the top row and the reduce and enlarge buttons in the row marked 4. This is a simplified drawing, and where the buttons sit depends on the model."
+      },
+      "sub": [
+        {
+          "heading": "Ricoh IM 2500 to IM 6000",
+          "steps": [
+            {
+              "title": "Press \"Copy\", then \"Copy Ratio\"",
+              "text": "\"Copy Ratio\" is the button that shows 100%."
+            },
+            {
+              "title": "Press \"Fit to Paper Size\"",
+              "text": "This way there's no number to remember. The same list also has \"71%\" and \"141%\". For any other figure, press \"Others\" and type it in."
+            },
+            {
+              "title": "Choose the tray for the copy",
+              "text": "Use the A4 tray to reduce and the A3 tray to enlarge. The A4 can be loaded portrait or landscape, because the machine rotates the image. If you pressed \"71%\" or \"141%\" yourself, skip this step and leave \"Paper Select\" on \"Auto\"."
+            },
+            {
+              "title": "Press \"Start\"",
+              "text": "Make one copy and check that the text is complete along all four edges before you run off more."
+            }
+          ],
+          "after": [
+            "The machine may not recognise the size of a cut-down sheet or a page in a book. When that happens, set it under \"Original Size\". If stapling or hole punching is on, the machine may not rotate the image."
+          ]
+        },
+        {
+          "heading": "Ricoh MP 2555 to MP 6055",
+          "paragraphs": [
+            "The \"Copier (Classic)\" screen has two buttons with paper sizes on them, A3 to A4 and A4 to A3, with an arrow between the two sizes. Press \"Auto Paper Select\" so that it lights up, press the button you need, then press \"Start\". The MP 2553 to 3353 and MP 2554 to 6054 also have these buttons on the first copy screen.",
+            "To choose the tray yourself, select it and then press \"Auto Reduce / Enlarge\". After that, don't touch any of the ratio buttons. If you do, the machine drops this mode and stops rotating the image.",
+            "On the \"Copy\" screen, press the \"Reduce/Enlarge\" button that shows 100% and choose a ratio. Leave \"Select Tray\" on \"Auto\"."
+          ],
+          "image": {
+            "src": "/anh/man-hinh-copier-may-photocopy-ricoh.webp",
+            "alt": "Copier (Classic) screen on a Ricoh photocopier, with Full Size, Auto Reduce / Enlarge, an A3 to A4 button, an A4 to A3 button and 100% in the middle row",
+            "caption": "This machine has tray 1 selected. Press \"Auto Paper Select\" to the left of it so that it lights up, and only then press the A3 to A4 button in the row below."
+          }
+        },
+        {
+          "heading": "Older screens: MP 6001, 6002, 7502",
+          "paragraphs": [
+            "The two paper size buttons are on the first copy screen, along with \"Auto Paper Select\" and \"Auto Reduce / Enlarge\". Use them as described for \"Copier (Classic)\". For a different ratio, press \"Reduce / Enlarge\", choose the figure, then press \"OK\".",
+            "When an MP 6001 takes paper from the bypass tray (the fold-down tray on the side of the machine), it can't work out the ratio for you. Choose the ratio yourself and load the paper the same way round as the original. The key that clears the settings on this model is labelled \"Clear Modes\"."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Buttons to press on Toshiba, Canon, Sharp and Fujifilm",
+      "paragraphs": [
+        "There are two ways on every machine: let it work out the ratio, or choose the ratio yourself. Before you press \"Start\", look at the tray the copy will come from and check it's the right size. The button names are taken from the makers' manuals."
+      ],
+      "table": {
+        "head": [
+          "Machine",
+          "The machine works it out",
+          "You choose the figure or size"
+        ],
+        "rows": [
+          [
+            "Toshiba e-STUDIO2329A, 2829A",
+            "\"COPY\" > \"ZOOM\" > \"AMS\" > \"OK\"",
+            "\"COPY\" > \"ZOOM\" > \"FIXED ZOOM\" > 71% or 141% > \"OK\""
+          ],
+          [
+            "Toshiba e-STUDIO2018A to 5018A",
+            "\"Zoom\" > size of the copy > \"AMS\" > \"OK\"",
+            "\"Zoom\" > size of the original > size of the copy > \"OK\""
+          ],
+          [
+            "Canon iR 2520, 2525, 2530",
+            "\"Paper Select\" > size of the copy > \"Done\" > \"Copy Ratio\" > \"Auto\" > \"Done\"",
+            "\"Copy Ratio\" > ratio > \"Done\""
+          ],
+          [
+            "Canon iR-ADV C3525i III, C3530i III",
+            "\"Select Paper\" > paper for the copy > \"OK\" > \"Copy Ratio\" > \"Auto\" > \"OK\"",
+            "\"Copy Ratio\" > ratio > \"OK\""
+          ],
+          [
+            "Sharp BP-70M65, BP-70C65",
+            "Choose the tray > \"Copy Ratio\" > \"Auto Image\"",
+            "\"Copy Ratio\" > size of the original > size of the copy > \"OK\""
+          ],
+          [
+            "Fujifilm Apeos 4570, 5570",
+            "\"Copy\" > \"Reduce/Enlarge\" > \"Auto\" > choose the tray under \"Paper Supply\"",
+            "\"Copy\" > \"Reduce/Enlarge\" > 70% or 141% > choose the tray under \"Paper Supply\""
+          ]
+        ]
+      },
+      "after": [
+        "\"AMS\" on a Toshiba is the mode that picks the ratio automatically. On the e-STUDIO2018A to 5018A, make your choices first and place the original afterwards. If the machine shows \"Change direction of original\", rotate the original so that it lies the other way. To enlarge A4 to A3, lay the A4 sheet landscape on the glass. The Canon manuals and the manual for this Toshiba series both say so."
+      ]
+    },
+    {
+      "heading": "Copy off centre, or text missing at the edges",
+      "paragraphs": [
+        "Check how the original is lying first. Only then change the ratio."
+      ],
+      "bullets": [
+        "The original isn't tight in the corner: a Ricoh resizes from the top left corner of the glass, so if the sheet is out of place, the copy will be too.",
+        "The original and the copy paper lie in different directions: a Ricoh only rotates the image when it chooses the paper itself or when you press the button that fits the copy to the paper. On a Toshiba 2329A or 2829A with a portrait original and landscape paper, use \"AMS\".",
+        "The text is too close to the edge: every photocopier leaves a few mm around the sheet where it can't print."
+      ],
+      "after": [
+        "If the text runs close to the edge, reduce it slightly more. When the copy is on the same size of paper as the original, Ricoh has \"Create Margin\", which reduces to 93% and centres the image on the sheet. Canon iR-ADV has \"Fit to Page\". From A3 to A4, type a figure smaller than 71%, such as 69%. Then try moving the original a few mm out of the corner so the image sits in the middle. Sharp has a \"Slightly Reduce\" button that takes off another 3%.",
+        "A black border along the edge of the copy is a different problem, and we cover it in [black or grey copies](/may-photocopy-bi-den)."
+      ]
+    },
+    {
+      "heading": "A3 is loaded but the machine still prints A4",
+      "paragraphs": [
+        "This happened on our own MP 7502. There was A3 in tray 3 but every print came out on A4, because that tray hadn't been set to A3. We went into the paper settings, changed \"Tray 3\" to \"A3\", and the machine ran the whole stack of two-sided A3 in one go.",
+        "Whenever you put a different size in a tray, check the setting for that tray. The table shows where to find it. If it's on \"Auto Detect\" and the machine gets the size wrong, choose the size yourself."
+      ],
+      "image": {
+        "src": "/anh/may-photocopy-ricoh-bon-khay.webp",
+        "alt": "Ricoh MP 6054 photocopier seen from the front, with four paper drawers numbered 1 to 4",
+        "caption": "The tray number is on the front of each drawer. On the screen, change the setting for the drawer you've just put paper in."
+      },
+      "table": {
+        "head": [
+          "Ricoh model",
+          "Where to set the tray's paper size"
+        ],
+        "rows": [
+          [
+            "IM 2500 to IM 6000",
+            "\"Settings\" > \"Tray/Paper Settings\" > \"Paper Size/Paper Type\" > choose the tray > \"Paper Size\""
+          ],
+          [
+            "MP 2555 to MP 6055",
+            "Swipe the home screen to the left, press \"User Tools\" > \"Tray Paper Settings\" > choose the tray > paper size > \"OK\""
+          ],
+          [
+            "MP 6002, 7502",
+            "\"User Tools/Counter\" key > \"Tray Paper Settings\" > choose the tray > paper size > \"OK\""
+          ],
+          [
+            "MP 6001",
+            "\"User Tools/Counter\" key > \"System Settings\" > \"Tray Paper Settings\" tab > \"Tray Paper Size\" for that tray > paper size > \"OK\""
+          ]
+        ]
+      },
+      "after": [
+        "If there's a padlock next to a tray (a picture of a key on older screens), the machine won't take paper from it automatically. You have to select it by hand. Tray 1 on the MP 6001, 6002 and 7502 and the large capacity tray (LCT) are fixed at A4. You need a technician to change their size.",
+        "The bypass tray has to be set correctly as well. If it's set to A3 and you load A4 landscape, the sheet is pulled in crooked and jams. To clear it, see [what to do when the photocopier reports a paper jam](/may-photocopy-bao-ket-giay)."
+      ]
+    },
+    {
+      "heading": "To print A3 from a computer, choose A3 there too",
+      "paragraphs": [
+        "Putting A3 in the tray isn't enough. You have to choose A3 on the computer as well. The names below are from the driver (the software that controls the printer) for the Ricoh IM series, and other drivers word them slightly differently."
+      ],
+      "steps": [
+        {
+          "title": "Open \"Printer Properties\"",
+          "text": "Click Print, select the photocopier by name, then open this."
+        },
+        {
+          "title": "Check \"Document Size\"",
+          "text": "This is the size of the file. If the file is laid out as A4, leave it at A4. If it's an A3 file, set it to A3."
+        },
+        {
+          "title": "Change \"Print On\" to A3",
+          "text": "This is the size of the paper it prints on. Under \"Input Tray\", choose the tray that holds the A3. If you leave it on \"Auto Tray Select\", the machine looks for a tray that's set to A3."
+        },
+        {
+          "title": "Press \"OK\" and print",
+          "text": "To enlarge an A4 file to A3, open the \"Layout/Edit\" tab before you press \"OK\", and under \"Reduce/Enlarge\" choose \"Fit to Paper Size\"."
+        }
+      ],
+      "after": [
+        "If the computer can't see the photocopier yet, see [setting up a photocopier for network printing](/cai-may-photocopy-in-qua-mang).",
+        "When the size is set in both places and the paper still comes out wrong, photograph the tray screen and the print window. Send the pictures to us on Zalo 0966.228.133 (Zalo is Vietnam's most used messaging app). If someone needs to come to the machine, we do [photocopier repair](/sua-may-photocopy-an-duong) in the four wards of An Duong, An Hai, An Phong and Hong An (Hai Phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I run a whole stack of A3 through the document feeder?",
+      "answer": "Yes. Load the stack landscape, printed side up, with all the staples taken out. Copy any creased or torn sheets separately on the glass."
+    },
+    {
+      "question": "How do I copy an A3 sheet on a machine that only prints A4?",
+      "answer": "The glass on that machine is too small for a whole A3 sheet, so you have to scan it in two halves and join them on a computer. If you need the sheet in one piece, copy it on an A3 machine."
+    },
+    {
+      "question": "Will an A4 page look blurred when it's enlarged to A3?",
+      "answer": "The letters get bigger, so their edges may look less crisp, and any specks on the original grow too. If you have the file on a computer, printing it straight onto A3 will be sharper."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "cach-dung-may-photocopy-ricoh",
+    "photo-can-cuoc-hai-mat-mot-to",
+    "may-photocopy-bao-ket-giay"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 to 6000: Making Enlarged or Reduced Copies",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/copy/int/ratio.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: table of preset copy ratios",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/copy/int/0172.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: setting the paper size of a tray",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/netsys/int/paper.htm"
+    },
+    {
+      "ten": "Toshiba e-STUDIO2329A, 2829A: operator's manual, pages 44 to 47 (PDF)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/19153/eS2829A_OM_EN_0001.pdf"
+    },
+    {
+      "ten": "Canon iR-ADV C3525i III, C3530i III: Enlarging or Reducing Copies",
+      "url": "https://oip.manual.canon/USRMA-3763-zz-CS-3500-enUS/contents/devu-copy-basicope.html"
+    }
+  ]
+}

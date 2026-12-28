@@ -1,65 +1,138 @@
-/* Font nạp từ index.html (Be Vietnam Pro — có đủ dấu tiếng Việt). */
+/*
+ * Phong cách chung: sơn mài cánh gián và vàng quỳ.
+ * Nâu đen của sơn mài làm nền đầu trang, tên trang là chữ thếp vàng như hoành phi, câu đối;
+ * đỏ son dành riêng cho nút hành động. Phần đọc là giấy trắng.
+ *
+ * Chữ tựa: Yeseva One, chỉ có một độ đậm. Tệp tiếng Việt khai trước, tệp chữ thường khai sau
+ * để chữ nào có ở cả hai thì lấy chung một tệp, khoảng cách giữa các chữ mới đều.
+ */
+@import '@fontsource/yeseva-one/vietnamese-400.css';
+@import '@fontsource/yeseva-one/latin-400.css';
+
+/*
+ * Chữ thân bài: Commissioner kiểu loe đầu nét, cắt riêng cho web này từ bản nhiều trục (giấy phép: src/fonts/OFL.txt),
+ * phóng 4,5% và cân lại trên dưới cho chữ nằm đúng giữa nút. Một tệp dùng cho mọi độ đậm từ 400 đến 600.
+ */
+@font-face {
+  font-family: 'Commissioner Loe';
+  src: url('./fonts/commissioner-loe-vietnamese.woff2') format('woff2');
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: 'Commissioner Loe';
+  src: url('./fonts/commissioner-loe-latin.woff2') format('woff2');
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+327, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+
+/* Phông có sẵn trong máy, chỉnh cho cùng bề ngang với phông web: lúc phông web về chữ không nhảy dòng */
+@font-face {
+  font-family: 'Du phong tieu de';
+  src: local('Times New Roman');
+  size-adjust: 123.7%;
+  ascent-override: 74%;
+  descent-override: 19.4%;
+  line-gap-override: 0%;
+}
+
+/* Máy Android không có Times New Roman */
+@font-face {
+  font-family: 'Du phong tieu de Android';
+  src: local('Noto Serif');
+  size-adjust: 105.4%;
+  ascent-override: 86.8%;
+  descent-override: 22.8%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Du phong chu';
+  src: local('Arial'), local('Roboto'), local('Segoe UI');
+  size-adjust: 104%;
+  ascent-override: 96.2%;
+  descent-override: 24.5%;
+  line-gap-override: 0%;
+}
 
 :root {
-  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-text: 'Commissioner Loe', 'Du phong chu', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-display: 'Yeseva One', 'Du phong tieu de', 'Du phong tieu de Android', Georgia, serif;
 
-  /* Tông lửa & đất: đỏ đất + cam + vàng trên nền kem */
-  --dark-950: #2b180c;
-  --dark-900: #3b2416;
-  --dark-800: #5a3115;
-  --brand: #9a3412;          /* đỏ đất — liên kết, nhấn chính */
-  --brand-ink: #3b2416;      /* nâu đậm — tiêu đề, chữ */
-  --brand-50: #fff3e6;
-  --brand-100: #f8e3ce;
-  --accent: #c2410c;         /* nền nút — chữ trắng đạt tương phản 4.5:1 */
-  --accent-hover: #9a3412;
-  --accent-bright: #ea580c;  /* icon, điểm nhấn trang trí */
-  --accent-text: #c2410c;    /* chữ cam trên nền sáng */
-  --accent-50: #fff4ec;
-  --accent-200: #fbd7b5;
-  --gold: #f5c542;           /* nhấn vàng trên nền tối */
-  --leaf: #059669;           /* xanh lá — dấu tích, nhãn phụ */
+  --lacquer-950: #1b0e07;
+  --lacquer-900: #28160c;
+  --lacquer-800: #3a2213;
+  --lacquer-700: #573620;
+  --gold: #c79b45;
+  --gold-soft: #ecd6a2;
+  --son: #b0361a;
+  --son-dark: #8b2811;
+  --paper: #ffffff;
+  --paper-2: #f8f4ec;
+  --ink: #22150d;
+  --ink-2: #5d4b3e;
+  --line: #e5dbcb;
+  --line-strong: #cdbda5;
+  --on-dark: #fbf5e8;
+  --on-dark-2: #d6c5ad;
 
-  /* Trung tính ngả ấm */
-  --ink: #3b2416;
-  --ink-2: #5e4530;
-  --muted: #6b5747;
-  --line: #ede0cf;
-  --line-strong: #dcc7ae;
-  --surface: #ffffff;
-  --canvas: #fffbeb;
-  --warm-canvas: #fff4e6;
+  --rail: linear-gradient(90deg, #7d5c22 0%, #e9cf91 34%, #b98a38 62%, #f0dcab 82%, #8a6728 100%);
+  --thep-vang: linear-gradient(172deg, #fdf3d6 6%, #efd79d 36%, #d6ab5c 66%, #f3e0ae 96%);
 
-  --radius-sm: 8px;
-  --radius: 14px;
-  --radius-lg: 20px;
-  --shadow-sm: 0 1px 2px rgba(59, 36, 22, 0.07);
-  --shadow-md: 0 2px 4px rgba(59, 36, 22, 0.06), 0 10px 26px -10px rgba(59, 36, 22, 0.18);
-  --shadow-lg: 0 4px 10px rgba(59, 36, 22, 0.07), 0 26px 50px -18px rgba(59, 36, 22, 0.28);
+  --wrap: 75rem;
+  --gutter: clamp(20px, 4vw, 48px);
+  --space-section: clamp(46px, 7.4vw, 108px);
   --header-h: 72px;
+  --radius: 3px;
 
-  /* Nền tối ấm có lưới kỹ thuật — dùng cho khối tối và footer */
-  --blueprint:
-    radial-gradient(56rem 32rem at 88% -12%, rgba(234, 88, 12, 0.34), transparent 62%),
-    radial-gradient(40rem 26rem at 6% 112%, rgba(245, 197, 66, 0.22), transparent 62%),
-    linear-gradient(rgba(245, 197, 66, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(245, 197, 66, 0.06) 1px, transparent 1px);
-  --blueprint-warm:
-    radial-gradient(56rem 32rem at 88% -12%, rgba(251, 146, 60, 0.36), transparent 62%),
-    radial-gradient(40rem 26rem at 6% 112%, rgba(245, 197, 66, 0.24), transparent 62%),
-    linear-gradient(rgba(254, 215, 170, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(254, 215, 170, 0.06) 1px, transparent 1px);
-  --blueprint-size: auto, auto, 44px 44px, 44px 44px;
-  --warm-950: #2a1006;
+  --step--1: 0.9375rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.25rem;
+  --step-2: clamp(1.4rem, 1.2rem + 0.8vw, 1.75rem);
+  --step-3: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem);
+  --step-4: clamp(2.05rem, 1.35rem + 2.9vw, 3.4rem);
 
-  /* Tên biến cũ — các trang công cụ (PDF, Quản lý, Chatbot) vẫn dùng */
-  --primary-color: var(--brand);
-  --primary-light: #e07a34;
-  --secondary-color: var(--accent);
-  --secondary-hover: var(--accent-hover);
-  --bg-color: var(--canvas);
+  /* Tên biến cũ: các trang công cụ (PDF, Tải tài liệu, Quản lý, khung chat) vẫn dùng */
+  --font-sans: var(--font-text);
+  --dark-950: var(--lacquer-950);
+  --dark-900: var(--lacquer-900);
+  --dark-800: var(--lacquer-800);
+  --warm-950: var(--lacquer-950);
+  --brand: var(--son);
+  --brand-ink: var(--ink);
+  --brand-50: #fbf1ea;
+  --brand-100: #f3dfd2;
+  --accent: var(--son);
+  --accent-hover: var(--son-dark);
+  --accent-bright: var(--son);
+  --accent-text: var(--son);
+  --accent-50: #fbf1ea;
+  --accent-200: #efd0bf;
+  --leaf: #2f6b4f;
+  --muted: var(--ink-2);
+  --surface: var(--paper);
+  --canvas: var(--paper);
+  --warm-canvas: var(--paper-2);
+  --radius-sm: 3px;
+  --radius-lg: 4px;
+  --shadow-sm: none;
+  --shadow-md: 0 14px 30px -22px rgba(34, 21, 13, 0.45);
+  --shadow-lg: 0 26px 50px -30px rgba(34, 21, 13, 0.55);
+  --blueprint: linear-gradient(transparent, transparent);
+  --blueprint-warm: var(--blueprint);
+  --blueprint-size: auto;
+  --primary-color: var(--son);
+  --primary-light: #c9603f;
+  --secondary-color: var(--son);
+  --secondary-hover: var(--son-dark);
+  --bg-color: var(--paper);
   --text-main: var(--ink);
-  --text-muted: var(--muted);
+  --text-muted: var(--ink-2);
   --white: #ffffff;
   --border-color: var(--line);
 }
@@ -75,266 +148,192 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
-  scroll-padding-top: calc(var(--header-h) + 12px);
+  scroll-padding-top: calc(var(--header-h) + 20px);
 }
 
 body {
-  font-family: var(--font-sans);
-  font-size: 16px;
-  background-color: var(--canvas);
+  font-family: var(--font-text);
+  font-size: var(--step-0);
+  line-height: 1.7;
   color: var(--ink);
-  line-height: 1.65;
+  background: var(--paper);
+  font-synthesis: none;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  overflow-wrap: break-word;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-sans);
-  font-weight: 700;
-  color: var(--brand-ink);
-  letter-spacing: -0.015em;
-  line-height: 1.22;
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.18;
   text-wrap: balance;
 }
 
-p {
-  text-wrap: pretty;
+h1 { font-size: var(--step-4); }
+h2 { font-size: var(--step-3); }
+h3 { font-size: var(--step-1); line-height: 1.36; }
+h4 { font-size: 1.1rem; font-weight: 600; line-height: 1.4; text-wrap: balance; }
+
+/*
+ * Chữ thếp vàng, chỉ dùng cho tên trang trên nền sơn mài. Nền vàng bị cắt theo khung chữ
+ * nên phải nới khung cho dấu chồng (Ấ, Ổ) và chân chữ khỏi cụt, rồi rút lề lại cho khỏi xê dịch.
+ */
+@media not print {
+  @supports (background-clip: text) or (-webkit-background-clip: text) {
+    .on-dark h1 {
+      padding-block: 0.24em 0.18em;
+      margin-block: -0.24em -0.18em;
+      background: var(--thep-vang);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+  }
 }
 
-img {
-  max-width: 100%;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
-}
+p { text-wrap: pretty; }
+img { display: block; max-width: 100%; height: auto; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration: none; }
 
 button {
-  cursor: pointer;
-  border: none;
-  background: none;
   font: inherit;
   color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
 }
 
 :focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 2px;
+  outline: 2px solid var(--son);
+  outline-offset: 3px;
 }
 
-::selection {
-  background: var(--accent-200);
-  color: #431407;
-}
+.on-dark :focus-visible,
+.site-header :focus-visible,
+.footer :focus-visible { outline-color: var(--gold-soft); }
 
-/* ── Bố cục chung ── */
+::selection { background: #f0d9a8; color: var(--ink); }
+
 .container {
   width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 1.25rem;
+  max-width: calc(var(--wrap) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
 }
 
-.section {
-  padding: clamp(3.5rem, 7vw, 5.5rem) 0;
-}
+.section { padding-block: var(--space-section); }
+.section-tint { background: var(--paper-2); }
 
-.section-title {
-  text-align: center;
-  font-size: clamp(1.9rem, 3.6vw, 2.6rem);
-  margin-bottom: 2.75rem;
-}
+.on-dark { background: var(--lacquer-950); color: var(--on-dark); }
 
-.section-title::after {
-  content: '';
-  display: block;
-  width: 56px;
-  height: 4px;
-  margin: 0.9rem auto 0;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--accent-bright), var(--gold));
-}
-
-.section-heading {
-  max-width: 760px;
-  margin: 0 auto 2.75rem;
-  text-align: center;
-}
-
-.section-heading h2 {
-  margin: 0.6rem 0 0.75rem;
-  font-size: clamp(1.9rem, 3.8vw, 2.7rem);
-}
-
-.section-heading p {
-  color: var(--muted);
-  font-size: 1.05rem;
-}
-
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  color: var(--accent-text);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-/* ── Nút ── */
-.btn-primary {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.55rem;
-  min-height: 48px;
-  padding: 0.75rem 1.4rem;
-  border-radius: 12px;
-  background: var(--accent);
-  color: #fff;
-  font-weight: 700;
-  font-size: 1rem;
-  line-height: 1.2;
-  white-space: nowrap;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 10px 22px -10px rgba(154, 52, 18, 0.85);
-}
-
-.btn-primary::after {
-  content: '';
+.skip-link {
   position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.3) 50%, transparent 70%);
-  transform: translateX(-120%);
-  transition: transform 0.7s ease;
+  left: 12px;
+  top: 12px;
+  z-index: 200;
+  transform: translateY(-200%);
+  padding: 10px 16px;
+  background: var(--paper);
+  color: var(--ink);
 }
 
-.btn-primary:hover {
-  background: var(--accent-hover);
-  transform: translateY(-1px);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 14px 26px -12px rgba(154, 52, 18, 0.9);
+.skip-link:focus { transform: none; }
+
+/* Liên kết trong đoạn văn */
+.text-link {
+  color: var(--son);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
 }
 
-.btn-primary:hover::after {
-  transform: translateX(120%);
-}
+.text-link:hover { color: var(--son-dark); text-decoration-thickness: 2px; }
+.on-dark .text-link { color: var(--gold-soft); }
+.giu-lien { white-space: nowrap; }
 
-.btn-outline {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.55rem;
-  min-height: 48px;
-  padding: 0.7rem 1.35rem;
-  border-radius: 12px;
-  border: 1.5px solid var(--line-strong);
-  background: var(--surface);
-  color: var(--brand-ink);
-  font-weight: 700;
-  line-height: 1.2;
-}
+/* Lúc đang mở trang và lúc không mở được trang */
+.page-wait { min-height: 60vh; padding: 5rem 1.5rem; text-align: center; color: var(--ink-2); }
+.page-hong { min-height: 60vh; }
+.page-hong p { max-width: 34rem; margin: 1rem 0 1.75rem; }
 
-.btn-outline:hover {
-  border-color: var(--brand);
-  background: var(--brand-50);
-  color: var(--brand);
-}
-
-/* Nút viền sáng trên nền tối */
+/* Nút */
+.btn-primary,
+.btn-outline,
 .btn-glass {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.55rem;
-  min-height: 48px;
-  padding: 0.7rem 1.35rem;
-  border-radius: 12px;
-  border: 1.5px solid rgba(255, 255, 255, 0.32);
-  background: rgba(255, 255, 255, 0.08);
-  color: #fff;
-  font-weight: 700;
-  line-height: 1.2;
-  white-space: nowrap;
-  -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
-}
-
-.btn-glass:hover {
-  border-color: rgba(255, 255, 255, 0.6);
-  background: rgba(255, 255, 255, 0.18);
-}
-
-.btn-lg {
-  min-height: 54px;
-  padding: 0.85rem 1.55rem;
-  font-size: 1.05rem;
-}
-
-/* ── Form ── */
-.form-group {
-  margin-bottom: 1.5rem;
-}
-
-.form-label {
-  display: block;
+  gap: 0.6rem;
+  min-height: 52px;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  font-size: 1rem;
   font-weight: 600;
-  margin-bottom: 0.5rem;
-  color: var(--ink);
+  line-height: 1.25;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }
+
+.btn-primary { background: var(--son); color: #fff; }
+.btn-primary:hover { background: var(--son-dark); }
+
+.btn-outline { border-color: var(--line-strong); color: var(--ink); background: var(--paper); }
+.btn-outline:hover { border-color: var(--ink); }
+
+.btn-glass { border-color: rgba(236, 214, 162, 0.55); color: var(--on-dark); }
+.btn-glass:hover { border-color: var(--gold-soft); background: rgba(236, 214, 162, 0.1); }
+
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+/* Biểu mẫu (trang Quản lý, công cụ) */
+.form-group { margin-bottom: 1.5rem; }
+.form-label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
 
 .form-input {
   width: 100%;
-  min-height: 46px;
-  padding: 0.7rem 0.85rem;
+  min-height: 48px;
+  padding: 0.7rem 0.9rem;
   border: 1px solid var(--line-strong);
-  border-radius: 10px;
-  font: inherit;
+  border-radius: var(--radius);
+  background: var(--paper);
   color: var(--ink);
-  background: var(--surface);
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  font: inherit;
 }
 
-.form-input:focus {
-  outline: none;
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.18);
-}
+.form-input:focus { outline: 2px solid var(--son); outline-offset: 1px; border-color: var(--son); }
 
-/* ── Chuyển động ── */
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(14px); }
-  to { opacity: 1; transform: translateY(0); }
-}
+/* Lớp cũ còn dùng ở trang công cụ */
+.section-heading { max-width: 720px; margin-bottom: 2.5rem; }
+.section-heading h2 { margin-bottom: 0.75rem; }
+.section-heading p { color: var(--ink-2); }
+.animate-fade-in { animation: none; }
+.tech-icon { color: var(--gold); }
+.tech-icon-orange { color: var(--son); }
 
-.animate-fade-in {
-  animation: fadeIn 0.6s ease-out both;
-}
-
-/* Lớp icon cũ: giữ màu, bỏ hiệu ứng phát sáng nhấp nháy */
-.tech-icon {
-  color: var(--gold);
-}
-
-.tech-icon-orange {
-  color: var(--accent-bright);
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
+  html { scroll-behavior: auto; }
 
   *,
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+    transition: none !important;
   }
 }
+
+/* Vạch chờ trên đầu trang, chỉ hiện khi tải quá 0,25 giây (src/lib/dangMo.js) */
+.dang-mo::before { content: ''; position: fixed; inset: 0 0 auto; z-index: 200; height: 3px; background: var(--gold); transform-origin: 0 50%; animation: dang-mo 8s 0.25s cubic-bezier(0.1, 0.7, 0.2, 1) both; }
+@keyframes dang-mo { from { transform: scaleX(0); } to { transform: scaleX(0.95); } }

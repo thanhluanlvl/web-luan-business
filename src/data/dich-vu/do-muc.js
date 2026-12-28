@@ -1,0 +1,106 @@
+import { ANH_HOP_MUC } from '../anhViec.js';
+import { VUNG_AN_DUONG } from './chung.js';
+
+/* Đổ mực máy in tại An Dương. Không ghi giá, không ghi số tờ in được sau mỗi lần đổ. */
+export default {
+  slug: 'do-muc-may-in-an-duong',
+  updated: '2026-12-27',
+  crumb: 'Đổ mực máy in',
+  linhVuc: 'sua-may-in',
+  vung: 'an-duong',
+  tenDichVu: 'Đổ mực máy in tại An Dương, Hải Phòng',
+  tomTat: 'Vệ sinh hộp mực, xem trống và gạt, nạp đúng loại mực, in thử rồi mới giao.',
+  metaTitle: 'Đổ mực máy in tại An Dương, Hải Phòng, làm tại nhà',
+  metaDescription: 'Đổ mực máy in tại An Dương, Hải Phòng: tới nhà, tới cơ quan, vệ sinh hộp mực, xem trống và gạt, nạp đúng loại, in thử rồi mới giao. Zalo 0966.228.133.',
+  title: 'Đổ mực máy in tại An\u00a0Dương, Hải\u00a0Phòng',
+  lead: 'Tiệm đổ mực máy in tận nơi trong bốn phường An Dương, An Hải, An Phong, Hồng An, hoặc nhận hộp mực tại 296 Đặng Cương. Bản in nhạt dần, mờ một bên hay máy báo hết mực thì xem hộp trước, chỗ nào mòn thì nói, rồi mới đổ.',
+  image: '/anh/cum-trong-hop-muc-ricoh-sp-230.webp',
+  imageAlt: 'Cụm trống kèm hộp mực của máy in Ricoh SP 230 tháo khỏi máy',
+  baiViet: ['may-in-brother-bao-replace-toner', 'do-muc-xong-in-van-mo', 'thay-trong-gat-hay-thay-hop-muc', 'may-in-bi-mo-soc-lem-muc'],
+  blocks: [
+    {
+      kind: 'viec',
+      title: 'Một lần đổ mực gồm những gì',
+      intro: 'Máy kẹt giấy, không nhận lệnh, kéo nhiều tờ thì không phải tại mực. Xem trang [sửa máy in tại An Dương](/sua-may-in-an-duong). Máy photocopy cỡ lớn hết mực thì xem [sửa máy photocopy tại An Dương](/sua-may-photocopy-an-duong).',
+      items: [
+        { ten: 'In thử trước khi mở hộp', moTa: 'Tờ in thử cho biết máy hết mực thật hay hỏng chỗ khác. Hỏng trống (ống tròn nhận hình) mà đổ thêm mực thì bản in vẫn xấu.' },
+        { ten: 'Làm sạch mực thải', moTa: 'Mực thừa dồn trong khoang thải, đầy thì trào ra thành vệt đen. Đổ mới phải dọn cũ trước.' },
+        { ten: 'Xem trống, gạt, trục từ', moTa: 'Trục từ đưa mực lên trống, gạt vét mực thừa. Ba thứ này mòn dần theo số trang. Cái nào còn dùng được thì giữ, cái nào phải thay thì báo trước.', to: '/thay-trong-gat-hay-thay-hop-muc' },
+        { ten: 'Nạp đúng loại mực', moTa: 'Mỗi dòng máy hợp một loại bột mực. Dùng sai thì nền giấy xám, chữ lem, lâu ngày bám cặn vào lô sấy.' },
+        { ten: 'Đặt lại bộ đếm, xử lý chip', moTa: 'Nhiều máy đếm trang rồi báo hết mực dù hộp vừa đầy. Máy nào cần đặt lại hay thay chip thì làm luôn.', to: '/may-in-brother-bao-replace-toner' },
+        { ten: 'In thử lại rồi mới giao', moTa: 'In vài tờ, nhìn độ đậm, nền giấy, mép giấy. Chưa ưng thì xem tiếp, chưa giao vội.' },
+      ],
+    },
+    {
+      kind: 'bang',
+      title: 'Đổ mực, thay trống hay thay cả hộp',
+      table: {
+        head: ['Dấu hiệu', 'Nên làm'],
+        rows: [
+          ['Nhạt đều cả trang, trước đó vẫn đẹp', 'Đổ mực'],
+          ['Vệt hoặc chấm lặp lại cách đều nhau', 'In 10 tới 15 tờ trắng xem có tự hết không. Còn nguyên thì xem trống'],
+          ['Sọc đen mảnh chạy dọc trang', 'Xem gạt mực'],
+          ['Vỏ hộp nứt, rò mực, mòn nhiều thứ một lúc', 'Thay cả hộp lợi hơn sửa từng thứ'],
+          ['Vừa đổ xong vẫn mờ', 'Đừng đổ thêm. Đọc [đổ mực xong in vẫn mờ](/do-muc-xong-in-van-mo)'],
+        ],
+      },
+    },
+    {
+      kind: 'bang',
+      title: 'Máy nào dùng hộp mực nào',
+      intro: 'Tra theo tên in trên tem máy. Máy không có trong bảng thì gửi ảnh tem, tiệm trả lời.',
+      table: {
+        head: ['Máy in', 'Hộp mực', 'Cần biết'],
+        rows: [
+          ['Canon LBP2900', '303, lắp chung được với 12A', 'Máy không báo sắp hết mực, phải nhìn bản in'],
+          ['Canon LBP6030', '325', 'Hộp đi kèm máy mới ít mực hơn hộp mua riêng'],
+          ['Canon LBP243dw', '070', 'Hộp có chip, gửi ảnh để tiệm nói nên đổ hay thay'],
+          ['HP LaserJet 1010, 1020, M1005', '12A', 'Cùng loại hộp với Canon LBP2900'],
+          ['HP P2035, P2055', '05A', 'Trống nằm trong hộp, thay hộp là thay cả trống'],
+          ['HP M402', '26A', 'Trống cũng nằm trong hộp'],
+          ['HP M404, M406', '76A', 'Hộp có chip, đổ xong máy vẫn có thể báo hết'],
+          ['HP Laser MFP 136w', '110A', 'Đừng nhầm với hộp 136A của máy M211, M236'],
+          ['Brother HL-L2321D, DCP-L2520D', 'TN-2385', 'Cụm trống rời, mã DR-2385'],
+          ['Brother DCP-B7535DW', 'TN-B022', 'Cụm trống rời, đổ xong phải đặt lại bộ đếm'],
+          ['Ricoh SP 230DNw', 'SP 230H', 'Cụm trống rời, hộp đi kèm máy mới ít mực hơn'],
+        ],
+      },
+      ghiChu: 'Hai máy nhìn giống nhau chưa chắc dùng chung mực. Đọc đúng tên trên tem rồi hãy mua.',
+    },
+    { kind: 'anh', title: 'Máy của anh chị thuộc loại nào', intro: 'Ba kiểu máy, ba cách nạp mực. Chụp tem máy gửi là tiệm biết ngay.', photos: ANH_HOP_MUC },
+    {
+      kind: 'chu',
+      title: 'Đổ một lần dùng được bao lâu',
+      paragraphs: [
+        'Tùy lượng in và mỗi trang in kín hay thưa. Văn bản chữ đen ăn ít mực hơn hẳn trang có bảng đậm, có ảnh. Vì vậy tiệm không ghi con số "đổ một lần in được bấy nhiêu tờ".',
+        'Khi chỉ in nháp, muốn đỡ tốn mực thì bật tiết kiệm mực, độ đậm đang để cao thì hạ về mức thường. Giấy giữ trong gói kín, máy để chỗ khô thì bản in ít lem, đỡ phải in lại. Bản in bắt đầu nhạt thì gọi luôn, đừng lắc hộp mực mãi rồi chạy tới lúc trắng trang.',
+        'Cơ quan, trường học có nhiều máy thì nhắn danh sách đời máy, tiệm mang đủ mực cho một lần tới.',
+      ],
+      image: { src: '/anh/may-in-bao-replace-toner.webp', alt: 'Bảng điều khiển máy in Ricoh báo Replace Toner', caption: 'Máy Ricoh SP 230 báo Replace Toner và ngừng in.' },
+    },
+    {
+      kind: 'buoc',
+      title: 'Gọi đổ mực thế nào',
+      steps: [
+        { title: 'Nhắn đời máy', text: 'Chụp tem máy hoặc mặt trước có tên máy, gửi vào Zalo 0966.228.133.' },
+        { title: 'Gửi một tờ in', text: 'Tờ in đang mờ hay sọc thế nào. Tiệm biết nên mang mực, trống hay gạt.' },
+        { title: 'Tới nơi hoặc nhận hộp', text: 'Trong bốn phường thì thợ tới. Đi ngang tiệm thì cầm hộp mực vào là được.' },
+        { title: 'In thử, bàn giao', text: 'Thay gì, vì sao thay, nói rõ tại chỗ.' },
+      ],
+    },
+    { kind: 'vung', title: 'Tiệm tới những đâu', items: VUNG_AN_DUONG },
+  ],
+  faqs: [
+    { question: 'Đổ mực máy in bao nhiêu tiền?', answer: 'Tùy dòng máy và có phải thay trống, gạt, chip hay không. Gửi ảnh tem máy qua Zalo 0966.228.133 để được báo đúng cho máy của anh chị trước khi làm.' },
+    { question: 'Máy in mờ có chắc là hết mực không?', answer: 'Không chắc. Hết mực thì nhạt đều và nhạt dần. Mờ một bên, mờ từng mảng, hoặc vừa đổ mực vẫn mờ thì phải xem trống, trục từ và độ khớp của hộp.' },
+    { question: 'Đổ mực xong máy vẫn báo hết mực là sao?', answer: 'Máy đếm số trang chứ không đo mực trong hộp. Có máy chỉ cần đặt lại bộ đếm bằng vài nút bấm, có máy phải thay chip trên hộp mực.' },
+    { question: 'Nên đổ mực hay mua hộp mới?', answer: 'Hộp còn tốt thì đổ mực. Vỏ nứt, rò mực, trống và gạt cùng mòn một lúc thì thay cả hộp lợi hơn.' },
+    { question: 'Mang hộp mực ra tiệm thì gói thế nào?', answer: 'Bọc kín bằng giấy hoặc túi tối màu, giữ nằm ngang, đừng chạm vào mặt trống bóng. Nhắn trước một câu để biết lúc đó có thợ ở tiệm không.' },
+    { question: 'Máy mới mua, in vài trăm tờ đã mờ, có phải máy lỗi?', answer: 'Thường là không. Hộp mực đi kèm máy mới ít mực hơn hộp bán riêng. Hãng Canon ghi hộp theo máy LBP6030 in khoảng 700 trang, hộp mua riêng khoảng 1.600 trang, tính theo tờ mẫu ít chữ.' },
+    { question: 'Máy in màu có đổ mực được không?', answer: 'Máy phun có bình thì châm mực nước, đúng màu từng ngăn, đừng để bình nào xuống dưới vạch thấp. Máy laser màu có bốn hộp riêng, hết màu nào làm màu đó. Gửi ảnh tem máy để tiệm xem loại mực trước khi hẹn.' },
+    { question: 'Có đổ mực tại nhà không?', answer: 'Có, trong bốn phường An Dương, An Hải, An Phong, Hồng An. Nhắn tên máy, ảnh tờ in và địa chỉ, tiệm hẹn giờ tới.' },
+    { question: 'Đổ mực cho cơ quan có hóa đơn không?', answer: 'Có. Báo tên đơn vị, mã số thuế trước để tiệm làm báo giá, hóa đơn và giấy tờ đi kèm.' },
+    { question: 'Bột mực máy in có độc không?', answer: 'Phiếu an toàn của Canon và Brother không xếp bột mực vào hàng nguy hiểm, nhưng dặn tránh hít bụi. Đừng thổi, đừng lắc hộp đang hở. Dính tay thì rửa nước lạnh với xà phòng, nước nóng làm mực bám chặt hơn. Rơi nhiều ra sàn thì lau bằng khăn ẩm, đừng dùng máy hút bụi trong nhà.' },
+  ],
+  band: { title: 'Bản in đang nhạt dần?', text: 'Gửi ảnh tem máy và tờ in qua Zalo 0966.228.133.' },
+};

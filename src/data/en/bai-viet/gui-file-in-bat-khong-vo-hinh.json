@@ -1,0 +1,244 @@
+{
+  "slug": "gui-file-in-bat-khong-vo-hinh",
+  "duongDan": "banner-artwork-file-guide",
+  "linhVuc": "in-bat",
+  "category": "Artwork files",
+  "title": "Banner artwork: how to keep Zalo photos, Canva and Word files sharp",
+  "excerpt": "Which file types work, how wide a Zalo photo can be printed, how to check sharpness yourself, setting up a Canva page and a red that won't print too dark.",
+  "metaTitle": "Banner artwork files: how many dpi and how to use Canva",
+  "metaDescription": "Send banner artwork as a PDF or original file at print size, with outlined text. Zalo often cuts photos to 1,280 pixels, too few for 3 m, so send HD or a file.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-anh-net-anh-vo-en.webp",
+  "imageAlt": "Two red banners drawn side by side: on the left a small picture blown up, with blurred letters and visible squares, on the right the original file, with letters and a lotus flower that are both sharp",
+  "readingTime": "7 min read",
+  "intro": [
+    "The best file for banner printing is a PDF or the original artwork, drawn to size, with the text converted to outlines. If a picture is all you have, send the original and not a screenshot.",
+    "A photo sent the ordinary way on Zalo, Vietnam's most used messaging app, often reaches us at 1,280 × 960 pixels. Printed 1 m wide, that gives 33 dots per inch. Printed 3 m wide it gives only 11, and it looks grainy even from a few steps away."
+  ],
+  "tomTat": [
+    "Text and logos drawn as vectors stay sharp however far you enlarge them. A photo placed in the file still breaks up if it has too few pixels.",
+    "Backdrops and banners seen from 3 m or more need 30 to 50 dots per inch at the real print size.",
+    "To work it out yourself, divide the width in pixels by the width in metres, then divide by 39.",
+    "Flag red, the red of the Vietnamese flag, is C0 M100 Y100 K0. With black or cyan added, it prints as a dull, dark red."
+  ],
+  "sections": [
+    {
+      "heading": "Which file types work for banner printing",
+      "paragraphs": [
+        "Text and logos drawn as vectors are sharp at any size. A photo has only so many pixels, and stretching it brings out squares and jagged edges. In the drawing at the top of this page, the left banner is a small picture blown up and the right one is the original file. Look at the type of file you have and you can tell roughly how it will print."
+      ],
+      "table": {
+        "head": [
+          "What you have",
+          "How far it will get you",
+          "What else to do"
+        ],
+        "rows": [
+          [
+            "PDF exported from CorelDRAW or Illustrator",
+            "Ready to print, with text and logos sharp at any size",
+            "Convert the text to outlines and tell us the real print size"
+          ],
+          [
+            "Original CDR or AI file",
+            "The easiest if wording or colours still have to be changed",
+            "Send the fonts and the pictures used in the design along with it"
+          ],
+          [
+            "Design made in Canva",
+            "Fine if you download it as a PDF for print",
+            "Set up the page with the right proportions of width to height"
+          ],
+          [
+            "PowerPoint or Word file",
+            "We can take the text from it and rebuild the design at the right size",
+            "Send the whole file, with the original logo and pictures"
+          ],
+          [
+            "JPG or PNG at its original size",
+            "Depends on the number of pixels. Use the sharpness check further down this page",
+            "Send it as a file, and don't crop it or make it smaller"
+          ],
+          [
+            "Screenshot, or a photo of an old banner",
+            "Only good for showing us the design",
+            "Type the wording again and send the logo separately"
+          ]
+        ]
+      },
+      "after": [
+        "Put the size, the number of banners and the number of sides in the file name, for example `bang-ron-500x70cm-1-tam-1-mat.pdf`. In Vietnamese, bang ron is a banner, tam is a sheet and mat is a side. Whoever receives the file can see from the name what to print."
+      ]
+    },
+    {
+      "heading": "How many pixels Zalo leaves in a photo",
+      "paragraphs": [
+        "We measured 514 pictures saved from Zalo. The most common size was 1,280 × 960 pixels, and the next was 2,560 × 1,920. An original photo from a 12-megapixel phone is up to 4,032 pixels wide."
+      ],
+      "bullets": [
+        "As a file: in the chat, choose to send a document and find the picture on your phone or computer. The picture keeps its original size.",
+        "As a photo: tick \"HD\" before you press send. This is quicker, but the photo is still compressed somewhat.",
+        "For many pictures or a large file: upload them to Google Drive, let anyone who has the link view them, and send us the link."
+      ],
+      "after": [
+        "If the picture is going to be the background of a backdrop, send it as a file and not as a photo."
+      ]
+    },
+    {
+      "heading": "Work out whether your picture is sharp enough",
+      "paragraphs": [
+        "On a Windows computer, right-click the picture, choose \"Properties\", open the \"Details\" tab and read the \"Width\" line. Divide that number by the width of the banner in metres, then divide by 39. The result is the number of dots per inch at the real size, which print shops call dpi.",
+        "Take a picture 4,032 pixels wide that will be printed 3 m wide. Divide 4,032 by 3 and then by 39, and you get about 34. That is just enough for a backdrop seen from 3 m or more."
+      ],
+      "image": {
+        "src": "/anh/phong-hoi-nghi-hoi-truong.webp",
+        "alt": "Conference backdrop with a picture of a landscape and farm produce, hung in front of green velvet curtains, with a bust of Ho Chi Minh on the left and a lectern with flowers on the right",
+        "caption": "A 4.8 × 2.5 m backdrop with a landscape picture as its background. At this size, the picture has to be about 5,700 pixels wide to reach 30 dots per inch."
+      },
+      "table": {
+        "head": [
+          "Item and viewing distance",
+          "Dots per inch",
+          "A picture 1,280 pixels wide prints up to",
+          "A picture 4,032 pixels wide prints up to"
+        ],
+        "rows": [
+          [
+            "Banner stand (standee) or banner seen close up, 1 to 3 m",
+            "50 to 72",
+            "0.65 m",
+            "2 m"
+          ],
+          [
+            "Backdrop or banner, 3 to 10 m",
+            "30 to 50",
+            "1 m",
+            "3.4 m"
+          ],
+          [
+            "Outdoor sign, more than 10 m",
+            "20 to 30",
+            "1.6 m",
+            "5.1 m"
+          ]
+        ]
+      },
+      "after": [
+        "The print widths in the table go by the lower figure in each row, which is only just enough. A maker of large-format printers recommends more: 100 to 150 when people stand 1.5 to 3 m away, and 50 to 100 from 6 m. So if you have a larger version, send us that one.",
+        "We once had a strip of flowers that was very sharp on a small banner, at 81 dots per inch. Enlarged for a 3 m backdrop it came down to 18, and it had to be done again."
+      ]
+    },
+    {
+      "heading": "Artwork made in Canva, PowerPoint or Word",
+      "paragraphs": [
+        "A Canva page can be at most 8,000 pixels wide, so you can't set up a 5 m banner at its real size. Draw it at one fifth of the real size instead, and keep the same proportions of width to height."
+      ],
+      "steps": [
+        {
+          "title": "Set up the page",
+          "text": "Create a design with a custom size in cm. A 5 × 0.7 m banner becomes a page of 100 × 14 cm, and a 3 × 1.8 m backdrop becomes 60 × 36 cm."
+        },
+        {
+          "title": "Download it",
+          "text": "Click \"Share\", then \"Download\". Choose \"PDF\" as the file type and \"Print\" as the preset. If you still see the older menu, choose \"PDF Print\". Leave \"Flatten PDF\" switched off so that the text stays in vector form."
+        },
+        {
+          "title": "Send it",
+          "text": "Send the PDF as a file, with a one-line note: drawn at one fifth of the real size, to be printed 5 m wide and 0.7 m tall."
+        }
+      ],
+      "after": [
+        "If the design has photos in it, don't draw it as small as one tenth of the real size. Canva's PDF for print comes out at 300 dots per inch. Enlarged ten times, that drops to 30, only just enough for a backdrop seen from a distance. Enlarged five times, it is still 60.",
+        "With PowerPoint and Word, send us the whole file and not a screenshot. We copy the text straight from it, so there is less risk of getting a person's or an organisation's name wrong. Pictures placed in a Word file may have lost some sharpness already, so send the original pictures too."
+      ]
+    },
+    {
+      "heading": "If red prints too dark, check the CMYK numbers",
+      "paragraphs": [
+        "A screen gives off light, so it always looks brighter than a printed banner. A banner printer mixes its colours from cyan, magenta, yellow and black ink, CMYK for short. If the design is still in the colour system screens use (RGB), the colours can easily shift in print, large areas of red most of all."
+      ],
+      "image": {
+        "src": "/anh/day-muc-dau-phun-may-in-bat.webp",
+        "alt": "Six ink tubes in yellow, black, cyan and magenta running down to the print head of a large-format banner printer",
+        "caption": "Six ink tubes go down to the print head: yellow, black, two cyan and two magenta. Every colour on a banner is mixed from these four."
+      },
+      "bullets": [
+        "Flag red: C0 M100 Y100 K0. Don't add cyan or black.",
+        "Yellow: C0 M0 Y100 K0.",
+        "Black text: K100 only, with the other three colours at 0.",
+        "Photos in the design: convert them to CMYK before you look at the colours, then check the dark areas again, because they easily turn muddy in print."
+      ],
+      "after": [
+        "In design software, a colour called \"Red\" may be the red for screens or the red for print. To be sure, click the colour swatch and read the numbers. The free version of Canva can't download a CMYK PDF, so download the ordinary one and tell us which colours have to be exact."
+      ]
+    },
+    {
+      "heading": "Convert text to outlines and keep it off the edge",
+      "paragraphs": [
+        "If the computer that opens your file doesn't have your font, the text switches to another one and the accents end up all over the place. Converting the text to outlines prevents this. The command is \"Convert to Curves\" (Ctrl+Q) in CorelDRAW and \"Create Outlines\" in Illustrator. Keep a copy that hasn't been converted, because converted text can no longer be edited by typing."
+      ],
+      "bullets": [
+        "Old Vietnamese fonts of the VNI and TCVN3 kind often drop accents or lose the letter \"ư\" when you export a PDF. Use a Unicode font.",
+        "Zoom in and check the letters \"Ộ\", \"Ị\", \"Ạ\" and \"Ặ\". In some fonts the strokes split at exactly these letters.",
+        "If small text in a picture is blurred, type it again. When AI enlarges a picture, it often draws in accents that are wrong.",
+        "Save CorelDRAW files in an older version, X7 for example, so that whoever receives them can open them easily."
+      ],
+      "after": [
+        "Text close to the edge disappears into the fold, the pole pocket or the part that wraps round the back of the frame. On a banner 70 cm tall or less, keep the text at least 7 cm from the top and bottom edges. Pole pockets and frames need extra margin. See [eyelets, pole pockets or a frame](/dong-khoen-luon-ong-hay-cang-khung) for how much. We print exactly the size you give us and add nothing, so say whether your figure already includes the part that wraps round. If all you have is the measurement of the place, tell us that. We work out the print size and let you know what it is."
+      ]
+    },
+    {
+      "heading": "A message to send with your file",
+      "paragraphs": [
+        "Copy this message and replace the parts in square brackets with your own details."
+      ],
+      "mau": [
+        "Here is the PDF for our [grand opening] banner. It is drawn at [one fifth] of the real size. Please print [1] banner, [5] m wide and [0.7] m tall, on one side, with eyelets. The text has been converted to outlines. The red background is C0 M100 Y100 K0. The original product photo is attached as a file."
+      ],
+      "after": [
+        "If you have no file yet, just type the wording and send us the logo and the measurements. We lay out a design for you to approve. For everything we need from you, see [how to order a banner on Zalo](/dat-in-bat-tai-hai-phong-qua-zalo). The sizes we often make for banners, backdrops and display panels are on the [banner printing in Hai Phong](/in-bat-hai-phong) page."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How many dpi does a banner need?",
+      "answer": "Backdrops and banners seen from 3 m or more need 30 to 50 dpi at the real size, and banner stands need 50 to 72. At 300 dpi, as for printing on paper, a 6 × 3 m backdrop becomes a file more than 70,000 pixels wide. It opens very slowly, and people standing in front of the backdrop see no difference."
+    },
+    {
+      "question": "Can I print a picture from the internet on a banner?",
+      "answer": "Most pictures from the internet aren't sharp enough, because they are usually only one or two thousand pixels wide. If a picture is large enough, you also need permission to use it, above all if there are people in it or it carries a copyright notice."
+    },
+    {
+      "question": "Can you print a banner I designed in Canva?",
+      "answer": "Yes, if you set up the page with the right proportions, download the PDF for print and tell us the real size. Photos you upload to Canva also need enough pixels, just like photos you send separately."
+    }
+  ],
+  "serviceLink": {
+    "to": "/in-bat-hai-phong",
+    "label": "Banner printing in Hai Phong"
+  },
+  "lienQuan": [
+    "dat-in-bat-tai-hai-phong-qua-zalo",
+    "in-bat-chat-luong-cao-an-duong",
+    "dong-khoen-luon-ong-hay-cang-khung"
+  ],
+  "nguon": [
+    {
+      "ten": "HP: large-format printing tips, with a table of resolution by viewing distance (17 March 2026)",
+      "url": "https://www.hp.com/us-en/tech-takes/printing/how-to/large-format-printing-best-practices.html"
+    },
+    {
+      "ten": "Zalo help page: sending photos, videos and files, and choosing HD (in Vietnamese)",
+      "url": "https://help.zalo.me/huong-dan/chuyen-muc/nhan-tin-va-goi/nhan-tin/gui-tin-nhan-da-phuong-tien-va-mien-phi-voi-zalo/"
+    },
+    {
+      "ten": "Canva help page: limits on the size of a design page",
+      "url": "https://www.canva.com/help/resize/"
+    },
+    {
+      "ten": "Canva help page: download file types, including PDF for print",
+      "url": "https://www.canva.com/help/download-file-types/"
+    }
+  ]
+}

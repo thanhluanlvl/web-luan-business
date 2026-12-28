@@ -1,0 +1,228 @@
+{
+  "slug": "ho-so-nang-luc-gom-nhung-gi",
+  "linhVuc": "ho-so-nang-luc",
+  "category": "Hồ sơ năng lực",
+  "title": "Hồ sơ năng lực gồm những gì: mục lục, số trang, giấy tờ cần gom",
+  "excerpt": "Mười một mục theo thứ tự người đọc cần, mỗi mục viết gì và cần giấy tờ nào. Kèm danh sách chép gửi cho người làm hồ sơ.",
+  "metaTitle": "Hồ sơ năng lực gồm những gì: 11 mục và giấy tờ cần gom",
+  "metaDescription": "Hồ sơ năng lực gồm bìa, thư ngỏ, giới thiệu, lĩnh vực, sơ đồ tổ chức, nhân sự, thiết bị, quy trình, dự án, pháp lý, liên hệ. Công ty mới gộp còn tám trang.",
+  "date": "2026-12-27",
+  "image": "/anh/so-do-muc-luc-ho-so-nang-luc.webp",
+  "imageAlt": "Mười hai trang hồ sơ năng lực thu nhỏ, mỗi trang ghi tên mục, từ bìa, thư ngỏ, giới thiệu tới pháp lý và liên hệ",
+  "imagePosition": "center 51%",
+  "readingTime": "7 phút đọc",
+  "intro": [
+    "Hồ sơ năng lực thường gồm mười một mục: bìa, thư ngỏ, giới thiệu, lĩnh vực hoạt động, sơ đồ tổ chức, nhân sự, thiết bị, quy trình, dự án đã làm, pháp lý và liên hệ. Hình trên xếp chúng vào mười hai trang, riêng dự án được hai trang. Đây là cách tiệm hay xếp, không phải khuôn bắt buộc.",
+    "Được giao làm lần đầu thì đừng viết ngay. Gom giấy tờ và ảnh theo bảng dưới trước, có đủ rồi mới viết, đỡ phải sửa đi sửa lại."
+  ],
+  "tomTat": [
+    "Trang đầu nói công ty làm việc gì, trang giữa chứng minh, giấy phép để gần cuối.",
+    "Đóng ghim giữa thì số trang phải chia hết cho 4, tính cả bìa.",
+    "Công ty mới làm tám trang là đủ, kể kỹ một hai việc đã làm thật.",
+    "Con số nào chưa có giấy tờ hay sổ sách để đối chiếu thì khoan in."
+  ],
+  "sections": [
+    {
+      "heading": "Hồ sơ năng lực gồm những gì, mỗi mục cần giấy tờ nào",
+      "paragraphs": [
+        "Bảng xếp đúng thứ tự trong hình đầu bài. Phần “Cần gửi” là giấy tờ, ảnh cần gom."
+      ],
+      "table": {
+        "head": [
+          "Mục",
+          "Viết gì",
+          "Cần gửi"
+        ],
+        "rows": [
+          [
+            "Bìa",
+            "Tên đầy đủ, ngành nghề, năm, một tấm ảnh đúng việc mình làm",
+            "Logo tệp gốc, ảnh xưởng, xe hoặc công trình"
+          ],
+          [
+            "Thư ngỏ",
+            "Nửa trang: công ty làm gì, nhận việc cỡ nào",
+            "Tên và chức danh người ký"
+          ],
+          [
+            "Giới thiệu",
+            "Hai đoạn ngắn, kèm vài con số lớn",
+            "Năm thành lập, số người, số máy, số việc đã xong"
+          ],
+          [
+            "Lĩnh vực hoạt động",
+            "Mỗi việc vài dòng, có thông số",
+            "Danh sách việc nhận làm, cỡ lớn nhất từng làm"
+          ],
+          [
+            "Sơ đồ tổ chức",
+            "Bộ phận nào, ai phụ trách",
+            "Danh sách phòng, tổ, chức danh"
+          ],
+          [
+            "Nhân sự",
+            "Số người theo tay nghề, vài người chủ chốt",
+            "Bảng nhân sự, bằng cấp, chứng chỉ"
+          ],
+          [
+            "Thiết bị",
+            "Gom theo nhóm: tên máy, số lượng, cỡ",
+            "Danh sách máy, xe, ảnh chụp thật"
+          ],
+          [
+            "Quy trình làm việc",
+            "Từ nhận việc tới bàn giao, mỗi bước ai lo",
+            "Các bước công ty đang làm thật"
+          ],
+          [
+            "Dự án đã làm",
+            "Tên việc, khối lượng, năm xong, ảnh",
+            "Hợp đồng, biên bản nghiệm thu, ảnh"
+          ],
+          [
+            "Pháp lý",
+            "Bản chụp giấy tờ, rõ chữ",
+            "Đăng ký kinh doanh, giấy phép, chứng chỉ"
+          ],
+          [
+            "Liên hệ",
+            "Địa chỉ, điện thoại, người nhận việc",
+            "Số đang dùng, email, mã QR nếu có"
+          ]
+        ]
+      },
+      "after": [
+        "Tổ thợ, cửa hàng bỏ thư ngỏ và sơ đồ tổ chức cũng được. Mục nào không có gì để nói thì bỏ hẳn, đừng để một trang có hai dòng."
+      ]
+    },
+    {
+      "heading": "Xếp trang theo thứ tự nào",
+      "paragraphs": [
+        "Người nhận thường lật vài trang đầu rồi mới quyết có đọc tiếp không. Mấy trang ấy phải trả lời câu họ cần nhất: công ty làm việc gì, cỡ nào, ở đâu. Nhân sự, máy móc và dự án là phần chứng minh. Giấy phép để gần cuối, ai cần đối chiếu thì mở ra.",
+        "Thứ tự này đổi được theo chỗ mạnh của mình. Xưởng có máy tốt mà ít công trình thì đưa trang thiết bị lên ngay sau lĩnh vực. Đội thi công nhiều ảnh đẹp thì kéo trang dự án lên trước nhân sự."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/3.webp",
+        "alt": "Trang giới thiệu của hồ sơ mẫu ngành nền móng: tiêu đề lớn, hai đoạn chữ ngắn, ảnh ba kỹ sư xem bản vẽ, dải bốn con số",
+        "caption": "Trang giới thiệu trong bộ mẫu của tiệm. Tên công ty và số liệu là ví dụ."
+      },
+      "after": [
+        "Dưới bốn con số trong hình có dòng ghi số liệu tính đến tháng nào. Cuốn của anh chị cũng nên có, vì hồ sơ in ra thường dùng tới năm sau."
+      ]
+    },
+    {
+      "heading": "Bao nhiêu trang thì vừa",
+      "paragraphs": [
+        "Cách đóng quyển quyết định số trang. Đóng ghim giữa thì mỗi tờ gập đôi thành bốn trang, nên tổng số trang phải chia hết cho 4, tính cả bìa. Keo gáy hoặc lò xo thì chỉ cần số trang chẵn."
+      ],
+      "table": {
+        "head": [
+          "Số trang",
+          "Hợp với",
+          "Xếp thế nào"
+        ],
+        "rows": [
+          [
+            "8 trang",
+            "Công ty mới, tổ thợ, cửa hàng",
+            "Bìa, giới thiệu, lĩnh vực, nhân sự và thiết bị, quy trình, việc đã làm, pháp lý, liên hệ"
+          ],
+          [
+            "12 trang",
+            "Công ty đã có vài dự án",
+            "Như hình đầu bài"
+          ],
+          [
+            "16, 20 trang",
+            "Nhiều công trình, nhiều máy",
+            "Mười hai trang trên, thêm dự án và thiết bị"
+          ]
+        ]
+      },
+      "after": [
+        "Đừng kéo dài cho dày. Thêm một trang là thêm tiền thiết kế, tiền in, mà trang không có gì mới thì người ta lật qua. Danh sách dài như máy móc, hợp đồng nên để thành phụ lục hoặc tệp gửi riêng."
+      ]
+    },
+    {
+      "heading": "Chưa có nhiều dự án thì viết gì",
+      "paragraphs": [
+        "Một việc đã làm xong, có khối lượng, ngày tháng và ảnh thì cho hẳn một trang. Mẫu ở cuối mục chép được, anh chị thay bằng việc của mình."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/4.webp",
+        "alt": "Trang lĩnh vực hoạt động của hồ sơ mẫu ngành nền móng: ảnh mũi khoan bên trái, bốn việc kèm thông số, khối thiết bị chính ở dưới",
+        "caption": "Trang mẫu của tiệm, số liệu là ví dụ. Không nhắc dự án nào mà người xem vẫn biết công ty làm được việc gì."
+      },
+      "bullets": [
+        "Viết kỹ trang nhân sự, máy móc, quy trình, vì phần công trình còn mỏng.",
+        "Kinh nghiệm của chủ hay của thợ ở chỗ làm cũ thì ghi là kinh nghiệm cá nhân, đừng ghi thành dự án của công ty.",
+        "Việc đang dở thì ghi “đang thi công”, kèm tháng bắt đầu.",
+        "Chưa ai đồng ý cho nêu tên thì bỏ trang “Đối tác”."
+      ],
+      "sub": [
+        {
+          "heading": "Mẫu một trang việc đã làm (số ví dụ)",
+          "mau": [
+            "Việc: sơn lại khung và vách nhà xưởng, làm thầu phụ.\nKhối lượng: 1.200 m².\nThời gian: 12 ngày, tháng 8/2026.\nNgười làm: tám thợ, một giám sát.\nGiấy tờ: hợp đồng, biên bản nghiệm thu.\nẢnh: trước khi làm, đang làm, ngày bàn giao."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Lỗi hay gặp khi tự làm",
+      "bullets": [
+        "Nhận cả công trình trong khi chỉ làm một phần. Ghi đúng phần việc của mình thôi.",
+        "Dùng ảnh trên mạng, kiểu bắt tay hay quả địa cầu. Ảnh thật của xưởng, xe, người đang làm vẫn hơn, dù chỉ chụp bằng điện thoại.",
+        "Phóng to ảnh đã bị nén qua Zalo, Facebook. Ảnh phủ kín trang A4 cần cạnh dài từ 2.500 điểm ảnh, nên hãy xin ảnh gốc.",
+        "Cả trang toàn chữ, chỗ nào cũng như chỗ nào. Mỗi trang chọn một điều cho người ta nhớ rồi viết to lên, phần còn lại bớt đi.",
+        "Tiêu đề trang chỉ ghi “Nhân sự”. Viết thành câu có nghĩa thì hơn, ví dụ “Tám thợ hàn, nhận khung thép cao tới 12 m”.",
+        "Trang giới thiệu ghi 30 người, sơ đồ tổ chức cộng lại 27. Soát chéo số người, số máy, năm thành lập trước khi in.",
+        "Chữ và logo nằm sát mép, cắt giấy là mất. Lùi vào ít nhất 12 mm. Ảnh tràn lề thì làm dư 3 mm mỗi cạnh."
+      ]
+    },
+    {
+      "heading": "Danh sách chép gửi cho người làm hồ sơ",
+      "paragraphs": [
+        "Chép vào Zalo, điền tới đâu gửi tới đó. Dòng nào chưa có thì ghi “chưa có” để người làm biết mà hỏi."
+      ],
+      "after": [
+        "Muốn xem trang thật trông ra sao, mở bài [mẫu hồ sơ năng lực công ty xây dựng, nền móng](/mau-ho-so-nang-luc-cong-ty-hai-phong) hoặc [mẫu của công ty vận tải](/mau-ho-so-nang-luc-cong-ty-van-tai). Làm để đi đấu thầu thì đọc thêm bài [hồ sơ năng lực dự thầu](/ho-so-nang-luc-du-thau).",
+        "Tiệm ở An Dương, nhận [thiết kế hồ sơ năng lực tại Hải Phòng](/thiet-ke-ho-so-nang-luc), in màu và đóng quyển cho công ty khắp thành phố. Gửi danh sách trên qua Zalo 0966.228.133, tiệm xem rồi báo nên làm mấy trang."
+      ],
+      "mau": [
+        "Tên đầy đủ, tên viết tắt, mã số thuế, địa chỉ:\nĐiện thoại, email, người nhận việc:\nNhận làm những việc gì, cỡ lớn nhất từng làm:\nSố người: văn phòng, kỹ thuật, thợ:\nMáy, xe: tên, số lượng, của công ty hay đi thuê:\nViệc đã làm: tên việc, nơi làm, khối lượng, tháng xong, làm chính hay làm thầu phụ:\nKhách nào không muốn nêu tên:\nGiấy tờ gửi kèm: đăng ký kinh doanh, giấy phép, chứng chỉ:\nẢnh gửi kèm, gửi dạng tệp cho khỏi bị nén: xưởng, xe, người đang làm, công trình:\nLogo: có tệp gốc hay chỉ có ảnh:\nDùng để gặp khách, chào hàng hay kèm hồ sơ dự thầu:\nSố quyển cần in, hay chỉ lấy tệp PDF, ngày cần dùng:"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Hồ sơ năng lực với profile công ty có khác nhau không?",
+      "answer": "Phần lớn người ta gọi lẫn, đều là cuốn giới thiệu công ty. Thứ khác hẳn là phần năng lực, kinh nghiệm trong hồ sơ dự thầu, vì phần ấy phải kê theo mẫu của gói thầu."
+    },
+    {
+      "question": "Hộ kinh doanh, tổ thợ có cần hồ sơ năng lực không?",
+      "answer": "Cần khi hay chào việc cho công ty, trường học. Một tờ A3 gập đôi thành bốn trang là đủ: bìa, việc nhận làm, việc đã làm, giấy đăng ký kèm số điện thoại."
+    },
+    {
+      "question": "Tự làm bằng Word hay PowerPoint có được không?",
+      "answer": "Được, nhất là khi chỉ gửi qua email. Định đem in thì hỏi chỗ in về phần dư mép trước khi dàn trang. Làm xong xuất PDF rồi hãy gửi, vì tệp Word mở ở máy khác dễ nhảy dòng, đổi phông."
+    },
+    {
+      "question": "Có nên ghi doanh thu vào hồ sơ không?",
+      "answer": "Cuốn gửi rộng rãi thì không cần. Bên nào hỏi thì gửi riêng báo cáo tài chính, vì con số này đổi theo năm."
+    },
+    {
+      "question": "Bao lâu thì phải làm lại hồ sơ?",
+      "answer": "Không phải làm lại cả cuốn. Đổi địa chỉ, số điện thoại, giấy phép hoặc xong một việc lớn thì sửa trang đó rồi in thêm. Nhớ giữ tệp gốc."
+    }
+  ],
+  "serviceLink": {
+    "to": "/thiet-ke-ho-so-nang-luc",
+    "label": "Trang thiết kế hồ sơ năng lực tại Hải Phòng"
+  },
+  "lienQuan": [
+    "mau-ho-so-nang-luc-cong-ty-hai-phong",
+    "mau-ho-so-nang-luc-cong-ty-van-tai",
+    "ho-so-nang-luc-du-thau"
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "slug": "may-photocopy-bi-nhan-giay",
+  "duongDan": "photocopier-creased-or-curled-paper",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "Photocopier creasing or curling paper: try the paper and tray first",
+  "excerpt": "If paper creases, try a fresh ream, the tray guides, then another tray. If it curls, turn the stack over first. With tables for which side faces up and for thickness.",
+  "metaTitle": "Photocopier creasing or curling paper: what causes it",
+  "metaDescription": "If paper creases, load a new ream, set the guides to just touch it, try another tray. If it curls, turn the stack over. If all trays do it, call a technician.",
+  "date": "2026-12-28",
+  "image": "/anh/giay-ra-cuon-ong-may-photocopy.webp",
+  "imageAlt": "Ricoh MP 6055 photocopier with finished sheets rolled into tubes and bunched together in the output tray inside the machine",
+  "imageCaption": "Sheets coming out rolled into tubes and pushing into each other in the output tray.",
+  "readingTime": "6 min read",
+  "intro": [
+    "If your photocopier is creasing paper, take everything out of the tray, load paper from a freshly opened ream and make five test copies. If they are still creased, move that same stack to another tray and make five more.",
+    "When the sheets have no creases but come out curled or rolled up, start by turning the stack over in the tray. If it happens with every kind of paper and from every tray, suspect the machine. When you call a technician, remember to say which day it started."
+  ],
+  "tomTat": [
+    "If fresh paper stops the creasing, the old stack was to blame. Suspect the fuser, which presses the sheet with heat inside the machine, only when every kind of paper from every tray comes out creased.",
+    "Change one thing at a time. If you change two and the creasing stops, you won't know which one did it.",
+    "The tray guides should just touch the edges of the paper. Too tight or too loose, and thin paper creases easily.",
+    "Don't load paper that another machine has already printed on one side."
+  ],
+  "sections": [
+    {
+      "heading": "Creased or curled: how to tell from the sheet",
+      "paragraphs": [
+        "Creasing and curling are two different faults. Take a sheet that has just come out and lay it on a table. Sharp folds in the surface mean it is creased, or wrinkled as some people say. If the whole sheet bends evenly, as though it had just come off a roll, and the surface is still smooth, it is curled."
+      ],
+      "table": {
+        "head": [
+          "How the sheet comes out",
+          "Where to look first"
+        ],
+        "rows": [
+          [
+            "Creases running lengthways or at an angle",
+            "Fresh paper, the tray guides, another tray"
+          ],
+          [
+            "Only one edge folded over",
+            "Whether the guides are too tight, and whether the paper is damp or its edges were curled to begin with"
+          ],
+          [
+            "An even bend, some sheets rolled into a tube",
+            "Turn the stack over, then try fresh paper"
+          ],
+          [
+            "Crumpled up and stuck in the machine",
+            "Get the jammed paper out first, following the steps in [paper jam messages](/may-photocopy-bao-ket-giay)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Photocopier creasing paper: try these in order",
+      "image": {
+        "src": "/anh/khay-giay-ricoh-keo-ra.webp",
+        "alt": "Ricoh photocopier paper tray pulled out, with a stack of white paper in it and two green levers marked with arrows",
+        "caption": "Press the green lever in the direction of its arrow and hold it while you move the guide. Once the paper is in, push the guide back until it just touches the edge of the stack."
+      },
+      "steps": [
+        {
+          "title": "Load paper from a freshly opened ream",
+          "text": "Take all the old paper out and put it to one side, rather than stacking new paper on top of it. Fan the new stack before you load it, and don't fill the tray past the mark. Ricoh's manual says that damp paper and paper that is too thin both tend to crease."
+        },
+        {
+          "title": "Adjust the paper guides in the tray",
+          "text": "The guides are the bars that hold the edges of the stack. Push them in until they just touch the paper. Too tight and the edge folds, too loose and the paper feeds crooked. Either way, thin paper creases easily. If the guides have a lock (trays 2 and 3 on the MP 6002 and 7502), unlock it before you move them and lock it again afterwards. Close the tray gently, because a hard push shifts the guides."
+        },
+        {
+          "title": "Move that same stack to another tray",
+          "text": "Pick a tray that already holds the same size of paper. If the sheets come out flat from there, note the number of the tray that creases so you can tell the technician. Use the good tray while you wait."
+        },
+        {
+          "title": "Check which paper type the machine is set to",
+          "text": "Plain paper can also crease when its tray is set to thick paper on the machine. The section on paper type and thickness shows where to change this."
+        }
+      ],
+      "after": [
+        "If paper creases when it is fed from the bypass tray, the fold-out tray on the side of the machine, put in fewer sheets at a time. That advice comes from the manual for the MP 6503 to 9003."
+      ]
+    },
+    {
+      "heading": "Copies come out curled: turn the paper over first",
+      "paragraphs": [
+        "Work through these four steps in order. Make a few copies after each one, and stop there once the curl has gone. The first two are in the makers' manuals. The last two are our own way of testing."
+      ],
+      "image": {
+        "src": "/anh/giay-cuon-khay-ra-may-photocopy.webp",
+        "alt": "View straight into a photocopier's output tray, with about eight printed sheets rolled into tubes and piled on top of each other",
+        "caption": "A photo like this doesn't tell you whether the paper or the machine is to blame. Only testing does."
+      },
+      "steps": [
+        {
+          "title": "Turn the stack over in the tray",
+          "text": "Take the whole stack out, flip it over and put it back. If the sheets still curl, rotate the stack half a turn, so that its front edge is at the back, and try again. Don't flip or turn letterhead, or paper that can only be printed on one side."
+        },
+        {
+          "title": "Change to paper from a freshly opened ream",
+          "text": "Paper that is too damp can curl, and so can paper that is too dry. If a stack is already curled, smooth it flat before you load it."
+        },
+        {
+          "title": "Load less paper, then try thicker paper",
+          "text": "Put in a thin stack only. If the sheets still curl, borrow a few dozen sheets of slightly thicker paper and run those."
+        },
+        {
+          "title": "Try that same stack in another machine",
+          "text": "If it comes out flat there, the paper is less likely to be the cause, and you should look at your own machine instead."
+        }
+      ]
+    },
+    {
+      "heading": "Still curling with new paper: work out when it began",
+      "paragraphs": [
+        "A Ricoh MP 6055 in an office in An Duong turned out curled paper for months, copies and computer prints alike. Some days the sheets rolled into tubes and filled the tray. Everyone thought the paper was damp, but neither a new ream nor turning the paper over did any good.",
+        "The people who used the machine said the curling began the very day the support at the paper exit was taken off. With that part back on, the technician ran twenty or thirty test sheets and they came out straight, with a folded one only now and then. It took a few more days to finish the job.",
+        "Large photocopiers usually have a part that straightens the paper and a support where the paper comes out. If one of them is missing, the sheets curl easily. If your machine has just been moved, repaired or had anything taken off it, tell the technician straight away."
+      ]
+    },
+    {
+      "heading": "Set the right paper type and thickness",
+      "paragraphs": [
+        "Every tray has a setting on the display for the kind of paper in it, and the machine applies more or less heat to match. Toshiba's manual says that plain paper set as thick paper creases and jams easily. When thick paper is set as plain, the text may come off if you rub it with a finger.",
+        "Look for the g/m² (gsm) figure on the ream wrapper. In Vietnam people shorten it and just say 70 paper or 80 paper. Then go to the setting for your model:"
+      ],
+      "bullets": [
+        "IM 2500 to 6000: \"Settings\" > \"Tray/Paper Settings\" > \"Paper Size/Paper Type\", choose the tray, then press \"Paper Type/Thickness\".",
+        "MP 2555 to 6055: swipe the home screen to the left, press \"User Tools\" > \"Tray Paper Settings\", choose the \"Paper Type\" line for that tray, then make your choice under \"Paper Thickness\".",
+        "MP 6002, 7502: press the \"User Tools/Counter\" key, then \"Tray Paper Settings\", and again find the \"Paper Type\" line for that tray."
+      ],
+      "table": {
+        "head": [
+          "g/m² on the wrapper",
+          "IM 2500 to 6000, MP 2555 to 6055",
+          "MP 6002, 7502"
+        ],
+        "rows": [
+          [
+            "60 to 74",
+            "\"Plain Paper 1\"",
+            "\"Plain Paper\""
+          ],
+          [
+            "75 to 81",
+            "\"Plain Paper 2\"",
+            "\"Plain Paper\""
+          ],
+          [
+            "82 to 105",
+            "\"Middle Thick\"",
+            "\"Middle Thick\", but from 104 upwards \"Thick Paper 1\""
+          ],
+          [
+            "106 to 169",
+            "\"Thick Paper 1\"",
+            "\"Thick Paper 1\""
+          ]
+        ]
+      },
+      "after": [
+        "Press \"OK\" when you have chosen. The IM series shows the figures as well, for example \"75-81 gsm (Plain Paper 2)\". That is the factory setting on both the IM 2500 to 6000 and the MP 2555 to 6055. If your office uses 70 gsm paper, switch to \"Plain Paper 1\" and make five copies. If you see no difference, change it back.",
+        "When you print from a computer, the paper type chosen in the print job has to match the machine as well. Button names and positions may differ with the model and the language selected."
+      ]
+    },
+    {
+      "heading": "Which side of the paper faces up, by model",
+      "paragraphs": [
+        "Plain white paper prints whichever way up you load it. Letterhead and paper that prints on one side only have to go in the right way up, or the text lands on the back. The right way up depends on the model."
+      ],
+      "table": {
+        "head": [
+          "Model",
+          "Pull-out trays in the machine",
+          "Bypass tray on the side"
+        ],
+        "rows": [
+          [
+            "Ricoh IM 2500 to 6000, MP 2555 to 6055",
+            "Side to be printed faces up",
+            "Side to be printed faces down"
+          ],
+          [
+            "Ricoh MP 6001, 6002, 7502, 6503 to 9003",
+            "Side to be printed faces down",
+            "Side to be printed faces up"
+          ],
+          [
+            "Toshiba e-STUDIO 907",
+            "Side to be printed faces down",
+            "Side to be printed faces up"
+          ]
+        ]
+      },
+      "after": [
+        "This table is for one-sided printing. For two-sided printing on letterhead, load it the other way up on the IM series and the MP 2555 to 6055, and run one test sheet first.",
+        "On other models, look at the picture on the tray. If you aren't sure, put a pencil dot in one corner on the upper side of the top sheet and make one copy. You'll see which side the text comes out on."
+      ]
+    },
+    {
+      "heading": "Paper not to load, and how to store opened reams",
+      "bullets": [
+        "Paper with staples in it, foil and carbon paper: never load these. Ricoh's manual warns that they can cause a fire.",
+        "Reused paper that another machine has printed on one side, even if the other side is blank. Ricoh and Toshiba both say not to load it. The anti-stick powder on the printed side comes off on the feed rollers, and in time the machine picks up paper badly.",
+        "Paper made for inkjet printers, and thermal paper.",
+        "Paper that is damp, wavy, already folded or torn at the edges."
+      ],
+      "after": [
+        "Fold the wrapper of an opened ream shut and put the ream in a plastic bag. Lay it on a flat surface, somewhere dry and out of the sun. Don't stand it on end. If a tray won't be used for a long time, take the paper out and store that in the same way.",
+        "On damp spring days here the sheets can stick together, and the machine pulls in several at once. If that happens, see [printer pulling multiple sheets](/may-in-keo-nhieu-giay)."
+      ]
+    },
+    {
+      "heading": "When to leave it to a technician",
+      "paragraphs": [
+        "If every kind of paper from every tray comes out creased, suspect the fuser, also called the fusing unit. It uses heat and pressure to fix the toner to the paper. Just after the machine has been running it is very hot, so don't open it up to look. Only a check by a technician can tell you for certain whether that is the cause.",
+        "Copy this form into Zalo, Vietnam's most used messaging app. Fill it in and send it with a photo of a sheet that has just come out."
+      ],
+      "mau": [
+        "Photocopier model: [name on the front of the machine]\nPaper comes out: creased / curled / edge folded. Smudged toner as well: yes / no\nStarted: [date]. On that day: machine moved / repaired / part taken off [which part]\nWhich tray: [tray number] / every tray\nAlready tried: freshly opened ream / turning the paper over / another tray / another machine\nPrinting from a computer: same trouble / no trouble"
+      ],
+      "after": [
+        "Our Zalo number is 0966.228.133. We repair machines in the four wards of An Duong, An Hai, An Phong and Hong An, in Hai Phong."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is damp paper the reason my copies come out curled?",
+      "answer": "Sometimes it is and sometimes it isn't. You only find out by trying a freshly opened ream. If new paper still curls, think back to whether the machine was moved or had anything taken off it."
+    },
+    {
+      "question": "Card and thick paper come out curled. Is the machine faulty?",
+      "answer": "Not necessarily. Ricoh's manual says thick paper can still curl or pick up lengthways creases even when it is loaded correctly. Smooth it flat again. Remember to set the right \"Thick Paper\" grade for that tray."
+    },
+    {
+      "question": "70 gsm paper keeps creasing. Will 80 gsm paper fix it?",
+      "answer": "Not for certain. All the Ricoh machines on this page accept 70 gsm paper, so look first at damp paper, the guides and the paper setting. If it still creases, borrow a stack of 80 gsm paper and try that. Only buy a whole box once you have seen it come out flat."
+    },
+    {
+      "question": "My desktop printer curls the paper. What can I try?",
+      "answer": "The same things: turn the stack over, rotate it half a turn, then try paper from a freshly opened ream. On Brother laser printers such as the HL-L2321D and DCP-L2520D, also turn on \"Reduce Paper Curl\" in the printer settings on your computer. If it still curls, let the paper come out at the back of the printer. It is very hot inside the back cover, so keep your hands out. Just open the cover and print. When you've finished, close it until it clicks, because the printer can't print on both sides while it's open."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "may-photocopy-bao-ket-giay",
+    "may-in-keo-nhieu-giay",
+    "may-photocopy-bi-mo"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh MP 6002, 7502, 9002: When You Cannot Make Copies As Wanted (creased paper, folded edges, curling)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001044/0001044959/view/trouble/int/0015.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: Loading Paper into Paper Trays (guides, which side faces up)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/intro/int/0164.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Recommended Paper Sizes and Types (paper not to load, how to store paper)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/spec/int/paper.htm"
+    },
+    {
+      "ten": "Toshiba e-STUDIO 907, 1057, 1207: General Problems (wrong paper type setting, curled paper)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/13073/contents/09-009.htm"
+    },
+    {
+      "ten": "Brother HL-L2321D, DCP-L2520D: Curled or wavy (prints that come out curled or wavy)",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=hll2321d_as&faqid=faq00000233_031"
+    },
+    {
+      "ten": "Ricoh MP 6002, 7502, 9002: Changing the Paper Size in Trays 2 and 3 (locking the guides, creases when they are loose)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001044/0001044959/view/paper/int/0026.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001 to 9001: When You Have Problems Operating the Machine (which side faces up in the trays and the bypass tray)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037577/view/trouble/int/0014.htm"
+    },
+    {
+      "ten": "Ricoh MP 6503 to 9003: Loading Paper into the Bypass Tray (which side faces up, fewer sheets if the paper creases)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001062/0001062886/view/intro/int/bypass.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: Thick paper (creases along the sheet, flattening curled prints)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/intro/int/0180.htm"
+    }
+  ]
+}

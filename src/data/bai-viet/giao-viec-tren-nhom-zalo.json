@@ -1,0 +1,175 @@
+{
+  "slug": "giao-viec-tren-nhom-zalo",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Zalo",
+  "title": "Giao việc trên nhóm Zalo không trôi: cách ghi tin, nhận việc, báo xong",
+  "excerpt": "Khuôn tin giao việc chép dùng được, quy ước nhận việc và báo xong, cách gom việc còn dở mỗi tối. Dùng luôn nhóm đang có.",
+  "metaTitle": "Giao việc trên nhóm Zalo: cách ghi, cách nhắc để không sót",
+  "metaDescription": "Mỗi việc một tin, có mã số, nơi làm, giờ hẹn và tên một người. Nhận thì thả tim, xong thì nhắn mã. Kèm khuôn tin chép dùng và cách gom việc dở mỗi tối.",
+  "date": "2026-12-27",
+  "image": "/anh/tu-dong-hoa-danh-sach-viec.webp",
+  "imageAlt": "Danh sách sáu việc trong ngày xếp theo khu vực, có mã số, nơi làm, giờ hẹn và người nhận, việc 28 quá hẹn chưa ai nhận, màn hình dựng lại với tên giả",
+  "imageCaption": "Màn hình dựng lại, tên và số liệu là giả.",
+  "readingTime": "5 phút đọc",
+  "intro": [
+    "Giao việc trên nhóm Zalo hay trôi vì tin giao nằm lẫn trong chuyện trò, và không ai nói rõ là mình nhận. Muốn giữ được thì mỗi việc viết một tin, có mã số, nơi làm, giờ hẹn và tên một người. Nhận thì thả tim, xong thì nhắn lại mã số.",
+    "Các tin mẫu bên dưới lấy luôn việc trong danh sách ở đầu bài cho dễ theo."
+  ],
+  "tomTat": [
+    "Một tin một việc. Gộp hai việc vào một tin thì dễ sót việc sau.",
+    "Chưa ai thả tim thì việc đó coi như chưa giao.",
+    "Báo xong phải nói xong cái gì, đừng chỉ nhắn “ok”.",
+    "Mỗi tối gom việc còn dở thành một tin, ghi rõ ai đang giữ."
+  ],
+  "sections": [
+    {
+      "heading": "Vì sao việc nhắn lên nhóm hay trôi",
+      "paragraphs": [
+        "Hồi trước ở tiệm, việc được dặn miệng hoặc nhắn lên nhóm chung, lẫn với chuyện khác. Hai ngày sau hỏi lại thì không ai nhớ ai đã nhận.",
+        "Lỗi phần nhiều nằm ở cách viết tin. Nhắn “anh em xử lý giúp nhé” thì ai cũng tưởng người khác làm rồi."
+      ]
+    },
+    {
+      "heading": "Mẫu tin giao việc, chép dùng ngay",
+      "paragraphs": [
+        "Điền vào chỗ trong ngoặc vuông. Việc không phải mang gì thì bỏ phần “Mang”. Bảng dưới khung lấy bốn tin hay gặp rồi viết lại theo khuôn đó."
+      ],
+      "mau": [
+        "[Số]. [Làm gì]. Gặp [ai], [nơi]. [Giờ hẹn]. Mang [đồ]. [Tên] đi nhé."
+      ],
+      "table": {
+        "head": [
+          "Tin hay gặp",
+          "Thiếu gì",
+          "Viết lại"
+        ],
+        "rows": [
+          [
+            "“Máy in nhà chị Lan hỏng, qua xem nhé”",
+            "Hỏng kiểu gì, mấy giờ, ai đi",
+            "“31. Máy in kéo nhiều tờ một lúc. Gặp chị Lan, Đặng Cương. 8 giờ. Mang bánh kéo giấy. Tuấn đi nhé.”"
+          ],
+          [
+            "“Hôm nay lắp băng rôn cho trường đấy”",
+            "Trường nào, gặp ai, mang gì",
+            "“33. Lắp băng rôn cổng trường. Gặp thầy Hải, Đặng Cương. 9 giờ. Mang thang, dây. Tuấn đi nhé.”"
+          ],
+          [
+            "“Ai rảnh thì qua cô Nga đổ mực”",
+            "Không có tên ai, nên không ai nhận",
+            "“28. Đổ mực, vệ sinh máy. Gặp cô Nga, An Đồng. Sáng nay. Minh đi nhé.”"
+          ],
+          [
+            "“Anh Toàn cài scan, chị Hạnh đo biển, làm luôn nhé”",
+            "Hai việc chung một tin",
+            "“35. Cài scan về máy tính. Gặp anh Toàn, An Đồng. 10 giờ. Minh đi nhé.” Việc của chị Hạnh là tin riêng, số 36."
+          ]
+        ]
+      },
+      "after": [
+        "Việc nào quá hẹn mà chưa ai nhận, như số 28 trong ảnh đầu bài, thường bắt đầu từ kiểu tin “ai rảnh thì qua”.",
+        "Mã số đánh tăng dần, sang ngày mới đánh tiếp, để nhắc “31” là cả nhóm biết việc nào. Có ảnh tem máy, ảnh chỗ treo thì gửi ngay dưới tin giao, thợ biết đường mang đồ. Nhiều việc thì xếp theo khu vực, đi một vòng là hết."
+      ]
+    },
+    {
+      "heading": "Quy ước nhận việc và báo xong",
+      "paragraphs": [
+        "Nói trước với cả nhóm mấy điều này:"
+      ],
+      "bullets": [
+        "Nhận thì thả tim vào đúng tin đó. Cần đích danh một người thì gõ @ rồi chọn tên, người đó có thông báo riêng.",
+        "Xong thì nhắn mã kèm việc đã làm: “31 xong, thay bánh kéo giấy”.",
+        "Giao hàng thì nói đủ món gì, mấy cái, ai nhận: “Giao hai hộp mực, cô Nga nhận”.",
+        "Mới xong một phần thì báo phần đã xong, phần còn lại mở số mới.",
+        "Vướng thì nhắn vướng gì: “29 chờ hàng”. Người giao biết thì mới báo lại được cho khách."
+      ],
+      "after": [
+        "Tin chỉ có hai chữ “đã giao” thì chưa đóng việc được. Ở tiệm, tin nào không rõ giao món gì, ai nhận thì phải hỏi lại rồi mới đóng."
+      ]
+    },
+    {
+      "heading": "Tách nhóm việc khỏi nhóm trò chuyện",
+      "paragraphs": [
+        "Ở tiệm có hai nhóm. Một nhóm chỉ để giao và nhắc việc, một nhóm chỉ để báo xong. Nhờ vậy sáng ra kéo lên vài tin là thấy hết việc trong ngày.",
+        "Số tiền, công nợ của khách không đưa vào nhóm thợ. Chuyện trò thì để ở nhóm khác."
+      ]
+    },
+    {
+      "heading": "Nhắc hẹn, Ghim và nút Giao việc trong Zalo",
+      "bullets": [
+        "“Nhắc hẹn”: trên điện thoại, mở nhóm, bấm dấu ba chấm ở thanh gõ tin rồi chọn “Nhắc hẹn”, điền tên việc, thời gian, kiểu lặp lại, bấm “Tạo”. Hợp với việc có giờ cố định hoặc lặp lại hằng tuần, hằng tháng.",
+        "“Ghim”: bấm giữ một tin rồi chọn “Ghim”, tin đó nằm trên đầu nhóm. Ghim đúng một tin là danh sách việc hôm nay, sáng mai gỡ ra ghim tin mới.",
+        "“Giao việc”: có tài khoản thấy nút này trên Zalo máy tính, có tài khoản không. Thấy thì dùng được, có chỗ chọn người làm và đặt hạn. Không thấy thì dùng “Nhắc hẹn”."
+      ]
+    },
+    {
+      "heading": "Mỗi tối gom việc còn dở",
+      "paragraphs": [
+        "Tối soát lại danh sách một lượt: việc nào chưa báo xong, việc nào chờ hàng, việc nào chưa ai nhận. Viết thành một tin gửi vào nhóm giao việc.",
+        "Với danh sách ở đầu bài, tin đó là: “Còn dở: việc 28 chưa ai nhận, quá hẹn một ngày. Việc 29 chờ hàng, Tuấn giữ. Mai bốn việc, việc đầu 8 giờ.”"
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-bao-cao-ngay.webp",
+        "alt": "Tin báo cáo cuối ngày trên điện thoại có dòng việc còn dở: việc 28 chưa ai nhận, việc 29 chờ hàng, và dòng ngày mai bốn việc",
+        "caption": "Bản gửi riêng cho chủ thì thêm phần tiền và việc cần chủ quyết. Màn hình dựng lại, tên và số liệu là giả."
+      },
+      "after": [
+        "Việc đang chờ hàng thì ngày nào cũng phải có mặt trong tin này, gỡ ra là quên. Lời hứa với khách cũng là việc. Lỡ nhắn “mai em báo giá” thì mở luôn một số.",
+        "Phần tiền bán, tiền thu, ai còn nợ thì làm theo bài [mẫu báo cáo cuối ngày cho cửa hàng](/bao-cao-cuoi-ngay-cua-hang)."
+      ]
+    },
+    {
+      "heading": "Lúc nào nên để máy ghi và nhắc",
+      "paragraphs": [
+        "Hai, ba người, mỗi ngày vài việc thì làm tay theo khuôn trên là đủ. Khi người giao suốt ngày phải chép việc từ tin khách sang nhóm thì hãy tính tới máy.",
+        "Ở tiệm, máy đọc tin khách, ghi mỗi việc một dòng có mã rồi xếp theo khu vực. Sáng máy gửi danh sách trong ngày, đầu chiều nhắc những việc chưa ai nhận. Cử ai đi thì vẫn là chủ, máy không tự chỉ người. Phần máy đọc tin khách ra sao có ở bài [chatbot Zalo AI cho cửa hàng](/chatbot-zalo-ai-cho-cua-hang), việc nào giao được nữa thì xem trang [tự động hóa công việc văn phòng, cửa hàng](/tu-dong-hoa-doanh-nghiep-hai-phong).",
+        "Dùng máy cũng phải đặt luật cho nó. Nhắn dồn dập thì thợ bỏ không đọc, nhắc cả việc đã xong thì chẳng ai tin nữa. Ở tiệm, lời nhắc gom thành một tin, trước khi nhắc phải so với sổ và với tin của khách. Đêm và Chủ nhật thì để thợ nghỉ."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Việc cần hai người thì ghi thế nào?",
+      "answer": "Vẫn ghi tên một người chính, người kia ghi là đi cùng. Viết chung cho hai người thì người nọ dễ tưởng là việc của người kia."
+    },
+    {
+      "question": "Làm xong mà thợ không báo thì sao?",
+      "answer": "Tối hỏi một lượt theo mã số, ai trả lời thì mình ghi hộ. Hỏi đều mỗi tối thì người ta quen dần."
+    },
+    {
+      "question": "Có nên thêm khách vào nhóm việc không?",
+      "answer": "Không. Trong nhóm có tên, địa chỉ và việc của khách khác. Khách cần biết làm tới đâu thì nhắn riêng."
+    },
+    {
+      "question": "Thợ lớn tuổi, ngại gõ chữ thì sao?",
+      "answer": "Chỉ cần hai việc: thả tim khi nhận, nhắn một câu khi xong. Gửi tin thoại cũng được, người giữ danh sách chép lại."
+    },
+    {
+      "question": "Cuối tháng muốn xem lại đã làm những gì?",
+      "answer": "Đừng lục tin trong nhóm. Mỗi tối chép việc đã xong sang bảng tính, gồm mã, việc, nơi, người làm, ngày xong."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Trang tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng"
+  },
+  "lienQuan": [
+    "chatbot-zalo-ai-cho-cua-hang",
+    "bao-cao-cuoi-ngay-cua-hang",
+    "tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong"
+  ],
+  "nguon": [
+    {
+      "ten": "Nhắc hẹn trong nhóm (Zalo Help)",
+      "url": "https://help.zalo.me/huong-dan/chuyen-muc/tro-chuyen-nhom/huong-dan-tao-lich-hen-tren-zalo/"
+    },
+    {
+      "ten": "Ghim những tin nhắn quan trọng trong trò chuyện (Zalo Help)",
+      "url": "https://help.zalo.me/huong-dan/chuyen-muc/nhan-tin-va-goi/nhan-tin/huong-dan-ghim-nhung-tin-nhan-quan-trong/"
+    },
+    {
+      "ten": "Nhắc tên thành viên trong nhóm (Zalo Help)",
+      "url": "https://help.zalo.me/huong-dan/chuyen-muc/tro-chuyen-nhom/lam-sao-de-de-cap-den-ai-do-trong-nhom/"
+    }
+  ]
+}

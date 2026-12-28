@@ -1,81 +1,182 @@
 {
   "slug": "thi-cong-bat-decal-hop-tuyen-truyen-an-duong",
-  "title": "Thi công bạt, decal quảng cáo tại An Dương: hộp bốn mặt, băng rôn cổng, pano tường",
-  "category": "Bạt & decal",
-  "readingTime": "3 phút đọc",
-  "metaTitle": "Thi công bạt, decal quảng cáo tại An Dương, Hải Phòng | 0966 228 133",
-  "metaDescription": "Ảnh thật các hạng mục bạt tiệm vừa lắp: hộp bốn mặt đặt vỉa hè, băng rôn cổng Chúc mừng năm mới 2027, pano tường. Nhận thiết kế, in, căng khung, lắp đặt tại An Dương.",
-  "excerpt": "Vài hạng mục bên em vừa lắp cuối năm, toàn ảnh chụp tại chỗ. Sắp Tết, cửa hàng và cơ quan nào cần băng rôn, biển bạt, decal kính thì đo sớm cho kịp.",
+  "linhVuc": "in-bat",
+  "category": "Pano",
+  "title": "Pano tuyên truyền, hộp bạt bốn mặt trước cổng cơ quan, trường học",
+  "excerpt": "Ba kiểu pano hợp cổng cơ quan, trường học, khổ tiệm hay làm, chỗ nên đặt và cách thay bạt giữ khung. Ảnh chụp tại nơi lắp.",
+  "metaTitle": "Pano tuyên truyền cổng trường, cơ quan: khổ và chỗ đặt",
+  "metaDescription": "Pano tuyên truyền ở cổng trường, cơ quan hợp ba kiểu: tấm dọc 0,6 × 1,8 m, tấm ngang 2,35 × 1,8 m, hộp bốn mặt 1,05 × 1,8 m. Có ảnh đã lắp và cách thay bạt.",
+  "date": "2026-12-23",
+  "updated": "2026-12-27",
+  "image": "/bai-viet/thi-cong-bat-decal-hop-tuyen-truyen-an-duong/1.webp",
+  "imageAlt": "Hộp bạt tuyên truyền bốn mặt màu đỏ đặt trên vỉa hè, một mặt in tranh cổ động, mặt bên chỉ có chữ vàng cỡ lớn",
+  "imagePosition": "center 36%",
+  "readingTime": "6 phút đọc",
   "intro": [
-    "Ảnh trong bài đều chụp tại nơi lắp, sau khi đội thi công làm xong. Mỗi vị trí cần một cách làm riêng, nên trước khi in bên em luôn hỏi chỗ treo, kích thước và thời gian dùng."
+    "Pano tuyên truyền ở cổng cơ quan, trường học thường hợp ba kiểu: tấm dọc ốp cột, tấm ngang trên tường rào và hộp bạt bốn mặt. Khổ tiệm hay làm đều cao từ 1,8 đến 2,2 m.",
+    "Ảnh trong bài đều chụp tại nơi lắp. Khung sắt làm một lần, đợt sau đổi nội dung thì chỉ thay mặt bạt."
+  ],
+  "tomTat": [
+    "Chỗ chỉ có một hướng nhìn thì làm pano phẳng. Ngã ba, góc vỉa hè, sân rộng thì làm hộp bốn mặt.",
+    "Đừng để pano che biển tên, cột cờ và tầm nhìn của xe ra cổng.",
+    "Thay bạt giữ khung: đo lại từng mặt, in cả bộ một đợt.",
+    "Có logo nhà tài trợ thì logo không quá 20% diện tích tấm, và phải gửi hồ sơ về Sở Văn hóa, Thể thao và Du lịch trước khi treo."
   ],
   "sections": [
     {
-      "heading": "Hộp bốn mặt đặt ngoài trời",
+      "heading": "Kích thước pano tuyên truyền hợp với cổng",
       "paragraphs": [
-        "Khung dựng thành hộp, bốn mặt bọc bạt in. Đặt ở vỉa hè, ngã ba hay sân, đi hướng nào cũng đọc được nội dung. Cửa hàng dùng kiểu này để báo khai trương, khuyến mãi cũng hợp."
-      ]
-    },
-    {
-      "heading": "Băng rôn cổng",
-      "paragraphs": [
-        "Băng rôn căng trên khung, lắp vừa hai trụ cổng nên mặt chữ phẳng, không bị gió làm nhăn. Tấm Chúc mừng năm mới 2027 trong ảnh vừa lên cổng tối 23/12."
-      ]
-    },
-    {
-      "heading": "Khi nào làm bạt, khi nào dán decal?",
-      "bullets": [
-        "Bạt: diện tích lớn, treo ngoài trời, cần khung hoặc dây căng.",
-        "Decal: dán lên bề mặt phẳng như kính, cửa, mica, thùng xe, tem nhãn.",
-        "Mặt tiền cửa hàng thường dùng cả hai: biển bạt phía trên, decal trên kính."
-      ]
-    },
-    {
-      "heading": "Đặt làm cần gửi gì?",
-      "bullets": [
-        "Ảnh vị trí cần treo hoặc dán.",
-        "Kích thước ngang x cao, chưa đo được thì nhắn để bên em tư vấn.",
-        "Nội dung chữ, logo, ngày cần dùng."
+        "Khổ dưới đây lấy từ những tấm tiệm đã làm. Đo chỗ của mình xong thì dựa vào đây chọn kiểu."
       ],
+      "table": {
+        "head": [
+          "Kiểu",
+          "Khổ tiệm hay làm",
+          "Đặt ở đâu",
+          "Đọc từ hướng nào"
+        ],
+        "rows": [
+          [
+            "Tấm dọc, một hoặc hai mặt",
+            "0,6 × 1,8 m, 0,63 × 2,03 m, 0,55 × 2,19 m",
+            "Trụ cổng, cột dọc sân",
+            "Lối đi trong sân, trước cổng"
+          ],
+          [
+            "Tấm ngang",
+            "Chừng 2,35 × 1,8 m",
+            "Tường rào hai bên cổng",
+            "Ngoài đường nhìn vào"
+          ],
+          [
+            "Hộp bốn mặt",
+            "Mỗi mặt 1,05 × 1,8 m",
+            "Góc vỉa hè, lối rẽ, giữa sân",
+            "Cả bốn phía"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Hộp bạt bốn mặt: mỗi mặt một ý",
       "paragraphs": [
-        "Bên em gửi bản thiết kế để duyệt chữ và màu trước khi in."
+        "Hộp ở đầu bài là khung sắt bọc bốn tấm bạt rời, mép gập kín, bắt vít ở góc. Một mặt in tranh, mặt bên chỉ có chữ vàng to trên nền đỏ.",
+        "Dải dưới chân nên để màu trơn như vậy, vì chỗ đó mưa bắn bẩn và hay bị chân người chạm vào. Tranh với chữ dồn lên ba phần tư phía trên."
+      ],
+      "image": {
+        "src": "/anh/pano-hop-doc-via-he.webp",
+        "alt": "Hộp bạt tuyên truyền bốn mặt màu đỏ trên vỉa hè chụp từ bên kia đường, thấy hai mặt in tranh cổ động, phía sau là tường vẽ tranh",
+        "caption": "Ảnh thật, chụp từ bên kia đường. Hình còn rõ, chữ nhỏ dưới tranh thì phải lại gần mới đọc được."
+      },
+      "after": [
+        "Câu nào cần người đi xe đọc được thì dành hẳn cho nó một mặt, chữ to, mỗi hàng hai ba từ. Mặt có tranh để cho người đi bộ."
+      ]
+    },
+    {
+      "heading": "Tấm dọc trong sân trường",
+      "paragraphs": [
+        "Sân dài thì hợp dãy tấm dọc, mỗi cột một tấm. Dãy trong ảnh gắn vào cột thép dọc sân, đầu cột cắm cờ, đỏ xen xanh dương nên đi qua phân biệt được từng tấm."
+      ],
+      "image": {
+        "src": "/anh/day-pano-san-truong.webp",
+        "alt": "Dãy pano đứng gắn vào cột thép dọc sân trường, nền đỏ xen xanh dương, đầu mỗi cột cắm một lá cờ",
+        "caption": "Ảnh thật. Mỗi tấm một khẩu hiệu ngắn, huy hiệu ở trên, hình ở dưới."
+      },
+      "after": [
+        "Trường học hay làm về an toàn giao thông, an toàn trường học, tuyển sinh. Phường thì thêm chuyển đổi số. Mỗi tấm giữ một câu, cả dãy cùng cỡ chữ."
+      ]
+    },
+    {
+      "heading": "Băng rôn đặt trên đỉnh hai trụ cổng",
+      "paragraphs": [
+        "Cổng trụ thấp mà căng băng rôn lọt vào giữa thì xe cao bị vướng. Tấm trong ảnh có khung, mép dưới nằm ngang đầu trụ, nên lối xe còn cao bằng cả chiều cao trụ. Đo từ mặt lối đi lên đầu trụ trước, xem xe cao nhất hay vào có lọt không."
+      ],
+      "image": {
+        "src": "/bai-viet/thi-cong-bat-decal-hop-tuyen-truyen-an-duong/4.webp",
+        "alt": "Băng rôn nền đỏ hai dòng chữ vàng có khung đặt trên đỉnh hai trụ cổng xi măng, phía trên cắm năm lá cờ nhiều màu",
+        "caption": "Ảnh thật. Tấm bạt dài tới mép ngoài hai trụ, mặt phẳng nhờ có khung."
+      },
+      "after": [
+        "Làm kiểu này thì đo từ mép ngoài trụ bên này sang mép ngoài trụ bên kia. Treo lọt vào giữa thì đo khác, xem bài [kích thước băng rôn treo cổng](/bang-ron-treo-cong-kho-bao-nhieu)."
+      ]
+    },
+    {
+      "heading": "Đặt chỗ nào cho khỏi vướng",
+      "bullets": [
+        "Không che biển tên đơn vị, cột cờ, pano đã có sẵn.",
+        "Xe từ trong cổng đi ra phải nhìn thấy người trên đường. Đừng dựng tấm nào sát mép cổng, ngang tầm mắt người lái.",
+        "Gắn vào tường rào thì đừng vươn cao hơn rào, và xem rào có chịu nổi không. Quy chuẩn về bảng quảng cáo ngoài trời cũng yêu cầu hai điều này.",
+        "Đặt trên vỉa hè thì hỏi phường trước, chừa lối cho người đi bộ.",
+        "Chỗ học sinh hay chạy nhảy thì dặn đội thi công giữ chắc chân khung, bịt các góc nhọn."
+      ]
+    },
+    {
+      "heading": "Đổi nội dung: thay bạt, giữ khung",
+      "paragraphs": [
+        "Đo lại từng mặt trên khung thật, đừng lấy số trong tệp cũ. Khung hàn tay nên bốn mặt của một hộp chưa chắc bằng nhau.",
+        "Mỗi tấm in rộng hơn khung chừng 5 cm mỗi bên để gập ra sau, màu nền kéo tràn hết phần gập. Chữ và logo lùi vào trong, đừng để sát mép khung.",
+        "Hộp bốn mặt hay cả dãy tấm dọc thì in chung một đợt cho đều màu. Lắp xong ghi lại khổ từng mặt kèm một tấm ảnh, đợt sau có số mà đối chiếu."
+      ]
+    },
+    {
+      "heading": "Pano có logo nhà tài trợ",
+      "paragraphs": [
+        "Có doanh nghiệp tài trợ thì logo của họ đặt ở dưới cùng tấm pano, không quá 20% diện tích, theo Điều 27 Luật Quảng cáo. Pano 2,35 × 1,8 m thì phần đó to nhất bằng một ô 1,2 × 0,7 m.",
+        "Tấm có logo tài trợ thì phải gửi hồ sơ về Sở Văn hóa, Thể thao và Du lịch trước khi treo. Có kết quả của Sở rồi hãy in. Cổng cơ quan nhà nước càng phải hỏi trước, vì quy chế Hải Phòng xếp chỗ này vào khu vực không quảng cáo. Hồ sơ gồm gì xem bài [quy định treo băng rôn quảng cáo ở Hải Phòng](/treo-bang-ron-bien-quang-cao-hai-phong-can-biet). Tiệm đọc các văn bản này ngày 27/12/2026, quy định có thể thay đổi."
+      ]
+    },
+    {
+      "heading": "Đặt làm cần gửi gì",
+      "bullets": [
+        "Một ảnh thẳng, hai ảnh chéo chỗ đặt, đứng lùi ra hai ba mét.",
+        "Bề ngang và bề cao từng mặt. Có khung cũ thì đo khung.",
+        "Nội dung từng mặt gõ đủ dấu, logo bản gốc, mẫu đợt trước.",
+        "Ngày cần lắp, giờ nào sân vắng để đội thi công vào làm."
+      ],
+      "after": [
+        "Gửi qua Zalo 0966.228.133. Pano lớn thì tiệm dựng hình 3D để duyệt trước, xem cách làm ở bài [thi công quảng cáo tại Hải Phòng, từ hình 3D tới lúc lắp xong](/in-bat-thi-cong-quang-cao-hai-phong). Các món bạt khác có ở trang [in bạt quảng cáo tại Hải Phòng](/in-bat-hai-phong)."
       ]
     }
   ],
   "faqs": [
     {
-      "question": "Tiệm có thiết kế luôn không?",
-      "answer": "Có. Anh chị gửi nội dung, bên em lên mẫu để duyệt rồi mới in."
+      "question": "Pano cổng trường kích thước bao nhiêu?",
+      "answer": "Tiệm từng làm cả bộ bốn tấm dọc 0,63 × 2,03 m cho cổng trường. Tấm ngang gắn tường rào thì chừng 2,35 × 1,8 m. Ốp trụ thì đo bề rộng mặt trụ trước, pano hẹp hơn mặt trụ một chút mới gọn."
+    },
+    {
+      "question": "Thay nội dung có phải làm khung mới không?",
+      "answer": "Không, miễn khung còn thẳng và chắc. Khung vênh thì căng bạt lên bị nhăn, nên nắn lại trước khi đo."
+    },
+    {
+      "question": "Dán kính, dán xe thì dùng bạt hay decal?",
+      "answer": "Dùng decal. Bạt thì phải có khung hoặc dây để căng. Chỗ nào hợp loại nào có ở bài [nên in bạt hay dán decal](/chon-vat-lieu-in-bat-decal-ngoai-troi)."
     },
     {
       "question": "Có nhận lắp tận nơi không?",
-      "answer": "Có nhận lắp đặt quanh khu vực An Dương. Vị trí cao hoặc khung lớn thì cần xem chỗ trước."
+      "answer": "Có, nhận lắp khắp Hải Phòng. Khung lớn hoặc phải bắc thang cao thì tiệm tới xem chỗ trước rồi mới chốt."
     }
   ],
   "serviceLink": {
-    "to": "/dich-vu-in-an-quang-cao-an-duong",
-    "label": "Xem dịch vụ in ấn và quảng cáo"
+    "to": "/in-bat-hai-phong",
+    "label": "Trang in bạt quảng cáo tại Hải Phòng"
   },
-  "galleryTitle": "Ảnh chụp tại nơi lắp",
-  "image": "/bai-viet/thi-cong-bat-decal-hop-tuyen-truyen-an-duong/1.webp",
-  "imageAlt": "Hộp bạt bốn mặt đặt trên vỉa hè",
-  "gallery": [
-    {
-      "src": "/bai-viet/thi-cong-bat-decal-hop-tuyen-truyen-an-duong/2.webp",
-      "alt": "Băng rôn cổng Chúc mừng năm mới 2027"
-    },
-    {
-      "src": "/bai-viet/thi-cong-bat-decal-hop-tuyen-truyen-an-duong/3.webp",
-      "alt": "Hộp bạt nhìn từ hai mặt"
-    },
-    {
-      "src": "/bai-viet/thi-cong-bat-decal-hop-tuyen-truyen-an-duong/4.webp",
-      "alt": "Băng rôn chào mừng trên cổng"
-    },
-    {
-      "src": "/bai-viet/thi-cong-bat-decal-hop-tuyen-truyen-an-duong/5.webp",
-      "alt": "Pano bạt lắp trên tường sảnh"
-    }
+  "lienQuan": [
+    "in-bat-thi-cong-quang-cao-hai-phong",
+    "trang-tri-tet-cong-ty-co-quan",
+    "bang-ron-treo-cong-kho-bao-nhieu"
   ],
-  "date": "2026-12-23"
+  "nguon": [
+    {
+      "ten": "Luật Quảng cáo, văn bản hợp nhất 88/VBHN-VPQH, Điều 27, Công báo số 1243 + 1244 ngày 05/9/2025",
+      "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/8/45976/58538-1-20251243-124488-vbhn-vpqh.pdf"
+    },
+    {
+      "ten": "Quyết định 02/2020/QĐ-UBND của Hải Phòng, sửa quy chế quảng cáo ngoài trời, Điều 6 và Điều 8",
+      "url": "https://cdn.haiphong.gov.vn/gov-hpg/upload/website/congbao/vanban/02%20Q%C4%90QPPL%20-%20N.D.Q-S%E1%BB%ADa%20%C4%91%E1%BB%95i,%20b%E1%BB%95%20sung%201%20s%E1%BB%91%20%C4%91i%E1%BB%81u%20c%E1%BB%A7a%20Quy%20ch%E1%BA%BF%20qu%E1%BA%A3n%20l%C3%BD%20ho%E1%BA%A1t%20%C4%91%E1%BB%99ng%20qu%E1%BA%A3ng%20c%C3%A1o%20ngo%C3%A0i%20tr%E1%BB%9Di%20tr%C3%AAn%20%C4%91%E1%BB%8Ba%20b%C3%A0n%20TP%20(1)_932042312.doc"
+    },
+    {
+      "ten": "QCVN 17:2018/BXD về phương tiện quảng cáo ngoài trời, mục 2.2.1.8: bảng gắn vào hàng rào, tường rào",
+      "url": "https://kinhtexaydung.gov.vn/wp-content/uploads/2023/02/QCVN-17-2_636806378019108875.pdf"
+    }
+  ]
 }

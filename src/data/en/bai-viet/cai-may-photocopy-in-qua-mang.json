@@ -1,0 +1,255 @@
+{
+  "slug": "cai-may-photocopy-in-qua-mang",
+  "duongDan": "set-up-ricoh-network-printing",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "How to set up a Ricoh photocopier as a network printer, LAN or Wi-Fi",
+  "excerpt": "Find the IP address on the copier's screen, run the right installer on each computer and have each user print a page. Plus what to check if nothing comes out.",
+  "metaTitle": "Set up a Ricoh photocopier as a network printer: LAN, Wi-Fi",
+  "metaDescription": "Read the IP address on the copier's screen, get the PCL 6 driver for your model and choose Network. Type the IP address if it finds nothing, then print a page.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-may-photocopy-in-qua-mang-en.webp",
+  "imageAlt": "Drawing of a photocopier connected by network cable to a router, with three computers on the same router and the four things to get right numbered 1 to 4",
+  "imageCaption": "The first section goes through the four numbered points in order. This drawing is only an illustration.",
+  "readingTime": "7 min read",
+  "intro": [
+    "To set up a photocopier for network printing, first look up its IP address on the copier's own screen. Then run the driver installer for that model on each computer, and choose \"Network\" when it asks how the machine is connected. If the installer can't find the machine, type in the IP address you've just looked up.",
+    "You need to be signed in to the computer with an administrator account, or it won't install. If you want to scan from the photocopier to a computer, see [scanning from a Ricoh](/scan-ricoh-ve-may-tinh)."
+  ],
+  "tomTat": [
+    "If it printed yesterday but not today, compare the address on the photocopier's screen with the one set on the computer.",
+    "After installing, have the person who uses the computer print a page. We often find the wrong machine selected in the printer name box.",
+    "The photocopier doesn't need Wi-Fi of its own. Whichever router it's plugged into, the laptop must use the Wi-Fi from that same router."
+  ],
+  "sections": [
+    {
+      "heading": "Four things to get right before you install",
+      "paragraphs": [
+        "Check all four before you open the installer. The numbers match the drawing at the top of this page."
+      ],
+      "image": {
+        "src": "/anh/cam-day-mang-vao-may-photocopy.webp",
+        "alt": "White network cable plugged into the network port on the back of a photocopier, with an orange light on in the port and a USB B port above it",
+        "caption": "Use the port marked \"Ethernet\", not the square \"USB B\" port above it. When the port light is on, orange or green, the cable is connected. The light may be off while the machine is asleep."
+      },
+      "steps": [
+        {
+          "title": "A fixed IP address",
+          "text": "The IP address is the photocopier's house number on the network, something like 192.168.1.x. If it changes, nobody in the office can print. The third section explains how to keep it the same."
+        },
+        {
+          "title": "Network cable in, port light on",
+          "text": "Switch the machine off before you plug in the cable, following [the right way to switch it off](/may-photocopy-khong-len-nguon). If the port light doesn't come on once it's running again, push both ends of the cable back in or try another port on the Wi-Fi router."
+        },
+        {
+          "title": "Computers on the same network",
+          "text": "Cable or Wi-Fi, either will do, as long as the computer is on the same network as the photocopier. If there are several Wi-Fi names that look alike, check carefully which one you're using."
+        },
+        {
+          "title": "The driver for your exact model",
+          "text": "The driver is the software that lets the computer control the photocopier. Read the name on the front of the machine, for example MP 6055, and get the version for that name."
+        }
+      ]
+    },
+    {
+      "heading": "How to find a Ricoh photocopier's IP address",
+      "paragraphs": [
+        "\"Check Status\" is the button that shows the state of the machine, and it's in the bottom left corner. On the IM series and the MP 2555 to 6055 you tap it on the screen. On the MP 6054, 6002 and 7502 it's a physical key, and on some machines that key has only a symbol on it. The MP 6001 has no such button. Use \"System Status\" at the bottom edge of the screen instead."
+      ],
+      "table": {
+        "head": [
+          "Series",
+          "Press in this order"
+        ],
+        "rows": [
+          [
+            "IM 2500 to 6000 (new screen)",
+            "\"Check Status\" > \"Machine Information\""
+          ],
+          [
+            "MP 2554 to 6055",
+            "\"Check Status\" > \"Maintnc./Inquiry/Mach. Info\" tab"
+          ],
+          [
+            "MP 6002, 7502, 9002 (old screen)",
+            "\"Check Status\" > \"Maintnc./Enquiry/Mach. Info\" tab"
+          ],
+          [
+            "MP 6001, 7001, 8001, 9001 (old screen)",
+            "\"System Status\" > \"Machine Address Info\" tab"
+          ]
+        ]
+      },
+      "after": [
+        "On the page that opens, find \"Machine Address Info\" and copy down the number on the \"Machine IPv4 Address\" line. If you can't see it, the machine may be hiding it for security. Ask whoever looks after the machine.",
+        "Button names and positions can vary with the model and the language selected."
+      ]
+    },
+    {
+      "heading": "Why printing works one day and not the next",
+      "paragraphs": [
+        "As it comes from the factory, a Ricoh takes whatever address the router hands it, and the screen says \"Auto-Obtain (DHCP)\". When the router is restarted or replaced, the photocopier may be given a different number, while the computers keep sending jobs to the old one.",
+        "To stop the number changing, ask whoever looks after your network to reserve an address for the photocopier on the router. The other way is to set it by hand on the photocopier, and that too is best left to someone who knows networks. A number you set yourself must be outside the range the router gives out and must not be in use by any other machine. If two machines share a number, both will have trouble. Open the setting listed below, choose \"Specify\", type the number, copy the \"Subnet Mask\" exactly from a computer in the office, then press \"OK\"."
+      ],
+      "bullets": [
+        "IM series: \"Settings\" > \"System Settings\" > \"Network/Interface\" > \"IP Address (IPv4)\" > \"IPv4 Address Configuration\".",
+        "MP 2555 to 6055: \"User Tools\" (swipe the home screen to the left if you can't see it) > \"Machine Features\" > \"System Settings\" > \"Interface Settings\" > \"Machine IPv4 Address\".",
+        "MP 6002, 7502: \"User Tools/Counter\" key > \"System Settings\" > \"Interface Settings\" > \"Machine IPv4 Address\"."
+      ],
+      "after": [
+        "If the number hasn't changed and you still can't print, look at the cables. If a laptop had a network cable in it the other day and is now on Wi-Fi only, plug the cable back in and try printing."
+      ]
+    },
+    {
+      "heading": "Install the driver over the LAN with Ricoh's installer",
+      "paragraphs": [
+        "Open Ricoh's download page for your model: [IM 2500 to 6000](https://support.ricoh.com/bb/html/dr_ut_e/re2/model/im2500/im2500en.htm), [MP 2555 to 6055](https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp2595/mp2595en.htm), [MP 2554 to 6054](https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp2554/mp2554en.htm), [MP 6002, 7502, 9002](https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp6002_7502_9002/mp6002_7502_9002en.htm), [MP 6001 to 9001](https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp6001/mp6001en.htm). Choose your version of Windows and take the \"PCL 6 Driver\" file. Don't use a driver copied from an old USB stick or downloaded from a site you don't know."
+      ],
+      "steps": [
+        {
+          "title": "Double-click the file you downloaded",
+          "text": "If Windows blocks the file, stop and check that it really came from Ricoh's site. If it did and it's still blocked, take a screenshot and send it to us. When it opens, read the terms, then press \"Agree and Go to Next\"."
+        },
+        {
+          "title": "Choose \"Network\", press \"Next\"",
+          "text": "The installer searches the network for connected machines and shows them in a list."
+        },
+        {
+          "title": "Select the right machine, press \"Next\"",
+          "text": "If the office has two machines, go by the \"IP Address\" column. When the \"Printer Preference\" page appears, type a name in \"Printer Name\". To keep your old printer as the default, untick \"Set as default printer\". When it's finished, press \"Finish\"."
+        },
+        {
+          "title": "If it finds nothing, type the IP address",
+          "text": "When \"Network Connection Error\" appears (no machine found), press \"OK\", then \"Click if you cannot find the device\". Choose \"Specify device IP address\" and press \"Next\". Type the photocopier's address and press \"Search\". Once the machine shows up, press \"Next\" and carry on as in step 3."
+        }
+      ],
+      "after": [
+        "For fewer steps, use Ricoh Scan Setup, our own tool on the [downloads page](/download), for 64-bit Windows 10 and 11. Enter the IP address and press \"CÀI ĐẶT MÁY IN\" (Install printer). It fetches the driver from Ricoh's site by itself and prints a test page. After that, the photocopier is your default printer, set to A4 and one-sided. If Windows blocks this tool, stop there as well and send us a screenshot."
+      ]
+    },
+    {
+      "heading": "Add the printer manually using its IP address",
+      "paragraphs": [
+        "If the installer won't run, or still can't find the machine after you've typed the address, add the printer manually. Double-click the driver file so that it unpacks a folder called DISK1, press \"Cancel\" to leave the installer, then carry on in Windows 11:"
+      ],
+      "steps": [
+        {
+          "title": "Open the page for adding a printer",
+          "text": "Go to \"Settings\" > \"Bluetooth & devices\" > \"Printers & scanners\" and press \"Add device\". Wait until the line \"The printer that I want isn't listed\" appears, then press \"Add a new device manually\" next to it. On some computers it says \"Add manually\"."
+        },
+        {
+          "title": "Create a port for the IP address",
+          "text": "Choose \"Add a local printer or network printer with manual settings\" and press \"Next\". Under \"Create a new port:\" choose \"Standard TCP/IP Port\" and press \"Next\". Type the address in \"Hostname or IP address:\", untick the line that begins \"Query the printer\", and press \"Next\". If you're asked for the type of device, choose \"RICOH Network Printer C model\"."
+        },
+        {
+          "title": "Show Windows where the driver is",
+          "text": "Press \"Have Disk...\" > \"Browse...\", open the DISK1 folder and choose the file that ends in .inf. Select your exact model in the list and press \"Next\"."
+        },
+        {
+          "title": "Name it and print a test page",
+          "text": "Type a name for the printer and keep pressing \"Next\" until the last page. Press \"Print a test page\", then \"Finish\"."
+        }
+      ]
+    },
+    {
+      "heading": "Name it clearly, then let the user print something",
+      "paragraphs": [
+        "Don't keep the name the maker gave it, or an office with two machines will mix them up. Name it after the place where it stands, for example \"Photocopier floor 2\".",
+        "A test page isn't the end of the job. We once connected a photocopier for an office in An Duong. The test page came out normally, yet the customer told us they still couldn't print. A few minutes later they wrote again: it was working, they had picked the wrong printer. So have the person who sits at that computer open a file of their own and print it."
+      ],
+      "after": [
+        "A newly installed IM is set to print on both sides. For one-sided printing, open the printer's \"Printing preferences\", go to the \"Basic\" tab and set \"2 sided:\" to \"Off\"."
+      ]
+    },
+    {
+      "heading": "Installed but still not printing",
+      "paragraphs": [
+        "Look at the printer name box first, before you touch any cables."
+      ],
+      "table": {
+        "head": [
+          "What you see",
+          "What it means",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "The page comes out of another machine, or a box asks you to save a file",
+            "The wrong printer is selected",
+            "Choose the right name in the print window. Web browsers often remember the old printer"
+          ],
+          [
+            "The \"Data In\" light is neither on nor flashing",
+            "The job hasn't reached the photocopier",
+            "Check the cable and the network, and compare the IP addresses"
+          ],
+          [
+            "The \"Data In\" light flashes but no paper comes out",
+            "The machine has received the job",
+            "Read the photocopier's screen: no paper, wrong size, or a login needed. Sort that out, then wait. Don't send the job again"
+          ]
+        ]
+      },
+      "after": [
+        "\"Data In\" is the light that shows a job has arrived. It's at the bottom left of the control panel. On the MP 6001 and 6054 the words are printed beside it. The IM series and the MP 6055 and 7502 have only a small diamond symbol.",
+        "To compare the addresses, open \"Printers & scanners\", click the printer's name, then open \"Printer properties\" and the \"Ports\" tab. The ticked line should be a \"Standard TCP/IP Port\" with exactly the number on the photocopier's screen.",
+        "If the numbers differ, press \"Add Port\", choose \"Standard TCP/IP Port\", then press \"New Port\" and \"Next\". Type the correct number, continue to the end and press \"Close\". When you see that the tick has moved to the new port, press \"Apply\".",
+        "If the number is right and the machine still does nothing, an old print job may be blocking the way. Clear it as described in [printer not responding](/may-in-khong-nhan-lenh-in)."
+      ]
+    },
+    {
+      "heading": "Printing over Wi-Fi, or from a single computer",
+      "paragraphs": [
+        "The photocopier stays plugged into the router. Put the laptop on that same router's Wi-Fi and install exactly as above. To do without the cable altogether, the photocopier needs a Wi-Fi board, and on the IM series that's an optional extra.",
+        "If your room has its own router, the laptop may be on a different network and won't find the photocopier. In that case, ask a [network and Wi-Fi technician](/lap-camera-mang-wifi-an-duong) to run another cable or change the router's settings.",
+        "With one computer and no router, you can still print by running a network cable straight from the computer to the photocopier. The addresses then have to be set by hand at both ends, so it's best left to a technician.",
+        "If you get stuck, photograph the photocopier's screen and the computer's screen at that point. Send both to us on Zalo 0966.228.133 (Zalo is Vietnam's most used messaging app). We repair machines in the four wards of An Duong, An Hai, An Phong and Hong An (Hai Phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does one computer have to stay on as a server so everyone can print?",
+      "answer": "No. When the photocopier is on the network, each computer sends jobs straight to it. A computer only has to stay on if the printer is plugged into it by USB and shared from there."
+    },
+    {
+      "question": "Our office has five computers. Do I have to install it on all five?",
+      "answer": "Install it on every computer that needs to print. The photocopier's IP address is the same for all of them, so you only have to write it down once."
+    },
+    {
+      "question": "Ricoh's site has \"PCL 6 Driver\" and \"PCL6 Driver for Universal Print\". Which one do I need?",
+      "answer": "Take \"PCL 6 Driver\", which is made for your model. The Universal Print version works with many Ricoh models and suits places with several different machines."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "scan-ricoh-ve-may-tinh",
+    "may-in-khong-nhan-lenh-in",
+    "loi-may-in-chia-se-windows-11"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 to 6000: Installing the Printer Driver for Network Connection",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/driver/int/install_windows_standard.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Checking the Machine Status from the Control Panel (finding the IP address)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/intro/int/checkstatus.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: Checking Machine Status and Settings (finding the IP address)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/intro/int/0210.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: When Printing Does Not Start (job sent but nothing prints)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/printer_02.htm"
+    },
+    {
+      "ten": "Microsoft: Add or install a printer in Windows (Windows 11)",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/printer/add-or-install-a-printer-in-windows"
+    }
+  ]
+}

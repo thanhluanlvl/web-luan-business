@@ -1,0 +1,237 @@
+{
+  "slug": "ricoh-bao-loi-sc",
+  "duongDan": "ricoh-sc-error-codes",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "Ricoh SC error code: what to do before you call a technician",
+  "excerpt": "An SC code means a part isn't working as it should. Photograph it, restart properly once, and if it stays, send it to a technician. Plus a message to copy and two don'ts.",
+  "metaTitle": "Ricoh SC error code: how to read it and what to do first",
+  "metaDescription": "SC code on a Ricoh photocopier: photograph it, switch off, let the light go out, wait 10 seconds, restart once. If it returns, send a technician the photo.",
+  "date": "2026-12-28",
+  "image": "/anh/loi-sc121-may-photocopy.webp",
+  "imageAlt": "Ricoh photocopier screen showing Functional Problems and code SC121-00, with an instruction to turn the main power switch off and on",
+  "imagePosition": "center bottom",
+  "readingTime": "6 min read",
+  "intro": [
+    "When a Ricoh photocopier shows an SC code, photograph the screen first. Then switch the machine off at the power switch and wait until the power light has gone out completely. Give it at least ten seconds after that before you switch it back on. Ricoh's manual says this often gets the machine running again.",
+    "If the same code comes back, stop restarting it. Send a technician the photo of the code and a photo of the label on the machine. Then see which functions still work while you wait."
+  ],
+  "tomTat": [
+    "The last two digits are part of the code. Tell the technician SC121-00, not just 121.",
+    "If the screen says \"Press [Cancel]\", press it. You can use the remaining functions for now.",
+    "\"Paper Misfeed\" with a code starting with J is a paper jam, not an SC fault.",
+    "If there's smoke or a burning smell, pull the plug at once and don't switch the machine on again."
+  ],
+  "sections": [
+    {
+      "heading": "SC code on the screen: what each message means",
+      "paragraphs": [
+        "The machine in the photo at the top of this page is showing SC121-00. It has detected a fault. The message tells you to turn the main power switch off and on, and to call for service if the error appears again. The table covers the messages that come up most often."
+      ],
+      "table": {
+        "head": [
+          "The screen says",
+          "What it means",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "\"Functional Problems\"",
+            "A part is faulty and needs maintenance or repair",
+            "If the screen tells you to switch off and on, do that properly, once"
+          ],
+          [
+            "\"Service Call\"",
+            "The machine needs repairing",
+            "Switch it off and on once. If the message is still there, call a technician"
+          ],
+          [
+            "\"Press [Cancel] to cancel mode\"",
+            "Only one function is locked",
+            "Press \"Cancel\" and use the other functions for now"
+          ],
+          [
+            "\"Restart\", \"Press [Restart]\"",
+            "The machine has noticed a problem and wants to restart",
+            "Let the job in progress finish, then press \"Restart\". When the machine is back up, enter your settings again"
+          ],
+          [
+            "\"Shutting down... Please wait.\"",
+            "The machine is switching itself off. A Ricoh IM says this takes four minutes at most",
+            "Leave it alone until it has shut down completely. Don't switch it back on and don't pull the plug"
+          ]
+        ]
+      },
+      "after": [
+        "A full code is the letters SC, three digits, then two more digits. On an IM the message box also shows the machine's serial number, so photograph the whole box and the technician has everything."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-restart-ricoh.webp",
+        "alt": "Ricoh photocopier screen with a red Restart box that reads Functional problem detected, Press [Restart] after the current process, above a Processing bar",
+        "caption": "The \"Restart\" box comes without an SC code. When the \"Processing\" bar has finished, press \"Restart\" in the bottom right corner."
+      }
+    },
+    {
+      "heading": "Restart the photocopier properly, and only once",
+      "paragraphs": [
+        "If there's smoke, a burning smell or a strange noise, skip this part. Pull the plug at once, let the machine cool down and call a technician."
+      ],
+      "steps": [
+        {
+          "title": "Photograph the screen first",
+          "text": "The code disappears when you switch the machine off. Make sure the last two digits are clear in the photo before you touch the power switch."
+        },
+        {
+          "title": "Switch off at the main power switch",
+          "text": "Don't pull the plug. The machine needs time to shut itself down, so let it finish. The MP 6001, 7001, 8001 and 9001 are different. On those, press the round button under the word \"On\" first and wait until its light has gone out completely. Only then switch off the main power. See [how to switch off a Ricoh photocopier](/may-photocopy-khong-len-nguon)."
+        },
+        {
+          "title": "Wait until the power light has gone out completely",
+          "text": "Once it's out, wait at least ten seconds before going on."
+        },
+        {
+          "title": "Switch it on, then try copying and printing",
+          "text": "Make one copy from the glass and print one page from a computer. If both come out normally, carry on using the machine, but keep a note of the date and the code."
+        }
+      ],
+      "after": [
+        "If the code comes straight back, or the same one turns up a few days later, there's usually a real fault somewhere. At this point Ricoh's manual also tells you to call for service."
+      ]
+    },
+    {
+      "heading": "\"Paper Misfeed\" is a paper jam, not an SC fault",
+      "paragraphs": [
+        "A paper jam also stops the machine and brings up a red box, so people often report it as an SC error by mistake. The screen then says \"Paper Misfeed\" with a code starting with J. You can clear most of these yourself. Follow the pictures on the screen, or see [photocopier says paper jam](/may-photocopy-bao-ket-giay)."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-bao-ket-giay.webp",
+        "alt": "Ricoh photocopier screen showing Paper Misfeed, code J019, with a diagram of where the paper is stuck",
+        "caption": "A paper jam message, code J019, with a diagram marking where the paper is stuck. If this is what you see, you don't need a technician yet."
+      }
+    },
+    {
+      "heading": "Two places to check before you call",
+      "paragraphs": [
+        "Ricoh's support site lists two things you can check for yourself when the machine says \"Service Call\". They take a few minutes, and sometimes you won't have to call anyone."
+      ],
+      "image": {
+        "src": "/anh/may-photocopy-ricoh-bon-khay.webp",
+        "alt": "Ricoh MP 6054 photocopier with four paper trays. Copies stick out on the left, close to another machine",
+        "caption": "The output tray is on the left of the machine. Keep that side clear, and don't push it up against a wall or another machine."
+      },
+      "bullets": [
+        "Pull the paper tray right out, take out all the paper and load it again. Look into the space the tray came out of, in case a sheet has dropped inside, and don't load paper above the line.",
+        "Look around the output tray. If it's touching a wall or a desk, or a box or bin underneath is pushing it up, the machine can report an error."
+      ]
+    },
+    {
+      "heading": "What to send the technician",
+      "paragraphs": [
+        "Copy this into Zalo (Vietnam's most used messaging app) and fill it in. It tells the technician what to bring."
+      ],
+      "after": [
+        "The line about copying and printing is the most useful one. If copies come out badly but prints still look good, suspect the scanning section. If both are bad, suspect the printing section. The full test is on our [photocopier repair page](/sua-may-photocopy-an-duong)."
+      ],
+      "mau": [
+        "Ricoh model: [name on the front of the machine]\nThe screen shows: SC [three digits]-[two digits] (photo attached)\nAfter switching off and on once: cleared / still there\nCopying: works / doesn't work. Printing from a computer: works / doesn't work\nCounter reading: [number in the Counter menu]\nJust before this: toner refill / paper jam / machine moved / power cut"
+      ]
+    },
+    {
+      "heading": "Why you shouldn't look up the code and buy parts",
+      "paragraphs": [
+        "The same number can mean something different in the manual for each model. Lists of codes copied around the internet rarely say which model they're for, so it's very easy to buy the wrong part.",
+        "One code can also have several causes: a broken wire, a dirty sensor, a stiff motor, a faulty circuit board. On one machine showing SC670, the wiring was checked, then the circuit board, and the code was still there. The cause turned out to be a short circuit in the motor that winds the cleaning web, the roll of wiping material in the fuser. Ricoh itself puts more than ten codes, SC542, SC670 and SC672 among them, under one set of instructions for users, and says to call for service if they don't clear the code."
+      ],
+      "image": {
+        "src": "/anh/day-dut-khoi-giac-may-photocopy.webp",
+        "alt": "Bundle of wires inside a photocopier, with one blue wire broken away from its white connector",
+        "caption": "A blue wire broken off its connector inside a photocopier. The code can't show you this. Someone has to open the machine and trace the wires one by one."
+      },
+      "after": [
+        "Also tell the technician what was replaced last time, so that the same part isn't replaced again."
+      ]
+    },
+    {
+      "heading": "Two things not to do",
+      "sub": [
+        {
+          "heading": "Restarting again and again to finish a job",
+          "paragraphs": [
+            "On many Ricoh models, codes starting with 54 belong to the fuser, the hottest part of the machine. SC542, for example, means the fuser didn't get hot enough in the time allowed. If one of these codes is still there after one restart, stop completely. Don't try to finish the job."
+          ]
+        },
+        {
+          "heading": "Going into the technicians' service screen",
+          "paragraphs": [
+            "Some websites give the key combination that opens the service screen, so that you can clear the code. That screen holds the settings for temperature, speed and print position. Change one number by mistake and the machine gets worse. If you can't remember the old number, even a technician has to work it out again from the beginning.",
+            "As long as the fault is still there, a cleared code comes back after a few sheets."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "If you need the machine urgently",
+      "paragraphs": [
+        "If the screen lets you press \"Cancel\", you may still be able to print when copying has failed, or the other way round. If the machine has stopped completely, send the job to another printer in the office.",
+        "If the machine is rented, call the rental company first, and don't let another technician open it. If the whole office keeps having to wait for one machine, weigh up another repair against [renting a photocopier](/cho-thue-may-photocopy-an-duong).",
+        "We repair machines in the four wards of An Duong, An Hai, An Phong and Hong An (Hai Phong). Fill in the message from this page and send it to us on Zalo 0966.228.133."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "It shows an SC code but still copies. Can I keep using it?",
+      "answer": "If the screen lets you press \"Cancel\", you can use the remaining functions for now, but book a technician soon. If there's a burning smell, pull the plug at once and don't switch the machine on again. If the code has to do with the fuser, stop using it completely."
+    },
+    {
+      "question": "Prints from a computer look fine but copying shows an SC code. What's wrong?",
+      "answer": "Suspect the scanning section at the top of the machine first, because printing from a computer doesn't use it. If the code only locks the scanning section, you can still print while you wait for the repair."
+    },
+    {
+      "question": "The machine shows an SC code after a power cut. Is it serious?",
+      "answer": "Not necessarily. Switch it off and on once, the right way, and see whether the code comes back. Plug the machine straight into a wall socket. Ricoh says not to use an extension lead."
+    },
+    {
+      "question": "Can I clear an SC code myself?",
+      "answer": "The only thing you should do yourself is switch the machine off and on properly. Ricoh's technical manual lists fuser codes as ones the user can't clear. After the repair, the technician has to reset them in the machine."
+    },
+    {
+      "question": "Where do I find the model name for the technician?",
+      "answer": "It's on the front, near the screen, for example MP 6054. The full serial number is on the label at the back or on the side."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "may-photocopy-bao-ket-giay",
+    "may-photocopy-khong-len-nguon",
+    "may-photocopy-bi-mo"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 550/600: When a Message Appears and the Machine Cannot Be Operated",
+      "url": "https://support.ricoh.com/services/device/ccmanual/IM550/en-GB/trouble/int/message.htm"
+    },
+    {
+      "ten": "Ricoh MP series: When Messages Appear and the Machine Cannot Be Operated",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001058/0001058597/view/trouble/int/0007.htm"
+    },
+    {
+      "ten": "Ricoh Knowledge Base, article 286121: Resolving Service Call SC error code messages"
+    },
+    {
+      "ten": "Ricoh Australia, support FAQs: Why is my device displaying an SC service code?",
+      "url": "https://www.ricoh.com.au/support"
+    },
+    {
+      "ten": "Ricoh Pro 8200EX, 8210, 8220, Troubleshooting (TCRU/ORU): What Are SC Codes",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi/0001066/0001066857/VD2707xxx_03/D2707459.pdf"
+    },
+    {
+      "ten": "Ricoh IM 550/600: When the Machine Cannot Be Operated (power supply, extension leads)",
+      "url": "https://support.ricoh.com/services/device/ccmanual/IM550/en-GB/trouble/int/operate.htm"
+    }
+  ]
+}

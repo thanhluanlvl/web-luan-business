@@ -1,0 +1,205 @@
+{
+  "slug": "xem-so-dem-may-photocopy",
+  "duongDan": "read-ricoh-copy-counter",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "How to read the counter on a Ricoh photocopier and send the reading",
+  "excerpt": "Where to find the counter on Ricoh, Canon, Konica Minolta, Toshiba and Fujifilm copiers, how to photograph the Total line, and a message for the rental company.",
+  "metaTitle": "How to read the counter on a Ricoh photocopier: Total line",
+  "metaDescription": "Ricoh IM: press \"Settings\", then \"Counter\". Ricoh MP: press \"User Tools\", then \"Counter\". Take the number on the Total line, photograph it clearly and send it.",
+  "date": "2026-12-28",
+  "image": "/anh/man-to-counter-ricoh-en.webp",
+  "imageAlt": "Counter sheet from a Ricoh photocopier with the Total line circled in red and the serial number hidden. Notes on the right mark three things that must be readable: serial number, date and time, Total line",
+  "imageCaption": "Take the number on the \"Total\" line, circled in red. Redrawn sheet with example numbers.",
+  "readingTime": "4 min read",
+  "intro": [
+    "To read the counter on a Ricoh photocopier in the IM series, press \"Settings\", then \"Counter\". On the MP series, press \"User Tools\", or the \"User Tools/Counter\" key beside the screen, then choose \"Counter\". The number you want is on the \"Total\" line, which the screen usually calls \"Total Counter\".",
+    "If you want a sheet of paper to photograph and send, press \"Print Counter List\" on that same screen."
+  ],
+  "tomTat": [
+    "A photocopier counts printed sides: a one-sided print adds 1, and a sheet printed on both sides adds 2.",
+    "Take the \"Total\" line. Don't confuse it with \"Copy\", \"Print\" or \"Scan\".",
+    "Ask your rental company whether A3 counts as one copy or two, and have the answer written into the contract."
+  ],
+  "sections": [
+    {
+      "heading": "Where to find the counter on each model",
+      "image": {
+        "src": "/anh/phim-user-tools-counter-ricoh.webp",
+        "alt": "Screen and physical keys of a Ricoh MP 5002 photocopier",
+        "caption": "Ricoh MP 5002: the \"User Tools/Counter\" key is in the column on the far right."
+      },
+      "table": {
+        "head": [
+          "Machine",
+          "To see the number",
+          "To print it"
+        ],
+        "rows": [
+          [
+            "Ricoh IM series",
+            "\"Settings\", then \"Counter\"",
+            "\"Print Counter List\""
+          ],
+          [
+            "Ricoh MP with a touchscreen (2555 to 6055)",
+            "\"User Tools\" on the home screen (swipe left if you can't see it), then \"Counter\"",
+            "\"Print Counter List\", then \"Start\""
+          ],
+          [
+            "Ricoh MP with number keys beside the screen (6001, 6002, 6054, 7502)",
+            "The \"User Tools/Counter\" key, then \"Counter\"",
+            "\"Print Counter List\", then the \"Start\" key"
+          ],
+          [
+            "Konica Minolta bizhub",
+            "451i: \"Utility\", then \"Counter\". 754e: \"Counter\" at the top of the home screen. The overall figure is in the \"Total\" box",
+            "\"Print List\" (on the 754e you have to choose the paper), then the \"Start\" key"
+          ],
+          [
+            "Canon iR 2202",
+            "The counter key (\"Counter Check\" in the manual), pick a line, then \"OK\"",
+            "Photograph the screen instead"
+          ],
+          [
+            "Toshiba 2018A to 5018A",
+            "\"Counter\" on the home screen. The overall figure is on the \"Print Counter\" line",
+            "\"Print Out Total Counter\""
+          ],
+          [
+            "Toshiba 2329A, 2829A",
+            "\"USER FUNCTIONS\", \"INFORMATION\", \"COUNTER\", then \"TOTAL COUNTER\"",
+            "\"USER FUNCTIONS\", \"LIST\", then \"COUNTER\""
+          ],
+          [
+            "Fujifilm Apeos 4570, 5570",
+            "The gear button, \"Device Status\", then \"Billing Information\". The overall figure is at \"Total Impressions\"",
+            "Photograph the screen instead"
+          ]
+        ]
+      },
+      "after": [
+        "The entries for the last four brands come from the manufacturers' manuals. Button names and positions can differ with the model and the language the machine is set to."
+      ]
+    },
+    {
+      "heading": "Read the Total line, not the others",
+      "paragraphs": [
+        "\"Total\" is every side of paper the machine has printed, added up since it was new. \"Copy\" and \"Print\" are only part of that number, and \"Scan\" is the number of pages scanned.",
+        "A few Ricoh machines have an extra line called \"Prints\" (\"Print\" on the screen) right below \"Total\". We once compared two sheets from the same machine, printed nearly a month apart. \"Total\" had gone up, and \"Prints\" hadn't moved.",
+        "Ricoh IM C colour machines split it into two lines: \"Full Color Total\" for colour copies and \"Non-full Color Total\" for black and white. Get both in the photo."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-counter-ricoh.webp",
+        "alt": "Counter screen on a Ricoh photocopier with the Total Counter line, and the Print Counter List button in the bottom corner",
+        "caption": "\"Counter\" on a touchscreen machine: take the number on the \"Total Counter\" line. The figure in the picture has been changed."
+      }
+    },
+    {
+      "heading": "Double-sided adds two, but ask about A3",
+      "paragraphs": [
+        "A sheet printed on both sides adds 2, because the machine counts sides. Four pages combined on one side still add only 1.",
+        "For A3 it depends on the line you read. On the Canon iR 2202, the \"Total 1\" line counts a large sheet as 1 and the \"Total 2\" line counts it as 2. The Ricoh manuals we've opened don't say. Ask your rental company how many copies A3 counts as and which line they go by, then put that in the [rental contract](/mau-hop-dong-thue-may-photocopy).",
+        "To test it yourself, write down the \"Total\" on the screen and copy one A3 page on one side. Then open the counter again and see whether the number has gone up by 1 or by 2."
+      ]
+    },
+    {
+      "heading": "How to photograph the counter sheet clearly",
+      "bullets": [
+        "Lay the sheet flat and photograph it from straight above, in good light, with the whole \"Total\" line in the picture.",
+        "If you have two or more machines, write the name of the room in the corner of each sheet. The only identification printed on it is the serial number (\"Serial No.\").",
+        "Say in your message which day you took the photo. Some machines have a slow clock, so a sheet printed in the morning can show the day before on the \"Data of Today\" line. The count is still right."
+      ],
+      "after": [
+        "A photo of the Counter screen itself will do too, as long as the \"Total\" line is clear. The message in the next section is in Vietnamese, because it goes to your rental company. The English below it is for you to check what it says."
+      ]
+    },
+    {
+      "heading": "The message to send with the photo, in Vietnamese",
+      "mau": [
+        "Số đếm máy photo tháng [tháng]\nMáy: [tên máy, phòng đặt máy]\nTotal: [số ở dòng Total]\nNgày chụp: [ngày/tháng]\nẢnh gửi kèm, chỗ nào mờ nhắn mình chụp lại."
+      ],
+      "mauNghia": [
+        "Photocopier counter reading for [month]\nMachine: [model, and the room it's in]\nTotal: [the number on the Total line]\nDate of the photo: [day/month]\nPhoto attached. If any of it is blurred, message me and I'll take it again."
+      ]
+    },
+    {
+      "heading": "Working out the month's copies from the counter",
+      "paragraphs": [
+        "Take the previous reading away from this one and you have the number of copies made. Take away the allowance (định mức) as well, which is the number of copies the rent already covers, and you're left with the extra copies."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-chot-so-dem-en.webp",
+        "alt": "Photocopier counter screen with the Total line in yellow, next to a table that works out the number of copies for the month",
+        "caption": "The yellow line is the number to take, and the subtraction is on the right. \"Monthly allowance\" is the number of copies the rent covers, and \"Extra copies\" are the ones over it. Redrawn and translated screen, the figures are made up."
+      },
+      "after": [
+        "On the day the machine is delivered, photograph the counter as it stands and write the number into the handover record (biên bản giao máy). A delivered machine rarely starts at 0."
+      ]
+    },
+    {
+      "heading": "Networked machines rented from us need no photo",
+      "paragraphs": [
+        "Once a machine is on the network and set up, our software reads the number every day. If yours isn't on the network yet, please keep sending a photo.",
+        "We rent out photocopiers in four wards of Hai Phong: An Duong, An Hai, An Phong and Hong An. For the allowance and how the monthly reading works, see the [photocopier rental page](/cho-thue-may-photocopy-an-duong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does scanning add to the Total?",
+      "answer": "No. \"Total\" adds up printed sides and nothing else. Scanned pages have a line of their own."
+    },
+    {
+      "question": "Does printing the counter sheet add a copy?",
+      "answer": "It depends on the machine. Some also count the report sheets they print themselves. If you don't want to add any copies, photograph the screen."
+    },
+    {
+      "question": "What if I forget the photo one month?",
+      "answer": "Take it as soon as you remember, write the date clearly and ask your rental company how they'll work it out. The number keeps adding up, so no copies get lost."
+    }
+  ],
+  "serviceLink": {
+    "to": "/cho-thue-may-photocopy-an-duong",
+    "label": "Photocopier rental in An Duong"
+  },
+  "lienQuan": [
+    "mau-hop-dong-thue-may-photocopy",
+    "thue-hay-mua-may-photocopy",
+    "cach-dung-may-photocopy-ricoh"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 to 6000: Checking the Counter of the Machine",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/counter.htm"
+    },
+    {
+      "ten": "Ricoh MP 2554 to 6054: Counter (machines with physical keys and touchscreen machines)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001053/0001053552/view/intro/int/0308.htm"
+    },
+    {
+      "ten": "Ricoh IM 550, 600: Confirming the Counter for Each User (several pages combined still count as one)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001080/0001080399/view/setting/int/usercounter.htm"
+    },
+    {
+      "ten": "Canon iR 2202: Checking the Counter Information and Serial Number (large sizes count as 1 or 2)",
+      "url": "https://oip.manual.canon/USRMA-0468-zz-CS-enUS/contents/SS2202_basic_0084_viewingthecounter.html"
+    },
+    {
+      "ten": "Konica Minolta bizhub 451i: Checking Counters",
+      "url": "https://manuals.konicaminolta.eu/bizhub-451i/EN/contents/MA_04_01.html"
+    },
+    {
+      "ten": "Toshiba e-STUDIO2329A, 2829A: User’s Guide, pages 174 and 182",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/19153/eS2829A_OM_EN_0001.pdf"
+    },
+    {
+      "ten": "Toshiba e-STUDIO2018A to 5018A: MFP Management Guide, pages 128 to 131",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/16494/eS5018A_UFG_EN_0001.pdf"
+    },
+    {
+      "ten": "Fujifilm Apeos 4570, 5570: Quick User Guide, page 34 (reading taken from the machine's screen)",
+      "url": "https://asset-fb.fujifilm.com/www/fbmy/files/2025-11/2388eb5724bc5f9aadce65beca6f4e77/Apeos_5570_4570.pdf"
+    }
+  ]
+}

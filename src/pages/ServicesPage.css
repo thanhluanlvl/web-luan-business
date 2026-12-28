@@ -1,0 +1,12 @@
+.service-rows li { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: clamp(1.25rem, 4vw, 3.5rem); align-items: center; padding-block: clamp(1.5rem, 3vw, 2.25rem); border-top: 1px solid var(--line-strong); }
+.service-rows li:first-child { padding-top: 0; border-top: 0; }
+.service-row-photo { display: block; overflow: hidden; aspect-ratio: 3 / 2; background: var(--paper-2); }
+.service-row-photo img { width: 100%; height: 100%; object-fit: cover; }
+.service-rows h2 { font-size: var(--step-2); line-height: 1.25; }
+.service-rows h2 a:hover { color: var(--son); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+.service-rows p { max-width: 40rem; margin-top: 0.7rem; color: var(--ink-2); }
+.service-rows small { display: block; margin-top: 0.7rem; font-size: var(--step--1); font-weight: 600; }
+
+@media (max-width: 700px) {
+  .service-rows li { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,243 @@
+{
+  "slug": "gui-file-in-bat-khong-vo-hinh",
+  "linhVuc": "in-bat",
+  "category": "Tệp in",
+  "title": "File in bạt: gửi ảnh Zalo, Canva, Word thế nào để không vỡ hình",
+  "excerpt": "Loại tệp nào in được tới đâu, ảnh Zalo in rộng được mấy mét, cách tự tính độ nét, đặt trang Canva và ghi màu đỏ cho khỏi thâm.",
+  "metaTitle": "File in bạt cần bao nhiêu dpi, xuất từ Canva ra sao",
+  "metaDescription": "File in bạt tốt nhất là PDF hoặc tệp gốc đúng khổ, chữ đã thành nét. Ảnh Zalo gửi thường hay còn 1.280 điểm, in ngang 3 m là vỡ, nên gửi HD hoặc gửi kiểu tệp.",
+  "date": "2026-12-27",
+  "image": "/anh/so-do-anh-net-anh-vo.webp",
+  "imageAlt": "Hai tấm bạt đỏ vẽ cạnh nhau: bên trái là ảnh nhỏ kéo to nên chữ nhòe, nền lộ ô vuông, bên phải là tệp gốc chữ và hoa sen đều nét",
+  "readingTime": "7 phút đọc",
+  "intro": [
+    "File in bạt tốt nhất là PDF hoặc tệp gốc vẽ đúng khổ, chữ đã chuyển thành nét. Chỉ có ảnh thì anh chị gửi ảnh gốc, đừng gửi ảnh chụp màn hình.",
+    "Ảnh gửi Zalo kiểu thường hay về máy tiệm ở cỡ 1.280 × 960 điểm. In ngang 1 m thì còn 33 điểm mỗi inch. In ngang 3 m chỉ còn 11, đứng xa mấy bước vẫn thấy rỗ."
+  ],
+  "tomTat": [
+    "Chữ, logo vẽ bằng nét thì phóng to cỡ nào cũng không vỡ. Ảnh đặt trong tệp mà ít điểm thì vẫn vỡ.",
+    "Phông, băng rôn xem từ 3 m trở ra cần 30 đến 50 điểm mỗi inch ở khổ in thật.",
+    "Tự tính: lấy số điểm ảnh bề ngang chia cho số mét, rồi chia tiếp cho 39.",
+    "Đỏ cờ là C0 M100 Y100 K0. Pha thêm đen hay xanh thì in ra đỏ thâm."
+  ],
+  "sections": [
+    {
+      "heading": "File in bạt loại nào dùng được tới đâu",
+      "paragraphs": [
+        "Chữ và logo vẽ bằng nét thì phóng to cỡ nào cũng sắc. Ảnh chụp chỉ có chừng ấy điểm, kéo to ra là lộ ô vuông và răng cưa. Nhìn loại tệp đang có trong tay là đoán được in ra thế nào."
+      ],
+      "table": {
+        "head": [
+          "Anh chị đang có",
+          "Dùng được tới đâu",
+          "Cần làm thêm"
+        ],
+        "rows": [
+          [
+            "PDF xuất từ Corel, Illustrator",
+            "In được ngay, chữ và logo nét ở mọi khổ",
+            "Chuyển chữ thành nét, nhắn khổ in thật"
+          ],
+          [
+            "Tệp gốc CDR, AI",
+            "Tiện nhất khi còn phải sửa chữ, sửa màu",
+            "Gửi kèm phông và ảnh đặt trong mẫu"
+          ],
+          [
+            "Mẫu làm trên Canva",
+            "In được nếu tải về dạng PDF để in",
+            "Đặt trang đúng tỷ lệ ngang và cao"
+          ],
+          [
+            "Tệp PowerPoint, Word",
+            "Lấy được chữ để dựng lại đúng khổ",
+            "Gửi cả tệp, kèm logo và ảnh gốc"
+          ],
+          [
+            "Ảnh JPG, PNG cỡ gốc",
+            "Tùy số điểm ảnh, tính theo mục bên dưới",
+            "Gửi kiểu tệp, đừng cắt hay thu nhỏ"
+          ],
+          [
+            "Ảnh chụp màn hình, ảnh chụp tấm bạt cũ",
+            "Chỉ để xem mẫu",
+            "Gõ lại chữ, gửi logo riêng"
+          ]
+        ]
+      },
+      "after": [
+        "Đặt tên tệp có khổ, số tấm và mấy mặt, ví dụ `bang-ron-500x70cm-1-tam-1-mat.pdf`. Người nhận nhìn tên là biết in gì."
+      ]
+    },
+    {
+      "heading": "Ảnh gửi qua Zalo còn được bao nhiêu điểm",
+      "paragraphs": [
+        "Tiệm đo thử 514 ảnh lưu từ Zalo. Cỡ gặp nhiều nhất là 1.280 × 960 điểm, sau đó là 2.560 × 1.920. Ảnh gốc của điện thoại 12 triệu điểm thì rộng tới 4.032 điểm."
+      ],
+      "bullets": [
+        "Gửi kiểu tệp: trong khung chat chọn gửi tài liệu rồi tìm tới ảnh trong máy. Ảnh giữ nguyên cỡ gốc.",
+        "Gửi kiểu ảnh: đánh dấu “HD” trước khi bấm gửi. Tiện tay hơn, nhưng ảnh vẫn bị nén bớt.",
+        "Nhiều ảnh hoặc tệp nặng: đưa lên Google Drive, mở quyền xem cho người có đường dẫn, rồi gửi đường dẫn."
+      ],
+      "after": [
+        "Ảnh làm nền phông thì nên gửi kiểu tệp, đừng gửi kiểu ảnh."
+      ]
+    },
+    {
+      "heading": "Tự tính xem ảnh có đủ nét không",
+      "paragraphs": [
+        "Trên máy tính Windows, bấm chuột phải vào ảnh, chọn “Properties”, mở thẻ “Details” rồi đọc dòng “Width” (bề ngang). Lấy số ấy chia cho số mét bề ngang tấm bạt, rồi chia tiếp cho 39. Kết quả là số điểm mỗi inch ở khổ thật, thợ in gọi là dpi.",
+        "Ví dụ ảnh rộng 4.032 điểm in ngang 3 m: 4.032 chia 3 rồi chia 39, được khoảng 34. Vừa đủ cho tấm phông xem từ 3 m trở ra."
+      ],
+      "image": {
+        "src": "/anh/phong-hoi-nghi-hoi-truong.webp",
+        "alt": "Phông hội nghị nền ảnh phong cảnh và nông sản treo trước rèm nhung xanh lá, bên trái là tượng Bác, bên phải là bục phát biểu có hoa",
+        "caption": "Phông 4,8 × 2,5 m có ảnh phong cảnh làm nền. Cỡ này ảnh nền phải rộng chừng 5.700 điểm mới đạt mức 30."
+      },
+      "table": {
+        "head": [
+          "Tấm in, chỗ đứng xem",
+          "Điểm mỗi inch",
+          "Ảnh 1.280 điểm in rộng tới",
+          "Ảnh 4.032 điểm in rộng tới"
+        ],
+        "rows": [
+          [
+            "Standee, bạt đứng gần, 1 đến 3 m",
+            "50 đến 72",
+            "0,65 m",
+            "2 m"
+          ],
+          [
+            "Phông, băng rôn, 3 đến 10 m",
+            "30 đến 50",
+            "1 m",
+            "3,4 m"
+          ],
+          [
+            "Biển ngoài trời, xa hơn 10 m",
+            "20 đến 30",
+            "1,6 m",
+            "5,1 m"
+          ]
+        ]
+      },
+      "after": [
+        "Bề rộng in ghi trong bảng là theo mức thấp, tức là vừa đủ dùng. Hãng máy in khổ lớn khuyên cao hơn: 100 đến 150 khi đứng cách 1,5 đến 3 m, 50 đến 100 khi nhìn từ 6 m. Có bản to thì anh chị cứ gửi bản to.",
+        "Tiệm từng có một dải hoa rất nét ở tấm nhỏ, 81 điểm mỗi inch. Đem phóng sang phông 3 m thì còn 18, phải làm lại."
+      ]
+    },
+    {
+      "heading": "Làm mẫu bằng Canva, PowerPoint, Word",
+      "paragraphs": [
+        "Trang Canva rộng nhất chỉ 8.000 điểm, nên băng rôn 5 m không đặt được khổ thật. Cách làm là vẽ thu nhỏ năm lần, giữ đúng tỷ lệ ngang và cao."
+      ],
+      "steps": [
+        {
+          "title": "Đặt trang",
+          "text": "Tạo thiết kế theo cỡ tùy chỉnh, đơn vị cm. Băng rôn 5 × 0,7 m thành trang 100 × 14 cm, phông 3 × 1,8 m thành trang 60 × 36 cm."
+        },
+        {
+          "title": "Tải về",
+          "text": "Bấm “Chia sẻ”, “Tải xuống”, chọn loại tệp “PDF”, phần cài đặt sẵn chọn “In”. Máy còn hiện kiểu cũ thì chọn “PDF Bản in”. Đừng bật mục làm phẳng PDF, để chữ còn giữ được dạng nét."
+        },
+        {
+          "title": "Gửi",
+          "text": "Gửi PDF kiểu tệp, kèm một dòng: vẽ thu nhỏ năm lần, in ra ngang 5 m, cao 0,7 m."
+        }
+      ],
+      "after": [
+        "Mẫu có ảnh chụp thì đừng thu nhỏ tới mười lần. PDF để in của Canva xuất ở 300 điểm mỗi inch, phóng lên mười lần còn 30, chỉ vừa đủ cho phông xem từ xa. Phóng năm lần thì còn 60.",
+        "PowerPoint, Word thì gửi cả tệp, đừng chụp màn hình. Tiệm chép chữ thẳng từ tệp nên đỡ sai tên người, tên đơn vị. Ảnh chèn vào Word có thể đã bị giảm độ nét, anh chị gửi thêm ảnh gốc."
+      ]
+    },
+    {
+      "heading": "Màu đỏ in ra bị thâm thì xem lại dãy số",
+      "paragraphs": [
+        "Màn hình phát sáng nên lúc nào cũng rực hơn bạt. Máy in bạt pha màu từ mực xanh, hồng, vàng, đen, viết tắt là CMYK. Mẫu còn để hệ màu của màn hình (RGB) thì lên bạt dễ lệch, nhất là mảng đỏ."
+      ],
+      "image": {
+        "src": "/anh/day-muc-dau-phun-may-in-bat.webp",
+        "alt": "Sáu ống mực vàng, đen, xanh, hồng dẫn xuống đầu phun của máy in bạt khổ lớn",
+        "caption": "Sáu ống mực xuống đầu phun: vàng, đen, hai ống xanh, hai ống hồng. Mọi màu trên bạt đều pha từ bốn màu này."
+      },
+      "bullets": [
+        "Đỏ cờ: C0 M100 Y100 K0. Đừng pha thêm xanh hay đen.",
+        "Vàng: C0 M0 Y100 K0.",
+        "Chữ đen: chỉ K100, ba màu kia để 0.",
+        "Ảnh đặt trong mẫu: đổi sang CMYK trước khi xem màu, rồi soát lại các mảng tối vì chỗ đó dễ bết."
+      ],
+      "after": [
+        "Trong phần mềm, màu mang tên “Red” có thể là đỏ của màn hình, cũng có thể là đỏ để in. Bấm vào ô màu xem dãy số mới chắc. Canva bản miễn phí không tải được PDF hệ CMYK, nên anh chị tải bản thường rồi dặn tiệm màu nào phải giữ đúng."
+      ]
+    },
+    {
+      "heading": "Chữ trong tệp: chuyển thành nét, đừng đặt sát mép",
+      "paragraphs": [
+        "Máy nhận không có phông của anh chị thì chữ tự đổi sang phông khác, dấu chạy lung tung. Chuyển chữ thành nét là tránh được. Corel dùng lệnh “Convert to Curves” (Ctrl+Q), Illustrator dùng “Create Outlines”. Nhớ giữ lại một bản chưa chuyển, vì chữ đã thành nét thì không gõ sửa được nữa."
+      ],
+      "bullets": [
+        "Phông VNI, TCVN3 đời cũ hay rơi dấu, mất chữ “ư” lúc xuất PDF. Dùng phông Unicode.",
+        "Phóng to soát các chữ Ộ, Ị, Ạ, Ặ. Có phông bị nứt nét đúng ở mấy chữ này.",
+        "Ảnh có chữ nhỏ bị mờ thì gõ lại chữ. Phóng ảnh bằng AI, máy hay tự vẽ thêm dấu sai.",
+        "Tệp Corel nên lưu xuống bản thấp, ví dụ X7, cho nơi nhận dễ mở."
+      ],
+      "after": [
+        "Chữ sát mép sẽ khuất vào chỗ gập, chỗ luồn ống hoặc phần bọc ra sau khung. Băng rôn cao từ 70 cm trở xuống thì chữ cách mép trên, mép dưới ít nhất 7 cm. Luồn ống hay căng khung cần chừa thêm bao nhiêu thì xem bài [đóng khoen, luồn ống hay căng khung](/dong-khoen-luon-ong-hay-cang-khung). Tiệm in đúng khổ anh chị nhắn, không tự cộng thêm, nên ghi rõ con số đã gồm phần bọc hay chưa. Mới chỉ có số đo chỗ treo thì nói rõ là số đo, tiệm tính khổ in rồi báo lại."
+      ]
+    },
+    {
+      "heading": "Tin nhắn gửi kèm tệp",
+      "paragraphs": [
+        "Chép tin này, thay phần trong ngoặc vuông bằng nội dung của mình."
+      ],
+      "mau": [
+        "Gửi tiệm tệp PDF băng rôn [khai trương], vẽ thu nhỏ [năm lần], in ra ngang [5] m, cao [0,7] m, [1] tấm, một mặt, đóng khoen. Chữ đã chuyển thành nét. Nền đỏ C0 M100 Y100 K0. Ảnh sản phẩm gốc gửi kèm kiểu tệp."
+      ],
+      "after": [
+        "Chưa có tệp thì chỉ cần gõ nội dung, gửi logo và số đo, tiệm dàn mẫu cho anh chị duyệt. Gửi những gì cho đủ thì xem bài [in băng rôn tại Hải Phòng, đặt qua Zalo](/dat-in-bat-tai-hai-phong-qua-zalo). Khổ hay làm của băng rôn, phông, pano có ở trang [in bạt quảng cáo tại Hải Phòng](/in-bat-hai-phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "In bạt cần bao nhiêu dpi?",
+      "answer": "Phông và băng rôn xem từ 3 m trở ra thì 30 đến 50 dpi ở khổ thật, standee thì 50 đến 72. Để 300 dpi như in giấy thì phông 6 × 3 m thành tệp rộng hơn 70.000 điểm, mở rất chậm mà đứng xem không thấy khác."
+    },
+    {
+      "question": "Ảnh tải trên mạng có in bạt được không?",
+      "answer": "Phần lớn không đủ nét, vì ảnh trên web thường chỉ rộng một, hai nghìn điểm. Ảnh đủ to thì còn phải được phép dùng, nhất là ảnh có người và ảnh ghi bản quyền."
+    },
+    {
+      "question": "Thiết kế băng rôn bằng Canva có in được không?",
+      "answer": "Được, nếu đặt trang đúng tỷ lệ, tải PDF loại để in và nhắn khổ thật. Ảnh tự đưa lên Canva cũng phải đủ điểm như ảnh gửi rời."
+    }
+  ],
+  "serviceLink": {
+    "to": "/in-bat-hai-phong",
+    "label": "Dịch vụ in bạt quảng cáo tại Hải Phòng"
+  },
+  "lienQuan": [
+    "dat-in-bat-tai-hai-phong-qua-zalo",
+    "in-bat-chat-luong-cao-an-duong",
+    "dong-khoen-luon-ong-hay-cang-khung"
+  ],
+  "nguon": [
+    {
+      "ten": "HP, lưu ý khi in khổ lớn và bảng độ phân giải theo khoảng cách nhìn (tiếng Anh, 17/3/2026)",
+      "url": "https://www.hp.com/us-en/tech-takes/printing/how-to/large-format-printing-best-practices.html"
+    },
+    {
+      "ten": "Zalo, trang trợ giúp: gửi ảnh, video, tệp và chọn HD",
+      "url": "https://help.zalo.me/huong-dan/chuyen-muc/nhan-tin-va-goi/nhan-tin/gui-tin-nhan-da-phuong-tien-va-mien-phi-voi-zalo/"
+    },
+    {
+      "ten": "Canva, trang trợ giúp: giới hạn cỡ trang thiết kế (tiếng Anh)",
+      "url": "https://www.canva.com/help/resize/"
+    },
+    {
+      "ten": "Canva, trang trợ giúp: các loại tệp tải về, PDF để in (tiếng Anh)",
+      "url": "https://www.canva.com/help/download-file-types/"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "slug": "may-in-bi-ket-giay-an-duong",
+  "duongDan": "printer-paper-jam",
+  "linhVuc": "sua-may-in",
+  "category": "Printers",
+  "title": "Printer paper jam: how to clear it, even when you can't see any paper",
+  "excerpt": "How to get the paper out without tearing it, which cover each message points to, and where to look when the paper is gone but the printer still says it's jammed.",
+  "metaTitle": "Printer paper jam, or a jam message with no paper inside",
+  "metaDescription": "Paper jam? Cancel the job, let the fuser cool, hold both edges and pull evenly. Still says jammed with no paper? Look for scraps and shut the back cover fully.",
+  "date": "2026-12-28",
+  "image": "/anh/rut-giay-khoi-khay-may-in.webp",
+  "imageAlt": "A hand gripping the edge of a stack of paper and drawing it back out through the open front tray of a Canon LBP2900 printer",
+  "imagePosition": "center 45%",
+  "readingTime": "6 min read",
+  "intro": [
+    "When your printer has a paper jam, cancel the print job and let the fuser cool. Then hold the sheet by both edges and ease it out slowly, usually in the direction the paper travels. A sharp tug can easily tear it, and the scraps left inside are the hard part to get out.",
+    "If all the paper is out and the printer still says it's jammed, there is usually a scrap left inside, or the back cover isn't fully shut. That has its own section further down."
+  ],
+  "tomTat": [
+    "There's no need to unplug it yet. Brother says to leave the printer on for about ten minutes so the fan can cool it.",
+    "Piece torn paper together on a table. Any corner that's missing is still in the printer.",
+    "When the printer itself no longer shows an error but Windows still says \"Paper Jam\", restart the print service on the computer.",
+    "If you see smoke or smell burning, unplug the printer at once and stop trying to free the paper."
+  ],
+  "sections": [
+    {
+      "heading": "Read the message before you open a cover",
+      "paragraphs": [
+        "A small printer gives you just one line of text. The table lists the messages on Brother machines. Unless the jam is in the paper tray, let the printer cool for about ten minutes before you open it."
+      ],
+      "image": {
+        "src": "/anh/may-in-brother-bao-jam.webp",
+        "alt": "Small display on a Brother DCP-L2520D printer reading Jam 2-sided, a paper jam in the two-sided printing path",
+        "caption": "A Brother DCP-L2520D showing \"Jam 2-sided\": the paper is stuck in the two-sided printing tray or behind the back cover."
+      },
+      "table": {
+        "head": [
+          "Message",
+          "Where the jam is",
+          "What to open"
+        ],
+        "rows": [
+          [
+            "\"Jam Tray 1\"",
+            "The paper tray",
+            "Take the tray right out, then pull the paper free"
+          ],
+          [
+            "\"Jam Inside\"",
+            "Inside the body of the printer",
+            "Open the front cover and lift out the drum unit and toner cartridge"
+          ],
+          [
+            "\"Jam Rear\"",
+            "At the back, right by the fuser",
+            "Let it cool, open the back cover and pull the two blue tabs"
+          ],
+          [
+            "\"Jam 2-sided\"",
+            "The two-sided printing tray, or behind the back cover",
+            "Pull the two-sided tray out of the back of the printer, and look underneath the printer too. If there's no paper there, open the back cover"
+          ]
+        ]
+      },
+      "after": [
+        "The Canon LBP2900 has no display, so its message comes up on the computer. If the jammed machine is a photocopier, its screen shows a drawing with the spot marked A, B or C. In that case, see [photocopier paper jam messages](/may-photocopy-bao-ket-giay)."
+      ]
+    },
+    {
+      "heading": "How to clear a paper jam, step by step",
+      "paragraphs": [
+        "Take off rings, bracelets and necklaces before you put your hand inside, because there are high-voltage parts in there. Don't poke a knife, scissors or a screwdriver into the paper path."
+      ],
+      "image": {
+        "src": "/anh/canon-lbp2900-mo-nap.webp",
+        "alt": "Canon LBP2900 printer with its top cover open, the toner cartridge visible inside and the front tray folded down with paper in it",
+        "caption": "Open the top cover of a Canon LBP2900 and you see the toner cartridge. Lift that out first, and only then pull the paper."
+      },
+      "steps": [
+        {
+          "title": "Cancel the print job",
+          "text": "Delete it on the computer, or the printer will pull in the next sheet the moment you close the cover."
+        },
+        {
+          "title": "Let the fuser cool",
+          "text": "Brother says to leave the printer on for about ten minutes so the fan can cool it before you put your hand in. The fuser is the hottest part, right at the back of the printer."
+        },
+        {
+          "title": "Open the cover and lift out the toner cartridge",
+          "text": "On a small printer, take the toner cartridge out and wrap it up or put it somewhere dark, because the drum can't take strong light. On the Canon LBP2900 the cartridge has to come out before you pull the paper, even if the sheet is already sticking out of the output tray."
+        },
+        {
+          "title": "Hold both edges and pull evenly",
+          "text": "Pull slowly in the direction shown by the picture inside the printer, usually the way the paper travels. If it feels stiff, stop and look for another cover closer to that spot."
+        },
+        {
+          "title": "Piece the sheet back together",
+          "text": "If it tore, lay the pieces out on a table. Whichever corner is missing, go back and look for it inside the printer."
+        },
+        {
+          "title": "Close everything and print a test page",
+          "text": "Put the toner cartridge back and push it in as far as it goes. Then push every cover you opened shut until it clicks. Keep your hands and sleeves away from the rollers at the output tray, because they can start turning without warning."
+        }
+      ]
+    },
+    {
+      "heading": "Printer says paper jam but there's no paper",
+      "paragraphs": [
+        "You've opened it up, there isn't a sheet in sight and the message is still there. Work through these in order."
+      ],
+      "steps": [
+        {
+          "title": "Open the cover all the way and close it again",
+          "text": "On the Canon LBP2900 that means the top cover. Its manual says so clearly: if the message is still there after you've cleared the paper, open the cover and close it again."
+        },
+        {
+          "title": "Look for scraps",
+          "text": "Once the fuser has cooled, switch the printer off and unplug it. Shine a torch into the space where the paper tray goes, under the rollers and around the fuser, then check underneath the printer. One small scrap over a sensor is enough to make the printer think it's still jammed."
+        },
+        {
+          "title": "Close the back cover and two-sided tray again",
+          "text": "Push each one until it clicks. Brother even has a message, \"2-sided Disabled\", to tell you that one of the two isn't fully shut."
+        },
+        {
+          "title": "Check the Windows side",
+          "text": "When the printer is ready but the computer still says \"Paper Jam\", Windows is holding on to the old message. Stop the \"Print Spooler\" service and start it again. The steps are in [printer not responding](/may-in-khong-nhan-lenh-in)."
+        }
+      ],
+      "after": [
+        "If the message survives all that, suspect a dirty sensor, or a sensor lever that hasn't sprung back. Both are deep inside the printer, so leave them to a technician."
+      ]
+    },
+    {
+      "heading": "Printer keeps jamming: where to look first",
+      "paragraphs": [
+        "A single jam is over once the paper is out. If the same kind of jam keeps coming back, find it in this table."
+      ],
+      "image": {
+        "src": "/anh/con-lan-keo-giay-may-in.webp",
+        "alt": "A hand holding a rubber feed roller just taken out of a machine",
+        "caption": "A feed roller taken out for a closer look. Once the rubber is hard and smooth it slips, and paper goes in crooked or only part of the way."
+      },
+      "table": {
+        "head": [
+          "When it jams",
+          "Often caused by",
+          "Try first"
+        ],
+        "rows": [
+          [
+            "As soon as paper goes in",
+            "Damp paper, an overfilled tray, two or three sheets pulled in at once",
+            "Load fresh paper, and less of it"
+          ],
+          [
+            "Halfway through the printer",
+            "Scraps of paper, a toner cartridge that isn't seated properly",
+            "Look for scraps, take the cartridge out and refit it"
+          ],
+          [
+            "At the fuser, and the paper comes out creased",
+            "Paper that's too thin or curled, a worn fuser",
+            "Change the paper. If it still creases, call a technician"
+          ],
+          [
+            "Sheets pile up at the output tray",
+            "Curled paper, a full output tray",
+            "Clear some sheets from the output tray, and turn over the stack in the paper tray"
+          ],
+          [
+            "Only when printing on both sides",
+            "The back cover or two-sided tray isn't fully shut",
+            "Close both again, and print on one side for now"
+          ],
+          [
+            "Only from one tray",
+            "The paper size set on the machine doesn't match what's in the tray, or the paper is loaded the wrong way round",
+            "Correct the paper size, and turn the paper round"
+          ]
+        ]
+      },
+      "after": [
+        "If it jams because the printer pulls in several sheets, clearing the paper won't stop it happening again. The feeding has to be fixed as well. How to do that, and how to keep paper dry in the damp spring weather (nồm), is in [why a printer pulls several sheets at once](/may-in-keo-nhieu-giay)."
+      ]
+    },
+    {
+      "heading": "Small habits that mean fewer jams",
+      "bullets": [
+        "While the printer is running, don't add paper to the bypass tray or take any out. HP makes a point of warning about this.",
+        "Slide the tray in gently. Slam it and the paper guides get knocked out of place, so the paper goes in crooked.",
+        "When you change from A4 to A5 or A3, change the paper size on the machine at the same time.",
+        "For card or thin paper, choose the right paper type on the machine before you press print."
+      ]
+    },
+    {
+      "heading": "When to call a technician",
+      "paragraphs": [
+        "When paper is wound tightly into the fuser and a gentle pull doesn't shift it, leave it where it is. Do the same with a scrap that's too deep to reach. If you've changed the paper and it still jams in exactly the same place, a part has usually worn out.",
+        "Photograph the jam, the message and the label on the machine, then send the pictures to 0966.228.133 on Zalo, Vietnam's most used messaging app. We do [printer repair in An Duong](/sua-may-in-an-duong) and in three other wards of Hai Phong: An Hai, An Phong and Hong An."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I reuse a sheet that has just jammed?",
+      "answer": "No. A creased sheet is likely to jam again, and it leaves more bits of paper inside the printer."
+    },
+    {
+      "question": "How do I get toner off my hands or clothes?",
+      "answer": "Wash it off straight away with cold water. Canon says not to use hot water, because heat makes the toner stick fast and then it won't come out."
+    },
+    {
+      "question": "Which way should I pull jammed paper?",
+      "answer": "Follow the picture on the display or the label inside the printer. It's usually the way the paper travels. If the sheet has only gone a little way in, take the tray out and pull from the tray side. Canon warns that a hard tug can tear the paper and damage parts inside."
+    },
+    {
+      "question": "My printer jams all the time. Do I need a new one?",
+      "answer": "Usually not. The common causes are damp paper, a scrap left inside or a worn feed roller, and all of those can be fixed."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-in-an-duong",
+    "label": "Printer repair in An Duong"
+  },
+  "lienQuan": [
+    "may-in-keo-nhieu-giay",
+    "may-in-bao-het-giay",
+    "may-in-khong-nhan-lenh-in"
+  ],
+  "nguon": [
+    {
+      "ten": "Brother HL-B2080DW: Error and maintenance messages (in Vietnamese)",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hlb2080dw/vnm/html/GUID-D508418E-CC5B-42EE-8001-EFFA0AFD6A51_37.html"
+    },
+    {
+      "ten": "Brother HL-B2080DW: Paper jammed at the back of the machine (in Vietnamese)",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hlb2080dw/vnm/html/GUID-38CE579F-FE93-4C0F-9771-22365CB42492_40.html"
+    },
+    {
+      "ten": "Brother HL-B2080DW: Paper jammed in the 2-sided tray (in Vietnamese)",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hlb2080dw/vnm/html/GUID-B1BDD306-D4CC-4ECE-92A0-10016B97CCB4_42.html"
+    },
+    {
+      "ten": "Canon LBP2900 User's Guide, section on Paper Jams",
+      "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF"
+    },
+    {
+      "ten": "HP LaserJet Enterprise M406, M407 User Guide",
+      "url": "https://kaas.hpcloud.hp.com/pdf-public/pdf_2968165_en-US-1.pdf"
+    }
+  ],
+  "imageCaption": "A Canon LBP2900 that pulled in a whole stack. Open the top cover, lift out the toner cartridge first, then draw the paper back out through the tray slowly and evenly."
+}

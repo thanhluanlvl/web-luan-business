@@ -1,0 +1,269 @@
+{
+  "slug": "cai-lai-win-co-mat-du-lieu-khong",
+  "linhVuc": "sua-may-in",
+  "category": "Máy tính",
+  "title": "Cài lại Win có mất dữ liệu không? Những chỗ hay quên chép",
+  "excerpt": "Cài sạch thì ổ C trống trơn, ổ D thường còn. Bảng những thứ hay quên chép, cách giữ Zalo và khóa khôi phục trước khi giao máy cho thợ.",
+  "metaTitle": "Cài lại Win có mất dữ liệu không? Ổ C, ổ D và Zalo",
+  "metaDescription": "Cài lại Win kiểu xóa ổ C thì mất Desktop, Documents, Downloads và phần Zalo lưu trên máy. Ổ D thường còn. Xem bảng những thứ hay quên trước khi giao máy.",
+  "date": "2026-12-27",
+  "image": "/anh/so-do-o-c-o-d.webp",
+  "imageAlt": "Hình vẽ hai ổ: ổ C bị xóa trắng gồm Desktop, Documents, Downloads, tệp nhận qua Zalo, Windows; ổ D còn nguyên",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Cài lại Win có mất dữ liệu không là tùy kiểu cài. Cài sạch, tức là xóa ổ C, thì mất mọi thứ nằm trên ổ C, kể cả tệp để ngoài màn hình và tin nhắn Zalo lưu trên máy. Ổ D thường còn nguyên, trừ khi thợ chọn nhầm ổ hoặc ổ đang mã hóa mà không có khóa khôi phục.",
+    "Soát một lượt theo bảng dưới đây trước khi giao máy, kể cả khi anh chị nghĩ trong máy không có gì."
+  ],
+  "tomTat": [
+    "Desktop, Documents, Downloads đều nằm ở ổ C, trừ khi anh chị đã tự chuyển sang ổ D.",
+    "Máy chỉ có một ổ C thì cài sạch là trống hết, phải chép ra ổ rời trước.",
+    "Zalo đăng nhập lại được, nhưng ảnh và tệp cũ chưa tải về thì có khi không lấy lại được.",
+    "Máy đang bật \"Device encryption\" thì lấy khóa khôi phục xong rồi mới cài."
+  ],
+  "sections": [
+    {
+      "heading": "Mỗi kiểu cài mất một kiểu",
+      "paragraphs": [
+        "Người ta gọi chung là \"cài lại Win\", nhưng có bốn kiểu, mất nhiều mất ít khác hẳn nhau."
+      ],
+      "table": {
+        "head": [
+          "Kiểu cài",
+          "Còn lại",
+          "Mất"
+        ],
+        "rows": [
+          [
+            "Cài đè, giữ cả phần mềm",
+            "Tệp, phần mềm, cài đặt",
+            "Thường không mất gì, vẫn nên chép trước"
+          ],
+          [
+            "\"Reset this PC\", chọn \"Keep my files\"",
+            "Tệp của anh chị",
+            "Phần mềm và driver cài thêm, các cài đặt đã chỉnh"
+          ],
+          [
+            "Cài sạch, xóa ổ C",
+            "Ổ D, nếu không ai đụng tới",
+            "Mọi thứ trên ổ C"
+          ],
+          [
+            "Lắp ổ mới, cài Windows lên đó",
+            "Mọi thứ, nằm trên ổ cũ",
+            "Không mất, nhưng phải chép sang ổ mới"
+          ]
+        ]
+      },
+      "after": [
+        "Câu cần hỏi thợ là có xóa ổ C không. Máy chậm hoặc dính mã độc thì hay phải cài sạch, nên cứ chuẩn bị như thể ổ C sẽ trống trơn."
+      ]
+    },
+    {
+      "heading": "Những thứ hay quên nằm trong ổ C",
+      "paragraphs": [
+        "Đây là bảng cho máy sắp cài sạch. Soát từng dòng, dòng nào không dùng thì bỏ qua."
+      ],
+      "table": {
+        "head": [
+          "Thứ cần giữ",
+          "Nằm ở đâu",
+          "Giữ lại bằng cách nào"
+        ],
+        "rows": [
+          [
+            "Tệp làm việc, ảnh",
+            "Desktop, Documents, Downloads, Pictures",
+            "Chép nguyên cả bốn thư mục ra ổ rời"
+          ],
+          [
+            "Tệp nhận qua Zalo",
+            "`Documents\\Zalo Received Files`",
+            "Chép cả thư mục"
+          ],
+          [
+            "Mật khẩu, trang đã lưu trong Chrome, Edge",
+            "Trong hồ sơ trình duyệt ở ổ C",
+            "Bật đồng bộ bằng tài khoản, mở máy khác xem đã đủ chưa"
+          ],
+          [
+            "Thư cũ trong Outlook",
+            "`Documents\\Outlook Files`, tệp đuôi .pst",
+            "Đóng Outlook rồi mới chép"
+          ],
+          [
+            "Dữ liệu phần mềm kế toán, kê khai",
+            "Mỗi phần mềm một chỗ, nhiều khi ngay ổ C",
+            "Sao lưu bằng chính phần mềm đó, chép tệp sao lưu ra ngoài"
+          ],
+          [
+            "Chữ ký số",
+            "Khóa nằm trong USB, phần mềm nằm trên máy",
+            "Giữ kỹ USB, cài lại phần mềm của hãng chữ ký số"
+          ],
+          [
+            "Phông chữ cài thêm",
+            "`C:\\Windows\\Fonts`",
+            "Chép các phông đang dùng, nhất là bộ .VnTime"
+          ]
+        ]
+      },
+      "after": [
+        "Lấy điện thoại chụp thêm màn hình Desktop và danh sách phần mềm trong \"Settings\" > \"Apps\". Cài xong nhìn ảnh mà cài lại, khỏi phải nhớ."
+      ]
+    },
+    {
+      "heading": "Cài lại Win có mất dữ liệu Zalo không",
+      "paragraphs": [
+        "Phần lưu trên máy tính thì mất. Đăng nhập lại, Zalo chỉ hiện tin nhắn từ lần đăng nhập mới trở đi. Đồng bộ từ điện thoại sang thì lấy về được những tin gần đây, tin cũ chưa chắc đủ.",
+        "Ảnh và tệp thì không chắc. Thứ gì gửi đã lâu mà chưa tải về, Zalo báo hết hạn hoặc không tồn tại."
+      ],
+      "image": {
+        "src": "/anh/man-tep-zalo-het-han.webp",
+        "alt": "Khung chat Zalo dựng lại: tệp PDF ghi File không tồn tại, ô ảnh bên dưới ghi Ảnh không tồn tại",
+        "caption": "Tệp để lâu không tải về thì chỉ còn dòng báo như vậy. Màn hình dựng lại, có lúc Zalo ghi là đã hết hạn."
+      },
+      "bullets": [
+        "Chép thư mục `Documents\\Zalo Received Files`. Không thấy thì mở \"Cài đặt\" của Zalo, vào \"Tin nhắn\", xem dòng \"File được lưu tại thư mục:\".",
+        "Bấm hình bánh răng của Zalo, trỏ vào \"Dữ liệu\" rồi \"Khác\". Thấy \"Xuất dữ liệu\" thì xuất ra ổ rời, cài xong dùng \"Nhập dữ liệu\" đưa về. Có máy không hiện mục này.",
+        "Mở Zalo trên điện thoại, tìm thử vài đoạn chat quan trọng xem còn không."
+      ],
+      "after": [
+        "Tệp đã báo hết hạn thì xem bài [file Zalo hết hạn, tìm lại ở đâu trước](/file-zalo-het-han)."
+      ]
+    },
+    {
+      "heading": "Ổ D thường còn, trừ hai trường hợp",
+      "paragraphs": [
+        "Bộ cài Windows chỉ xóa phân vùng nào người cài chọn xóa. Chọn đúng phân vùng chứa Windows thì ổ D còn nguyên."
+      ],
+      "sub": [
+        {
+          "heading": "Ổ C và ổ D nằm chung một ổ cứng",
+          "paragraphs": [
+            "Lúc cài, màn hình không ghi chữ C, D mà ghi \"Disk 0 Partition 1\", \"Disk 0 Partition 2\". Bộ cài Windows 10 thì ghi \"Drive 0\". Hướng dẫn cài sạch của Microsoft bảo xóa hết các phân vùng trên \"Disk 0\". Máy có một ổ cứng chia đôi mà làm y như vậy thì ổ D mất theo.",
+            "Máy có hai ổ cứng riêng thì tắt máy, rút điện rồi tháo dây ổ chứa dữ liệu trước khi cài. Ổ không cắm thì không xóa nhầm được. Không quen mở máy thì nhờ thợ làm bước này."
+          ]
+        },
+        {
+          "heading": "Ổ đang bị mã hóa",
+          "paragraphs": [
+            "Máy thiết lập bằng tài khoản Microsoft có thể đã tự bật \"Device encryption\", và khi bật thì khóa cả ổ D. Cài lại Windows xong, ổ D hỏi khóa khôi phục, không có thì không mở được.",
+            "Vào \"Settings\" > \"Privacy & security\" (Windows 10 là \"Update & Security\") xem \"Device encryption\" đang bật hay tắt. Đang bật thì mở `aka.ms/myrecoverykey` bằng đúng tài khoản Microsoft của máy, chép dãy số khóa ra giấy, cất chỗ khác rồi mới cài. Máy đăng nhập bằng tài khoản cơ quan thì hỏi người quản trị lấy khóa.",
+            "Máy chạy Windows Pro thì bấm Start, gõ \"BitLocker\", mở \"Manage BitLocker\". Bảng đó kể từng ổ đang khóa hay không."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Có Google Drive, OneDrive cũng phải xem lại",
+      "paragraphs": [
+        "Thư mục đồng bộ chạy hai chiều. Xóa một tệp trên máy thì bản trên mạng mất theo, xóa trên mạng thì máy cũng mất. Lỡ xóa thì tìm trong Thùng rác của Google Drive, để quá 30 ngày là bị xóa hẳn.",
+        "Trước khi cài, mở Drive bằng điện thoại xem tệp sửa hôm nay đã lên chưa. Chưa thấy là máy chưa đồng bộ xong."
+      ]
+    },
+    {
+      "heading": "Chép xong phải mở thử",
+      "paragraphs": [
+        "Ổ kêu lạch cạch, hoặc đang chép mà đứng hẳn thì tắt máy, mang ra thợ. Đừng cố chép tiếp, càng cố càng dễ mất phần còn đọc được."
+      ],
+      "steps": [
+        {
+          "title": "Chép ra ổ rời",
+          "text": "Dùng ổ cứng cắm ngoài hoặc USB. Chép sang ổ D thì bản sao vẫn nằm trong chiếc máy sắp cài."
+        },
+        {
+          "title": "So hai bên",
+          "text": "Bấm chuột phải vào từng thư mục, chọn \"Properties\", so số tệp và dung lượng."
+        },
+        {
+          "title": "Mở vài tệp ngay trên ổ rời",
+          "text": "Lấy cả tệp cũ lẫn tệp mới: một tệp Word, một tệp Excel, vài tấm ảnh."
+        },
+        {
+          "title": "Rút ổ rời ra",
+          "text": "Đang cài mà còn cắm thì dễ chọn nhầm ổ."
+        }
+      ]
+    },
+    {
+      "heading": "Thay SSD thì cất ổ cũ lại",
+      "paragraphs": [
+        "Nâng cấp SSD không làm mất dữ liệu, vì mọi thứ vẫn nằm nguyên trên ổ cũ. Chép nguyên Windows sang ổ mới cũng được, cài mới cho sạch cũng được.",
+        "Để cả hai ổ trong máy thì vào BIOS cho ổ mới khởi động trước. Quên bước này, có hôm bật lên máy lại vào Windows cũ.",
+        "Dùng vài tuần, không thấy thiếu gì nữa rồi hãy xóa ổ cũ. Trước khi xóa thì nhờ thợ tháo hẳn nó ra, bật máy thử. Windows cài lúc ổ cũ còn cắm thì phần khởi động có khi nằm nhờ bên ổ cũ, xóa đi là máy không lên."
+      ],
+      "image": {
+        "src": "/anh/mo-nap-day-laptop-xem-o-cung.webp",
+        "alt": "Laptop tháo nắp đáy trên bàn sửa, thấy ổ SSD màu đồng, bo mạch và quạt tản nhiệt",
+        "caption": "Khối màu đồng phía trên là ổ SSD, tháo ra lắp vào được. Thay ổ mới thì cất chiếc cũ đi."
+      }
+    },
+    {
+      "heading": "Nhắn gì cho thợ trước khi giao máy",
+      "paragraphs": [
+        "Chép mẫu này, điền rồi gửi Zalo 0966.228.133:"
+      ],
+      "after": [
+        "Mật khẩu Windows thì nói lúc giao máy, đừng nhắn vào Zalo. Nhận máy về mà máy in không chạy thì xem bài [máy in không nhận lệnh in](/may-in-khong-nhan-lenh-in).",
+        "Tiệm nhận [sửa máy tính, laptop tại An Dương](/sua-may-tinh-an-duong), An Hải, An Phong, Hồng An (Hải Phòng). Laptop thì mang thẳng ra 296 Đặng Cương cũng được."
+      ],
+      "mau": [
+        "Máy bàn / laptop, hãng: …\nĐang chạy: Windows 10 / Windows 11\nCần giữ: … (thư mục, phần mềm kế toán, Zalo trên máy)\nDữ liệu: đã tự chép ra ổ rời / nhờ thợ chép\nỔ có mã hóa: có / không, khóa khôi phục: đã lấy / chưa\nCài xong cần có: Office, bộ gõ tiếng Việt, Zalo, chữ ký số, máy in tên …"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Lỡ cài lại Win rồi có cứu được dữ liệu không?",
+      "answer": "Có khi được, càng ít ghi thêm vào ổ thì càng dễ. Tắt máy ngay, đừng cài thêm phần mềm nào, rồi mang ra thợ. Ổ SSD và ổ đã mã hóa thì khó hơn nhiều."
+    },
+    {
+      "question": "Nâng từ Windows 10 lên Windows 11 có mất dữ liệu không?",
+      "answer": "Nâng cấp ngay trong Windows thì tệp và phần mềm được giữ lại. Vẫn nên chép ra trước, vì đang nâng mà mất điện hay lỗi giữa chừng thì có khi phải cài lại từ đầu."
+    },
+    {
+      "question": "Cài lại Win có mất bản quyền không?",
+      "answer": "Bản quyền số gắn với máy thì cài lại đúng loại cũ, Home hoặc Pro, có mạng là Windows tự kích hoạt. Office mua theo tài khoản thì đăng nhập lại đúng tài khoản đó."
+    },
+    {
+      "question": "Máy chỉ có mỗi ổ C thì làm sao?",
+      "answer": "Phải chép hết ra ổ rời, vì không còn chỗ nào trong máy giữ hộ. Cài xong có thể nhờ thợ chia thêm ổ D để tài liệu, lần sau đỡ phải chép nhiều."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-tinh-an-duong",
+    "label": "Trang sửa máy tính, laptop tại An Dương"
+  },
+  "lienQuan": [
+    "file-zalo-het-han",
+    "may-in-khong-nhan-lenh-in",
+    "loi-may-in-chia-se-windows-11"
+  ],
+  "nguon": [
+    {
+      "ten": "Microsoft, Reset this PC giữ gì và gỡ gì",
+      "url": "https://support.microsoft.com/en-us/windows/reset-your-pc-0ef73740-b927-549b-b7c9-e6f2b48d275e"
+    },
+    {
+      "ten": "Microsoft, cài lại Windows và cài sạch",
+      "url": "https://support.microsoft.com/en-us/windows/reinstall-windows-d8369486-3e33-7d9c-dccc-859e2b022fc7"
+    },
+    {
+      "ten": "Microsoft, Device encryption",
+      "url": "https://support.microsoft.com/en-us/windows/device-encryption-in-windows-cf7e2b6f-3e70-4882-9532-18633605b7df"
+    },
+    {
+      "ten": "Microsoft, BitLocker trên Windows Pro",
+      "url": "https://support.microsoft.com/en-us/windows/bitlocker-drive-encryption-76b92ac9-1040-48d6-9f5f-d14b3c5fa178"
+    },
+    {
+      "ten": "Microsoft, tìm khóa khôi phục BitLocker",
+      "url": "https://support.microsoft.com/en-us/windows/find-your-bitlocker-recovery-key-6b71ad27-0b89-ea08-f143-056f5ab347d6"
+    },
+    {
+      "ten": "Google Drive, xóa và khôi phục tệp",
+      "url": "https://support.google.com/drive/answer/2375102?hl=vi"
+    }
+  ]
+}

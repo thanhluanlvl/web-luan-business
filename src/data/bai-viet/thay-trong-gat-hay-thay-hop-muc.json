@@ -1,0 +1,171 @@
+{
+  "slug": "thay-trong-gat-hay-thay-hop-muc",
+  "linhVuc": "sua-may-in",
+  "category": "Máy in",
+  "title": "Khi nào thay trống máy in, khi nào thay gạt hay thay cả hộp mực",
+  "excerpt": "Mỗi món trong hộp mực hỏng để lại một dấu riêng. Biết món nào mòn thì khỏi thay thừa, và biết lúc nào nên bỏ hẳn hộp cũ.",
+  "metaTitle": "Khi nào thay trống máy in? Nhìn vết in để biết món mòn",
+  "metaDescription": "Khi nào thay trống máy in? Chấm hoặc vệt lặp lại cách đều thường do trống. Sọc đen mảnh thì xem gạt mực, nhạt đều thì đổ mực, vỏ nứt thì thay cả hộp.",
+  "date": "2026-12-27",
+  "image": "/anh/hop-muc-va-cum-trong-may-in.webp",
+  "imageAlt": "Hộp mực màu xám nằm trong cụm trống màu đen của máy in Brother DCP-L2520D, đặt trên mặt bàn",
+  "imagePosition": "center 45%",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Muốn biết khi nào thay trống máy in thì nhìn bản in. Chấm hoặc vệt lặp lại cách đều thường do trống. Máy Brother thì lau trống trước, không hết mới thay. Sọc đen mảnh chạy dọc thì xem gạt mực. Nhạt đều cả trang thì tắt tiết kiệm mực rồi in lại, vẫn nhạt thì chỉ cần đổ mực.",
+    "Vỏ hộp nứt, rò mực, hoặc trống, gạt, trục từ mòn cùng lúc thì thay cả hộp. Chữa lẻ từng món lúc đó tốn công mà món còn lại vẫn hỏng tiếp."
+  ],
+  "tomTat": [
+    "Máy Brother thay riêng cụm trống được. Máy như Canon LBP2900 thì trống nằm trong hộp mực.",
+    "Máy Brother báo \"Replace Drum\" vẫn in được. Bản in còn sạch thì chưa phải thay ngay.",
+    "Hỏi cả tiền thay món lẻ và tiền hộp mới, có đủ hai số rồi hãy chọn."
+  ],
+  "sections": [
+    {
+      "heading": "Tra dấu hiệu để biết khi nào thay trống, thay gạt",
+      "paragraphs": [
+        "Bảng này để chọn món phải thay. Chưa chắc vết trên giấy thuộc kiểu nào thì so với [tám kiểu vết có hình](/may-in-bi-mo-soc-lem-muc) trước rồi quay lại đây."
+      ],
+      "table": {
+        "head": ["Dấu hiệu", "Món hay hỏng", "Nên làm"],
+        "rows": [
+          ["Nhạt đều, trước đó vẫn đẹp", "Cạn mực", "Đổ mực, chưa phải thay gì"],
+          ["Chấm hoặc vệt lặp lại cách đều", "Trống có vết, có khi là một trục khác", "Brother: lau mặt trống, không hết thì thay trống. Hộp liền: đừng tự mở nắp che trống, để thợ xem"],
+          ["Sọc đen mảnh chạy dọc", "Gạt mực. Máy Brother thì xem cụm trống", "Brother: kéo lẫy xanh trên cụm trống trước, nhớ trả về đúng mũi tên. Hộp liền: để thợ thay gạt, soi mặt trống có xước không"],
+          ["Nhạt mãi dù vừa đổ mực", "Trục từ, trống", "Thử hết các chỗ ở bài [đổ mực xong vẫn mờ](/do-muc-xong-in-van-mo) rồi hãy thay"],
+          ["Mực rơi vãi trong máy", "Khoang mực thải đầy, vỏ hở", "Ngừng in, để thợ hút mực và dọn mực thải. Vỏ nứt thì thay hộp"],
+          ["Mòn mấy món cùng lúc", "Cả hộp", "Thay cả hộp"]
+        ]
+      }
+    },
+    {
+      "heading": "Trong hộp mực có những gì",
+      "paragraphs": [
+        "Hình dưới vẽ loại hộp liền trống, như hộp của Canon LBP2900. Biết mỗi món làm việc gì thì nghe thợ nói phải thay món nào là hiểu ngay vì sao."
+      ],
+      "image": {
+        "src": "/anh/so-do-ben-trong-hop-muc.webp",
+        "alt": "Hình vẽ mặt cắt hộp mực laser có ghi tên: khoang mực, gạt từ, trục từ, trống, trục sạc, gạt mực, khoang mực thải",
+        "caption": "Bên trong hộp mực laser liền trống, vẽ đơn giản."
+      },
+      "bullets": [
+        "Trống: ống tròn nhận hình từ tia laser rồi đưa mực xuống giấy. Xước một chỗ là mỗi vòng quay in ra một dấu.",
+        "Trục từ: kéo mực từ khoang ra cho trống. Mòn thì chữ nhạt dù khoang còn đầy.",
+        "Gạt từ: miết lớp mực trên trục từ cho mỏng đều.",
+        "Trục sạc: nạp điện cho mặt trống trước khi laser chiếu vào.",
+        "Gạt mực: cạo sạch mực thừa trên trống sau mỗi vòng quay. Mòn hay mẻ thì mực sót lại thành sọc đen.",
+        "Khoang mực thải: chứa chỗ mực vừa cạo ra. Đầy quá thì mực trào xuống giấy."
+      ]
+    },
+    {
+      "heading": "Hộp liền và hộp rời thay khác nhau",
+      "sub": [
+        {
+          "heading": "Hộp liền: Canon LBP2900, HP 1020",
+          "paragraphs": [
+            "Trống, gạt, trục từ, mực nằm chung một vỏ. Mua hộp mới là mọi món đều mới. Thay riêng từng món thì phải mở vỏ hộp, việc này nên để thợ."
+          ],
+          "image": {
+            "src": "/anh/canon-lbp2900-mo-nap.webp",
+            "alt": "Máy in Canon LBP2900 mở nắp nhìn từ phía trước, hộp mực đen nằm bên trong, giấy ở khay dưới",
+            "caption": "Canon LBP2900 mở nắp, hộp mực đen nằm bên trong. Trống nằm ngay trong hộp đó."
+          }
+        },
+        {
+          "heading": "Hộp rời: các đời Brother",
+          "paragraphs": [
+            "Hộp mực một phần, cụm trống một phần, ấn chốt xanh là tách ra. Phần nào tới hạn thì thay phần đó. Hộp mực mới không kèm trống, mua thì hỏi rõ.",
+            "Theo số của Brother, cụm trống DR-2385 đi được khoảng 12.000 trang, hộp mực TN-2385 khoảng 2.600 trang. Tính ra một cụm trống dùng qua hơn bốn hộp mực. Hãng cũng nói trước là số thật có thể thấp hơn nhiều."
+          ],
+          "image": {
+            "src": "/anh/trong-dr-2385-hop-muc-tn-2385.webp",
+            "alt": "Cụm trống DR-2385 màu đen ôm hộp mực TN-2385 màu xám của máy in Brother, mặt trống màu xanh lộ qua các khe bên phải",
+            "caption": "Cụm trống DR-2385 ôm hộp mực TN-2385. Những vạch xanh bên phải là mặt trống, nhìn qua khe vỏ."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Máy báo Drum End Soon, Replace Drum",
+      "paragraphs": [
+        "\"Drum End Soon\" là trống sắp tới hạn, \"Replace Drum\" là đã tới hạn. Brother tự đếm, đủ số thì báo, còn máy vẫn chạy tiếp. Bản in sạch thì cứ dùng, mua sẵn một cụm để đó là vừa.",
+        "Máy hiện \"Drum !\", hoặc máy chỉ có đèn mà \"Drum\" nháy, \"Ready\" tắt, thì chưa phải thay trống. Dây corona trong cụm trống bẩn hoặc cụm lắp chưa đúng. Chờ máy nguội, rút cụm trống ra, kéo lẫy xanh qua lại vài lần, trả về đúng mũi tên rồi lắp lại.",
+        "Thay trống mới rồi mà máy vẫn báo là do chưa đặt lại bộ đếm trống. Còn máy báo \"Replace Toner\" là chuyện của mực, xem bài [Brother báo Replace Toner](/may-in-brother-bao-replace-toner)."
+      ],
+      "image": {
+        "src": "/anh/may-in-pantum-bao-drum-end-soon.webp",
+        "alt": "Màn hình máy in Pantum BP5100DN hiện hai dòng Ready và Drum End Soon",
+        "caption": "Máy Pantum báo trống sắp tới hạn. Dòng trên vẫn ghi \"Ready\", tức là máy còn in được."
+      }
+    },
+    {
+      "heading": "Lúc nào thay cả hộp lợi hơn",
+      "bullets": [
+        "Vỏ nứt, chốt gãy, lắp vào máy thấy lỏng.",
+        "Mực thải đã dọn mà mực vẫn rò ra máy.",
+        "Trống, gạt, trục từ cùng mòn một lúc.",
+        "Mấy lần đổ gần đây, lần nào cũng phải thay thêm một món."
+      ],
+      "after": [
+        "Gặp một trong mấy cảnh đó thì hỏi hai con số: tiền thay món lẻ và tiền hộp mới. Hai số gần nhau thì lấy hộp mới. Hộp vỏ còn chắc, chỉ mòn một món thì thay đúng món đó rồi dùng tiếp."
+      ]
+    },
+    {
+      "heading": "Một hộp đổ được mấy lần",
+      "paragraphs": [
+        "Không có con số chung, hai hộp cùng đời cũng khác nhau. Brother kể nhiệt độ, độ ẩm, loại giấy, loại mực đều làm trống mòn nhanh hay chậm.",
+        "Vì vậy đừng đếm số lần đổ, cứ xem tờ in sau mỗi lần. Chữ đậm, nền trắng, không có vệt lặp thì hộp còn dùng được."
+      ]
+    },
+    {
+      "heading": "Tự thay trống được không",
+      "paragraphs": [
+        "Máy Brother tự thay được vì cụm trống tách hẳn ra ngoài. Mấy bước này theo sách của DCP-L2520D. Hộp liền thì phải mở vỏ, dọn mực thải, đừng tự mở ở bàn làm việc.",
+        "Máy vừa in thì chờ nguội đã. Đừng chạm vào mặt ống trống, đừng để trống ngoài nắng hay dưới đèn lâu. Bộ đếm trống chỉ đặt lại khi đã lắp trống mới."
+      ],
+      "steps": [
+        { "title": "Để máy bật, rút cả cụm", "text": "Mở nắp trước, kéo cụm trống có hộp mực ra, đặt lên một tờ giấy lót." },
+        { "title": "Chuyển hộp mực sang cụm mới", "text": "Ấn chốt xanh lấy hộp mực ra, lắp vào cụm trống mới tới khi nghe tiếng khớp." },
+        { "title": "Kéo lẫy xanh qua lại vài lần", "text": "Xong đưa lẫy về chỗ cũ, mũi tên trên lẫy trùng mũi tên trên cụm trống. Để lệch thì bản in có thể ra sọc dọc." },
+        { "title": "Lắp vào máy, đặt lại bộ đếm trống", "text": "Nắp trước còn mở thì giữ \"OK\" hai giây, bấm mũi tên lên, rồi đóng nắp. HL-L2321D không có màn hình thì giữ \"Go\" chừng bốn giây tới khi bốn đèn cùng sáng, thả ra rồi đóng nắp." }
+      ],
+      "note": "Mặt trống Brother có vết bám thì tắt máy, lau nhẹ bằng tăm bông khô. Không dùng nước, không cạy bằng vật nhọn. Không quen tay thì để thợ, xước là phải thay trống."
+    },
+    {
+      "heading": "Gửi gì để thợ nói đúng món cần thay",
+      "paragraphs": [
+        "Gửi tờ in lỗi và ảnh tem máy qua Zalo 0966.228.133. Nhắn thêm hộp đã đổ mấy lần, lần gần nhất thay món nào. Cầm cả hộp ra 296 Đặng Cương thì xem được kỹ hơn.",
+        "Tiệm nhận [đổ mực, thay trống máy in tại An Dương](/do-muc-may-in-an-duong), An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Thay trống xong vẫn có sọc đen là sao?",
+      "answer": "Trống mới không chữa được gạt mòn hay mực thải trào, hai chỗ đó cũng ra sọc. Máy Brother thì xem lẫy xanh đã về đúng mũi tên chưa."
+    },
+    {
+      "question": "Thay gạt mà giữ trống cũ được không?",
+      "answer": "Được, nếu mặt trống còn nhẵn. Trống đã xước thì thay gạt xong sọc vẫn còn."
+    },
+    {
+      "question": "Mua trống theo mã nào?",
+      "answer": "Theo mã in trên cụm trống cũ. HL-L2321D và DCP-L2520D bán ở Việt Nam dùng trống DR-2385, hộp mực TN-2385."
+    },
+    {
+      "question": "Trống mới mua về để dành được không?",
+      "answer": "Được, để nguyên bao, chỗ tối và khô. Đã bóc ra thì lắp luôn, đèn trong phòng chiếu lâu cũng làm hỏng trống."
+    }
+  ],
+  "serviceLink": { "to": "/do-muc-may-in-an-duong", "label": "Trang đổ mực máy in tại An Dương" },
+  "lienQuan": ["do-muc-xong-in-van-mo", "may-in-bi-mo-soc-lem-muc", "may-in-brother-bao-replace-toner"],
+  "nguon": [
+    { "ten": "Brother DCP-L2520D: cụm trống, mã DR-2385, tuổi thọ, cách giữ", "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-CFB2EFE4-A03F-4FA4-9C0A-436393471E01_520.html" },
+    { "ten": "Brother DCP-L2520D: hộp mực, mã TN-2385, số trang", "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-00996509-410B-47B1-879F-51DA241A3523_518.html" },
+    { "ten": "Brother DCP-L2520D: thay cụm trống", "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-5F414653-A427-4173-BF17-01A1C585A2CE_521.html" },
+    { "ten": "Brother DCP-L2520D: lau mặt trống", "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-2C9FB259-6CCB-4E3A-9957-2D2B68EFD062_526.html" },
+    { "ten": "Brother DCP-L2520D: đặt lại bộ đếm trống", "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpl2520d_as&faqid=faq00002837_025" },
+    { "ten": "Canon LBP2900, sách hướng dẫn: giữ hộp mực, nắp che trống (PDF)", "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF" },
+    { "ten": "Brother HL-L2321D: cụm trống và mã dùng ở Việt Nam", "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hll2300d/asoce/manual/html/GUID-CFB2EFE4-A03F-4FA4-9C0A-436393471E01_220.html" }
+  ]
+}

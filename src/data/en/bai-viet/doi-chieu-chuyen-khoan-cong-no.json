@@ -1,0 +1,216 @@
+{
+  "slug": "doi-chieu-chuyen-khoan-cong-no",
+  "duongDan": "match-bank-transfers-to-customers",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Unpaid bills",
+  "title": "How to match bank transfers to customers who owe you money",
+  "excerpt": "No reference on the transfer, a relative paying for the customer, several purchases paid at once. The order to check in, and six worked examples.",
+  "metaTitle": "Match bank transfers to customers and track who still owes",
+  "metaDescription": "Give every purchase its own line. Check the amount first, then the sender's name, then the date. With examples of combined, partial and third-party payments.",
+  "date": "2026-12-28",
+  "image": "/anh/tu-dong-hoa-cong-no-en.webp",
+  "imageAlt": "Month-end list of five customers and what they owe, with matched payments, one part payment and one unclear payment. Redrawn and translated screen with made-up names",
+  "readingTime": "6 min read",
+  "intro": [
+    "To keep track of what customers owe without missing anything, write every purchase on its own line. Don't keep one running total. When a bank transfer comes in, check the amount first, then the sender's name, then the date. Clear the debt only when both the amount and the person match. For a few payments a day, one Excel file is enough."
+  ],
+  "tomTat": [
+    "If no single debt matches the amount, try adding up several from the same person, because some customers pay for more than one purchase at once.",
+    "Ask the customer for the date and the amount they sent. Don't read out your own figure first.",
+    "If you can't tell whose payment it is, set it aside. Leave everyone's balance as it is until you find out.",
+    "Clear a debt only when you see the money in your account. A photo of a receipt only helps you find it sooner."
+  ],
+  "sections": [
+    {
+      "heading": "Seven columns for tracking what customers owe",
+      "paragraphs": [
+        "Seven columns are enough: date, customer, what they bought, amount, paid, still owed, and the date they promised to pay. Give each purchase its own line, because some people pay for each one and others pay for several together. If the book shows only a total, you won't know what to clear when the money comes in.",
+        "Put them in that order from column A to column G, and “still owed” lands in column F. Type `=D2-E2` in cell F2 and drag it down. To see how much Ms Nga owes, written “Cô Nga” in the customer column, type `=SUMIFS(F:F;B:B;\"Cô Nga\")` in an empty cell to the right of the table. If Excel gives an error, change the semicolons to commas.",
+        "When you copy old debts over from a paper book, message the customer to confirm the figure before you enter it."
+      ]
+    },
+    {
+      "heading": "Export the bank statement and add two columns",
+      "paragraphs": [
+        "Open your bank's website on a computer. Type the address yourself and don't click a link someone sent you. Open the transaction history, choose the date range and look for the button that exports to Excel, which every bank names differently. If your bank only lets you download a PDF, copy the incoming payments in by hand.",
+        "Add two empty columns, “Whose payment” and “For which purchase”. Fill them in as you go, and the next day carry on with the lines that are still blank."
+      ],
+      "note": "If someone else does the matching for you, this file and the debt book are all they need. They don't need your banking password. In June 2026 a bank warned about strangers who offer to install or upgrade a payment speaker, the box on a shop counter that reads out incoming transfers. It is an excuse to get you to install an unknown app and give away your password and OTP (one-time code)."
+    },
+    {
+      "heading": "Check payments against the debt book in this order",
+      "steps": [
+        {
+          "title": "Look for the amount",
+          "text": "Open the debt book, press Ctrl + F and type the exact amount that came in. In Excel, type it without separators: 1850000. This search skips the “still owed” column because it holds formulas. For customers who have already paid part, look down that column yourself."
+        },
+        {
+          "title": "Compare the sender",
+          "text": "Compare the name on the statement with the customer's name, then with the people who often pay for them: a husband or wife, an accountant, a member of staff. If both the amount and the person match, clear the debt. Put the amount received in the “paid” column and leave the line where it is."
+        },
+        {
+          "title": "Compare the date",
+          "text": "A payment has to arrive after the purchase it pays for. If a customer has two debts of the same amount, clear the older one first."
+        },
+        {
+          "title": "Try adding",
+          "text": "If no single debt matches, add up two or three that the same customer owes. If you still can't make it fit, see whether it is a part payment."
+        },
+        {
+          "title": "Set unclear payments aside",
+          "text": "Write “unclear” in the “Whose payment” column and ask the customer. If you credit the wrong person, someone who has paid gets a reminder and someone who hasn't gets their debt wiped."
+        }
+      ],
+      "after": [
+        "When you ask, send this in Vietnamese: “Anh cho em xin ngày và số tiền anh đã chuyển, em tìm trong sao kê ạ.” (Could you give me the date and the amount you transferred, so that I can look for it on the statement?) “Anh” is for a man. For a woman, write “chị” in both places. Let the customer give the figure first. If you read yours out, a busy person may say yes just to be done with it."
+      ]
+    },
+    {
+      "heading": "Six incoming payments and how to record each",
+      "paragraphs": [
+        "All the figures are examples, and most of the names are the ones in the list at the top of this page. The reference is the message line on a transfer, “nội dung” in Vietnamese banking apps."
+      ],
+      "table": {
+        "head": [
+          "Payment received",
+          "Type",
+          "How it was traced",
+          "What to write"
+        ],
+        "rows": [
+          [
+            "4,200,000 VND",
+            "No reference",
+            "The sender is Ms Lan, and the book has exactly one debt of 4,200,000 VND under her name",
+            "Debt cleared"
+          ],
+          [
+            "950,000 VND",
+            "Paid by a relative",
+            "The sender isn't a customer, but a note in the book says this is Ms Hanh's husband. She owes exactly that amount",
+            "Debt cleared for Ms Hanh"
+          ],
+          [
+            "3,000,000 VND",
+            "Part payment",
+            "Sent by Ms Nga, who owes 6,400,000 VND in the book",
+            "Paid 3,000,000 VND, 3,400,000 VND still owed"
+          ],
+          [
+            "1,760,000 VND",
+            "Two purchases in one",
+            "Sent by Mr Hai, a teacher. He has two debts, 640,000 VND and 1,120,000 VND, which add up exactly",
+            "Both debts cleared"
+          ],
+          [
+            "2,000,000 VND",
+            "Two customers, same amount",
+            "Mr Nam owes 2,700,000 VND in all, and one of his debts is 2,000,000 VND. Another customer owes exactly that too. The reference is blank",
+            "“Unclear”, ask both"
+          ],
+          [
+            "500,000 VND",
+            "Not from a sale",
+            "Sent by family, or moved between your own accounts",
+            "Set aside, not in the debt book"
+          ]
+        ]
+      },
+      "after": [
+        "Five are settled and one is waiting for an answer. While you wait, don't send Mr Nam a statement of what he owes, because he may be the one who has just paid. That is why the list at the top of this page has him “On hold”.",
+        "When one accountant pays for two organisations, the sender's name is identical. Go by the amount and the reference, and take each payment off the right organisation's debt.",
+        "Leave the lines that aren't sales in the file. When you come to [add up the year's revenue for the tax authority](/thong-bao-doanh-thu-ho-kinh-doanh-2026), you will be less likely to count them by mistake."
+      ]
+    },
+    {
+      "heading": "Send a QR code with the amount filled in",
+      "paragraphs": [
+        "Few customers remember when you ask them to write a reference. Send the statement with a QR code that already has the amount and the reference in it, and all they have to do is scan it. Many banking apps let you create this code in the section for receiving money."
+      ],
+      "bullets": [
+        "Keep the reference short and without accents, with the customer's name and the month, for example `HANH T12` (T12 is December).",
+        "Make a new code for every statement. Last month's code still carries last month's amount.",
+        "The first time someone pays on a customer's behalf, write their name in a separate column. If it goes into the customer's name cell, the SUMIFS formula no longer recognises the customer.",
+        "With a company or a public office, ask beforehand which account name the money will come from. It is usually not the name of the person you exchange messages with."
+      ]
+    },
+    {
+      "heading": "A photo of a receipt isn't money in your account",
+      "paragraphs": [
+        "A picture saying “chuyển khoản thành công” (transfer successful) can be faked, and it is very hard to tell by looking. Open your own banking app. Clear the debt or hand over the goods only when you see that exact payment in the transaction history.",
+        "But don't be quick to tell the customer they haven't paid. The money is sometimes inside a combined payment or under someone else's name. It is enough to say “em kiểm tra lại rồi báo anh” (I'll check again and let you know)."
+      ],
+      "note": "If a stranger says they sent you money by mistake and asks you to return it to a different account, don't send it. Call your bank's hotline and ask them to trace the payment."
+    },
+    {
+      "heading": "Software checks first, people sort out the rest",
+      "paragraphs": [
+        "When money reaches our account, the software takes the amount and the reference and looks for a customer or an invoice that matches. If it finds one, it records the payment and posts one line in our staff group. The reminder for that customer is closed at the same time.",
+        "If nothing matches, it sets the payment aside and alerts a person. When a customer pays several invoices together, checking them one at a time finds nothing. That is why the software isn't allowed to tell a customer that the money hasn't arrived."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-bao-cao-ngay-en.webp",
+        "alt": "End-of-day report message on a phone. The first line says 6 payments received, 5 matched, 1 to be checked",
+        "caption": "First line: 6 payments in, 5 matched, one waiting for a person to look at it. Redrawn and translated screen, the names and figures are made up."
+      },
+      "after": [
+        "Whatever is still waiting goes into the [end-of-day report](/bao-cao-cuoi-ngay-cua-hang) for the owner to sort out. At the end of the month the software puts together each customer's statement. The owner looks through them and crosses off anyone who shouldn't get one yet, and only then do they go out. For the wording, see our [payment reminder messages](/mau-tin-nhan-nhac-no).",
+        "To hand this job to software, you need a customer list with one code for each customer. You and the customer also have to agree on the opening balance first. Other jobs that can be handed over are on our [office and shop automation](/tu-dong-hoa-doanh-nghiep-hai-phong) page."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I still need to match transfers if I have a payment speaker?",
+      "answer": "Yes, if you sell on credit. The speaker reads out the amount that has just come in. It doesn't say which debt the money is for."
+    },
+    {
+      "question": "Whose name do I record when someone else pays?",
+      "answer": "Clear the debt of the person who bought the goods. Write the sender's name in a separate column of the book, and you'll know whose payment it is when the name turns up again."
+    },
+    {
+      "question": "What do I do when a customer sends too much?",
+      "answer": "Record the extra as money the customer has paid in advance, and tell them. They can have it taken off the next purchase or returned, whichever they like. If they want it back, send it to the account it came from."
+    },
+    {
+      "question": "How often should I check incoming payments?",
+      "answer": "If you sell on credit, check every evening, while you and the customer both still remember. Leave it until the end of the month and even the customer will struggle to say which payment was for what."
+    },
+    {
+      "question": "What if a customer says they paid and I can't find it?",
+      "answer": "Ask for the date and the amount. Search around that date, and look at larger payments as well. If it still isn't there, ask the customer for the receipt with the transaction number and take it up with your bank."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Office and shop automation in Hai Phong"
+  },
+  "lienQuan": [
+    "mau-tin-nhan-nhac-no",
+    "bao-cao-cuoi-ngay-cua-hang",
+    "thong-bao-doanh-thu-ho-kinh-doanh-2026"
+  ],
+  "nguon": [
+    {
+      "ten": "Warning about 5 kinds of online scam, including fake transfer receipts, Vietnam Banks Association (in Vietnamese)",
+      "url": "https://vnba.org.vn/vi/canh-bao-5-hinh-thuc-lua-dao-truc-tuyen-tai-viet-nam-12435.htm"
+    },
+    {
+      "ten": "Bank warning about scams that use payment speakers and how to avoid them, VietnamPlus, 30 June 2026 (in Vietnamese)",
+      "url": "https://www.vietnamplus.vn/ngan-hang-canh-bao-thu-doan-lua-dao-qua-loa-thong-bao-chuyen-tien-post1121387.vnp"
+    },
+    {
+      "ten": "Hanoi police warning about the mistaken-transfer scam that asks for a refund to another account, Phap luat Viet Nam newspaper, 30 November 2026 (in Vietnamese)",
+      "url": "https://doanhnhan.baophapluat.vn/cong-an-ha-noi-canh-bao-chieu-lua-chuyen-tien-nham-roi-yeu-cau-hoan-vao-tai-khoan-khac.html"
+    },
+    {
+      "ten": "How to create a bank account QR code, including one with the amount and reference filled in, VPBank (in Vietnamese)",
+      "url": "https://www.vpbank.com.vn/bi-kip-va-chia-se/retail-story-and-tips/account/tao-ma-qr-tai-khoan-ngan-hang"
+    },
+    {
+      "ten": "SUMIFS function, Microsoft (in Vietnamese)",
+      "url": "https://support.microsoft.com/vi-vn/excel/functions/sumifs-function"
+    }
+  ],
+  "imageCaption": "Payments that match are cleared automatically. The unclear one is on hold until a person has looked at it. Redrawn and translated screen, the names and figures are made up."
+}

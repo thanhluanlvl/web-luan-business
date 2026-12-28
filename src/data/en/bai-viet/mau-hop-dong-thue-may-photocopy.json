@@ -1,0 +1,250 @@
+{
+  "slug": "mau-hop-dong-thue-may-photocopy",
+  "duongDan": "photocopier-rental-contract-template",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "Photocopier rental contract template: what to write in each clause",
+  "excerpt": "An 11-clause Word template in Vietnamese with handover and settlement records. The points people argue about, each with wording to copy and what it means in English.",
+  "metaTitle": "Photocopier rental contract template (Word, in Vietnamese)",
+  "metaDescription": "Vietnamese photocopier rental contract in Word, with handover and settlement records. Sample clauses with their English meaning: counter reading, A3, repairs.",
+  "date": "2026-12-28",
+  "image": "/anh/mau-hop-dong-thue-may-photocopy.webp",
+  "imageAlt": "First three pages of the photocopier rental contract template in Vietnamese. Page one has a table for the make and model, the serial number and the counter reading at handover",
+  "imageCaption": "The first three pages of the template, taken from the Word file. We drew it up as a sample for reference.",
+  "readingTime": "8 min read",
+  "intro": [
+    "This photocopier rental contract template has 11 clauses, plus a handover record for the day the machine arrives and a settlement record for the day it goes back. The file is in Vietnamese: [download the contract template (Word)](/tai-lieu/mau-hop-dong-thue-may-photocopy.docx). Fill in the dotted lines. Where you see a \"/\", keep one option and delete the rest.",
+    "It's a sample, to give both sides somewhere to start. If the contract is worth a lot of money, have someone with legal training read it. A government office should ask its accountant about the legal basis and the procurement paperwork before signing."
+  ],
+  "tomTat": [
+    "Without the counter reading at handover, there's nothing to subtract from the first month's reading.",
+    "An A3 page may count as one copy or two. Make a test copy on that very machine before you fill this in.",
+    "Write down who pays for toner and parts, because the law doesn't go into that much detail.",
+    "When the machine goes back, take the final reading, erase the data and work out the money. Only then sign the settlement record."
+  ],
+  "sections": [
+    {
+      "heading": "What to fill in for each of the 11 clauses",
+      "paragraphs": [
+        "In the template, Party A (Bên A) is the owner renting the machine out, and Party B (Bên B) is the renter. Each clause is headed \"Điều\" and its number. Delete the note box at the top of the first page before you print. The boxes further down hold wording taken from the template, in Vietnamese, with the English under each one. If you already have your own contract, copy whatever it's missing."
+      ],
+      "table": {
+        "head": [
+          "Clause",
+          "What to fill in"
+        ],
+        "rows": [
+          [
+            "1. The machine and where it stands",
+            "Make, model, serial number from the label, counter reading at handover, accessories, and the address where the machine will stand"
+          ],
+          [
+            "2. Rental period",
+            "Start date, end date, and how many days' notice to give if you want to stop. If neither side gives notice, the contract runs on for the number of months filled in"
+          ],
+          [
+            "3. Rent, monthly allowance, extra copies",
+            "The rent for one month, the monthly allowance (the number of copies included in the rent) and the price of an extra copy. Whether tax is included, whether unused copies carry over to the next month, and whether the month of installation is charged by the day or in full"
+          ],
+          [
+            "4. Counter reading and payment",
+            "The day the counter is read, which line is read, and the number on Zalo (Vietnam's most used messaging app) that receives the photo. How many days you have to pay. If the counter breaks, how many previous months to average"
+          ],
+          [
+            "5. Toner, parts, repairs",
+            "Which number to report a fault to, and within how many hours someone comes. After how many days you get a machine to use in the meantime or money off the rent, and after how many days you may call another technician"
+          ],
+          [
+            "9. Deposit",
+            "How much it is, and within how many days it's returned"
+          ],
+          [
+            "10. Ending the rental early",
+            "How many days' notice to give, and whether you pay anything extra if you give full notice. How many breakdowns allow you to stop at once, and who takes the machine back"
+          ],
+          [
+            "6, 7, 8 and 11",
+            "Leave these almost as they are. Fill in only how many months between services and how many copies of the contract are signed"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Counter reading at handover and what counts as a copy",
+      "paragraphs": [
+        "The \"Counter\" figure has been adding up since the machine was new, so a machine delivered to you rarely starts at 0. Print the Counter sheet on the day it arrives and copy the reading into Clause 1. Have both sides sign the sheet, then attach it to the contract.",
+        "A3 easily leads to arguments, because some counter lines count it as one and others as two. Test it on that very machine, following [how to read the copy counter](/xem-so-dem-may-photocopy), then write it down exactly as the machine counts it. Many machines give you only one overall figure at the end of the month. If the contract counts A3 differently, those copies are hard to separate out.",
+        "Clause 4 of the template has a space for the name of the counter line, usually \"Total\". Don't leave it blank, because one machine can show several different figures. Test prints during a repair push the count up too, so write down the reading before and after every repair. The wording below is in Vietnamese. The English under it is for you to check what it says."
+      ],
+      "mau": [
+        "Số đếm lúc giao máy: đen trắng [số], màu [số], theo tờ Counter in ngày [ngày] có chữ ký hai bên.\nHai bên chốt số đếm vào ngày [ngày] hằng tháng, đọc dòng [tên dòng đếm, thường là Total] trong mục Counter.\nMột mặt A4 tính 1 bản. Một mặt A3 tính [số] bản. Tờ in hai mặt thì tính cả hai mặt. Bản scan [tính / không tính] tiền.\nSố bản trong tháng bằng số đếm kỳ này trừ số đếm kỳ trước, trừ tiếp số bản Bên A in thử khi sửa máy."
+      ],
+      "mauNghia": [
+        "Counter reading at handover: black and white [number], colour [number], as shown on the Counter sheet printed on [date] and signed by both sides.\nBoth sides take the counter reading on the [day] of every month, from the [name of the counter line, usually Total] line in the Counter menu.\nOne side of A4 counts as 1 copy. One side of A3 counts as [number] copies. On a two-sided sheet, both sides are counted. Scans are [charged / not charged].\nThe number of copies in the month is this reading minus the previous reading, minus any test prints Party A made while repairing the machine."
+      ],
+      "image": {
+        "src": "/anh/man-to-counter-ricoh-en.webp",
+        "alt": "Counter sheet printed from a Ricoh photocopier, with the Total line circled in red and the serial number hidden. Notes beside it mark three things that must be readable",
+        "caption": "On the Counter sheet attached to the contract you must be able to read the serial number, the date and the Total line. Redrawn sheet with example figures."
+      }
+    },
+    {
+      "heading": "On delivery day, test everything before you sign",
+      "paragraphs": [
+        "Appendix 1 (Phụ lục 1) of the template is the handover record (biên bản bàn giao). Do the tests with both sides present, because a clean copy from the glass doesn't mean a copy through the feeder will be clean as well."
+      ],
+      "image": {
+        "src": "/anh/so-do-thu-ba-duong-may-photocopy-en.webp",
+        "alt": "Drawing of a test with one original: copied from the glass, copied through the document feeder and printed from a computer. Each pattern of good and bad sheets points to a different fault",
+        "caption": "Drawing. The same original, sent three ways: from the glass, through the feeder and from a computer. If any of the sheets comes out badly, write it into the record straight away."
+      },
+      "bullets": [
+        "Copy one sheet from the glass and one through the document feeder (ADF, the part in the lid that pulls the pages in).",
+        "Print a two-sided sheet from a computer, and scan one sheet to a computer.",
+        "Count the accessories. Write down how many computers have been set up for printing and scanning, and who has been shown how to use the machine."
+      ],
+      "after": [
+        "Attach the test sheets to the record. Fill in the line for the machine's value at handover as well, because Clause 7 of the template bases compensation on what the machine is still worth."
+      ]
+    },
+    {
+      "heading": "Who pays for toner, parts and repairs",
+      "paragraphs": [
+        "Vietnam's Civil Code 91/2015/QH13 already settles part of this. The owner must repair damage and defects in the item rented out, except minor damage that renters customarily repair themselves (Article 477, paragraph 1). The renter must look after the item, maintain it and do minor repairs, and pays compensation if it's lost or damaged, apart from natural wear and tear (Article 479, paragraph 1).",
+        "The law doesn't say which side buys the toner or the drum (the cylinder that carries toner onto the paper), so Clause 5 of the template has a table that divides these up. As it stands, Party A pays for toner and parts that wear out, and Party B pays for paper, staples and electricity. If you've agreed something different, change it there. The line for setting up more computers or moving the machine has been left blank, so don't skip it.",
+        "If the owner has been told about a fault and doesn't repair it, or doesn't repair it in time, Article 477, paragraph 3 lets the renter arrange the repair at a reasonable cost. The renter must tell the owner, and can ask for the money back. Clause 5 of the template doesn't allow anyone else to repair the machine without Party A's consent, but it makes an exception for this case. All you have to fill in is how many days to wait, in the last paragraph of the box. The box is in Vietnamese, and you can check it against the English under it."
+      ],
+      "mau": [
+        "Máy hỏng, Bên B báo qua số [số điện thoại]. Bên A trả lời trong [số] giờ làm việc và tới kiểm tra trong [số] giờ làm việc.\nQuá [số] ngày làm việc chưa sửa xong thì Bên A [đưa máy khác tương đương tới dùng tạm / trừ tiền thuê những ngày máy nghỉ].\nHỏng do rơi vỡ, đổ nước, côn trùng, chuột, điện áp không ổn định, dùng sai cách, tự tháo máy thì Bên B chịu.\nQuá [số] ngày làm việc kể từ lúc báo mà Bên A không tới sửa thì Bên B được gọi thợ khác với chi phí hợp lý. Bên B phải báo cho Bên A, và Bên A trả lại khoản này."
+      ],
+      "mauNghia": [
+        "If the machine breaks down, Party B reports it to [phone number]. Party A replies within [number] working hours and comes to check the machine within [number] working hours.\nIf the repair isn't finished after [number] working days, Party A [brings an equivalent machine to use in the meantime / deducts the rent for the days the machine is out of use].\nParty B pays for damage caused by the machine being dropped or broken, spilled water, insects, mice or rats, unstable voltage, incorrect use, or Party B taking the machine apart itself.\nIf Party A hasn't come to repair the machine [number] working days after the fault was reported, Party B may call another technician at a reasonable cost. Party B must inform Party A, and Party A pays this amount back."
+      ]
+    },
+    {
+      "heading": "Ending the rental early, and who takes the machine back",
+      "paragraphs": [
+        "If you might want to return the machine early, because you're moving office or printing less, that has to be in the contract. If it isn't, ending the rental on your own can put you in breach of contract (Article 428). Write down as well whether you owe anything more once you've given full notice, and who transports the machine back.",
+        "By law, the owner may end the contract without the renter's agreement if the rent goes unpaid for three periods in a row. This doesn't apply if the two sides have agreed otherwise or the law provides otherwise (Article 481, paragraph 2). If the machine breaks down through no fault of the renter, the renter may ask for a repair or a lower rent. If it can't be repaired and no longer does what it was rented for, the renter may ask for a different machine or end the contract without the owner's agreement (Article 477, paragraph 2). The contract wording is below in Vietnamese, then in English so that you can check it."
+      ],
+      "mau": [
+        "Bên nào muốn thôi trước hạn thì báo cho bên kia trước ít nhất [số] ngày. Báo đủ ngày thì [không phải bồi thường / trả thêm [số] tháng tiền thuê].\nBên B được chấm dứt hợp đồng ngay khi máy hỏng cùng một lỗi từ [số] lần trở lên trong một tháng mà Bên A không sửa dứt điểm và không đổi máy khác.\nKhi thôi thuê, hai bên chốt số đếm lần cuối. [Bên A / Bên B] chở máy về trong [số] ngày và chịu tiền chở."
+      ],
+      "mauNghia": [
+        "Whichever side wants to end the contract early tells the other at least [number] days beforehand. If full notice is given, [no compensation is due / [number] months of extra rent are paid].\nParty B may end the contract at once if the machine breaks down with the same fault [number] times or more in one month, and Party A neither repairs it for good nor replaces the machine.\nWhen the rental ends, both sides take the final counter reading. [Party A / Party B] takes the machine back within [number] days and pays for the transport."
+      ]
+    },
+    {
+      "heading": "If you leave a point out, the law decides it",
+      "paragraphs": [
+        "If the contract says nothing about the three points below, the law already has an answer. We checked the Civil Code articles on this page on 27 December 2026 against the text on the Government's website."
+      ],
+      "table": {
+        "head": [
+          "Not in the contract",
+          "What the law goes by",
+          "Where to find it"
+        ],
+        "rows": [
+          [
+            "How long the rental lasts",
+            "The purpose of the rental. If that can't be determined, either side may end the contract at any time, but must give reasonable notice",
+            "Article 474"
+          ],
+          [
+            "When the rent is due",
+            "The custom of the place where payment is made. If that can't be determined, the rent is paid when the machine is returned",
+            "Article 481, paragraph 1"
+          ],
+          [
+            "Where the machine is returned",
+            "The owner's home or head office",
+            "Article 482, paragraph 2"
+          ]
+        ]
+      },
+      "after": [
+        "If both sides are businesses, the Commercial Law also has its own part on renting out goods, from Article 269 to Article 283. It has just been amended by Law 27/2026/QH16, most of which takes effect on 1 July 2027. If your contract runs past that date, ask someone with legal expertise."
+      ]
+    },
+    {
+      "heading": "Erase the data on the photocopier before you return it",
+      "paragraphs": [
+        "A machine with a hard disk may still hold the address book, saved documents and a history of what was sent. Ricoh says to erase everything before you return, resell or scrap a machine.",
+        "Once it's erased it's gone for good, so copy out the address book and any documents you still need. Take the counter reading and print the Counter sheet before anything is erased.",
+        "Leave the erasing to Party A's technician. It needs the administrator password, and it resets the machine's settings as well. Remember to book this in advance. The Ricoh IM 2500 to 6000 has an item called \"Erase All Memory\", which takes up to 3 hours 45 minutes with the default erase method. You can't use the machine during that time. Don't switch it off partway through either, because some data would be left behind and the hard disk could easily be damaged. Other models take a different length of time, and the name of the item depends on the language selected. Here is the clause in Vietnamese, with the English under it for you to check."
+      ],
+      "mau": [
+        "Trước khi trả máy hoặc đổi máy, Bên A xóa sổ địa chỉ, tài liệu đã lưu, lịch sử gửi và dữ liệu trong ổ cứng của máy (nếu máy có) trước mặt Bên B. Việc xóa ghi vào biên bản, kèm tờ báo cáo xóa nếu máy in ra được."
+      ],
+      "mauNghia": [
+        "Before the machine is returned or exchanged, Party A erases the address book, saved documents, sending history and the data on the machine's hard disk (if it has one) in front of Party B. The erasing is written into the record, with the erase report attached if the machine can print one."
+      ]
+    },
+    {
+      "heading": "Settlement record for a photocopier rental contract",
+      "paragraphs": [
+        "The Civil Code talks about ending a contract (chấm dứt hợp đồng). On everyday paperwork you'll usually see contract settlement (thanh lý hợp đồng) instead. The box below has everything in Appendix 2 of the template, plus the names of both sides and a line for the machine, so you can use it on its own. It's in Vietnamese. Go through it line by line with the English under it before you sign."
+      ],
+      "mau": [
+        "Biên bản thanh lý hợp đồng thuê máy photocopy\nHợp đồng số [số] ngày [ngày]\nHôm nay, ngày [ngày], tại [nơi], hai bên thống nhất thanh lý hợp đồng thuê máy với nội dung sau:\nBên cho thuê (Bên A): [tên, người đại diện, chức vụ]\nBên thuê (Bên B): [tên, người đại diện, chức vụ]\nMáy: [hãng, đời máy, số máy]\n1. Ngày thôi thuê: [ngày]. Lý do: [lý do]\n2. Số đếm cuối: đen trắng [số], màu [số]\n3. Số bản kỳ cuối: [số]. Tiền bản vượt: [số tiền] đồng\n4. Tiền thuê còn phải trả: [số tiền] đồng\n5. Tiền cọc trả lại: [số tiền] đồng\n6. Tình trạng máy lúc trả: [tình trạng]\n7. Phụ kiện: [đủ / thiếu món nào]\n8. Đã xóa sổ địa chỉ, tài liệu, ổ cứng trước mặt Bên B: [rồi / chưa / máy không có]\nSau khi hai bên trả đủ các khoản trên, hợp đồng chấm dứt và không bên nào còn nợ bên nào.\nBiên bản lập thành [số] bản, mỗi bên giữ [số] bản.\nĐại diện Bên A và đại diện Bên B ký, ghi rõ họ tên, đóng dấu nếu có."
+      ],
+      "mauNghia": [
+        "Settlement record for a photocopier rental contract\nContract no. [number], dated [date]\nToday, [date], at [place], the two sides agree to settle the machine rental contract as follows:\nOwner (Party A): [name, representative, position]\nRenter (Party B): [name, representative, position]\nMachine: [make, model, serial number]\n1. Rental ends on: [date]. Reason: [reason]\n2. Final counter reading: black and white [number], colour [number]\n3. Copies in the final period: [number]. Charge for extra copies: [amount] VND\n4. Rent still to be paid: [amount] VND\n5. Deposit returned: [amount] VND\n6. Condition of the machine on return: [condition]\n7. Accessories: [complete / which items are missing]\n8. Address book, documents and hard disk erased in front of Party B: [done / not yet / the machine has none]\nOnce both sides have paid all the amounts above, the contract ends and neither side owes the other anything.\nThis record is made in [number] copies, and each side keeps [number].\nThe representatives of Party A and Party B sign, write their full names and add a seal if they have one."
+      ],
+      "after": [
+        "If an amount isn't paid on the spot, or the deposit is still being held, add the payment date on that line. Attach the Counter sheet printed on the day the machine went back.",
+        "Both records are at the end of the Vietnamese file: [download the contract template (Word)](/tai-lieu/mau-hop-dong-thue-may-photocopy.docx). If you're still not sure about renting, read [rent or buy a photocopier](/thue-hay-mua-may-photocopy) first. We rent out photocopiers in the four wards of An Duong, An Hai, An Phong and Hong An (Hai Phong). Message us on Zalo 0966.228.133."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "If the machine is changed partway through, do we have to sign a new contract?",
+      "answer": "No, an appendix is enough. Write down the final reading of the old machine, and the model, serial number and first reading of the new one, then both sides sign. Under Article 403, an appendix has the same force as the contract. Where both sides accept wording that differs from the contract, the contract counts as amended."
+    },
+    {
+      "question": "Can a counter reading sent on Zalo be used for billing?",
+      "answer": "Yes, if the contract says so. Clause 4 of the template has a space for the Zalo number that receives the photo, and says that both sides keep the photo."
+    },
+    {
+      "question": "How is the first month charged if the machine arrives partway through?",
+      "answer": "The two sides agree on it and write it down. Item 4 of Clause 3 in the template gives two options: by the actual number of days, or as a full month. Whichever you choose applies to both the rent and the monthly allowance."
+    }
+  ],
+  "serviceLink": {
+    "to": "/cho-thue-may-photocopy-an-duong",
+    "label": "Photocopier rental in An Duong"
+  },
+  "lienQuan": [
+    "thue-hay-mua-may-photocopy",
+    "xem-so-dem-may-photocopy",
+    "cach-dung-may-photocopy-ricoh"
+  ],
+  "nguon": [
+    {
+      "ten": "Civil Code 91/2015/QH13, Government portal (Articles 403, 422, 428, 472 to 482, in Vietnamese)",
+      "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=183188"
+    },
+    {
+      "ten": "Commercial Law, consolidated text 113/VBHN-VPQH (Articles 269 to 283, renting out goods, in Vietnamese)",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/113-vbhn-vpqh.pdf"
+    },
+    {
+      "ten": "People's Court Journal: Law 27/2026/QH16 amending the Commercial Law, in force from 1 July 2027 (in Vietnamese)",
+      "url": "https://www.tapchitoaan.vn/index.php/thu-tuong-chinh-phu-ban-hanh-ke-hoach-trien-khai-thi-hanh-luat-sua-doi-4-luat-trong-linh-vuc-thuong-mai16986.html"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Confirming the Total Counters (running total since the machine was bought)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/setting/int/0015.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Erase All Memory (how long erasing takes)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/security/int/encryption_machine.htm"
+    },
+    {
+      "ten": "Ricoh: data in a machine when you move, return, resell or scrap it",
+      "url": "https://www.ricoh.com/products/security/mfp/threats-and-countermeasures/best-practice"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "slug": "thue-hay-mua-may-photocopy",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Nên mua hay thuê máy photocopy: đếm bản in rồi hãy tính",
+  "excerpt": "Đếm số bản in ba tháng, điền vào bảng rồi so tiền mỗi bản. Kèm tin hỏi bên bán máy cũ và những dòng phải tìm trong hợp đồng thuê.",
+  "metaTitle": "Nên mua hay thuê máy photocopy: bảng so tiền mỗi bản",
+  "metaDescription": "Muốn biết nên mua hay thuê máy photocopy thì đếm số bản in thật ba tháng, rồi so tiền mỗi bản: tiền thuê cộng bản vượt, hay tiền máy cộng mực, trống, công sửa.",
+  "date": "2026-12-27",
+  "image": "/anh/hai-may-photocopy-ricoh.webp",
+  "imageAlt": "Hai máy photocopy Ricoh màu trắng đứng cạnh nhau trên hành lang lát gạch vân gỗ, máy phía trước có màn hình cảm ứng",
+  "imageCaption": "Hai máy photocopy khổ A3. Máy cỡ này nên đếm số bản in rồi mới quyết mua hay thuê.",
+  "readingTime": "7 phút đọc",
+  "intro": [
+    "Nên mua hay thuê máy photocopy tùy hai chuyện: mỗi tháng in thật bao nhiêu bản, và trong phòng có ai trông máy không. In ít, chỉ khổ A4, thì thường một máy in đa năng là đủ, chưa cần tới máy photo to.",
+    "In nhiều, dùng lâu, có người chăm máy thì tính mua. In đều mà không ai rành máy thì nghĩ tới thuê. Còn lưng chừng thì lấy số bản in ba tháng điền vào bảng bên dưới, so tiền mỗi bản rồi hãy quyết."
+  ],
+  "tomTat": [
+    "Lấy số bản của ba tháng, trong đó có một tháng bận. Chưa có máy thì đếm ram giấy.",
+    "Tiền mua phải tính cả mực, trống, công sửa, đừng chỉ ghi giá máy.",
+    "Tháng nào cũng in quá lượng hãng ghi cho máy để bàn thì nên nghĩ tới máy to.",
+    "Mua máy cũ phải hỏi điện 110V hay 220V trước khi cắm."
+  ],
+  "sections": [
+    {
+      "heading": "Đếm số bản in thật trước đã",
+      "paragraphs": [
+        "Trong các máy tiệm theo dõi, có phòng một tháng chưa tới một nghìn bản, có phòng vài chục nghìn. Cùng một phòng, tháng dồn hồ sơ cũng in gấp mấy lần tháng thường, nên ước bằng mắt là hay sai.",
+        "Phòng đang có máy photo thì ghi dòng \"Total\" trong mục \"Counter\" (bộ đếm) đầu tháng và cuối tháng rồi trừ. Như hình bên dưới, 128.450 trừ 121.300 ra 7.150 bản, đều là số ví dụ. Chỗ bấm tùy đời máy và ngôn ngữ đang chọn, có ở bài [xem số đếm máy photocopy](/xem-so-dem-may-photocopy).",
+        "Làm ba tháng, trong đó có một tháng bận. Chưa có máy photo thì đếm ram giấy đã dùng: một ram 500 tờ, in hai mặt thì nhân đôi, vì máy đếm mặt giấy chứ không đếm tờ. Bản màu và khổ A3 ghi riêng, vì hai thứ đó đòi loại máy khác."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-chot-so-dem.webp",
+        "alt": "Màn hình bộ đếm máy photocopy có dòng Total tô vàng, bên cạnh là bảng lấy số tháng này trừ số tháng trước",
+        "caption": "Dòng Total tháng này trừ dòng Total tháng trước ra số bản đã in. Màn hình dựng lại, số liệu là giả."
+      }
+    },
+    {
+      "heading": "Bảng tính để trống cho anh chị tự điền",
+      "paragraphs": [
+        "Hỏi giá hai bên xong thì chép bảng này ra giấy rồi điền, món nào cũng quy về một tháng. Tiền thuê thường gồm sẵn một số bản mỗi tháng, gọi là định mức. In quá số đó là bản vượt, trả thêm theo từng bản. Giấy và điện thì mua hay thuê thường đều tự trả nên bảng bỏ ra ngoài."
+      ],
+      "table": {
+        "head": [
+          "Tính cho một tháng",
+          "Nếu thuê",
+          "Nếu mua"
+        ],
+        "rows": [
+          [
+            "Tiền máy",
+            "Tiền thuê: …",
+            "Giá máy, cả chở và lắp, chia cho số tháng định dùng: …"
+          ],
+          [
+            "Bản vượt",
+            "Số bản vượt nhân giá một bản vượt: …",
+            "Không có"
+          ],
+          [
+            "Mực",
+            "Hợp đồng đã gồm thì ghi 0, chưa gồm: …",
+            "Giá một hộp chia cho số tháng dùng hết hộp đó: …"
+          ],
+          [
+            "Trống, gạt, cụm sấy, bánh kéo giấy",
+            "Hợp đồng đã gồm thì ghi 0, chưa gồm: …",
+            "Tiền một lần thay chia cho số tháng giữa hai lần thay: …"
+          ],
+          [
+            "Công thợ, chuyển chỗ máy",
+            "Phần hợp đồng không gồm: …",
+            "Ước cả năm rồi chia 12: …"
+          ],
+          [
+            "Cộng",
+            "…",
+            "…"
+          ],
+          [
+            "Chia cho số bản tháng đó",
+            "… đồng một bản",
+            "… đồng một bản"
+          ]
+        ]
+      },
+      "after": [
+        "Trống là ống lăn mang mực in lên giấy, gạt là lưỡi cao su vét mực thừa, cụm sấy là chỗ nóng làm mực dính chặt. Mấy món này mòn theo số bản in.",
+        "Điền hai lượt, một lượt tháng thường, một lượt tháng bận nhất. Thuê thì tháng bận tốn thêm tiền bản vượt, tháng vắng thường vẫn trả đủ tiền thuê. Mua thì tháng nào in ít, mỗi bản gánh thêm tiền máy. Định sau này bán lại thì lấy giá máy trừ trước khoản đó."
+      ],
+      "sub": [
+        {
+          "heading": "Dùng bao lâu thì mua mới rẻ hơn",
+          "paragraphs": [
+            "Lấy tổng tiền thuê một tháng trừ đi tiền mực, linh kiện, công thợ của máy mua. Rồi lấy giá máy chia cho số còn lại, ra số tháng hòa vốn. Dùng lâu hơn số tháng ấy thì mua rẻ hơn, thôi dùng trước đó thì thuê rẻ hơn. Trừ ra bằng 0 hoặc âm thì mua không bao giờ hòa vốn."
+          ],
+          "mau": [
+            "Số bản một tháng: [số bản]\nThuê một tháng: [tiền thuê] + [bản vượt] + [mực, thợ phải tự trả] = [tổng thuê]\nMua, tiền nuôi máy một tháng: [mực] + [linh kiện] + [công thợ] = [tổng nuôi máy]\nHòa vốn: [giá máy] chia cho ([tổng thuê] trừ [tổng nuôi máy]) = [số tháng] tháng"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Thuê và mua gần bằng nhau thì xét ai lo lúc máy hỏng",
+      "paragraphs": [
+        "Mua là tự tìm thợ, tự mua mực, linh kiện chưa về thì máy nằm chờ. Phòng có người theo được việc đó thì mua vẫn ổn, máy lại là của mình, sau này còn bán được.",
+        "Thuê thì có chỗ để gọi, nhưng hợp đồng phải ghi mấy ngày sửa xong. Tháng nào cũng phải chốt số đếm và có người dò lại bảng tính tiền. Cơ quan nhà nước thì hỏi kế toán trước, vì mua hay thuê còn tùy nguồn chi."
+      ]
+    },
+    {
+      "heading": "Nên mua máy in hay máy photocopy",
+      "paragraphs": [
+        "Máy in đa năng là máy để bàn vừa in vừa photo, scan, thường chỉ dùng giấy A4. Phòng ít người, mỗi lần in vài tờ tới vài chục tờ thì nó lo đủ việc hằng ngày.",
+        "Muốn biết nó kham nổi không thì mở trang của hãng, xem dòng lượng in mỗi tháng. Brother gọi dòng đó là \"Recommended Monthly Print Volume\", Ricoh gọi là \"Maximum Monthly Volume\". Đừng lấy nhầm dòng \"Duty Cycle\" (mức tối đa máy chịu được), số đó lớn gấp bốn, năm lần."
+      ],
+      "image": {
+        "src": "/anh/may-in-brother-mfc-l2701dw.webp",
+        "alt": "Máy in đa năng Brother MFC-L2701DW để trên bàn, có phím fax, scan, copy và khay nạp bản gốc phía trên",
+        "caption": "Máy in đa năng để bàn, đời Brother MFC-L2701DW, có phím photo, scan và fax ngay trên mặt máy."
+      },
+      "sub": [
+        {
+          "heading": "Lúc nào mới cần máy photo to",
+          "bullets": [
+            "Hay photo, scan khổ A3.",
+            "Nhiều người cùng gửi lệnh in, hay photo tập dày thành nhiều bộ.",
+            "Tháng nào cũng in quá lượng ghi cho máy để bàn."
+          ],
+          "after": [
+            "Máy to cũng đòi chỗ. Sách Ricoh dòng IM 2500 tới 6000 dặn chừa phía trước ít nhất 75 cm, sau lưng và hai bên ít nhất 10 cm. Máy phải gần ổ tường để cắm thẳng, không qua dây nối dài hay ổ chia."
+          ]
+        }
+      ],
+      "table": {
+        "head": [
+          "Máy",
+          "Lượng in mỗi tháng",
+          "\"Duty Cycle\""
+        ],
+        "rows": [
+          [
+            "Brother DCP-L2520DW, máy để bàn khổ A4",
+            "250 tới 2.000 trang",
+            "10.000"
+          ],
+          [
+            "Ricoh IM 2510, máy to khổ A3",
+            "tới 10.000 bản",
+            "40.000"
+          ],
+          [
+            "Ricoh IM 4510, máy to khổ A3",
+            "tới 50.000 bản",
+            "200.000"
+          ]
+        ]
+      },
+      "after": [
+        "Số lấy trên trang Brother Mỹ và Ricoh Mỹ La-tinh, máy bán ở Việt Nam có thể ghi khác. Theo Brother, lâu lâu in quá thì máy vẫn chịu được, tháng nào cũng quá thì bản in có thể xấu đi, máy mau hỏng hơn."
+      ]
+    },
+    {
+      "heading": "Mua máy photocopy cũ thì hỏi những gì",
+      "paragraphs": [
+        "Gửi trước tin này cho bên bán, có ảnh và câu trả lời rồi hãy đi xem."
+      ],
+      "mau": [
+        "Cho mình hỏi về máy [đời máy]:\n1. Máy chạy điện 110V hay 220V, đã đổi nguồn chưa? Chụp giúp mình tem ghi điện áp.\n2. Máy đã chạy bao nhiêu bản? Chụp giúp mình tờ Counter.\n3. Máy còn nguyên hay đã làm lại, đã thay những món gì?\n4. Có đủ bộ làm thẳng giấy và bộ đỡ ở chỗ giấy ra không?\n5. Giá đã gồm chở, lắp, cài in và cài scan chưa? Có bảo hành không, hỏng thì ai tới?\n6. Linh kiện đời này còn dễ kiếm không? Hộp mực, bộ trống giá bao nhiêu, chạy được chừng bao nhiêu bản?\nMình muốn xem máy photo hai mặt, photo A3, scan và chạy liền một lúc rồi mới chốt."
+      ],
+      "sub": [
+        {
+          "heading": "Điện 110V hay 220V",
+          "paragraphs": [
+            "Chưa biết máy chạy điện nào thì đừng cắm. Ricoh cảnh báo dùng sai điện áp có thể gây cháy hoặc giật điện.",
+            "Máy cũ có cả hai loại, xem tem trên máy trước. Dòng Ricoh IM 2500 tới 6000 dán tem ở mặt sau: ghi 220 tới 240 V là máy 220V, ghi 120 tới 127 V là loại mình quen gọi máy 110V.",
+            "Máy đã đổi nguồn thì tem có thể không còn đúng, phải hỏi người bán. Có lần tiệm nhận một máy, cứ tưởng chạy 110V, đã định mang biến áp tới. Gọi hỏi lại thì bên bán nói đã nâng nguồn lên 220V rồi."
+          ]
+        },
+        {
+          "heading": "Cho máy chạy liền một lúc rồi hãy xem",
+          "paragraphs": [
+            "Tờ đầu đẹp chưa nói được gì. Để máy chạy liền vài chục tờ, có cả hai mặt, rồi nhìn chồng giấy ra thẳng hay cong. Máy to thường có bộ làm thẳng giấy và bộ đỡ ở chỗ giấy ra, thiếu một món là giấy dễ cuộn lại. Bệnh này nói kỹ ở bài [giấy photo ra bị nhăn, bị cong](/may-photocopy-bi-nhan-giay)."
+          ],
+          "image": {
+            "src": "/anh/giay-quan-o-khay-ra-may-photocopy.webp",
+            "alt": "Giấy in xong cuộn thành ống, dồn kín khay giấy ra của máy photocopy",
+            "caption": "Giấy ra cuộn lại, dồn kín khay. Đi xem máy cũ thì ngó chỗ này sau khi máy đã chạy một lúc."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Thuê thì tìm những dòng này trong hợp đồng",
+      "paragraphs": [
+        "Dòng nào dưới đây không thấy trong hợp đồng thì hỏi, rồi xin ghi thêm vào giấy."
+      ],
+      "bullets": [
+        "Số đếm lúc giao máy. Mỗi tháng chốt ngày nào, đọc dòng nào.",
+        "Tiền thuê đã gồm thuế chưa, có hóa đơn không.",
+        "Định mức mỗi tháng bao nhiêu bản, in vượt tính ra sao, tháng in ít có được dồn sang tháng sau không.",
+        "Tờ hai mặt, khổ A3, bản màu, bản scan tính thế nào.",
+        "Mực, trống, cụm sấy, giấy: ai lo món nào.",
+        "Lắp giữa tháng thì tháng đầu tính trọn hay tính theo ngày. Nhiều người quên hỏi câu này.",
+        "Máy hỏng lâu có máy khác dùng tạm không, tiền thuê những ngày đó tính sao.",
+        "Hết hạn có tự kéo dài không. Muốn trả hoặc đổi máy thì báo trước bao lâu, ai chở máy về, ai xóa dữ liệu trong máy."
+      ],
+      "after": [
+        "Chữ mẫu cho từng dòng, cả biên bản giao máy và thanh lý, nằm ở bài [mẫu hợp đồng thuê máy photocopy](/mau-hop-dong-thue-may-photocopy).",
+        "Tiệm có cho thuê máy, nên anh chị cứ hỏi giá thêm vài nơi, cả nơi bán máy, rồi điền vào bảng mà so. Phòng đang có máy hỏng thì hỏi [sửa máy photocopy](/sua-may-photocopy-an-duong) trước, sửa được thì khỏi thuê. Tiệm nhận trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng), Zalo 0966.228.133."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Thuê vài tháng rồi chuyển sang mua có được không?",
+      "answer": "Được, nếu hợp đồng cho trả máy trước hạn hoặc ký kỳ ngắn. Lúc ký hỏi luôn báo trước bao nhiêu ngày, và bên cho thuê có bán lại chính máy đang dùng không."
+    },
+    {
+      "question": "Máy photocopy màu thì tính khác gì?",
+      "answer": "Máy màu đếm bản đen trắng và bản màu riêng, giá mỗi loại thường cũng khác. Trong bảng thì tách đôi dòng bản vượt và dòng mực, tiền máy chỉ tính một lần."
+    },
+    {
+      "question": "Máy photocopy cũ chạy điện 110V có dùng được không?",
+      "answer": "Dùng được khi có biến áp đủ công suất cho máy, hoặc nguồn đã đổi sang 220V. Đưa thợ xem tem máy rồi mới chọn biến áp, đừng cắm thử."
+    },
+    {
+      "question": "Đang thuê mà máy hỏng hoài, có nên đòi đổi máy?",
+      "answer": "Hỏi thợ trước xem đã tìm ra nguyên nhân chưa. Một văn phòng ở An Dương từng nhắn xin đổi máy, tìm đúng chỗ hỏng xong thì không phải đổi nữa. Sửa rồi vẫn đúng lỗi đó thì mở hợp đồng, tìm dòng nói về đổi máy."
+    }
+  ],
+  "serviceLink": {
+    "to": "/cho-thue-may-photocopy-an-duong",
+    "label": "Trang cho thuê máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "mau-hop-dong-thue-may-photocopy",
+    "xem-so-dem-may-photocopy",
+    "cai-may-photocopy-in-qua-mang"
+  ],
+  "nguon": [
+    {
+      "ten": "Brother Mỹ, trang máy DCP-L2520DW: lượng in tối đa và lượng nên in mỗi tháng",
+      "url": "https://www.brother-usa.com/p/laser-printers/DCPL2520DW"
+    },
+    {
+      "ten": "Ricoh Mỹ La-tinh, trang máy IM 2510: Maximum Monthly Volume, Duty Cycle",
+      "url": "https://www.ricoh-americalatina.com/en/products/pd/equipment/printers-and-copiers/multifunction-printers-copiers/im-2510-black-and-white-laser-multifunction-printer"
+    },
+    {
+      "ten": "Ricoh Mỹ La-tinh, trang máy IM 4510: Maximum Monthly Volume, Duty Cycle",
+      "url": "https://www.ricoh-americalatina.com/en/products/pd/equipment/printers-and-copiers/multifunction-printers-copiers/im-4510-black-and-white-laser-multifunction-printer"
+    },
+    {
+      "ten": "Ricoh IM 2500 tới 6000: Checking the Counter of the Machine (mỗi mặt in tính một)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/counter.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 tới 6000: Model-Specific Information (tem điện áp ở mặt sau)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/spec/int/region.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 tới 6000: Installation Requirements After Moving the Machine (chỗ đặt máy, nguồn điện)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/requirement.htm"
+    }
+  ]
+}

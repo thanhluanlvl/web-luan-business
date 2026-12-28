@@ -1,0 +1,263 @@
+{
+  "slug": "tra-loi-tin-nhan-zalo-tu-dong",
+  "duongDan": "zalo-automatic-replies",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Zalo",
+  "title": "Zalo automatic replies: which accounts have them, how to set them up",
+  "excerpt": "Standard Zalo, zBusiness and Zalo OA each handle this differently. With the steps to set it up, messages to copy, a Tet holiday text and how to turn it off.",
+  "metaTitle": "Zalo automatic replies: setup, sample texts, turning off",
+  "metaDescription": "A standard Zalo account has no automatic replies. The free zBusiness plan adds one, set under Messages. With sample texts for after hours, Tet and prices.",
+  "date": "2026-12-28",
+  "image": "/anh/man-tra-loi-tu-dong-zalo-en.webp",
+  "imageAlt": "Zalo's Quick messages section with three ready-made replies and their shortcuts: opening hours, address, and a message for outside opening hours. Redrawn and translated screen",
+  "imageCaption": "Three quick messages, each with its shortcut: opening hours, address and a message for outside hours. Redrawn and translated screen. The opening hours in it are ours, so put in your own.",
+  "readingTime": "6 min read",
+  "intro": [
+    "Zalo, Vietnam's most used messaging app, has automatic replies built in, but only on a zBusiness account, which is a standard account upgraded for business use. The free plan gives you one reply that Zalo sends for you, plus three quick messages. A Zalo OA (Official Account, a separate account for a shop or company) has a welcome message and keyword replies.",
+    "The menu names come from the December 2026 version of Zalo for computers and from Zalo's own pages, as we read them on 27 December 2026. They are given as they appear on the Vietnamese screen, with the meaning in brackets."
+  ],
+  "tomTat": [
+    "Zalo sends an automatic reply for you. A quick message goes out only when you press send yourself.",
+    "Let an automatic reply say only what you are sure of: that the message has arrived, and what time you open.",
+    "Set it for outside working hours. Don't leave it running all day.",
+    "A holiday message for Tet, the Lunar New Year, doesn't expire by itself. As soon as you have set it, put a reminder in your calendar for the day you need to change it back."
+  ],
+  "sections": [
+    {
+      "heading": "Which Zalo accounts have automatic replies",
+      "table": {
+        "head": [
+          "Account",
+          "What it includes",
+          "Keep in mind"
+        ],
+        "rows": [
+          [
+            "Standard Zalo",
+            "No automatic replies, and you can't create quick messages",
+            "Upgrade to zBusiness Basic to get them"
+          ],
+          [
+            "zBusiness Basic",
+            "1 automatic reply, 3 quick messages",
+            "Free, and you keep the same Zalo number. “Thông báo tin nhắn từ người lạ” (Alerts for messages from strangers) is included only from the Lite plan up"
+          ],
+          [
+            "Paid zBusiness",
+            "Pro has 20 automatic replies and 50 quick messages. Max has twice as many",
+            "Lite has the same numbers as Basic"
+          ],
+          [
+            "Zalo OA",
+            "Welcome message, keyword replies",
+            "It is a separate account for the shop, and customers have to write to that one"
+          ]
+        ]
+      },
+      "after": [
+        "You sign up on [Zalo's zBusiness page](https://business.zbox.vn/). You need a Vietnamese phone number, you must be at least 18, and the account must be more than 14 days old. Zalo sometimes asks you to verify your identity as well. If you have cancelled the free plan, you have to wait a while before you can sign up again."
+      ]
+    },
+    {
+      "heading": "Turn on automatic replies in Zalo on a computer",
+      "steps": [
+        {
+          "title": "Open the right section",
+          "text": "Go to “Cài đặt” (Settings) and choose “Tin nhắn” (Messages). Find “Trả lời tự động” (Automatic reply) and click “Thiết lập” (Set up)."
+        },
+        {
+          "title": "Write the reply",
+          "text": "Click “Tạo mới” (Create new) and type into the “Nội dung tin” (Message text) box. One or two sentences is about right."
+        },
+        {
+          "title": "Choose the hours",
+          "text": "The ready-made options are all day, 12:00 to 13:30, and 18:00 to 7:30 the next day. If your closed hours are different, choose “Tùy chọn” (Custom) and adjust them in half-hour steps."
+        },
+        {
+          "title": "Choose who gets it",
+          "text": "Pick one of four. “Tất cả mọi người” (Everyone) covers both friends and strangers. “Người lạ” (Strangers) means people who aren't friends with you on Zalo, and new customers are usually in this group. With “Bạn bè ngoại trừ” (Friends except) and “Bạn bè cụ thể” (Specific friends) you choose the names yourself."
+        },
+        {
+          "title": "Save it, switch it on, test it",
+          "text": "Turn on the switch for the reply you have just made. Then ask someone to write to you during those hours and see whether it answers."
+        }
+      ],
+      "after": [
+        "For one reply to reach both regular and new customers, you have to choose “Tất cả mọi người”. Word it so that your family won't find it odd when they get it too.",
+        "If you can't see this section, check three things: whether the account has been upgraded to zBusiness, whether the plan is still valid, and whether Zalo is up to date. Zalo switches this feature on account by account, so two computers with the same version can still differ.",
+        "On a phone, it is usually among the business tools on your profile page. The exact place changes with the version of Zalo."
+      ]
+    },
+    {
+      "heading": "Zalo reply templates in Vietnamese, ready to copy",
+      "paragraphs": [
+        "These messages are in Vietnamese because they go to your customers. The English under each one is for you to check what it says. Change the opening hours and the parts in square brackets to suit your shop. On the free plan, keep the one automatic reply for the out-of-hours message, and use the three quick messages for whatever you type most often."
+      ],
+      "sub": [
+        {
+          "heading": "A customer asks when you are open",
+          "mau": [
+            "Dạ tiệm mở khoảng 7 giờ 30 tới 20 giờ, trưa nghỉ 12 giờ tới 13 giờ 30. Anh chị ghé giờ nào ạ?"
+          ],
+          "mauNghia": [
+            "We're open from about 7:30 am to 8 pm, with a lunch break from 12 noon to 1:30 pm. What time would you like to come by?"
+          ]
+        },
+        {
+          "heading": "A customer asks for the address",
+          "mau": [
+            "Dạ tiệm ở [số nhà, đường, phường]. Anh chị tới gần thì gọi [số điện thoại], em ra đón ạ."
+          ],
+          "mauNghia": [
+            "We're at [number, street, ward]. Call [phone number] when you're nearly here and I'll come out to meet you."
+          ]
+        },
+        {
+          "heading": "A customer writes outside opening hours",
+          "paragraphs": [
+            "Zalo sends this one by itself, so it says straight away that it is automatic."
+          ],
+          "mau": [
+            "Tin nhắn tự động: giờ này tiệm nghỉ rồi ạ. Anh chị cứ nhắn việc cần làm, mở cửa em trả lời."
+          ],
+          "mauNghia": [
+            "Automatic message: we're closed at the moment. Please write what you need, and we'll reply when we open."
+          ]
+        },
+        {
+          "heading": "A customer asks the price but leaves out the details",
+          "paragraphs": [
+            "Every trade asks for something different. The message in the box is a general one. Under it are messages for a few common trades, with the meaning in brackets."
+          ],
+          "mau": [
+            "Dạ anh chị cho em xin [kích thước, số lượng, ngày cần], em tính rồi báo lại ạ."
+          ],
+          "mauNghia": [
+            "Could you give me the [size, quantity, date needed]? I'll work it out and get back to you."
+          ],
+          "bullets": [
+            "Repairs: “Anh chị chụp giúp em cái tem máy và chỗ bị lỗi ạ.” (Please send a photo of the label on the machine and of the fault.)",
+            "Restaurants: “Mình đi mấy người, mấy giờ tới ạ?” (How many of you are coming, and at what time?)",
+            "Groceries and building materials: “Anh chị lấy loại nào, mấy cái, nhận ở đâu ạ?” (Which kind would you like, how many, and where do you want them delivered?)",
+            "Paperwork and office services: “Anh chị cần giấy gì, cần trước ngày nào ạ?” (Which document do you need, and by what date?)"
+          ]
+        },
+        {
+          "heading": "A customer sends a photo and says nothing",
+          "mau": [
+            "Dạ em nhận được ảnh rồi. Anh chị cần làm giống ảnh này hay sửa chỗ nào trong ảnh ạ?"
+          ],
+          "mauNghia": [
+            "I've got your photo. Would you like one made the same as this, or is there something in the photo you want fixed or changed?"
+          ]
+        },
+        {
+          "heading": "You are in the middle of a job",
+          "mau": [
+            "Dạ em đang dở việc, xong em nhắn lại. Anh chị cần gấp thì gọi [số điện thoại] giúp em ạ."
+          ],
+          "mauNghia": [
+            "I'm in the middle of something and will message you when I've finished. If it's urgent, please call [phone number]."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Quick messages: type a shortcut, get the whole text",
+      "paragraphs": [
+        "You send a quick message yourself, so you can use it during opening hours too. It is set up in the same place, under “Cài đặt”, “Tin nhắn”. In the “Tin nhắn nhanh” (Quick messages) section, click “Quản lý” (Manage), then “Tạo mới”. Set a shortcut, write the text and attach a picture if you need one. A shortcut can contain only letters and digits.",
+        "In a chat, type `/diachi` (from “địa chỉ”, address) and press Enter, and the whole text appears in the message box. Before you send it, change the form of address to fit the person. The templates say “anh chị”, a polite “you” that covers both men and women. To a man, write “anh”. To a woman, write “chị”."
+      ]
+    },
+    {
+      "heading": "How to set a message for the Tet holiday",
+      "paragraphs": [
+        "The first day of Tet, which starts the Year of the Goat, is Saturday 6 February 2027. The free plan has only one automatic reply. So on the evening you close for the holiday, replace the out-of-hours text with the holiday text below and change the sending hours to all day.",
+        "Zalo only lets you choose hours of the day. There is nowhere to set a start date or an end date, and it goes on sending the holiday text until you change it. So set an alarm there and then for the morning you reopen. The message is in Vietnamese, with the English under it for you to check."
+      ],
+      "mau": [
+        "Tin nhắn tự động: tiệm nghỉ từ [ngày] tới hết [ngày], mở lại sáng [ngày]. Anh chị cứ để lại tin, mở cửa em trả lời lần lượt ạ."
+      ],
+      "mauNghia": [
+        "Automatic message: we're closed from [date] up to and including [date], and open again on the morning of [date]. Please leave a message and we'll answer everyone in turn when we open."
+      ],
+      "after": [
+        "If customers send files while you are closed, download those first on the day you reopen. Leave them too long and Zalo no longer has them. [Expired Zalo files](/file-zalo-het-han) explains where to look for one that has gone."
+      ]
+    },
+    {
+      "heading": "Zalo OA: the welcome message and keyword replies",
+      "bullets": [
+        "“Tin nhắn chào mừng” (Welcome message) goes out when a customer taps “Quan tâm” (Follow) or writes for the first time. Go to “Quản lý”, “Thiết lập tương tác” (Interaction settings), “Tin nhắn chào mừng”, click “Chỉnh sửa” (Edit) and switch the status to “Bật” (On). You can attach up to three buttons, such as one to phone you.",
+        "“Truy vấn tự động” (Automatic query) answers when a customer types an exact keyword such as `#diachi`. Few customers remember the keyword, so attach it to the menu bar, where they only have to tap. Once created, a keyword can't be changed. The text of the answer can."
+      ]
+    },
+    {
+      "heading": "Automatic replies that annoy customers",
+      "bullets": [
+        "Promising “we'll reply in a few minutes”, after which nobody writes for half the day.",
+        "Saying “tomorrow morning” when the customer writes at 5 am, or on a Saturday evening when the shop is closed on Sunday. “Mở cửa em trả lời” (We'll reply when we open) is true on any day.",
+        "Leaving it on during opening hours. A customer asks something easy, gets an automatic line and thinks there is nobody in the shop.",
+        "Writing it as long as a leaflet. The customer asked for the address and has to read the whole introduction first.",
+        "Letting it chase debts by itself. Check your books before any payment reminder goes out. You can copy the wording from our [payment reminder messages](/mau-tin-nhan-nhac-no)."
+      ]
+    },
+    {
+      "heading": "Turning off automatic replies, and when they aren't enough",
+      "paragraphs": [
+        "To turn one off, go back to “Trả lời tự động”, click “Quản lý” (or “Thiết lập”) and turn off the switch for that reply. Quick messages don't need turning off, because nothing goes out unless you press send.",
+        "A ready-made reply can't ask for more details. When a customer writes “I need a banner for my shop opening”, someone has to ask how wide it is and when it goes up. If you have many customers like that and can't keep up, that is the time to think about an AI assistant. Read [Zalo AI chatbot for shops](/chatbot-zalo-ai-cho-cua-hang) first. We build assistants of this kind, and our page on [office and shop automation](/tu-dong-hoa-doanh-nghiep-hai-phong) has the details."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-tro-ly-zalo-en.webp",
+        "alt": "AI assistant on Zalo asking a customer for the width of the space and the opening date, with the job it has just logged beside the chat",
+        "caption": "The AI assistant asks for what the customer left out: the width of the space and the opening date. A ready-made reply can't do this. Redrawn and translated screen, the names and figures are made up."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do automatic replies on Zalo cost anything?",
+      "answer": "One reply is free, on the zBusiness Basic plan. If you need more, Zalo has paid plans, and the prices are on the zBusiness page."
+    },
+    {
+      "question": "Are automatic replies sent to groups?",
+      "answer": "In Zalo on a computer, the list of recipients offers only friends and strangers. There is no option for groups."
+    },
+    {
+      "question": "Can I set a separate message for one person?",
+      "answer": "Yes. Choose “Bạn bè cụ thể” and pick the name. Each message counts as one reply, so the free plan allows only one."
+    },
+    {
+      "question": "Should the message say that it is automatic?",
+      "answer": "Yes, especially a holiday message. Customers who know that nobody has read it yet can phone or ask elsewhere instead of sitting and waiting."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Office and shop automation in Hai Phong"
+  },
+  "lienQuan": [
+    "chatbot-zalo-ai-cho-cua-hang",
+    "mau-tin-nhan-nhac-no",
+    "file-zalo-het-han"
+  ],
+  "nguon": [
+    {
+      "ten": "zBusiness plans and what each one includes (Zalo, in Vietnamese)",
+      "url": "https://business.zbox.vn/"
+    },
+    {
+      "ten": "How to create and send Quick messages (Zalo Help, in Vietnamese)",
+      "url": "https://help.zalo.me/huong-dan/chuyen-muc/zalo-cong-viec/zalo-quick-messages-gui-tin-nhan-trong-tich-tac/"
+    },
+    {
+      "ten": "Automatic welcome message (Zalo Official Account, in Vietnamese)",
+      "url": "https://oa.zalo.me/home/documents/guides/tin-nhan-chao-mung-tu-dong-2026"
+    },
+    {
+      "ten": "Automatic query (Zalo Official Account, in Vietnamese)",
+      "url": "https://oa.zalo.me/home/documents/guides/truy-van-tu-dong_4451403806450074116"
+    }
+  ]
+}

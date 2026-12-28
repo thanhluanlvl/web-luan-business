@@ -1,0 +1,203 @@
+{
+  "slug": "do-muc-xong-in-van-mo",
+  "duongDan": "faded-prints-after-toner-refill",
+  "linhVuc": "sua-may-in",
+  "category": "Printers",
+  "title": "Faded prints after a toner refill: what to check first",
+  "excerpt": "If text is still faint after a refill, don't add more toner yet. Do three checks yourself, then one test to see whether the cartridge or the printer is at fault.",
+  "metaTitle": "Faded prints after a toner refill: three things to check",
+  "metaDescription": "Check that the cartridge is pushed right in, the sealing tape is out and toner save is off. If text is still faint, the drum or magnetic roller is usually worn.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-ben-trong-hop-muc-en.webp",
+  "imageAlt": "Cross-section drawing of a laser toner cartridge: toner compartment, doctor blade, magnetic roller, drum, charge roller, wiper blade and waste toner compartment, with a sheet of paper passing underneath",
+  "readingTime": "5 min read",
+  "intro": [
+    "If prints are still faint after a toner refill, check three things first: that the cartridge is pushed all the way in, that the sealing tape has been pulled out, and that toner save is off.",
+    "If all three are fine and the text is still pale, the drum or the magnetic roller is usually worn, or the toner doesn't suit the printer. Adding more at that point uses up toner without making the text any darker."
+  ],
+  "tomTat": [
+    "Do one thing at a time and print a page after each. If you do them all together, you won't know which one made the text darker.",
+    "Toner save is set in two places: on the printer and in the print settings on the computer. Turn both off.",
+    "If you have a second printer of the same model, try the cartridge in that one. If the print is faint there too, the cartridge is at fault."
+  ],
+  "sections": [
+    {
+      "heading": "Match the faint page to its likely cause",
+      "paragraphs": [
+        "Print a page that is full of text from top to bottom and compare it with this table, which only applies just after a refill. For black lines, repeated dots or a grey background, see the [eight common marks on the page](/may-in-bi-mo-soc-lem-muc)."
+      ],
+      "table": {
+        "head": [
+          "The print",
+          "Often caused by",
+          "Do this first"
+        ],
+        "rows": [
+          [
+            "Evenly faint over the whole page",
+            "Toner save left on, a worn magnetic roller, or toner that doesn't suit the printer",
+            "Turn toner save off and print again"
+          ],
+          [
+            "Dark on one side, faint on the other",
+            "Toner gathered at one end of the cartridge, or a cartridge that sits crooked",
+            "Hold the cartridge level, rock it gently and refit it"
+          ],
+          [
+            "Patchy, dark in places and faint in others",
+            "Damp paper, or a drum that has worn unevenly",
+            "Change to freshly opened paper and print again"
+          ],
+          [
+            "A white band running down the page",
+            "A leftover piece of sealing tape, or a scrap of paper caught beside the cartridge",
+            "Take the cartridge out and look for bits of sealing tape or paper"
+          ],
+          [
+            "Completely blank",
+            "Sealing tape not pulled out, or a cartridge that hasn't clicked in",
+            "Follow the steps in [printer printing blank pages](/may-in-ra-giay-trang)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Three checks that need no tools",
+      "paragraphs": [
+        "Switch the printer off and let it cool before you take the cartridge out. Hold it by both ends. Don't touch the shiny drum, and don't leave the cartridge in the sun."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-bao-hop-muc-lap-chua-khop.webp",
+        "alt": "Display of a Ricoh P 310 printer showing Print Cart. Set Error, with the arrow keys, OK button and power button below it",
+        "caption": "A Ricoh P 310 showing \"Print Cart. Set Error\", which means the cartridge isn't seated properly. Some printers show no message at all and just print faintly."
+      },
+      "steps": [
+        {
+          "title": "Refit the cartridge",
+          "text": "Take it out, line it up with the grooves on both sides and push it in as far as it goes. On a Brother, take the toner cartridge out of the drum unit and fit it back in until you hear it click."
+        },
+        {
+          "title": "Look for the sealing tape",
+          "text": "Only a newly bought cartridge has this. It is a plastic strip that holds the toner back, with one end sticking out at the side. Lay the cartridge on a table and hold it with one hand. With the other, pull the strip out straight and slowly until all of it is out. If you jerk it or stop halfway, toner can easily spray out."
+        },
+        {
+          "title": "Turn off toner save",
+          "text": "On a Brother DCP-L2520D: \"Menu\" > \"General Setup\" > \"Ecology\" > \"Toner Save\" > \"Off\". HP calls it \"EconoMode\". On the computer, open the printer's \"Printing preferences\" and look on the \"Paper/Quality\" tab. Canon LBP2900: open \"Printing preferences\" on the computer, go to the \"Quality\" tab, click \"Details\" and untick \"Use Toner Save\". Even if it's off on the printer itself, check \"Printing preferences\" on the computer too."
+        }
+      ]
+    },
+    {
+      "heading": "More toner won't help a worn drum or roller",
+      "paragraphs": [
+        "In the drawing at the top of this page, toner goes from the toner compartment to the magnetic roller, then to the drum. Only then does it reach the paper. A refill fills the compartment and nothing else. The roller and the drum beside it are still the old ones. Once they're worn they carry less toner, so the text stays pale.",
+        "If the cartridge has been refilled many times, that's all the more reason to suspect them. For which part to replace, and when to replace the whole cartridge, see [new drum, new blade or new cartridge](/thay-trong-gat-hay-thay-hop-muc)."
+      ]
+    },
+    {
+      "heading": "The wrong toner, or old toner left inside",
+      "paragraphs": [
+        "Toner powder isn't interchangeable between printer series. With the wrong type, even a full cartridge may give you pale text and a grey background, and the print smudges when you run a finger over it.",
+        "A waste toner compartment that wasn't emptied causes trouble too, but of another kind: toner spills out and leaves black streaks. If the print is both faint and streaked, the cartridge has to be opened and cleaned. More toner only makes it dirtier."
+      ]
+    },
+    {
+      "heading": "Try the cartridge in another printer of the same model",
+      "paragraphs": [
+        "If your office has two identical printers, you can test this straight away. Take the cartridge from the one that prints faintly, fit it in the one that prints well and print a page. Don't try this with a cartridge that is leaking or spilling toner, because the toner will fall into the good printer."
+      ],
+      "bullets": [
+        "Still faint: the cartridge is at fault. Take that same cartridge back to the place that refilled it.",
+        "Prints well: the cartridge is fine, so go back to the first printer. It may have toner save on. If turning that off makes no difference, have a technician check the glass window on the laser unit and the electrical contacts that touch the cartridge."
+      ],
+      "after": [
+        "On a Brother, the toner cartridge and the drum unit come apart. Swap the two together first. If the faint print moves with them, swap only the toner cartridge next, and you'll know which of the two is faulty.",
+        "When you've finished, put the cartridge back in its own printer. Brother states that moving a cartridge from one printer to another makes the printer miscount the toner."
+      ]
+    },
+    {
+      "heading": "What to ask the place that refilled it",
+      "paragraphs": [
+        "Ask soon, while you still have a page from before the refill and one from after it."
+      ],
+      "bullets": [
+        "Is the toner you put in the right type for this model?",
+        "Did you clear out the old toner and the waste toner compartment before refilling?",
+        "Are the drum, wiper blade and magnetic roller still good, or are they worn?",
+        "Did you print a test page afterwards, and what did it look like?"
+      ]
+    },
+    {
+      "heading": "Send a technician one photo of both pages",
+      "paragraphs": [
+        "Lay a page printed before the refill beside one printed after it, and take one photo of the two in even light. Then copy these lines, fill them in and send them to 0966.228.133 on Zalo, Vietnam's most used messaging app:"
+      ],
+      "after": [
+        "You can also bring the cartridge to 296 Dang Cuong. We do [toner refills in An Duong](/do-muc-may-in-an-duong), An Hai, An Phong and Hong An, four wards of Hai Phong."
+      ],
+      "mau": [
+        "Printer model: [model]\nRefilled on: [date], times this cartridge has been refilled: [number]\nWhere it's faint: evenly over the whole page / on one side / in patches\nCartridge refitted and toner save turned off: yes / no"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I shake the cartridge to make the print darker?",
+      "answer": "Try it once. Hold the cartridge level and rock it gently five or six times to spread the toner evenly. Canon and Brother both recommend this. If the print is dark for a few days and then fades again, find the faulty part and don't just keep shaking."
+    },
+    {
+      "question": "Can I bring the printed page to your shop?",
+      "answer": "Yes, but we can look into it more closely if you bring the cartridge as well. Wrap the cartridge up well, keep sunlight off the drum and tell us the printer model."
+    },
+    {
+      "question": "Does faint print after a refill mean the toner is poor?",
+      "answer": "Not necessarily. A cartridge that isn't seated properly, toner save left on or a worn drum gives you exactly the same pale text. Go through all of those before you blame the toner."
+    },
+    {
+      "question": "Why does the printer still say it's out of toner after a refill?",
+      "answer": "Some printers keep their own count and others read a chip on the cartridge, so the message stays even when the cartridge is full. On a Brother DCP-L2520D, reset it as shown in [Brother says Replace Toner](/may-in-brother-bao-replace-toner). A printer that reads the chip, such as the Ricoh P 310, needs a new chip."
+    },
+    {
+      "question": "Why is my inkjet still faint after I topped up the ink?",
+      "answer": "An inkjet has no drum or magnetic roller. Faint text there usually comes from a clogged print head or trapped air bubbles. Print the nozzle check pattern before you clean anything. The steps are in [printer printing blank pages](/may-in-ra-giay-trang)."
+    }
+  ],
+  "serviceLink": {
+    "to": "/do-muc-may-in-an-duong",
+    "label": "Toner refills in An Duong"
+  },
+  "lienQuan": [
+    "thay-trong-gat-hay-thay-hop-muc",
+    "may-in-bi-mo-soc-lem-muc",
+    "may-in-brother-bao-replace-toner"
+  ],
+  "nguon": [
+    {
+      "ten": "Brother: faint prints, how to rock the toner cartridge and what to check",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpl2520d_as&faqid=faq00000151_039"
+    },
+    {
+      "ten": "Brother DCP-L2520D: turning Toner Save on and off",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-3D9E2B87-2790-4D5C-8A6B-5889DBA4356F_548.html"
+    },
+    {
+      "ten": "Brother DCP-L2520D: using a toner cartridge from another machine",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpl2520d_as&faqid=faq00002517_003"
+    },
+    {
+      "ten": "Canon LBP6030: faint prints, rocking the toner cartridge five or six times",
+      "url": "https://oip.manual.canon/USRMA-0281-zz-SS-enUS/contents/09040010.html"
+    },
+    {
+      "ten": "Canon LBP3480: uneven printing",
+      "url": "https://downloads.canon.com/cpr/pdf/Manuals/eManuals/LBP3480_eManual/us_LBP3480_Manual/contents/13130040.html"
+    },
+    {
+      "ten": "Canon LBP2900, user's guide: sealing tape, faint print (PDF)",
+      "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF"
+    },
+    {
+      "ten": "HP LaserJet Pro M404, user guide: EconoMode (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c06177490.pdf"
+    }
+  ]
+}

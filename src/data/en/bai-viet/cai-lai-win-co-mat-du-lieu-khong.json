@@ -1,0 +1,270 @@
+{
+  "slug": "cai-lai-win-co-mat-du-lieu-khong",
+  "duongDan": "does-reinstalling-windows-delete-files",
+  "linhVuc": "sua-may-in",
+  "category": "Computers",
+  "title": "Does reinstalling Windows delete files? What people forget to copy",
+  "excerpt": "A clean install empties drive C and usually leaves D alone. A table of what people forget, and how to save Zalo data and your recovery key before you hand the PC over.",
+  "metaTitle": "Does reinstalling Windows delete files? What to save first",
+  "metaDescription": "A clean install wipes drive C: Desktop, Documents, Downloads and whatever Zalo keeps on the PC. Drive D usually survives. Check what people forget to copy.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-o-c-o-d-en.webp",
+  "imageAlt": "Drawing of two drives: drive C is wiped, with Desktop, Documents, Downloads, files received on Zalo and Windows on it, and drive D is left as it was",
+  "readingTime": "6 min read",
+  "intro": [
+    "Whether reinstalling Windows deletes your files depends on how it's done. A clean install wipes drive C and everything on it, including files on the desktop and the messages kept on the computer by Zalo, Vietnam's most used messaging app. Drive D usually survives, unless the technician picks the wrong drive, or the drive is encrypted and you don't have the recovery key.",
+    "Before you hand the computer over, go through the table of things people forget, even if you think there's nothing on it."
+  ],
+  "tomTat": [
+    "Desktop, Documents and Downloads are all on drive C, unless you moved them to drive D yourself.",
+    "If the computer has only drive C, a clean install leaves nothing. Copy everything to an external drive first.",
+    "You can log in to Zalo again, but old photos and files that were never downloaded sometimes can't be recovered.",
+    "If \"Device encryption\" is on, get the recovery key before Windows is reinstalled."
+  ],
+  "sections": [
+    {
+      "heading": "What each type of reinstall deletes",
+      "paragraphs": [
+        "In Vietnam people call all of it \"cài lại Win\" (reinstalling Windows). There are four ways to do it, though, and you lose far more with some than with others."
+      ],
+      "table": {
+        "head": [
+          "Type of reinstall",
+          "What stays",
+          "What goes"
+        ],
+        "rows": [
+          [
+            "Installed over the old Windows, keeping your programs",
+            "Files, programs, settings",
+            "Usually nothing, but copy your files first all the same"
+          ],
+          [
+            "\"Reset this PC\" with \"Keep my files\"",
+            "Your files",
+            "Programs and drivers you added, and settings you changed"
+          ],
+          [
+            "Clean install, drive C wiped",
+            "Drive D, if nobody touches it",
+            "Everything on drive C"
+          ],
+          [
+            "New drive fitted, Windows installed on it",
+            "Everything, on the old drive",
+            "Nothing, but your files have to be copied to the new drive"
+          ]
+        ]
+      },
+      "after": [
+        "The question to ask the technician is whether drive C will be wiped. A slow or infected computer often needs a clean install, so prepare as if drive C will end up empty."
+      ]
+    },
+    {
+      "heading": "What people forget on drive C",
+      "paragraphs": [
+        "This table is for a computer that's about to get a clean install. Check it row by row and skip anything you don't use."
+      ],
+      "table": {
+        "head": [
+          "What to keep",
+          "Where it is",
+          "How to keep it"
+        ],
+        "rows": [
+          [
+            "Work files and photos",
+            "Desktop, Documents, Downloads, Pictures",
+            "Copy all four folders whole to an external drive"
+          ],
+          [
+            "Files received on Zalo",
+            "`Documents\\Zalo Received Files`",
+            "Copy the whole folder"
+          ],
+          [
+            "Passwords and bookmarks saved in Chrome or Edge",
+            "In the browser profile on drive C",
+            "Turn on sync with your account, then open the browser on another computer and check that everything is there"
+          ],
+          [
+            "Old mail in Outlook",
+            "`Documents\\Outlook Files`, files ending in .pst",
+            "Close Outlook before you copy them"
+          ],
+          [
+            "Data in accounting and tax filing software",
+            "Every program has its own place, often right on drive C",
+            "Back up from inside the program, then copy the backup file off the computer"
+          ],
+          [
+            "Digital signature (chữ ký số)",
+            "The key is on a USB token, the software is on the computer",
+            "Keep the USB token safe, and reinstall the software from the company that issued the signature"
+          ],
+          [
+            "Fonts you added",
+            "`C:\\Windows\\Fonts`",
+            "Copy the fonts you use, especially the .VnTime set found in older Vietnamese documents"
+          ]
+        ]
+      },
+      "after": [
+        "With your phone, take a picture of the desktop as well, and of the program list in \"Settings\" > \"Apps\". After the reinstall, go by the pictures to put everything back, so there's nothing to remember."
+      ]
+    },
+    {
+      "heading": "What happens to your Zalo messages and files",
+      "paragraphs": [
+        "Whatever Zalo stored on the computer is lost. When you log in again, it shows only the messages from that login onwards. Syncing from your phone brings back recent messages, but the older ones may not all be there.",
+        "Photos and files are less certain. If something was sent a long time ago and never downloaded, Zalo says it has expired or doesn't exist."
+      ],
+      "image": {
+        "src": "/anh/man-tep-zalo-het-han-en.webp",
+        "alt": "Redrawn Zalo chat: a PDF marked \"File không tồn tại\" (file does not exist), and a picture box below it marked \"Ảnh không tồn tại\" (photo does not exist)",
+        "caption": "If a file is left too long without being downloaded, only a notice remains: \"File không tồn tại\" (file does not exist). Redrawn screen. Sometimes Zalo says the file has expired."
+      },
+      "bullets": [
+        "Copy the folder `Documents\\Zalo Received Files`. If it isn't there, open \"Cài đặt\" (Settings) in Zalo, go to \"Tin nhắn\" (Messages) and look at the line \"File được lưu tại thư mục:\" (Files are saved in this folder).",
+        "Click the gear icon in Zalo and point to \"Dữ liệu\" (Data), then \"Khác\" (Other). If you see \"Xuất dữ liệu\" (Export data), export to the external drive, and bring it back after the reinstall with \"Nhập dữ liệu\" (Import data). Some computers don't show this option.",
+        "Open Zalo on your phone and look for a few important chats to see whether they're still there."
+      ],
+      "after": [
+        "If a file is already marked as expired, see [where to look first for an expired Zalo file](/file-zalo-het-han)."
+      ]
+    },
+    {
+      "heading": "Drive D usually survives, with two exceptions",
+      "paragraphs": [
+        "The Windows installer deletes only the partitions it's told to delete. If the person doing it picks the right one, the one that holds Windows, drive D is left alone."
+      ],
+      "sub": [
+        {
+          "heading": "Drives C and D are on the same disk",
+          "paragraphs": [
+            "During the installation the screen doesn't say C or D. It says \"Disk 0 Partition 1\" and \"Disk 0 Partition 2\". The Windows 10 installer says \"Drive 0\". Microsoft's clean install guide tells you to delete all the partitions on \"Disk 0\". If the computer has one disk split in two and you do exactly that, drive D goes as well.",
+            "If the computer has two separate disks, switch it off, unplug it and disconnect the disk with your data before the installation. A disk that isn't connected can't be wiped by mistake. If you aren't used to opening a computer, ask a technician to do this step."
+          ]
+        },
+        {
+          "heading": "The drive is encrypted",
+          "paragraphs": [
+            "A computer that was set up with a Microsoft account may have turned on \"Device encryption\" by itself, and when it's on, drive D is locked too. After Windows is reinstalled, drive D asks for the recovery key. Without the key you can't open it.",
+            "Go to \"Settings\" > \"Privacy & security\" (\"Update & Security\" on Windows 10) and see whether \"Device encryption\" is on or off. If it's on, open `aka.ms/myrecoverykey` with the same Microsoft account the computer uses. Write the key down on paper, keep it somewhere else, and only then reinstall. If the computer signs in with a work account, ask your IT administrator for the key.",
+            "On Windows Pro, click Start, type \"BitLocker\" and open \"Manage BitLocker\". It lists every drive and shows whether it's encrypted."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check Google Drive and OneDrive too",
+      "paragraphs": [
+        "A synced folder works in both directions. Delete a file on the computer and the online copy goes with it. Delete it online and it disappears from the computer. If you delete something by accident, look in Trash in Google Drive (Bin in UK English). After 30 days there, it's deleted for good.",
+        "Before the reinstall, open Drive on your phone and see whether a file you edited today has arrived. If it hasn't, the computer hasn't finished syncing."
+      ]
+    },
+    {
+      "heading": "Open the copies to make sure they work",
+      "paragraphs": [
+        "If the disk makes a clicking noise, or the copying stops dead, switch the computer off and take it to a technician. Don't keep trying to copy. The more you try, the more likely you are to lose the part that can still be read."
+      ],
+      "steps": [
+        {
+          "title": "Copy to an external drive",
+          "text": "Use an external hard drive or a USB stick. If you copy to drive D, the copy is still inside the computer that's about to be reinstalled."
+        },
+        {
+          "title": "Compare the two sides",
+          "text": "Right-click each folder, choose \"Properties\", and compare the number of files and the size."
+        },
+        {
+          "title": "Open a few files straight from the external drive",
+          "text": "Take old ones as well as new ones: a Word file, an Excel file, a few photos."
+        },
+        {
+          "title": "Unplug the external drive",
+          "text": "If it's still plugged in during the installation, it's easy to pick the wrong drive."
+        }
+      ]
+    },
+    {
+      "heading": "Fitting an SSD: put the old drive away",
+      "paragraphs": [
+        "You don't lose any data by upgrading to an SSD, because everything is still on the old drive. You can copy Windows to the new drive exactly as it is, or do a clean install.",
+        "If both drives stay in the computer, go into the BIOS and set the computer to boot from the new one first. Skip this and one day the computer may start up in the old Windows.",
+        "Use the computer for a few weeks, and wipe the old drive only once you're sure nothing is missing. Before you wipe it, have a technician take it out completely and check that the computer starts without it. If Windows was installed while the old drive was still connected, the startup files are sometimes on the old drive. In that case the computer won't start once you've wiped it."
+      ],
+      "image": {
+        "src": "/anh/mo-nap-day-laptop-xem-o-cung.webp",
+        "alt": "Laptop on a repair bench with its bottom cover off, showing a bronze-coloured SSD, the circuit board and the cooling fan",
+        "caption": "The bronze-coloured block at the top is the SSD, which can be taken out and swapped. When you fit a new one, put the old one away."
+      }
+    },
+    {
+      "heading": "What to tell the technician before you hand it over",
+      "paragraphs": [
+        "Copy this, fill it in and send it to 0966.228.133 on Zalo:"
+      ],
+      "after": [
+        "Give your Windows password in person when you hand the computer over. Don't send it on Zalo. If the printer doesn't work once you have the computer back, see [printer not responding to print jobs](/may-in-khong-nhan-lenh-in).",
+        "We do [computer and laptop repair in An Duong](/sua-may-tinh-an-duong), An Hai, An Phong and Hong An, four wards of Hai Phong. You can also bring a laptop straight to us at 296 Dang Cuong."
+      ],
+      "mau": [
+        "Desktop / laptop, brand: [brand]\nRunning: Windows 10 / Windows 11\nNeed to keep: [folders, accounting software, Zalo on the computer]\nData: already copied to an external drive / please copy it for me\nDrive encrypted: yes / no, recovery key: I have it / not yet\nNeeded afterwards: Office, Vietnamese typing software, Zalo, digital signature, printer called [name]"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Windows has already been reinstalled. Can the files be recovered?",
+      "answer": "Sometimes, and the less that has been written to the drive since, the better the chance. Switch the computer off straight away, don't install any more software, and take it to a technician. SSDs and encrypted drives are much harder."
+    },
+    {
+      "question": "Will upgrading from Windows 10 to Windows 11 delete my files?",
+      "answer": "If you upgrade from inside Windows, your files and programs are kept. Copy your files out first all the same. If the power goes or something fails halfway through, you sometimes have to install everything again from the beginning."
+    },
+    {
+      "question": "Will I lose my Windows licence?",
+      "answer": "If you have a digital licence tied to the computer, reinstall the same edition, Home or Pro, and Windows activates itself once it's online. If Office was bought with an account, sign in again with that same account."
+    },
+    {
+      "question": "What if my computer has only drive C?",
+      "answer": "Then everything has to be copied to an external drive, because there's nowhere else in the computer to keep it. After the reinstall you can ask the technician to split off a drive D for your documents, so there's less to copy next time."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-tinh-an-duong",
+    "label": "Computer and laptop repair in An Duong"
+  },
+  "lienQuan": [
+    "file-zalo-het-han",
+    "may-in-khong-nhan-lenh-in",
+    "loi-may-in-chia-se-windows-11"
+  ],
+  "nguon": [
+    {
+      "ten": "Microsoft, what Reset this PC keeps and what it removes",
+      "url": "https://support.microsoft.com/en-us/windows/reset-your-pc-0ef73740-b927-549b-b7c9-e6f2b48d275e"
+    },
+    {
+      "ten": "Microsoft, reinstalling Windows and clean installs",
+      "url": "https://support.microsoft.com/en-us/windows/reinstall-windows-d8369486-3e33-7d9c-dccc-859e2b022fc7"
+    },
+    {
+      "ten": "Microsoft, Device encryption",
+      "url": "https://support.microsoft.com/en-us/windows/device-encryption-in-windows-cf7e2b6f-3e70-4882-9532-18633605b7df"
+    },
+    {
+      "ten": "Microsoft, BitLocker on Windows Pro",
+      "url": "https://support.microsoft.com/en-us/windows/bitlocker-drive-encryption-76b92ac9-1040-48d6-9f5f-d14b3c5fa178"
+    },
+    {
+      "ten": "Microsoft, finding your BitLocker recovery key",
+      "url": "https://support.microsoft.com/en-us/windows/find-your-bitlocker-recovery-key-6b71ad27-0b89-ea08-f143-056f5ab347d6"
+    },
+    {
+      "ten": "Google Drive, deleting and restoring files (in Vietnamese)",
+      "url": "https://support.google.com/drive/answer/2375102?hl=vi"
+    }
+  ]
+}

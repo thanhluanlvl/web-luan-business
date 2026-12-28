@@ -1,0 +1,264 @@
+{
+  "slug": "so-s1a-s2a-ho-kinh-doanh",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Hộ kinh doanh",
+  "title": "Sổ S1a-HKD, S2a-HKD: hộ nào dùng sổ nào, ghi từng dòng ra sao",
+  "excerpt": "Sổ doanh thu để khai thuế: bán chịu ghi ngày nào, tiền mặt nộp ngân hàng có ghi không, ghi sai thì sửa thế nào. Tám chuyện trong một cửa hàng và dòng sổ cho từng chuyện.",
+  "metaTitle": "Sổ S1a-HKD, S2a-HKD: mua hay tự in, cách ghi, trang mẫu",
+  "metaDescription": "Hộ không phải nộp thuế dùng sổ S1a-HKD, hộ nộp theo tỷ lệ trên doanh thu dùng S2a-HKD. Không bắt mua quyển in sẵn. Có bảng ghi mẫu và cách sửa chỗ sai.",
+  "date": "2026-12-27",
+  "image": "/anh/man-so-s1a.webp",
+  "imageAlt": "Trang sổ doanh thu mẫu S1a-HKD có ba cột ngày tháng, diễn giải, số tiền, đã điền năm dòng của tháng 1/2027, tổng cộng 6.920.000",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Sổ S1a-HKD dành cho hộ kinh doanh không phải nộp thuế giá trị gia tăng và thuế thu nhập cá nhân, tức là doanh thu năm từ 1 tỷ đồng trở xuống. Hộ nộp hai thuế này theo tỷ lệ phần trăm trên doanh thu thì dùng sổ S2a-HKD.",
+    "Cả hai cùng tên là “Sổ doanh thu bán hàng hóa, dịch vụ”, theo Thông tư 152/2025/TT-BTC. Ghi trên giấy hay trên máy tính đều được, không bắt mua quyển in sẵn. Ngày 27/12/2026 tiệm đã so lại với bản gốc của thông tư."
+  ],
+  "tomTat": [
+    "S1a có ba cột: ngày tháng, diễn giải, số tiền. Ghi từng lần bán hay gộp theo ngày đều được.",
+    "Bán chịu ghi vào ngày giao hàng. Khách trả nợ thì không ghi thêm dòng nào vào sổ này.",
+    "S2a có thêm số hiệu, ngày của chứng từ và hai dòng thuế ở cuối mỗi ngành nghề.",
+    "Giữ sổ ít nhất 5 năm. Ghi sai thì gạch ngang hoặc thêm dòng điều chỉnh, không tẩy xóa."
+  ],
+  "sections": [
+    {
+      "heading": "Hộ nào dùng sổ nào",
+      "table": {
+        "head": [
+          "Hộ của mình",
+          "Sổ dùng"
+        ],
+        "rows": [
+          [
+            "Không phải nộp thuế giá trị gia tăng và thuế thu nhập cá nhân",
+            "S1a-HKD"
+          ],
+          [
+            "Nộp cả hai thuế theo tỷ lệ phần trăm trên doanh thu",
+            "S2a-HKD"
+          ],
+          [
+            "Nộp thuế thu nhập cá nhân theo lãi, tức doanh thu trừ chi phí",
+            "S2b, S2c, S2d và S2e-HKD"
+          ],
+          [
+            "Có thêm thuế khác, như tiêu thụ đặc biệt hay tài nguyên",
+            "Thêm sổ S3a-HKD"
+          ]
+        ]
+      },
+      "after": [
+        "Thông tư 152 chia sổ theo chuyện có phải nộp thuế hay không. Mức 1 tỷ đồng một năm thì nằm ở Nghị định 141/2026/NĐ-CP. Chưa chắc mình ở hàng nào thì hỏi thuế cơ sở trước khi mở sổ năm 2027.",
+        "Đầu trang sổ S1a và S2a đều có tên hộ, địa chỉ, mã số thuế, địa điểm kinh doanh, kỳ kê khai, đơn vị tính. Cuối trang là ngày tháng và chữ ký của người đại diện hộ."
+      ]
+    },
+    {
+      "heading": "Ghi sổ S1a: tám chuyện trong một cửa hàng",
+      "paragraphs": [
+        "Cửa hàng trong bảng bán lẻ và có nhận sửa đồ. Năm chuyện đầu thành năm dòng của trang sổ ở đầu bài, ba chuyện sau không ghi. Tất cả là số ví dụ."
+      ],
+      "table": {
+        "head": [
+          "Chuyện trong ngày",
+          "Ghi vào sổ",
+          "Số tiền"
+        ],
+        "rows": [
+          [
+            "02/01, bán lẻ cả ngày thu tiền mặt",
+            "02/01, Bán hàng trong ngày, tiền mặt",
+            "1.850.000"
+          ],
+          [
+            "02/01, khách chuyển khoản",
+            "02/01, Bán hàng trong ngày, chuyển khoản",
+            "2.340.000"
+          ],
+          [
+            "03/01, bán lẻ thu tiền mặt",
+            "03/01, Bán hàng trong ngày, tiền mặt",
+            "1.420.000"
+          ],
+          [
+            "03/01, cô Nga lấy hàng, hẹn cuối tháng trả",
+            "03/01, Bán chịu cho cô Nga, chưa thu",
+            "960.000"
+          ],
+          [
+            "04/01, sửa đồ cho khách, lấy tiền công",
+            "04/01, Tiền công sửa đồ",
+            "350.000"
+          ],
+          [
+            "05/01, đem 2.000.000đ tiền mặt nộp vào tài khoản",
+            "Không ghi, tiền đó đã nằm trong các dòng trên",
+            "0"
+          ],
+          [
+            "06/01, người nhà chuyển cho 5.000.000đ",
+            "Không ghi, không phải tiền bán hàng",
+            "0"
+          ],
+          [
+            "30/01, cô Nga chuyển khoản trả 960.000đ",
+            "Không ghi, đã ghi hôm giao hàng 03/01",
+            "0"
+          ]
+        ]
+      },
+      "after": [
+        "Bán chịu ghi ngày giao hàng, vì Nghị định 68/2026/NĐ-CP tính doanh thu từ lúc hàng sang tay người mua, thu tiền hay chưa cũng vậy. Còn ai nợ bao nhiêu thì theo dõi ở sổ nợ riêng, cách dò tiền về có ở bài [đối chiếu sao kê với công nợ](/doi-chieu-chuyen-khoan-cong-no).",
+        "Phần diễn giải nên ghi rõ là bán hàng hay tiền công. Lúc báo doanh thu cho cơ quan thuế, mỗi nhóm ngành nghề phải kê một dòng riêng."
+      ]
+    },
+    {
+      "heading": "Sổ S2a thêm chứng từ và hai dòng thuế",
+      "paragraphs": [
+        "Mẫu S2a có bốn cột: số hiệu chứng từ, ngày tháng chứng từ, diễn giải, số tiền. Chứng từ là hóa đơn và giấy tờ khác dùng để tính doanh thu. Mỗi ngành nghề cộng riêng một phần, vì tỷ lệ thuế từng ngành khác nhau.",
+        "Bảng dưới dùng số ví dụ, ba cột đầu của mẫu viết gộp làm một cho gọn."
+      ],
+      "table": {
+        "head": [
+          "Dòng trên sổ S2a",
+          "Số tiền"
+        ],
+        "rows": [
+          [
+            "1. Ngành nghề: bán lẻ hàng hóa",
+            "Dòng tên ngành, không ghi tiền"
+          ],
+          [
+            "Hóa đơn 12, ngày 05/01, bán hàng cho chị Hạnh",
+            "2.300.000"
+          ],
+          [
+            "Hóa đơn 13, ngày 06/01, bán hàng cho anh Nam",
+            "1.750.000"
+          ],
+          [
+            "Tổng cộng (1)",
+            "4.050.000"
+          ],
+          [
+            "Thuế GTGT",
+            "Theo tỷ lệ của ngành bán lẻ"
+          ],
+          [
+            "Thuế TNCN",
+            "Theo thuế suất của ngành bán lẻ"
+          ],
+          [
+            "2. Ngành nghề: sửa chữa",
+            "Ghi tiếp y như ngành 1"
+          ],
+          [
+            "Tổng số thuế GTGT phải nộp",
+            "Cộng dòng thuế GTGT của các ngành"
+          ],
+          [
+            "Tổng số thuế TNCN phải nộp",
+            "Cộng dòng thuế TNCN của các ngành"
+          ]
+        ]
+      },
+      "after": [
+        "GTGT là giá trị gia tăng, TNCN là thu nhập cá nhân. Tiệm không tính ra số thuế ở đây, vì thuế thu nhập cá nhân còn được trừ một phần doanh thu trước khi tính. Cơ quan thuế đã tính sẵn và gửi số về thì dùng sổ này để đối chiếu."
+      ]
+    },
+    {
+      "heading": "Mua sổ S1a-HKD ở đâu, tự in hay ghi trên Excel",
+      "paragraphs": [
+        "Thông tư không nói phải mua ở đâu, cũng không bắt phải là quyển đóng sẵn. Ba cách này đều dùng được."
+      ],
+      "bullets": [
+        "Mua quyển in sẵn thì lật xem góc phải có ghi “Mẫu số S1a-HKD” và Thông tư 152/2025/TT-BTC không. Quyển in theo Thông tư 88/2021 là mẫu cũ, hết hiệu lực từ 01/01/2026.",
+        "Tự in khổ A4 thì kẻ ba cột, chừa lề trái để đóng gáy, đánh số trang. Ngày hai dòng, thêm vài dòng bán chịu thì mỗi tháng chừng ba trang. Cả năm khoảng 36 trang, in hai mặt hết 18 tờ.",
+        "Ghi trên Excel thì đặt ba cột A, B, C y như mẫu, cột A gõ đủ ngày tháng năm. Mỗi tuần chép một bản sang chỗ khác, vì hỏng ổ cứng là mất cả năm."
+      ],
+      "after": [
+        "Trên Excel, gõ công thức này vào một ô ngoài ba cột đó để ra tổng tháng 1: `=SUMIFS(C:C; A:A; \">=\"&DATE(2027; 1; 1); A:A; \"<\"&DATE(2027; 2; 1))`. Đổi `2; 1` ở cuối thành `4; 1` là ra tổng quý 1. Máy ngăn bằng dấu phẩy thì thay hết dấu chấm phẩy bằng dấu phẩy."
+      ]
+    },
+    {
+      "heading": "Ghi sai thì gạch, đừng tẩy",
+      "paragraphs": [
+        "Thông tư 152 không nói cách sửa sổ. Luật Kế toán 88/2015/QH13 thì có, và luật này áp dụng cho cả hộ kinh doanh. Điều 27 không cho tẩy xóa làm mất dấu số đã ghi sai.",
+        "Ví dụ tiền công ngày 04/01 là 350.000đ mà lỡ ghi thành 530.000đ:"
+      ],
+      "bullets": [
+        "Sổ giấy: gạch một đường thẳng qua số 530.000, viết 350.000 ở phía trên, ký ngay bên cạnh.",
+        "Sổ trên máy: giữ nguyên dòng cũ, lập “chứng từ điều chỉnh” ghi lý do. Rồi thêm dòng “Điều chỉnh tiền công ngày 04/01, ghi thừa”, số tiền -180.000."
+      ],
+      "after": [
+        "Luật ghi người ký cạnh chỗ sửa là kế toán trưởng. Hộ nhỏ không có kế toán trưởng, nên tiệm hiểu là người đại diện hộ ký. Cần chắc thì hỏi thuế cơ sở."
+      ]
+    },
+    {
+      "heading": "Ai được ghi, giữ sổ bao lâu",
+      "paragraphs": [
+        "Chủ hộ tự ghi, nhờ cha mẹ, vợ chồng, con, anh chị em ruột ghi giúp, hoặc thuê dịch vụ đều được. Sổ và chứng từ giữ ít nhất 5 năm, trên giấy hay trên máy. Riêng hóa đơn thì giữ theo hạn của pháp luật thuế.",
+        "Muốn kẻ thêm cột tiền mặt, chuyển khoản hay ghi chú cũng được. Sổ đã đổi mẫu vẫn phải có tên sổ, ngày lập, họ tên và chữ ký người đại diện."
+      ]
+    },
+    {
+      "heading": "Ghi xong mỗi tối, hết năm chỉ còn cộng lại",
+      "paragraphs": [
+        "Sổ hay bỏ dở vì tới cuối tuần mới ngồi nhớ lại. Trước khi đóng cửa, đếm tiền mặt, mở lịch sử chuyển khoản, hỏi hôm nay ai lấy chịu, rồi ghi luôn. Mẫu chốt từng mục có ở bài [báo cáo cuối ngày cho cửa hàng](/bao-cao-cuoi-ngay-cua-hang).",
+        "Hết năm cộng mười hai tháng, dò lại với sao kê rồi [gửi thông báo doanh thu](/thong-bao-doanh-thu-ho-kinh-doanh-2026). Số của năm 2026 phải gửi chậm nhất ngày 31/1/2027."
+      ],
+      "image": {
+        "src": "/anh/man-han-thong-bao-doanh-thu.webp",
+        "alt": "Dòng thời gian: 31/12/2026 khóa sổ, tháng 1/2027 dò sổ với sao kê, 31/01/2027 là hạn cuối gửi thông báo doanh thu năm 2026",
+        "caption": "Khóa sổ cuối tháng 12, dò với sao kê trong tháng 1, hạn cuối là 31/01/2027."
+      },
+      "after": [
+        "Ở tiệm, tiền về thì máy dò với sổ nợ, khớp thì gạch nợ. Khoản chưa biết của ai thì để riêng cho người gỡ. Việc nào giao được cho máy, việc nào phải giữ cho người thì kể ở trang [tự động hóa công việc văn phòng, cửa hàng](/tu-dong-hoa-doanh-nghiep-hai-phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Ghi gộp cả ngày một dòng được không?",
+      "answer": "Sổ S1a thì được, thông tư cho ghi từng lần bán hoặc theo định kỳ. Nên tách tiền mặt với chuyển khoản thành hai dòng để sau này dò với sao kê cho dễ."
+    },
+    {
+      "question": "Quyển sổ mua từ năm 2025 ghi tiếp được không?",
+      "answer": "Quyển đó theo Thông tư 88/2021, đã hết hiệu lực từ 01/01/2026. Mở sổ mới theo mẫu của Thông tư 152/2025, còn quyển cũ vẫn cất đủ hạn lưu."
+    },
+    {
+      "question": "Khi nào phải chuyển từ S1a sang S2a?",
+      "answer": "Khi hộ bắt đầu thuộc diện nộp thuế, tức là từ quý có doanh thu trong năm vượt 1 tỷ đồng. Thông tư không nói riêng chuyện đổi sổ giữa năm, nên hỏi thuế cơ sở trước khi sang sổ mới."
+    },
+    {
+      "question": "Sổ S1a có phải đem nộp cho cơ quan thuế không?",
+      "answer": "Thông tư nói sổ dùng làm căn cứ kê khai và để đối chiếu số liệu với cơ quan thuế. Thứ phải gửi hằng năm là thông báo doanh thu, còn sổ thì giữ ở cửa hàng để khi hỏi tới có mà đưa ra."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Trang tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng"
+  },
+  "lienQuan": [
+    "thong-bao-doanh-thu-ho-kinh-doanh-2026",
+    "bao-cao-cuoi-ngay-cua-hang",
+    "chuyen-so-thanh-chu-excel"
+  ],
+  "nguon": [
+    {
+      "ten": "Thông tư 152/2025/TT-BTC hướng dẫn kế toán hộ kinh doanh, Công báo số 51 ngày 23/1/2026",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/28/final-152signed-17695739990221209521402.pdf"
+    },
+    {
+      "ten": "Nghị định 141/2026/NĐ-CP nâng ngưỡng doanh thu lên 1 tỷ đồng, Cổng Thông tin điện tử Chính phủ",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-so-141-2026-nd-cp-nang-nguong-doanh-thu-khong-phai-chiu-thue-len-1-ty-dong-119260504154326455.htm"
+    },
+    {
+      "ten": "Nghị định 68/2026/NĐ-CP, Điều 5 về doanh thu và lúc ghi nhận doanh thu",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/3/18/469047-1773796836_v1_1773803477_signed.pdf"
+    },
+    {
+      "ten": "Luật Kế toán 88/2015/QH13, Điều 2 và Điều 27, LuatVietnam",
+      "url": "https://luatvietnam.vn/ke-toan/luat-ke-toan-2015-101336-d1.html"
+    }
+  ]
+}

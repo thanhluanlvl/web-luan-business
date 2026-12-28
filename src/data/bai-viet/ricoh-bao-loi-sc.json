@@ -1,0 +1,236 @@
+{
+  "slug": "ricoh-bao-loi-sc",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Máy photocopy Ricoh báo lỗi SC: làm gì trước khi gọi thợ",
+  "excerpt": "SC là mã máy tự báo khi một bộ phận chạy sai. Chụp đủ mã, tắt bật đúng cách một lần, vẫn báo thì gửi thợ. Kèm mẫu tin và hai việc đừng làm.",
+  "metaTitle": "Máy photocopy Ricoh báo lỗi SC: đọc mã, làm gì trước",
+  "metaDescription": "Máy photocopy Ricoh báo lỗi SC: chụp đủ mã, tắt nút nguồn, chờ đèn tắt hẳn, đợi ít nhất 10 giây rồi bật lại một lần. Mã hiện lại thì gửi ảnh cho thợ.",
+  "date": "2026-12-27",
+  "image": "/anh/loi-sc121-may-photocopy.webp",
+  "imageAlt": "Màn hình máy photocopy Ricoh báo Functional Problems, mã SC121-00, yêu cầu tắt bật nguồn chính",
+  "imagePosition": "center bottom",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy photocopy Ricoh báo lỗi SC thì chụp màn hình trước, rồi tắt bằng nút nguồn, chờ đèn nguồn tắt hẳn, đợi thêm ít nhất mười giây mới bật lại. Theo sách Ricoh, nhiều khi máy chạy lại được sau bước này.",
+    "Cùng mã đó hiện lại thì thôi bật tắt. Gửi ảnh mã cho thợ kèm ảnh tem máy, rồi xem trong lúc chờ máy còn cho dùng tạm phần nào."
+  ],
+  "tomTat": [
+    "Hai số đuôi cũng là một phần của mã. Đọc cho thợ là SC121-00, đừng đọc mỗi 121.",
+    "Màn hình có chữ \"Press [Cancel]\" thì bấm rồi dùng tạm các chức năng còn lại.",
+    "\"Paper Misfeed\" kèm mã chữ J là kẹt giấy, không phải SC.",
+    "Có khói hoặc mùi khét thì rút điện ngay, đừng bật lại."
+  ],
+  "sections": [
+    {
+      "heading": "Máy báo lỗi SC, đọc màn hình đang ghi câu nào",
+      "paragraphs": [
+        "Ảnh đầu bài chụp một máy báo SC121-00. Câu tiếng Anh trên đó nghĩa là: phát hiện lỗi chức năng, hãy tắt công tắc nguồn chính rồi bật lại, lỗi còn hiện thì gọi dịch vụ. Bảng dưới gom mấy câu hay gặp."
+      ],
+      "table": {
+        "head": [
+          "Màn hình ghi",
+          "Nghĩa là",
+          "Nên làm"
+        ],
+        "rows": [
+          [
+            "\"Functional Problems\"",
+            "Có bộ phận trục trặc, cần bảo trì hoặc sửa",
+            "Màn hình bảo tắt bật thì làm đúng một lần"
+          ],
+          [
+            "\"Service Call\"",
+            "Máy cần sửa",
+            "Tắt bật một lần, vẫn báo thì gọi thợ"
+          ],
+          [
+            "\"Press [Cancel] to cancel mode\"",
+            "Chỉ một chức năng bị khóa",
+            "Bấm \"Cancel\", dùng tạm chức năng còn lại"
+          ],
+          [
+            "\"Restart\", \"Press [Restart]\"",
+            "Máy thấy có trục trặc, đòi khởi động lại",
+            "Đợi việc đang chạy xong rồi bấm \"Restart\", máy lên thì chỉnh lại từ đầu"
+          ],
+          [
+            "\"Shutting down... Please wait.\"",
+            "Máy đang tự tắt, đời IM ghi lâu nhất bốn phút",
+            "Để yên tới khi tắt hẳn, đừng bật lại, đừng rút điện"
+          ]
+        ]
+      },
+      "after": [
+        "Mã gồm chữ SC, ba số rồi hai số đuôi. Khung báo đời IM ghi thêm số máy, chụp trọn khung là thợ có đủ."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-restart-ricoh.webp",
+        "alt": "Màn hình máy photocopy Ricoh hiện khung đỏ Restart, ghi Functional problem detected, Press [Restart] after the current process, bên dưới là thanh Processing",
+        "caption": "Khung \"Restart\" không kèm mã SC. Thanh \"Processing\" chạy hết thì bấm \"Restart\" ở góc dưới."
+      }
+    },
+    {
+      "heading": "Tắt bật cho đúng, một lần thôi",
+      "paragraphs": [
+        "Có khói, mùi khét hoặc tiếng kêu lạ thì bỏ qua mục này: rút điện ngay, để máy nguội rồi gọi thợ."
+      ],
+      "steps": [
+        {
+          "title": "Chụp màn hình trước",
+          "text": "Tắt máy là mã biến mất. Chụp rõ cả số đuôi rồi hãy động vào nút nguồn."
+        },
+        {
+          "title": "Tắt bằng nút nguồn chính",
+          "text": "Đừng rút dây. Máy cần thời gian tự đóng, cứ để nó làm xong. Riêng MP 6001, 7001, 8001, 9001 thì tắt nút tròn dưới chữ \"On\" trước, đèn của nút tắt hẳn rồi mới tắt nguồn chính, xem [cách tắt máy photocopy Ricoh](/may-photocopy-khong-len-nguon)."
+        },
+        {
+          "title": "Chờ đèn nguồn tắt hẳn",
+          "text": "Đèn tắt rồi vẫn đợi thêm ít nhất mười giây."
+        },
+        {
+          "title": "Bật lại, thử cả copy lẫn in",
+          "text": "Copy một tờ trên mặt kính, in một tờ từ máy tính. Cả hai ra bình thường thì dùng tiếp, ghi lại ngày và mã để đó."
+        }
+      ],
+      "after": [
+        "Mã hiện lại ngay, hoặc vài hôm sau hiện đúng mã đó, thì thường là có chỗ hỏng thật. Tới đây sách Ricoh cũng bảo gọi thợ."
+      ]
+    },
+    {
+      "heading": "Paper Misfeed là kẹt giấy, không phải SC",
+      "paragraphs": [
+        "Kẹt giấy cũng làm máy dừng và hiện khung đỏ, nên hay bị báo nhầm là lỗi SC. Màn hình lúc đó ghi \"Paper Misfeed\" kèm một mã chữ J. Lỗi này phần lớn tự xử lý được, làm theo hình trên màn hình hoặc xem bài [máy photocopy báo kẹt giấy](/may-photocopy-bao-ket-giay)."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-bao-ket-giay.webp",
+        "alt": "Màn hình máy photocopy Ricoh báo Paper Misfeed, mã J019, có sơ đồ chỉ chỗ kẹt giấy",
+        "caption": "Màn hình báo kẹt giấy, mã J019, kèm sơ đồ chỉ chỗ kẹt. Gặp hình này thì chưa cần gọi thợ."
+      }
+    },
+    {
+      "heading": "Hai chỗ nên ngó qua trước khi gọi",
+      "paragraphs": [
+        "Trang hỗ trợ của Ricoh kể hai việc người dùng tự xem được khi máy báo \"Service Call\". Mất vài phút, có khi khỏi phải gọi ai."
+      ],
+      "image": {
+        "src": "/anh/may-photocopy-ricoh-bon-khay.webp",
+        "alt": "Máy photocopy Ricoh MP 6054 bốn khay giấy, giấy ra thò sang bên trái, sát một máy khác",
+        "caption": "Khay giấy ra nằm bên trái máy. Chỗ này cần để trống, đừng kê sát tường hay sát máy bên cạnh."
+      },
+      "bullets": [
+        "Rút hẳn khay giấy, lấy hết giấy ra rồi nạp lại. Nhìn vào khoang xem có tờ nào rơi bên trong, đừng nạp quá vạch.",
+        "Nhìn quanh khay giấy ra. Khay chạm tường, chạm bàn, hoặc bị thùng giấy, sọt rác kê bên dưới đội lên đều có thể làm máy báo lỗi."
+      ]
+    },
+    {
+      "heading": "Gửi thợ mấy dòng này",
+      "paragraphs": [
+        "Chép mẫu này vào Zalo rồi điền. Thợ đọc xong là biết nên mang gì theo."
+      ],
+      "after": [
+        "Dòng copy và in đáng ghi nhất. Copy hỏng mà in vẫn đẹp thì nghi phần quét, hỏng cả hai thì nghi phần in. Phép thử đầy đủ có ở [trang sửa máy photocopy](/sua-may-photocopy-an-duong)."
+      ],
+      "mau": [
+        "Máy Ricoh đời: …\nMàn hình báo: SC … - … (gửi kèm ảnh)\nTắt bật một lần rồi: hết báo / vẫn báo\nCopy: được / không. In từ máy tính: được / không\nSố đếm trong mục Counter: …\nTrước đó vừa: đổ mực / kẹt giấy / chuyển chỗ / mất điện"
+      ]
+    },
+    {
+      "heading": "Vì sao đừng tra mã rồi tự mua đồ",
+      "paragraphs": [
+        "Cùng một số, sách của mỗi đời máy có thể ghi một nghĩa khác. Bảng mã chép trên mạng ít khi nói rõ là của đời nào, mua đồ theo đó rất dễ nhầm.",
+        "Một mã cũng có nhiều đường dẫn tới: dây đứt, cảm biến bẩn, mô tơ chạy nặng, bo mạch hỏng. Có máy báo SC670, thử dây rồi thử bo mạch đều không hết, sau mới tìm ra mô tơ cuộn giấy lau bị chập. Ngay Ricoh cũng gom hơn chục mã, có cả SC542, SC670, SC672, vào chung một cách xử lý cho người dùng, không hết thì gọi dịch vụ."
+      ],
+      "image": {
+        "src": "/anh/day-dut-khoi-giac-may-photocopy.webp",
+        "alt": "Bó dây trong máy photocopy, một sợi dây xanh đứt rời khỏi giắc trắng",
+        "caption": "Một sợi dây xanh đứt khỏi giắc trong máy photocopy. Nhìn mã không thấy được chỗ này, phải mở máy lần từng dây."
+      },
+      "after": [
+        "Lần trước đã thay gì thì kể luôn cho thợ, để khỏi thay lại đúng món cũ."
+      ]
+    },
+    {
+      "heading": "Hai việc đừng làm",
+      "sub": [
+        {
+          "heading": "Bật tắt mãi để in cố",
+          "paragraphs": [
+            "Ở nhiều đời máy Ricoh, các mã đầu số 54 thuộc về cụm sấy, chỗ nóng nhất trong máy. Như SC542 là cụm sấy không lên đủ nhiệt trong thời gian cho phép. Nhóm này tắt bật một lần mà vẫn hiện thì dừng hẳn, đừng cố in nốt."
+          ]
+        },
+        {
+          "heading": "Vào màn hình dành cho thợ",
+          "paragraphs": [
+            "Trên mạng có chỉ cách bấm tổ hợp phím vào màn hình kỹ thuật để xóa mã. Trong đó là các số canh chỉnh nhiệt, tốc độ, vị trí in. Đổi nhầm một số là máy nặng bệnh hơn, không nhớ số cũ thì thợ cũng phải dò lại từ đầu.",
+            "Chỗ hỏng còn nguyên thì xóa xong, chạy vài tờ mã lại hiện."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Máy đang cần dùng gấp",
+      "paragraphs": [
+        "Màn hình cho bấm \"Cancel\" thì copy hỏng vẫn có thể in được, hoặc ngược lại. Máy dừng hẳn thì chuyển lệnh sang máy in khác trong phòng.",
+        "Máy đi thuê thì gọi bên cho thuê trước, đừng gọi thợ khác mở máy. Cả phòng cứ phải đứng chờ một cái máy thì nên so giữa sửa tiếp và [thuê máy photocopy](/cho-thue-may-photocopy-an-duong).",
+        "Tiệm nhận sửa máy trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng). Anh chị gửi mẫu tin ở trên qua Zalo 0966.228.133."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Báo SC mà vẫn copy được thì dùng tiếp có sao không?",
+      "answer": "Màn hình cho bấm \"Cancel\" thì dùng tạm được chức năng còn lại, rồi hẹn thợ sớm. Có mùi khét thì rút điện ngay, đừng bật lại. Mã dính tới cụm sấy thì ngừng hẳn."
+    },
+    {
+      "question": "In từ máy tính vẫn đẹp mà copy báo SC thì hỏng ở đâu?",
+      "answer": "Nghi phần quét phía trên máy trước, vì in từ máy tính không dùng tới phần đó. Mã chỉ khóa phần quét thì trong lúc chờ sửa vẫn in được."
+    },
+    {
+      "question": "Mất điện xong máy báo SC có phải hỏng nặng không?",
+      "answer": "Chưa chắc. Tắt bật đúng cách một lần rồi xem mã có hiện lại không. Cắm máy thẳng vào ổ tường, Ricoh dặn không dùng dây nối dài."
+    },
+    {
+      "question": "Tự xóa mã SC được không?",
+      "answer": "Cách duy nhất nên tự làm là tắt bật đúng cách. Sách kỹ thuật Ricoh xếp mã cụm sấy vào loại người dùng không tự xóa được, thợ sửa xong phải đặt lại trong máy."
+    },
+    {
+      "question": "Xem đời máy ở đâu để báo cho thợ?",
+      "answer": "Tên đời máy dán ở mặt trước, gần màn hình, ví dụ MP 6054. Số máy đầy đủ nằm trên tem ở mặt sau hoặc bên hông."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Trang sửa máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "may-photocopy-bao-ket-giay",
+    "may-photocopy-khong-len-nguon",
+    "may-photocopy-bi-mo"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 550/600: When a Message Appears and the Machine Cannot Be Operated",
+      "url": "https://support.ricoh.com/services/device/ccmanual/IM550/en-GB/trouble/int/message.htm"
+    },
+    {
+      "ten": "Ricoh đời MP: When Messages Appear and the Machine Cannot Be Operated",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001058/0001058597/view/trouble/int/0007.htm"
+    },
+    {
+      "ten": "Ricoh Knowledge Base, bài số 286121: Resolving Service Call SC error code messages"
+    },
+    {
+      "ten": "Ricoh Australia, mục hỏi đáp: Why is my device displaying an SC service code?",
+      "url": "https://www.ricoh.com.au/support"
+    },
+    {
+      "ten": "Ricoh Pro 8200EX, 8210, 8220, Troubleshooting (TCRU/ORU): What Are SC Codes",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi/0001066/0001066857/VD2707xxx_03/D2707459.pdf"
+    },
+    {
+      "ten": "Ricoh IM 550/600: When the Machine Cannot Be Operated (nguồn điện, dây nối dài)",
+      "url": "https://support.ricoh.com/services/device/ccmanual/IM550/en-GB/trouble/int/operate.htm"
+    }
+  ]
+}

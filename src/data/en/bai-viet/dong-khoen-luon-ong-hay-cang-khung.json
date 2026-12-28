@@ -1,0 +1,330 @@
+{
+  "slug": "dong-khoen-luon-ong-hay-cang-khung",
+  "duongDan": "banner-eyelets-pole-pockets-or-frame",
+  "linhVuc": "in-bat",
+  "category": "Banners",
+  "title": "How to hang a banner flat: eyelets, pole pockets or a frame",
+  "excerpt": "For a few days or the long term, on a gate or in a hall: each case suits a different method. Plus how to tie a banner so it doesn't sag, and how to get creases out.",
+  "metaTitle": "How to hang a banner without wrinkles: eyelets, poles, frame",
+  "metaDescription": "To hang a banner without wrinkles, use eyelets and rope for a few days, pole pockets for backdrops and a frame for the long term. Choose before you print.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-ba-kieu-lam-mep-bat-en.webp",
+  "imageAlt": "Drawing of three ways to finish the edge of a banner: eyelets with rope, an edge folded into a pocket for a pole, and material pulled tight over a frame",
+  "imageCaption": "A drawing to tell the three apart. From left to right: eyelets (đóng khoen), used on gates and fences. Pole pockets (luồn ống), for backdrops, hanging banners and flags. Stretched over a frame (căng khung), for display panels, signs and shopfronts.",
+  "readingTime": "7 min read",
+  "intro": [
+    "How to hang a banner depends on where it goes and how long it stays up. For a few days on a gate, use eyelets and rope. For a stage backdrop or a tall hanging banner, use pole pockets. When the lettering has to be flat and the banner stays up for a long time, stretch it over a frame.",
+    "Choose the method when you order the print, because each one needs a different margin. If you change your mind after printing, an eyelet may go through a letter, or the frame may swallow the line closest to the edge."
+  ],
+  "tomTat": [
+    "Thread the rope through every eyelet along the top and bottom edges. Don't just tie the four corners.",
+    "If the banner still has fold marks, lay it in the sun until it softens, then hang it tight. Don't iron it or hold it over a flame.",
+    "A few wind holes take off almost none of the wind load, and each one is a place where a tear can start.",
+    "Leave high or windy places to an installer. Near a power line, don't hang a banner at all."
+  ],
+  "sections": [
+    {
+      "heading": "Choose the method by where the banner hangs",
+      "paragraphs": [
+        "Find the place that matches yours, then look under “What to do”."
+      ],
+      "table": {
+        "head": [
+          "Where it hangs",
+          "What to do",
+          "Pros and cons"
+        ],
+        "rows": [
+          [
+            "Gate, for a few days",
+            "Eyelets and rope",
+            "Neat, and you can take it down and store it. The face ripples slightly"
+          ],
+          [
+            "Fence or boundary wall",
+            "A batten at each end, pulled tight with rope",
+            "The corners are less likely to tear. A long banner will sag a little"
+          ],
+          [
+            "Gate, where the lettering has to be flat",
+            "Stretched over a steel frame",
+            "Easy to read even from an angle. The frame has to be welded to the right size"
+          ],
+          [
+            "Stage backdrop between curtains",
+            "Pole pockets at the top and bottom",
+            "Straight edges, easy to put up and take down. The pole size has to be known in advance"
+          ],
+          [
+            "Tall hanging banner or vertical flag",
+            "Pole pockets at the top and bottom",
+            "The weight of the lower pole keeps it hanging straight"
+          ],
+          [
+            "Old sign, or a backdrop that already has a frame",
+            "Fixed to the existing frame",
+            "Only the face is replaced. The frame has to be measured accurately"
+          ]
+        ]
+      },
+      "sub": [
+        {
+          "heading": "How much margin each method needs",
+          "bullets": [
+            "Eyelets: on a banner up to 70 cm high, leave at least 7 cm clear along the top and bottom. If the text runs into that strip, an eyelet will go through it.",
+            "Pocket for a pole or rope: add about 6 cm along each edge that folds over into a pocket, and more for a thick pole.",
+            "Frame: carry the background colour about 5 cm past the frame on every side so it wraps round the back, or a white edge will show. Keep the text at least 6 cm in from the edge of the frame."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The same gate, with rope and with a frame",
+      "paragraphs": [
+        "The two photos below show the same gate on two different occasions. Compare them and you see straight away how different the face of the banner looks."
+      ],
+      "sub": [
+        {
+          "heading": "Pulled tight with rope",
+          "paragraphs": [
+            "This banner is 5 × 0.6 m, with a batten at each end and ropes from the corners to a short pole on top of each gatepost. The face still ripples slightly. If it only has to last for one event and then comes down, that is good enough."
+          ],
+          "image": {
+            "src": "/anh/bang-ron-cong-co-quan.webp",
+            "alt": "Red banner with two lines of yellow lettering and a spray of lotus flowers, hung by ropes between two gateposts above a folding stainless steel gate",
+            "caption": "With rope, the top edge sags a little and you can see ripples close up."
+          }
+        },
+        {
+          "heading": "Stretched over a frame",
+          "paragraphs": [
+            "The horizontal banner is stretched over its frame and rests on top of the two gateposts, with two vertical banners fixed to the front of the posts. The lettering is flat from one end to the other. The trade-off is that a frame has to be welded, and it takes a few people to lift it up."
+          ],
+          "image": {
+            "src": "/anh/bang-ron-hai-bang-doc-op-tru.webp",
+            "alt": "The same gate with a flat, framed banner resting on the two gateposts, a red vertical banner on the front of each post and five flags above",
+            "caption": "The same gate, with the horizontal banner on a frame and two vertical banners on the posts."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Tying a banner so it doesn't sag or tear",
+      "paragraphs": [
+        "Before you hang it, turn the edge over and check that it was folded double before the eyelets went in. An eyelet through one thin layer rips out easily when you pull."
+      ],
+      "steps": [
+        {
+          "title": "Hold two opposite corners",
+          "text": "Tie two diagonally opposite corners for now and get the banner straight. Then tie the other two."
+        },
+        {
+          "title": "Tighten the top edge first",
+          "text": "Run one rope through all the eyelets along the top, pull it tight and tie it firmly at both ends. A banner that sags in the middle usually has slack in this edge."
+        },
+        {
+          "title": "Then do the bottom edge",
+          "text": "Go through every eyelet again, and pull only until the face is flat. If you pull too hard, you drag the top edge down."
+        },
+        {
+          "title": "Add elastic at a corner that catches the wind",
+          "text": "Attach that corner with a bungee cord or a spring. In a gust the corner gives a little, which puts less strain on the eyelet."
+        }
+      ],
+      "after": [
+        "Banners tear most often when they are left loose and the wind flaps them all day. We once repaired a banner stand (standee) that had torn right at the eyelet in its top corner."
+      ],
+      "sub": [
+        {
+          "heading": "On a fence or a wall",
+          "paragraphs": [
+            "On a fence, clamp a bamboo batten at each end and run ropes to the fence posts. Keep the top edge of the banner below the top of the fence, and shake the fence to see whether it is firm. On a wall, keep the banner tight against the surface so the wind can't get in behind it."
+          ],
+          "image": {
+            "src": "/anh/bang-ron-treo-hang-rao.webp",
+            "alt": "Red banner with two lines of yellow lettering and a lotus at each end, pulled tight with rope in front of a metal railing",
+            "caption": "An upright batten at each end, with ropes from the corners to the fence posts."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Pole pockets: make them wider than the pole",
+      "paragraphs": [
+        "The edge of the banner is folded over into a pocket, and a pole or rope runs along its whole length. The entire edge carries the load, so there is no hole to rip open. The pole has to be straight and stiff enough. If the pole bends, the edge bends with it.",
+        "Tell us the pole size before we print. For reference, a print company in the United States lists a pocket nearly 4 cm wide for poles up to 1.9 cm, and one more than 6 cm wide for poles up to 2.5 cm.",
+        "On a 1.6 × 3.75 m stage backdrop we made, there was a pole pocket at the top and another at the bottom, and the weight of the lower pole pulled the face straight. On a 5 × 1.5 m banner, we ran rope along the two long edges."
+      ]
+    },
+    {
+      "heading": "Stretching a banner over a frame, from the middle out",
+      "paragraphs": [
+        "Measure the frame itself and don't rely on a figure on paper. We were once sent 2.34 m when the real frame was 2.36 m. The material wrapped round the back can make up a difference like that. If the difference is any bigger, the edge of the steel shows."
+      ],
+      "image": {
+        "src": "/anh/phong-doi-thoai-ngay-nha-giao.webp",
+        "alt": "A technician, seen from behind, fixing the left edge of a blue backdrop that nearly reaches the ceiling, between two wooden doors",
+        "caption": "The technician is fixing the edge of a 4.3 × 3.4 m backdrop."
+      },
+      "steps": [
+        {
+          "title": "Tack two opposite corners",
+          "text": "Pull gently until the banner sits straight and the lines of text run parallel to the frame."
+        },
+        {
+          "title": "Fix the middle of each side",
+          "text": "Do the middle of the top, the middle of the bottom, then the middle of the two sides. From there, pull and fix your way out to the corners."
+        },
+        {
+          "title": "Fold the corners last",
+          "text": "Fold the spare material neatly behind the frame. Look over all four sides again before you cut anything off."
+        }
+      ],
+      "after": [
+        "For a large banner that will stay outdoors for a long time, ask about the material as well. See our guide to [choosing banner material](/in-bat-chat-luong-cao-an-duong)."
+      ]
+    },
+    {
+      "heading": "How to get wrinkles and creases out of a banner",
+      "paragraphs": [
+        "The direction of the wrinkles tells you what probably caused them."
+      ],
+      "table": {
+        "head": [
+          "What you see",
+          "Usual cause",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Straight creases in a grid",
+            "The banner was folded for transport or storage",
+            "Lay it in the sun until it softens, then hang it tight"
+          ],
+          [
+            "Slanting waves that start at one corner",
+            "That corner is pulled harder than the one opposite",
+            "Loosen it, then tighten again between diagonally opposite corners"
+          ],
+          [
+            "A sag in the middle",
+            "The top rope is slack, or only the four corners are tied",
+            "Run the rope through every eyelet and tighten it"
+          ],
+          [
+            "Bulging patches on a frame",
+            "It was fixed from the corners inwards, which left slack in the middle",
+            "Undo the bulging part and pull again from the middle outwards"
+          ]
+        ]
+      },
+      "after": [
+        "Don't use an iron and don't hold it over a flame. Banner material is a mesh of yarn coated in plastic. Too much heat makes it shrivel, and it can't be pulled flat again. Leave a heat gun to someone who is used to working with one.",
+        "When you take a banner down, roll it up to store it. The data sheet from a French maker of banner material also says that repeated folding can easily damage it."
+      ]
+    },
+    {
+      "heading": "How hard the wind pushes on a banner",
+      "paragraphs": [
+        "We worked out this table with the wind pressure formula in a document from the Vietnam Institute for Building Science and Technology. It leaves out gusts, so the real load is usually higher. Use it to get an idea, not to design a frame."
+      ],
+      "table": {
+        "head": [
+          "Banner size",
+          "Wind force 6",
+          "Wind force 7",
+          "Wind force 8"
+        ],
+        "rows": [
+          [
+            "Banner, 5 × 0.7 m",
+            "26 to 41 kg",
+            "42 to 63 kg",
+            "65 to 92 kg"
+          ],
+          [
+            "Backdrop, 3 × 1.8 m",
+            "40 to 63 kg",
+            "65 to 97 kg",
+            "100 to 143 kg"
+          ],
+          [
+            "Backdrop, 6 × 3 m",
+            "130 to 210 kg",
+            "215 to 325 kg",
+            "335 to 475 kg"
+          ]
+        ]
+      },
+      "after": [
+        "Force 6 (“cấp 6” in a Vietnamese weather forecast) is when trees shake and it is already hard to walk against the wind. Put that much weight on four corners and the eyelets tear first."
+      ],
+      "sub": [
+        {
+          "heading": "Wind holes in a banner are almost useless",
+          "paragraphs": [
+            "Researchers from two Australian universities tested scale models of banners in a wind tunnel and published the results in 2016. For an 18 × 0.9 m banner with five semicircular holes, they estimated that the wind load falls by only about 2%. Cutting 2 cm off the height of the banner does the same. In exchange, every hole is one more place where a tear can start.",
+            "To cope better with wind, make the banner less tall, tie it at more points, hang it close to a wall or stretch it over a strong frame."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "When to leave it to an installer",
+      "paragraphs": [
+        "Leave it to an installer if someone has to climb to reach the place, if the banner is several square metres and open to the wind, or if a steel frame has to be lifted onto the gateposts. Don't hang it near a power line. Choose another place. A steel wire or frame that touches a power line can kill, so if you are not sure, ask the electricity company.",
+        "When you hear that a typhoon is coming, take down your banners, hanging banners and backdrops, roll them up and bring them indoors. If a banner is high up, call an installer early to take it down and don't wait for the wind to rise. After the storm, check the eyelets, ropes and welds before you put anything back up.",
+        "If you need a frame, or a banner put up high, send photos of the place to our Zalo 0966.228.133 so our installers can look at it first. Zalo is Vietnam's most used messaging app. If you don't know what size to order, see [gate banner size](/bang-ron-treo-cong-kho-bao-nhieu). Photos of banners we have stretched and installed are on our page about [banner printing in Hai Phong](/in-bat-hai-phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How far apart should banner eyelets be?",
+      "answer": "Every corner needs an eyelet. Space the others evenly between the corners, and closer together where the wind hits. For reference, a print company in the United States sets them about 60 cm apart on banners longer than 1.8 m. Send us a photo of the places you will tie to, and we'll space the eyelets to suit."
+    },
+    {
+      "question": "How do you get a photo backdrop to hang flat?",
+      "answer": "A backdrop for photos should go on a frame, because light from the side turns even small creases into shadows. If there is no frame, use pole pockets along both the top and the bottom."
+    },
+    {
+      "question": "Can I put eyelets in a banner myself?",
+      "answer": "Yes, if it is a small one. Fold the edge double, punch a hole that just fits the neck of the eyelet, then press it in, and don't set it right at the edge. For a big banner, or one that hangs in the wind, let us fit the eyelets when we print it."
+    },
+    {
+      "question": "Can a new banner go on an old sign frame?",
+      "answer": "Yes, if the frame is still strong. Check the welds for rust. If the frame is rusty, treat it before the new face goes on."
+    }
+  ],
+  "serviceLink": {
+    "to": "/in-bat-hai-phong",
+    "label": "Banner printing in Hai Phong"
+  },
+  "lienQuan": [
+    "bang-ron-treo-cong-kho-bao-nhieu",
+    "in-bat-chat-luong-cao-an-duong",
+    "phong-hoi-nghi-chon-kho-dan-chu"
+  ],
+  "nguon": [
+    {
+      "ten": "The Conversation, 24 April 2016: do wind vent holes in banners make a difference?",
+      "url": "https://theconversation.com/do-wind-vent-holes-in-banners-make-a-difference-we-used-a-wind-tunnel-to-find-out-53220"
+    },
+    {
+      "ten": "Vietnam Institute for Building Science and Technology, 2025: guide to working out wind loads under TCVN 2737:2023 (in Vietnamese)",
+      "url": "https://ibst.vn/upload/documents/file_upload/1746602210Huong-dan-TCVN-2737-2023-Phan-2-.pdf"
+    },
+    {
+      "ten": "Nhan Dan newspaper: understanding wind strength in a typhoon (in Vietnamese)",
+      "url": "https://nhandan.vn/hieu-the-nao-ve-suc-gio-manh-trong-con-bao-post427410.html"
+    },
+    {
+      "ten": "Smartpress: how to hang your banner, eyelet spacing and pole pocket sizes",
+      "url": "https://smartpress.com/support/resources/how-to-hang-your-banner"
+    },
+    {
+      "ten": "Hexis: data sheet for FRONT5M1 banner material",
+      "url": "https://hexis-graphics.com/documents/fichestechnique/document_en/FTP_FRONT5M1_EN.pdf"
+    }
+  ]
+}

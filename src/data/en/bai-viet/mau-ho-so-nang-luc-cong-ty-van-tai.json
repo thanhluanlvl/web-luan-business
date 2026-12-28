@@ -1,0 +1,202 @@
+{
+  "slug": "mau-ho-so-nang-luc-cong-ty-van-tai",
+  "duongDan": "transport-company-profile-sample",
+  "linhVuc": "ho-so-nang-luc",
+  "category": "Company profiles",
+  "title": "Transport company profile sample: fleet, payloads and delivery process",
+  "excerpt": "How to fit a whole fleet into four lines and describe a delivery stage by stage. Also the columns a vehicle appendix needs and how to take usable truck photos.",
+  "metaTitle": "Transport company profile sample: fleet and payloads",
+  "metaDescription": "A transport company profile sample designed by our shop: fleet table, payloads and the stages of one delivery. See which figures and truck photos to prepare.",
+  "date": "2026-12-28",
+  "image": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/1.webp",
+  "imageAlt": "Sample transport company profile designed by our shop, four pages side by side: a cover with a container truck, then the introduction, fleet and process pages",
+  "imageCaption": "Our own sample design. The company and figures are made up, and the photos are for illustration only.",
+  "readingTime": "5 min read",
+  "intro": [
+    "This transport company profile sample answers what shippers usually ask: which routes you run, how many trucks you have, how many tonnes you can carry, and how pick-up and delivery work. Its four pages are the cover, the introduction, the fleet and the process for one delivery.",
+    "We designed the set ourselves so that you can see in advance what a profile (hồ sơ năng lực in Vietnamese) looks like. The company and figures are made up, and the photos are for illustration only. A real profile uses photos of your own trucks, your own figures and the colours of your logo."
+  ],
+  "tomTat": [
+    "Group the trucks by payload, one line for each group. Number plates go in an appendix.",
+    "The trucks on those lines have to add up to exactly the number on the introduction page.",
+    "Rented and partner-owned trucks can go in too, as long as you say so.",
+    "Write the process stage by stage, with someone in charge of every stage."
+  ],
+  "sections": [
+    {
+      "heading": "This transport company profile uses kilometre stones as page numbers",
+      "paragraphs": [
+        "In place of a page number, every page has a kilometre stone in the bottom right corner, like the ones beside Vietnamese roads. The cover is km 0, the introduction is km 1, and so on. A strip of road with a broken line runs diagonally across all four pages and separates the photo from the text.",
+        "The cover photo takes in the whole front of the truck, with the container behind it. One look tells you what the company carries, before you read the line of business underneath. Dark blue and orange are the colours of this sample. A real profile takes its colours from your logo."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/2.webp",
+        "alt": "Cover of the transport sample: a white tractor unit pulling a dark blue container, the sun low over the hills, a diagonal strip of road and a km 0 stone",
+        "caption": "Sample cover designed by our shop. The company name line is waiting for yours."
+      }
+    },
+    {
+      "heading": "The introduction: where from and where to",
+      "paragraphs": [
+        "The text is only two sentences. They say that the company carries goods from Hai Phong port to industrial parks in northern Vietnam, and that every trip has one dispatcher in charge. Shippers need to know early on which route the trucks run and who to call, so those two points come first.",
+        "The band under the text has four figures: 12 years, 45 trucks, 60 drivers and assistants, and 3 truck yards (example figures). The 45 has to match the fleet table on the next page. If the two pages differ by a single truck, readers begin to have doubts."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/3.webp",
+        "alt": "Introduction page of the transport sample: a container yard under a gantry crane, two sentences of introduction and a band with four figures",
+        "caption": "The introduction page, km 1. The headline means “Once the goods are on the truck, someone follows them all the way”. The figures on the page are examples."
+      }
+    },
+    {
+      "heading": "The fleet page: four lines adding up to 45 trucks",
+      "paragraphs": [
+        "Trucks are grouped by payload. Each group has one line with the type of truck, how many there are and the tonnage. The sample has 20 tractor units with 40-foot trailers, 12 box trucks of 8 tonnes, 8 box trucks of 5 tonnes and 5 light trucks. A shipper can run down the list once and see which truck would carry their goods.",
+        "The list of individual vehicles goes in an appendix at the back. It should have the columns below, copied straight from the vehicle papers to avoid mistakes."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/4.webp",
+        "alt": "Fleet page of the transport sample: a row of trucks parked in line, and below it four lines giving the type of truck, the number and the payload",
+        "caption": "The fleet page, km 2. On each line, “xe” means trucks and “tấn” means tonnes. The numbers and payloads are examples."
+      },
+      "table": {
+        "head": [
+          "Column in the appendix",
+          "What to enter",
+          "Where to find it"
+        ],
+        "rows": [
+          [
+            "Number plate and type",
+            "Tractor unit, closed box, canvas-covered box or refrigerated. Trailers get a line of their own",
+            "Vehicle registration certificate (đăng ký xe)"
+          ],
+          [
+            "Permitted payload in tonnes",
+            "The weight of goods the vehicle is allowed to carry, not the figure people quote out of habit",
+            "Inspection certificate (giấy đăng kiểm, from the periodic roadworthiness test). For a tractor unit, look at the trailer's certificate"
+          ],
+          [
+            "Inside dimensions of the body",
+            "Length × width × height",
+            "Inspection certificate. If it doesn't say, measure the truck"
+          ],
+          [
+            "Inspection and insurance",
+            "Expiry dates for each vehicle",
+            "Inspection certificate, insurance certificate"
+          ],
+          [
+            "Maintenance",
+            "Last service, next service",
+            "The company's own service log"
+          ],
+          [
+            "Who owns it",
+            "Company-owned, rented or partner-owned",
+            "Registration certificate, rental contract"
+          ]
+        ]
+      },
+      "after": [
+        "Inspection certificates are in kg and mm. In the profile, convert these to tonnes and metres so that they are easier to read. We checked this against the certificate form in Circular 30/2026/TT-BXD, most recently on 27 December 2026."
+      ]
+    },
+    {
+      "heading": "The process page: five stages of one delivery",
+      "paragraphs": [
+        "In the sample, each stage has only a name and one short line. A real profile should describe the way your company actually works and say who looks after each stage, as in the example below."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/5.webp",
+        "alt": "Process page of the transport sample: a forklift loading a pallet of boxes into a box truck, with five numbered stages below",
+        "caption": "The process page, km 3. The headline means “Five stages, each with someone in charge”. The stages on the page are examples."
+      },
+      "steps": [
+        {
+          "title": "Take the order",
+          "text": "The dispatcher confirms the type of goods, the pick-up time, the delivery point and who will sign for them."
+        },
+        {
+          "title": "Assign the truck",
+          "text": "The dispatcher picks a truck with the right payload and the right body, and gives the customer the driver's name and phone number."
+        },
+        {
+          "title": "Load the goods",
+          "text": "The driver and assistant count the goods, take photos and sign the loading record on the spot."
+        },
+        {
+          "title": "Track the journey",
+          "text": "If the arrival time changes, the dispatcher calls the customer."
+        },
+        {
+          "title": "Deliver the goods",
+          "text": "The driver checks the quantity, gets a signature and brings the paperwork back."
+        }
+      ],
+      "after": [
+        "The sample has nothing about breakdowns. If your company keeps a replacement truck, add one more line: who calls the customer when a truck breaks down on the road, and which truck takes over."
+      ]
+    },
+    {
+      "heading": "How to take usable photos of your trucks",
+      "bullets": [
+        "Wash the trucks and park them in a straight line in an open space, all facing the same way.",
+        "Shoot in the morning or late in the afternoon. Stand on the side where the sun lights up the front of the trucks.",
+        "Hold the phone or camera sideways for the whole row. For a cover photo, take some upright as well, and step back far enough to get the whole front of the truck in.",
+        "Also take some of the yard, the warehouse, goods being loaded, and drivers standing beside their trucks.",
+        "Send the original photos as files on Zalo, Vietnam's most used messaging app. Sent the ordinary way, they are compressed."
+      ]
+    },
+    {
+      "heading": "What a transport company needs to send us",
+      "bullets": [
+        "Your transport business licence (giấy phép kinh doanh vận tải).",
+        "A vehicle list with registration, inspection, transport badge (phù hiệu, the permit sticker on the windscreen) and insurance.",
+        "Number of drivers and their licence classes.",
+        "The routes you usually run and the goods you usually carry.",
+        "Your most representative contracts, and the names of customers you are allowed to mention."
+      ],
+      "after": [
+        "For the general papers, the logo and the other sections of the profile, follow [what goes in a company profile](/ho-so-nang-luc-gom-nhung-gi). If you already have a vehicle list, send it first on Zalo to 0966.228.133. We take on this work for companies anywhere in Hai Phong.",
+        "The sample pages are in Vietnamese. Click a picture to enlarge it and read the text. Design and printing prices are on our page about [company profile design in Hai Phong](/thiet-ke-ho-so-nang-luc)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will the profile be too thin if a company has only a few trucks?",
+      "answer": "No, that's fine. With only a few trucks, describe each one in detail, along with the routes you know well and how you handle pick-up and delivery. Four pages like this sample will do."
+    },
+    {
+      "question": "Can the profile include rented or partner-owned trucks?",
+      "answer": "Yes, but say clearly that they are rented or belong to a partner. Then nobody will query it when they check the registration certificates."
+    },
+    {
+      "question": "Does every number plate have to be listed?",
+      "answer": "Not on the main pages. Keep the number plates in the appendix, and send it only when a customer asks."
+    },
+    {
+      "question": "Should freight rates be printed in the profile?",
+      "answer": "Better not. Rates change with the price of diesel and with the route, but a printed booklet stays in use for months. Put your rates on a separate sheet and reprint it whenever they change."
+    },
+    {
+      "question": "Where in the profile does a warehouse or yard go?",
+      "answer": "Add a page straight after the fleet page: floor area, height, number of loading doors, forklifts and opening hours."
+    }
+  ],
+  "serviceLink": {
+    "to": "/thiet-ke-ho-so-nang-luc",
+    "label": "Company profile design in Hai Phong"
+  },
+  "lienQuan": [
+    "ho-so-nang-luc-gom-nhung-gi",
+    "mau-ho-so-nang-luc-cong-ty-hai-phong",
+    "ho-so-nang-luc-du-thau"
+  ],
+  "nguon": [
+    {
+      "ten": "Circular 30/2026/TT-BXD of 15 June 2026, Appendix XX with the inspection certificate forms for vehicles and trailers, Ministry of Construction (in Vietnamese)",
+      "url": "https://moc.gov.vn/Images/FileVanBan/BXD_30-2026-TT-BXD_15062026.pdf"
+    }
+  ]
+}

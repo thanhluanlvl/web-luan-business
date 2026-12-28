@@ -1,0 +1,305 @@
+{
+  "slug": "may-photocopy-khong-len-nguon",
+  "duongDan": "photocopier-not-turning-on",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "Photocopier not turning on, or stuck on \"Please wait\"",
+  "excerpt": "Wake the screen, check the power light and plug straight into the wall before you suspect a fault. With waiting times and how to switch off each Ricoh series properly.",
+  "metaTitle": "Photocopier not turning on or stuck on Please wait",
+  "metaDescription": "Touch the screen to wake it. Power light off: plug into a wall socket. \"Please wait\" past 5 minutes: restart a Ricoh IM once, call a technician for an MP 6002.",
+  "date": "2026-12-28",
+  "image": "/anh/man-please-wait-may-photocopy-en.webp",
+  "imageAlt": "Drawing of a photocopier screen showing Please wait, with four reasons beside it: just woken from sleep, adjusting the image, room too cold or too hot, toner just replaced",
+  "imageCaption": "The five-minute limit and the restart steps in the drawing are for the Ricoh IM series and MP 2554 to 6055. The MP 6001, 6002 and 7502 are different, so see the table on this page. This is an illustration, not a real screen.",
+  "readingTime": "6 min read",
+  "intro": [
+    "If your photocopier won't turn on, first touch the screen or press the \"Energy Saver\" key, because it may only be asleep. If you smell burning or see smoke, switch it off, pull the plug out of the wall socket and don't switch it on again to test it. If there's no smell but the power light is off, remove any extension lead and plug the machine straight into the wall. If the light still isn't on, press the power switch once.",
+    "If the screen is lit but stuck on \"Please wait.\", leave it alone for five minutes first. After that it depends on the model. Some can be switched off and on again, and others need a technician."
+  ],
+  "tomTat": [
+    "If the screen is dark but the power light is on or flashing slowly, the machine is usually asleep, not broken.",
+    "Press the power switch once and let go. Holding it down forces the machine off and can damage the hard disk inside.",
+    "Don't switch off a Ricoh MP 6001, 6002 or 7502 while it says \"Please wait.\" If it goes past the waiting time, call a technician."
+  ],
+  "sections": [
+    {
+      "heading": "A dark photocopier screen doesn't always mean no power",
+      "paragraphs": [
+        "Leave a photocopier alone for a while and it goes to sleep to save electricity. The screen switches off, and only one light stays on or flashes slowly. A Ricoh IM on its factory settings goes to sleep after one minute. How you wake it depends on the series."
+      ],
+      "image": {
+        "src": "/anh/may-photocopy-man-hinh-toi.webp",
+        "alt": "Ricoh photocopier with a completely dark screen. The blue power light on the top edge of the frame, towards the right, is still lit",
+        "caption": "The screen is black, but the blue strip on the top edge, towards the right, is still lit. The machine has power, so touch the screen first."
+      },
+      "bullets": [
+        "IM series and MP 2555 to 6055: touch the screen, or lift the document feeder (ADF) on top of the machine.",
+        "MP 6002, 7502 and machines with physical keys, such as the MP 6054: press the round \"Energy Saver\" key just below the power light, or \"Check Status\" in the bottom left corner. On some machines the keys carry only a symbol and no words.",
+        "MP 6001: press \"Energy Saver\". If nothing happens, press the round button under the word \"On\", at the right of the control panel. It's called the operation switch, and it turns itself off when the machine hasn't been used for a long time."
+      ],
+      "after": [
+        "If the machine won't wake up, look at the power light. If the light is off, either the main power switch is off or no power is reaching the machine, so go on to the next section. If the light is still on, wait another ten minutes or so in case the machine is starting up. If the screen stays dark, switch the machine off properly and on again, once. If that doesn't work, call a technician.",
+        "Button names and positions can vary with the model and the language selected."
+      ]
+    },
+    {
+      "heading": "Nothing happens when you press the power switch",
+      "paragraphs": [
+        "**If there's smoke, a burning smell, water spilled into the machine or a power cable getting hot**, skip the steps below. Switch off, take hold of the plug with dry hands, pull it out of the wall socket and call a technician.",
+        "If it's none of those, look at the power light first. When the light is on or flashing, the machine still has power, and pulling the plug then can damage the hard disk inside. Go through the steps below only when the light is completely off. On an MP 6001, 6002 or 7502, turn off the main power switch as well before you pull the plug."
+      ],
+      "image": {
+        "src": "/anh/may-photocopy-van-phong.webp",
+        "alt": "Ricoh MP 6055 photocopier in an office. The power light is a blue strip in the top right corner of the screen frame",
+        "caption": "On the MP 6055 the power light is the blue strip in the top right corner of the screen frame. On the MP 6054 the words \"Main Power\" are next to the light."
+      },
+      "steps": [
+        {
+          "title": "Check the plug",
+          "text": "Pull the plug out and look at the pins. If they are bent or scorched, or the socket is loose, don't plug it in again. Call a technician. If all is well, push the plug firmly back into the socket."
+        },
+        {
+          "title": "Remove any extension lead or multi-way adaptor",
+          "text": "Ricoh's manual forbids both. The machine has to be plugged straight into a wall socket. If the socket is too far away, move the machine closer or ask an electrician to add one. The socket must supply 220 to 240 V and be rated for at least 8 amps for an IM, or 10 amps for an MP 6002 or 7502."
+        },
+        {
+          "title": "Test the socket",
+          "text": "Plug a fan or a lamp into that same socket. If it doesn't work, don't blame the photocopier yet. Check the circuit breaker for the room. If the breaker trips again when you reset it, leave it alone and call an electrician."
+        },
+        {
+          "title": "Press the main power switch",
+          "text": "Do this only if the machine is plugged in and the power light is still off. The switch is behind a small cover on the side of the machine. To find out which side, see the table in the section on switching off and on. Press once and wait. Don't keep pressing."
+        }
+      ],
+      "after": [
+        "If the socket has power but the power light stays off, stop here. Call a technician to test the machine, and don't open the covers yourself.",
+        "A second-hand machine is sometimes a 110 V model. Ask the seller before you plug it in for the first time."
+      ]
+    },
+    {
+      "heading": "Ricoh stuck on \"Please wait\": how long to wait",
+      "paragraphs": [
+        "\"Please wait.\" means the machine is busy. It isn't a fault message. If you've just pressed the power switch and the screen says the machine is starting up or restarting itself, leave it alone and don't switch it off. This takes about seven minutes on the IM series and MP 2555 to 6055, and about three minutes on older MP models.",
+        "At other times, the message usually appears for one of the four reasons in the drawing at the top of this page:"
+      ],
+      "bullets": [
+        "The machine has just woken from sleep and is still warming up.",
+        "It's adjusting the image. Let it finish, and don't switch it off.",
+        "The room is too cold or too hot. The IM series works at 10 to 32 °C. If the machine has just been moved, let it get used to the room first.",
+        "The toner has just been replaced and the machine is loading it. If it has finished but the screen still asks for toner, see [photocopier says Add Toner](/may-photocopy-bao-het-muc)."
+      ],
+      "table": {
+        "head": [
+          "Series",
+          "Wait up to",
+          "If it takes longer"
+        ],
+        "rows": [
+          [
+            "IM 2500 to 6000",
+            "5 minutes",
+            "Switch it off properly, wait 10 seconds and switch it on again, once"
+          ],
+          [
+            "MP 2554 to 6055",
+            "5 minutes",
+            "Same as the IM series"
+          ],
+          [
+            "MP 6002, 7502, 9002",
+            "5 minutes",
+            "Don't switch it off while the message is showing. Call a technician"
+          ],
+          [
+            "MP 6001, 7001, 8001, 9001",
+            "2 minutes",
+            "Don't switch it off while the message is showing. Call a technician"
+          ]
+        ]
+      },
+      "after": [
+        "If you've restarted it, waited another five minutes and it's still on the same message, call a technician. Don't restart it again."
+      ]
+    },
+    {
+      "heading": "How to switch a Ricoh photocopier off and on properly",
+      "paragraphs": [
+        "You can damage the hard disk if you pull the plug on a running machine, hold the power switch down or switch off just after switching on. The same goes for using the switches in the wrong order. Do it like this:"
+      ],
+      "steps": [
+        {
+          "title": "Wait until the machine has finished its work",
+          "text": "Nothing should be printing or scanning. If your office uses the fax, first check that the fax screen says 100% of the memory is free. About an hour after the machine is switched off, any faxes that haven't been printed are lost."
+        },
+        {
+          "title": "On an MP 6001, turn off the operation switch first",
+          "text": "That's the round button under the word \"On\". Wait until its light has gone out completely before you touch the main power switch. The MP 7001, 8001 and 9001 work the same way. On any other machine, skip this step."
+        },
+        {
+          "title": "Press the main power switch once",
+          "text": "Open the cover over the switch, press it and let go straight away."
+        },
+        {
+          "title": "Wait for the machine to shut itself down",
+          "text": "The screen shows \"Shutting down...\" with \"Maximum waiting time\", the longest you'll have to wait, in minutes. Don't pull the plug or switch it back on during this time."
+        },
+        {
+          "title": "When the power light goes out, count ten seconds",
+          "text": "Only then switch it back on, or pull the plug if you're moving the machine."
+        },
+        {
+          "title": "To switch on, press once and let it start",
+          "text": "When the power light comes on, the machine is getting power. Don't switch it off while the screen is still starting up. On an MP 6001, turn on the main power switch first, then the operation switch."
+        }
+      ],
+      "table": {
+        "head": [
+          "Series",
+          "Main power switch",
+          "Longest shutdown time"
+        ],
+        "rows": [
+          [
+            "IM 2500 to 6000",
+            "Right side, at the front",
+            "4 minutes"
+          ],
+          [
+            "MP 2554 to 6055",
+            "Right side",
+            "6 minutes"
+          ],
+          [
+            "MP 6002, 7502, 9002",
+            "Left side",
+            "3 minutes"
+          ],
+          [
+            "MP 6001, 7001, 8001, 9001",
+            "Left side",
+            "Until the light on the operation switch goes out"
+          ]
+        ]
+      },
+      "after": [
+        "If an IM or an MP 2554 to 6055 hasn't shut down after the time in the table, press the switch once more. If it still doesn't shut down, call a technician. With older models, call a technician straight away."
+      ]
+    },
+    {
+      "heading": "Printing stops and the screen says \"Low Voltage\"",
+      "paragraphs": [
+        "\"Printing Stop due to Low Voltage\" means the machine has stopped printing by itself because the voltage reaching it is too low. Switch it off properly, following the steps on this page. Remove the extension lead or multi-way adaptor if you're using one, then switch the machine on again. If the message comes up again, ask an electrician to test the socket."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-dien-ap-thap-ricoh.webp",
+        "alt": "Ricoh photocopier screen with a red box reading Printing Stop due to Low Voltage and an instruction to turn the main power switch off then on",
+        "caption": "The screen tells you to turn the main power switch off and then on. Don't just pull the plug."
+      }
+    },
+    {
+      "heading": "Photocopier turns itself off: check the timer first",
+      "paragraphs": [
+        "If the machine tends to switch itself off at one particular time of day, someone may have set \"Main Power Off\" on its timer. Go to the menu below for your series and find \"Weekly Timer Detailed Settings\". If it says \"Inactive\", no timer is set. You may need administrator rights to open it."
+      ],
+      "bullets": [
+        "IM series: \"Settings\" > \"System Settings\" > \"Date/Time/Timer\" > \"Timer\".",
+        "MP 2555 to 6055: \"User Tools\" (swipe the home screen to the left if you can't see it) > \"Machine Features\" > \"System Settings\" > \"Timer Settings\"."
+      ],
+      "after": [
+        "If it switches off at no particular time, look at the power cable. If the cable is hot, crushed or cracked, or touching it makes the machine cut in and out, switch off, pull the plug, stop using the machine and call a technician. Don't wiggle the cable to test it."
+      ]
+    },
+    {
+      "heading": "A red SC code box appears while you wait",
+      "paragraphs": [
+        "A \"Functional Problems\" box with the letters SC and some numbers means a part has a fault. Waiting longer won't clear it. Photograph the whole box, then follow [Ricoh SC error codes](/ricoh-bao-loi-sc)."
+      ],
+      "image": {
+        "src": "/anh/loi-sc121-may-photocopy.webp",
+        "alt": "Ricoh photocopier screen with a red Functional Problems box showing SC121-00 on top of the words Please wait",
+        "caption": "\"Please wait.\" is still there in the background, but the red box is the part to read."
+      }
+    },
+    {
+      "heading": "What to send when you call a technician",
+      "paragraphs": [
+        "Copy this into Zalo (Vietnam's most used messaging app), fill it in and send it with a photo of the screen."
+      ],
+      "mau": [
+        "Photocopier model: [name on the front of the machine]\nScreen: dark / stuck on Please wait / shows something else: [copy what it says]\nPower light: on / flashing / off\nPlugged straight into the wall: yes / no. In another socket: comes on / doesn't come on\nJust before this: power cut / machine moved / toner replaced / paper jam\nBurning smell, smoke or strange noise: yes / no"
+      ],
+      "after": [
+        "If there's no burning smell, take a short video as well, so the technician can hear what the machine sounds like. Don't switch it off and on again just for the video. Our Zalo number is 0966.228.133. We repair machines in the four wards of An Duong, An Hai, An Phong and Hong An (Hai Phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need to switch the photocopier off every night?",
+      "answer": "No. Leave it on and it goes to sleep by itself. Before a long holiday, switch it off properly and then pull the plug out of the wall socket."
+    },
+    {
+      "question": "Will it print from a computer while it's asleep?",
+      "answer": "Yes. It wakes up and prints. If you've waited a long time and nothing comes out, work through [setting up a photocopier to print over the network](/cai-may-photocopy-in-qua-mang)."
+    },
+    {
+      "question": "Why does it say \"Turn main Power Switch off\" when I switch it on?",
+      "answer": "The MP 6002 and 7502 show this when they're switched back on straight after being switched off. Turn the switch off and wait until the power light has gone out completely. Count at least ten seconds, then turn it on."
+    },
+    {
+      "question": "The screen is frozen and the buttons don't respond. What now?",
+      "answer": "If you've just switched it on and only the Copy button is showing, the machine hasn't finished starting up, so wait longer. If it still doesn't respond after a long wait, switch it off properly, wait ten seconds and switch it on again, once. If that doesn't help, call a technician."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "ricoh-bao-loi-sc",
+    "may-photocopy-bao-het-muc",
+    "cach-dung-may-photocopy-ricoh"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 to 6000: Turning On and Off the Power (switching on and off, sleep mode)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/intro/int/power.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: When a Message Appears and the Machine Cannot Be Operated (Please wait times, shutdown times)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/message.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Installation Requirements After Moving the Machine (socket, power cable, room temperature)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/requirement.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: When Messages Appear and the Machine Cannot Be Operated (Please wait times)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0007.htm"
+    },
+    {
+      "ten": "Ricoh MP 6002, 7502, 9002: When You Have Problems Operating the Machine",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001044/0001044959/view/trouble/int/0005.htm"
+    },
+    {
+      "ten": "Ricoh MP 6002, 7502, 9002: Power Connection (socket, power cable)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001044/0001044959/view/maintain/int/0013.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001, 7001, 8001, 9001: When You Have Problems Operating the Machine",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037578/view/trouble/int/0014.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001, 7001, 8001, 9001: Turning Off the Main Power (the order of the two switches)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037578/view/intro/int/0074.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: When the Machine Cannot Be Operated (still on after four minutes: press the switch again)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/operate.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: When You Have Problems Operating the Machine (still on after six minutes: repeat the shutdown)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0005.htm"
+    }
+  ]
+}

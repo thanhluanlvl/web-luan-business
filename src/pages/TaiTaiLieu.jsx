@@ -1,13 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
 import { Bookmark, Check, Copy, FileDown, MousePointerClick, Music, Terminal } from 'lucide-react';
-import useSeoMeta from '../lib/useSeoMeta';
-import PageHero from '../components/PageHero';
+import JsonLd from '../components/JsonLd';
+import PageHead from '../components/PageHead';
+import { graph, useSeo } from '../lib/seo';
+import { useGoi } from '../ngon-ngu/dung';
 // Bản .min.js sinh bằng: node scripts/min-tai-tai-lieu.mjs (sửa bản .js rồi chạy lại)
 import MA_TAI_LIEU from '../lib/taiTaiLieuF12.js?raw';
 import GON_TAI_LIEU from '../lib/taiTaiLieuF12.min.js?raw';
 import MA_AM_THANH from '../lib/taiAmThanhF12.js?raw';
 import GON_AM_THANH from '../lib/taiAmThanhF12.min.js?raw';
-import './Pages.css';
 import './TaiTaiLieu.css';
 
 const CONG_CU = [
@@ -42,7 +43,7 @@ const CONG_CU = [
     buoc: [
       <>Mở trang bài hát, bấm <b>Play</b> nghe thử 1 giây.</>,
       <>Bấm nút <b>Tải bài hát</b> trên thanh dấu trang.</>,
-      <>Có file gốc thì tải ngay; nếu không, công cụ <b>ghi âm từ đầu tới cuối bài</b> — để bài chạy hết, đừng tua, góc màn hình có nút <b>Dừng &amp; lưu</b>.</>,
+      <>Có file gốc thì tải ngay; nếu không, công cụ <b>ghi âm từ đầu tới cuối bài</b>. Để bài chạy hết, đừng tua, góc màn hình có nút <b>Dừng &amp; lưu</b>.</>,
     ],
     noi: [
       ['Suno và trang nhạc có file thật', 'Tải thẳng file gốc .mp3/.m4a, không mất chất lượng, xong ngay.'],
@@ -63,7 +64,7 @@ const NutKeo = ({ cc }) => {
       ref={ref}
       className="ttl-drag"
       href="#keo-len-thanh-dau-trang"
-      onClick={(e) => { e.preventDefault(); alert('Đừng bấm ở đây — hãy KÉO nút này thả lên thanh dấu trang của trình duyệt.'); }}
+      onClick={(e) => { e.preventDefault(); alert('Đừng bấm ở đây. Hãy KÉO nút này thả lên thanh dấu trang của trình duyệt.'); }}
       draggable="true"
     >
       <Icon size={20} /> {cc.nut}
@@ -91,20 +92,21 @@ const NutChep = ({ ma, nhan = 'Chép mã F12', daXong = 'Đã chép mã', phu = 
 };
 
 const TaiTaiLieu = () => {
-  useSeoMeta({
-    title: 'Công cụ tải tài liệu PDF và bài hát từ trình duyệt — Google Drive, Studocu, Suno | Nguyễn Thành Luân',
-    description: 'Nút tải miễn phí: lưu file PDF chỉ xem trên Google Drive, Studocu, trình xem PDF và tải bài hát đang phát (Suno…) chỉ bằng một cú bấm.',
-    url: 'https://suamayinanduong.com/tai-tai-lieu',
+  const { schema } = useGoi();
+  useSeo({
+    title: 'Công cụ tải tài liệu của tiệm',
+    description: 'Nút gắn trên thanh dấu trang để lưu tài liệu anh chị đang mở thành PDF, chạy ngay trên máy mình. Chỉ dùng cho tài liệu của mình hoặc đã được chủ cho phép.',
+    path: '/tai-tai-lieu',
+    noindex: true,
   });
 
   return (
-    <div className="inner-page">
-      <PageHero
-        eyebrow="Công cụ miễn phí"
-        title="Tải tài liệu & bài hát từ trình duyệt"
-        lead="Trang chỉ cho xem, cho nghe mà không có nút tải? Thêm nút vào trình duyệt, mở trang rồi bấm một cái là có file."
-        image="/luan_printing_shop.png"
-        crumb="Công cụ tải"
+    <>
+      <PageHead
+        title="Tải tài liệu, bài hát từ trình duyệt"
+        lead="Thêm một nút vào trình duyệt, mở trang rồi bấm là có tệp. Chỉ dùng cho tài liệu, bài hát của mình hoặc đã được chủ cho phép. Công cụ này dùng trên máy tính, điện thoại chưa dùng được."
+        crumbs={[{ label: 'Tải tài liệu, bài hát' }]}
+        actions={false}
       />
 
       <section className="section ttl-section">
@@ -125,12 +127,12 @@ const TaiTaiLieu = () => {
                 <li>Bấm nút chép link của công cụ cần dùng:
                   <span className="ttl-copy-row">
                     {CONG_CU.map((cc) => (
-                      <NutChep key={cc.id} ma={'javascript:' + encodeURIComponent(cc.gon.trim())} nhan={`Chép link “${cc.nut}”`} daXong="Đã chép — dán vào ô URL" phu />
+                      <NutChep key={cc.id} ma={'javascript:' + encodeURIComponent(cc.gon.trim())} nhan={`Chép link “${cc.nut}”`} daXong="Đã chép, dán vào ô URL" phu />
                     ))}
                   </span>
                 </li>
-                <li><b>Chuột phải</b> vào thanh dấu trang → chọn <b>Thêm trang…</b> (Add page…).</li>
-                <li>Ô <b>Tên</b>: gõ <i>Tải tài liệu</i> (hoặc <i>Tải bài hát</i>). Ô <b>URL</b>: bấm <kbd>Ctrl</kbd> + <kbd>V</kbd> dán link vừa chép → <b>Lưu</b>.</li>
+                <li><b>Chuột phải</b> vào thanh dấu trang rồi chọn <b>Thêm trang…</b> (Add page…).</li>
+                <li>Ô <b>Tên</b>: gõ <i>Tải tài liệu</i> (hoặc <i>Tải bài hát</i>). Ô <b>URL</b>: bấm <kbd>Ctrl</kbd> + <kbd>V</kbd> dán link vừa chép rồi bấm <b>Lưu</b>.</li>
               </ol>
             </div>
           </div>
@@ -153,7 +155,7 @@ const TaiTaiLieu = () => {
                     ))}
                   </ul>
                   <div className="ttl-f12">
-                    <p><Terminal size={16} /> Không dùng được nút? Mở trang, bấm <kbd>F12</kbd> → <b>Console</b>, dán mã rồi <kbd>Enter</kbd> (Chrome báo chặn dán thì gõ <code>allow pasting</code> trước).</p>
+                    <p><Terminal size={16} /> Không dùng được nút? Mở trang, bấm <kbd>F12</kbd>, chọn <b>Console</b>, dán mã rồi <kbd>Enter</kbd> (Chrome báo chặn dán thì gõ <code>allow pasting</code> trước).</p>
                     <NutChep ma={cc.ma} />
                   </div>
                 </article>
@@ -162,13 +164,14 @@ const TaiTaiLieu = () => {
           </div>
 
           <p className="ttl-note">
-            Công cụ chạy ngay trên máy bạn, không gửi gì đi đâu. Chỉ lấy được những gì trang web cho xem, cho nghe;
-            trang bị khoá sẽ được bỏ qua. Hãy dùng cho tài liệu, bài hát của bạn hoặc bạn được phép sử dụng.
+            Công cụ chạy ngay trên máy anh chị, không gửi gì đi đâu. Chỉ lấy được những gì trang web cho xem, cho nghe;
+            trang bị khóa thì bỏ qua. Chỉ dùng cho tài liệu, bài hát của mình hoặc đã được chủ cho phép.
             Cần in, đóng quyển tài liệu vừa tải? Gọi hoặc nhắn Zalo cho tiệm.
           </p>
         </div>
       </section>
-    </div>
+      <JsonLd data={graph(schema.breadcrumbSchema([{ label: 'Tải tài liệu, bài hát', to: '/tai-tai-lieu' }]))} />
+    </>
   );
 };
 

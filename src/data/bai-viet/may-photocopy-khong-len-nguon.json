@@ -1,0 +1,304 @@
+{
+  "slug": "may-photocopy-khong-len-nguon",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Máy photocopy không lên nguồn hoặc đứng mãi ở Please wait",
+  "excerpt": "Chạm màn hình xem máy có đang ngủ, nhìn đèn nguồn, cắm thẳng vào ổ tường, rồi mới nghĩ tới hỏng. Kèm mốc chờ và cách tắt đúng cho từng dòng Ricoh.",
+  "metaTitle": "Máy photocopy không lên nguồn, báo Please wait phải làm gì",
+  "metaDescription": "Chạm màn hình xem máy có đang ngủ. Đèn nguồn tắt hẳn thì bỏ dây nối dài, cắm thẳng ổ tường. Please wait quá 5 phút: dòng IM tắt bật một lần, MP 6002 gọi thợ.",
+  "date": "2026-12-27",
+  "image": "/anh/man-please-wait-may-photocopy.webp",
+  "imageAlt": "Màn hình máy photocopy hiện chữ Please wait, bên cạnh là bốn lý do: vừa thức dậy sau lúc nghỉ, đang tự chỉnh hình, phòng quá lạnh hoặc quá nóng, vừa thay mực",
+  "imageCaption": "Mốc năm phút và cách tắt bật trong hình là của dòng IM và MP 2554 tới 6055. MP 6001, 6002, 7502 thì khác, xem bảng trong bài. Hình dựng minh họa.",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy photocopy không lên nguồn thì chạm vào màn hình hoặc bấm phím \"Energy Saver\" trước, có khi máy chỉ đang ngủ. Có mùi khét hay có khói thì tắt công tắc, rút phích khỏi ổ tường, đừng bật lại để thử. Không có mùi gì mà đèn nguồn cũng tắt thì bỏ dây nối dài, cắm phích thẳng vào ổ tường. Đèn chưa sáng thì bấm công tắc nguồn một lần.",
+    "Còn màn hình sáng mà đứng ở \"Please wait.\" (xin chờ) thì để yên năm phút đã. Quá năm phút thì tùy đời máy, có dòng được tắt bật lại, có dòng phải gọi thợ."
+  ],
+  "tomTat": [
+    "Màn hình tối mà đèn nguồn còn sáng hoặc nháy chậm thì thường là máy đang nghỉ, chưa phải hỏng.",
+    "Bấm công tắc một lần rồi buông. Giữ lì là ép máy tắt ngang, có thể hỏng ổ cứng bên trong.",
+    "MP 6001, 6002, 7502 đang hiện \"Please wait.\" thì đừng tắt. Quá mốc chờ thì gọi thợ."
+  ],
+  "sections": [
+    {
+      "heading": "Máy photocopy không lên màn hình, chưa chắc là mất nguồn",
+      "paragraphs": [
+        "Để yên một lúc là máy tự ngủ cho đỡ tốn điện: màn hình tắt, chỉ còn một đèn sáng hoặc nháy chậm. Dòng IM để cài đặt gốc thì một phút là ngủ. Mỗi dòng gọi dậy một kiểu."
+      ],
+      "image": {
+        "src": "/anh/may-photocopy-man-hinh-toi.webp",
+        "alt": "Màn hình máy photocopy Ricoh tối đen, vạch đèn nguồn màu xanh ở mép trên phía bên phải vẫn sáng",
+        "caption": "Màn hình tối đen mà vạch xanh ở mép trên, phía bên phải, vẫn sáng: máy còn điện, chạm vào màn hình trước."
+      },
+      "bullets": [
+        "Dòng IM, MP 2555 tới 6055: chạm vào màn hình, hoặc nhấc khay nạp bản gốc ở phía trên (ADF) lên.",
+        "MP 6002, 7502 và máy có dãy phím cứng như MP 6054: bấm phím tròn \"Energy Saver\" (tiết kiệm điện) ngay dưới đèn nguồn, hoặc \"Check Status\" (xem tình trạng máy) ở góc dưới bên trái. Có máy trên phím chỉ in hình, không in chữ.",
+        "MP 6001: bấm \"Energy Saver\". Chưa lên thì bấm nút tròn dưới chữ \"On\" ở bên phải bảng điều khiển, gọi là nút vận hành. Để lâu không dùng thì nút này tự tắt."
+      ],
+      "after": [
+        "Gọi mãi không dậy thì nhìn đèn nguồn. Đèn tắt là công tắc nguồn chính đang tắt hoặc điện chưa vào máy, xem tiếp mục dưới. Đèn vẫn sáng thì chờ thêm chừng mười phút, phòng khi máy đang khởi động. Vẫn tối thì tắt đúng cách rồi bật lại một lần, không được thì gọi thợ.",
+        "Tên nút và chỗ của nút có thể khác theo đời máy và ngôn ngữ đang chọn."
+      ]
+    },
+    {
+      "heading": "Bấm công tắc mà máy photocopy không lên nguồn",
+      "paragraphs": [
+        "**Có khói, có mùi khét, nước đổ vào máy hoặc dây nguồn nóng lên** thì bỏ qua các bước dưới đây. Tắt công tắc, tay khô cầm vào phích mà rút khỏi ổ tường, rồi gọi thợ.",
+        "Không có mấy chuyện đó thì nhìn đèn nguồn trước. Đèn còn sáng hoặc còn nháy là máy vẫn có điện, rút phích lúc đó có thể hỏng ổ cứng bên trong. Đèn tắt hẳn mới làm các bước sau, riêng MP 6001, 6002, 7502 phải tắt cả công tắc nguồn chính rồi hãy rút phích."
+      ],
+      "image": {
+        "src": "/anh/may-photocopy-van-phong.webp",
+        "alt": "Máy photocopy Ricoh MP 6055 đặt trong văn phòng, đèn nguồn là vạch xanh ở góc trên bên phải khung màn hình",
+        "caption": "Đèn nguồn của MP 6055 là vạch xanh ở góc trên bên phải khung màn hình. Với MP 6054, cạnh đèn có chữ \"Main Power\"."
+      },
+      "steps": [
+        {
+          "title": "Xem phích cắm",
+          "text": "Rút phích ra xem chân cắm trước. Chân phích cong, cháy sém hoặc ổ điện lỏng thì đừng cắm nữa, gọi thợ. Còn tốt thì ấn chặt phích vào ổ."
+        },
+        {
+          "title": "Bỏ dây nối dài, bỏ ổ chia",
+          "text": "Sách Ricoh cấm cả hai, phải cắm thẳng vào ổ tường. Ổ ở xa thì kê máy lại gần, hoặc nhờ thợ điện kéo thêm ổ. Ổ phải là điện 220 tới 240V, chịu được từ 8 ampe với dòng IM, 10 ampe với MP 6002, 7502."
+        },
+        {
+          "title": "Thử ổ điện",
+          "text": "Cắm quạt hoặc đèn vào đúng ổ đó. Không chạy thì xem aptomat của phòng, lỗi chưa phải ở máy. Aptomat bật lên lại nhảy thì để yên, gọi thợ điện."
+        },
+        {
+          "title": "Bấm công tắc nguồn chính",
+          "text": "Cắm xong mà đèn nguồn chưa sáng thì mới bấm. Công tắc nằm sau một nắp nhỏ ở hông máy, bên nào thì xem bảng ở mục tắt mở. Bấm một lần rồi chờ, đừng bấm liên tục."
+        }
+      ],
+      "after": [
+        "Ổ có điện mà đèn nguồn vẫn tắt thì dừng ở đây, gọi thợ tới đo, đừng tự mở nắp máy.",
+        "Máy cũ mua lại có khi là loại chạy điện 110V, hỏi người bán trước khi cắm lần đầu."
+      ]
+    },
+    {
+      "heading": "Ricoh báo Please wait mãi không xong",
+      "paragraphs": [
+        "\"Please wait.\" là máy đang bận, chưa phải báo hỏng. Vừa bấm công tắc mà màn hình báo đang khởi động hoặc tự khởi động lại thì cứ để yên, đừng tắt. Dòng IM và MP 2555 tới 6055 mất chừng bảy phút, các đời MP cũ hơn chừng ba phút.",
+        "Ngoài lúc đó, chữ này hay hiện trong bốn trường hợp như hình đầu bài:"
+      ],
+      "bullets": [
+        "Vừa thức dậy sau lúc nghỉ, máy còn đang làm nóng.",
+        "Đang tự chỉnh hình. Cứ để máy làm xong, đừng tắt.",
+        "Phòng quá lạnh hoặc quá nóng. Dòng IM chạy ở 10 tới 32 độ, máy vừa chuyển chỗ thì để yên cho quen phòng đã.",
+        "Vừa thay mực, máy đang nạp mực mới. Xong rồi mà màn hình vẫn đòi mực thì xem [máy photocopy báo hết mực](/may-photocopy-bao-het-muc)."
+      ],
+      "table": {
+        "head": [
+          "Dòng máy",
+          "Chờ tới",
+          "Quá mốc thì"
+        ],
+        "rows": [
+          [
+            "IM 2500 tới 6000",
+            "5 phút",
+            "Tắt đúng cách, đợi 10 giây, bật lại một lần"
+          ],
+          [
+            "MP 2554 tới 6055",
+            "5 phút",
+            "Như dòng IM"
+          ],
+          [
+            "MP 6002, 7502, 9002",
+            "5 phút",
+            "Đừng tắt khi chữ còn hiện, gọi thợ"
+          ],
+          [
+            "MP 6001, 7001, 8001, 9001",
+            "2 phút",
+            "Đừng tắt khi chữ còn hiện, gọi thợ"
+          ]
+        ]
+      },
+      "after": [
+        "Bật lại rồi chờ thêm năm phút vẫn đứng ở chữ đó thì gọi thợ, đừng tắt bật tiếp."
+      ]
+    },
+    {
+      "heading": "Cách tắt máy photocopy Ricoh và mở lại cho đúng",
+      "paragraphs": [
+        "Rút điện ngang, giữ lì công tắc, vừa bật đã tắt hay tắt sai thứ tự đều có thể làm hỏng ổ cứng trong máy. Làm lần lượt như sau:"
+      ],
+      "steps": [
+        {
+          "title": "Đợi máy làm xong việc",
+          "text": "Không còn bản đang in, đang quét. Phòng dùng fax thì xem màn fax báo bộ nhớ trống 100% đã, vì tắt máy chừng một giờ là mất bản fax chưa in."
+        },
+        {
+          "title": "MP 6001 thì tắt nút vận hành trước",
+          "text": "Nút vận hành là nút tròn dưới chữ \"On\". Đợi đèn của nút tắt hẳn rồi mới đụng tới công tắc nguồn chính. MP 7001, 8001, 9001 cũng vậy, máy khác bỏ qua bước này."
+        },
+        {
+          "title": "Bấm công tắc nguồn chính một lần",
+          "text": "Mở nắp che công tắc, bấm rồi buông tay ra ngay."
+        },
+        {
+          "title": "Chờ máy tự tắt",
+          "text": "Màn hình hiện \"Shutting down...\" (đang tắt), kèm \"Maximum waiting time\" là số phút phải chờ lâu nhất. Lúc này đừng rút điện, đừng bật lại."
+        },
+        {
+          "title": "Đèn nguồn tắt, đếm thêm mười giây",
+          "text": "Xong mới bật lại, hoặc rút phích để chuyển máy."
+        },
+        {
+          "title": "Mở lại thì bấm một lần, chờ khởi động xong",
+          "text": "Đèn nguồn sáng là máy đã nhận điện. Màn hình còn đang khởi động thì chưa được tắt. MP 6001 thì bật công tắc nguồn chính trước, nút vận hành sau."
+        }
+      ],
+      "table": {
+        "head": [
+          "Dòng máy",
+          "Công tắc nguồn chính",
+          "Chờ tắt lâu nhất"
+        ],
+        "rows": [
+          [
+            "IM 2500 tới 6000",
+            "Hông phải, phía trước",
+            "4 phút"
+          ],
+          [
+            "MP 2554 tới 6055",
+            "Hông phải",
+            "6 phút"
+          ],
+          [
+            "MP 6002, 7502, 9002",
+            "Hông trái",
+            "3 phút"
+          ],
+          [
+            "MP 6001, 7001, 8001, 9001",
+            "Hông trái",
+            "Tới lúc đèn nút vận hành tắt"
+          ]
+        ]
+      },
+      "after": [
+        "Dòng IM và MP 2554 tới 6055 quá số phút trong bảng mà chưa tắt thì bấm công tắc thêm một lần, vẫn không tắt thì gọi thợ. Đời máy cũ hơn thì gọi thợ luôn."
+      ]
+    },
+    {
+      "heading": "Đang in thì dừng, màn hình báo \"Low Voltage\"",
+      "paragraphs": [
+        "Khung \"Printing Stop due to Low Voltage\" nghĩa là máy tự ngừng in vì điện vào quá yếu. Tắt máy đúng như mục trên, bỏ dây nối dài hay ổ chia nếu đang dùng, rồi bật lại. Hiện thêm lần nữa thì nhờ thợ điện đo ổ cắm."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-dien-ap-thap-ricoh.webp",
+        "alt": "Màn hình máy photocopy Ricoh hiện khung đỏ Printing Stop due to Low Voltage, dặn tắt công tắc nguồn chính rồi bật lại",
+        "caption": "Màn hình dặn tắt công tắc nguồn chính rồi bật lại. Đừng rút phích ngang."
+      }
+    },
+    {
+      "heading": "Máy photocopy tự tắt, xem lịch hẹn giờ trước",
+      "paragraphs": [
+        "Máy hay tắt vào đúng một giờ nhất định thì có thể ai đó đã đặt lịch \"Main Power Off\" (tắt nguồn theo giờ). Vào chỗ dưới đây tìm \"Weekly Timer Detailed Settings\" (hẹn giờ theo tuần), ghi \"Inactive\" là máy không hẹn giờ nào. Mục này có khi đòi quyền quản trị."
+      ],
+      "bullets": [
+        "Dòng IM: \"Settings\" > \"System Settings\" > \"Date/Time/Timer\" > \"Timer\".",
+        "MP 2555 tới 6055: \"User Tools\" (không thấy thì vuốt màn hình chính sang trái) > \"Machine Features\" > \"System Settings\" > \"Timer Settings\"."
+      ],
+      "after": [
+        "Tắt không theo giờ nào thì xem dây nguồn. Dây nóng, dập, nứt vỏ, hoặc chạm vào là máy chập chờn thì tắt máy, rút phích, ngừng dùng và gọi thợ. Đừng lay dây để thử."
+      ]
+    },
+    {
+      "heading": "Đang chờ mà hiện khung đỏ có chữ SC",
+      "paragraphs": [
+        "Khung \"Functional Problems\" kèm chữ SC và mấy số là máy báo có bộ phận trục trặc, ngồi chờ thêm không hết. Chụp trọn khung rồi làm theo bài [máy photocopy Ricoh báo lỗi SC](/ricoh-bao-loi-sc)."
+      ],
+      "image": {
+        "src": "/anh/loi-sc121-may-photocopy.webp",
+        "alt": "Màn hình máy photocopy Ricoh, khung đỏ Functional Problems báo SC121-00 nằm đè lên dòng chữ Please wait",
+        "caption": "Dòng \"Please wait.\" vẫn còn ở phía sau, nhưng chỗ cần đọc là khung đỏ."
+      }
+    },
+    {
+      "heading": "Gọi thợ thì gửi kèm mấy dòng này",
+      "paragraphs": [
+        "Chép mẫu dưới đây vào Zalo, điền rồi gửi kèm ảnh màn hình."
+      ],
+      "mau": [
+        "Máy photo đời: [tên dán ở mặt trước máy]\nMàn hình: tối / đứng ở Please wait / hiện chữ khác: [chép lại]\nĐèn nguồn: sáng / nháy / tắt\nCắm thẳng ổ tường: rồi / chưa. Thử ổ khác: lên / không lên\nTrước đó vừa: mất điện / chuyển chỗ / thay mực / kẹt giấy\nMùi khét, khói, tiếng kêu lạ: có / không"
+      ],
+      "after": [
+        "Không có mùi khét thì quay thêm một đoạn video cho thợ nghe tiếng máy. Đừng tắt bật lại chỉ để quay. Zalo của tiệm là 0966.228.133. Tiệm nhận sửa máy trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Có cần tắt máy photocopy mỗi tối không?",
+      "answer": "Không cần, để yên là máy tự ngủ. Nghỉ dài ngày thì tắt đúng cách rồi rút phích khỏi ổ tường."
+    },
+    {
+      "question": "Máy đang ngủ thì bấm in từ máy tính có ra không?",
+      "answer": "Có, máy tự dậy rồi in. Đợi mãi không ra thì dò theo bài [cài máy photocopy in qua mạng](/cai-may-photocopy-in-qua-mang)."
+    },
+    {
+      "question": "Bật lên hiện \"Turn main Power Switch off\" là sao?",
+      "answer": "MP 6002, 7502 hiện câu này khi vừa tắt đã bật lại ngay. Tắt công tắc, chờ đèn nguồn tắt hẳn, đếm thêm ít nhất mười giây rồi bật."
+    },
+    {
+      "question": "Màn hình máy photocopy bị treo, bấm không ăn thì làm sao?",
+      "answer": "Vừa bật mà mới hiện mỗi nút Copy thì máy chưa khởi động xong, đợi thêm. Để lâu vẫn không ăn thì tắt đúng cách, đợi mười giây, bật lại một lần. Không đỡ thì gọi thợ."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Trang sửa máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "ricoh-bao-loi-sc",
+    "may-photocopy-bao-het-muc",
+    "cach-dung-may-photocopy-ricoh"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Turning On and Off the Power (tắt mở nguồn, chế độ ngủ)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/intro/int/power.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: When a Message Appears and the Machine Cannot Be Operated (mốc chờ Please wait, số phút chờ tắt)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/message.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Installation Requirements After Moving the Machine (ổ điện, dây nguồn, nhiệt độ phòng)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/requirement.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: When Messages Appear and the Machine Cannot Be Operated (mốc chờ Please wait)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0007.htm"
+    },
+    {
+      "ten": "Ricoh MP 6002, 7502, 9002: When You Have Problems Operating the Machine",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001044/0001044959/view/trouble/int/0005.htm"
+    },
+    {
+      "ten": "Ricoh MP 6002, 7502, 9002: Power Connection (ổ điện, dây nguồn)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001044/0001044959/view/maintain/int/0013.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001, 7001, 8001, 9001: When You Have Problems Operating the Machine",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037578/view/trouble/int/0014.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001, 7001, 8001, 9001: Turning Off the Main Power (thứ tự tắt hai nút)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037578/view/intro/int/0074.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: When the Machine Cannot Be Operated (quá bốn phút chưa tắt thì bấm công tắc lần nữa)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/operate.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: When You Have Problems Operating the Machine (quá sáu phút chưa tắt thì làm lại cách tắt)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0005.htm"
+    }
+  ]
+}

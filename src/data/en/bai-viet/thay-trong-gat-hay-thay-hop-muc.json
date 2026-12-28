@@ -1,0 +1,240 @@
+{
+  "slug": "thay-trong-gat-hay-thay-hop-muc",
+  "duongDan": "replace-drum-blade-or-toner-cartridge",
+  "linhVuc": "sua-may-in",
+  "category": "Printers",
+  "title": "When to replace a printer drum, the wiper blade or the whole cartridge",
+  "excerpt": "Each part in a toner cartridge leaves its own mark when it fails. Know which one is worn and you won't replace too much, or hang on to a cartridge that's finished.",
+  "metaTitle": "When to replace a printer drum: read the marks on the page",
+  "metaDescription": "Marks that repeat at even intervals point to the drum. Thin black lines: check the wiper blade. Evenly faint: refill the toner. Cracked case: new cartridge.",
+  "date": "2026-12-28",
+  "image": "/anh/hop-muc-va-cum-trong-may-in.webp",
+  "imageAlt": "Grey toner cartridge sitting in the black drum unit of a Brother DCP-L2520D printer, on a table",
+  "imagePosition": "center 45%",
+  "readingTime": "6 min read",
+  "intro": [
+    "To know when to replace a printer drum, look at the printed page. Dots or marks that repeat at even intervals usually come from the drum. On a Brother, clean the drum first and replace it only if they stay. For thin black lines down the page, look at the wiper blade. If the whole page is evenly faint, turn toner save off and print again. If it's still faint, the cartridge only needs a refill.",
+    "Replace the whole cartridge if the case is cracked or leaking toner, or if the drum, blade and magnetic roller have all worn out together. By then, repairing them one at a time takes a lot of work, and the parts you leave in go on failing."
+  ],
+  "tomTat": [
+    "On a Brother you can replace the drum unit by itself. On a printer like the Canon LBP2900, the drum is inside the toner cartridge.",
+    "A Brother that says \"Replace Drum\" can still print. If the pages are clean, you don't have to replace it yet.",
+    "Ask what it costs to replace the single part and what a new cartridge costs. Choose once you have both figures."
+  ],
+  "sections": [
+    {
+      "heading": "Signs that the drum or the blade needs replacing",
+      "paragraphs": [
+        "Use this table to decide which part to replace. If you aren't sure what kind of mark you're looking at, compare it with the [eight common marks, with a drawing](/may-in-bi-mo-soc-lem-muc) first, then come back here."
+      ],
+      "table": {
+        "head": [
+          "What you see",
+          "Part that usually fails",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Evenly faint, after printing well until now",
+            "Toner running out",
+            "Refill the toner. Nothing needs replacing yet"
+          ],
+          [
+            "Dots or marks repeating at even intervals",
+            "A mark on the drum, or sometimes on another roller",
+            "Brother: clean the drum surface, and replace the drum if the marks stay. Cartridge with a built-in drum: don't open the shutter over the drum yourself, leave it to a technician"
+          ],
+          [
+            "Thin black lines down the page",
+            "The wiper blade. On a Brother, look at the drum unit",
+            "Brother: slide the green tab on the drum unit first, and return it to the arrow. Cartridge with a built-in drum: have a technician replace the blade and check the drum surface for scratches"
+          ],
+          [
+            "Still faint even after a refill",
+            "The magnetic roller or the drum",
+            "Go through everything in [faded prints after a toner refill](/do-muc-xong-in-van-mo) before you replace anything"
+          ],
+          [
+            "Toner spilling inside the printer",
+            "A full waste toner compartment, or a gap in the case",
+            "Stop printing and have a technician vacuum up the toner and empty the waste. If the case is cracked, replace the cartridge"
+          ],
+          [
+            "Several parts worn at once",
+            "The whole cartridge",
+            "Replace the whole cartridge"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "What's inside a toner cartridge",
+      "paragraphs": [
+        "The drawing shows the kind with a built-in drum, like the one in a Canon LBP2900. Once you know what each part does, you'll see straight away why a technician says a particular one has to be replaced."
+      ],
+      "image": {
+        "src": "/anh/so-do-ben-trong-hop-muc-en.webp",
+        "alt": "Labelled cross-section drawing of a laser toner cartridge: toner compartment, doctor blade, magnetic roller, drum, charge roller, wiper blade, waste toner compartment",
+        "caption": "Inside a laser toner cartridge with a built-in drum. Simplified drawing."
+      },
+      "bullets": [
+        "Drum (trống): a round tube that takes the image from the laser beam and puts the toner on the paper. A single scratch prints a mark every time the drum turns.",
+        "Magnetic roller (trục từ): draws toner out of the compartment for the drum. When it wears, text is faint even though the compartment is full.",
+        "Doctor blade (gạt từ): smooths the toner on the magnetic roller into a thin, even layer.",
+        "Charge roller (trục sạc): puts an electric charge on the drum surface before the laser reaches it.",
+        "Wiper blade (gạt mực): scrapes the leftover toner off the drum after each turn. When it's worn or chipped, the toner it misses becomes black lines.",
+        "Waste toner compartment (khoang mực thải): holds the toner that has been scraped off. If it gets too full, toner spills onto the paper."
+      ]
+    },
+    {
+      "heading": "Built-in drum or separate drum: what gets replaced",
+      "sub": [
+        {
+          "heading": "Built-in drum: Canon LBP2900, HP 1020",
+          "paragraphs": [
+            "The drum, blade, magnetic roller and toner all share one case. When you buy a new cartridge, every part is new. To replace a single part, the case has to be opened, and that is best left to a technician."
+          ],
+          "image": {
+            "src": "/anh/canon-lbp2900-mo-nap.webp",
+            "alt": "Canon LBP2900 printer seen from the front with its lid open, the black toner cartridge inside and paper in the tray below",
+            "caption": "A Canon LBP2900 with its lid open and the black toner cartridge inside. The drum is part of that cartridge."
+          }
+        },
+        {
+          "heading": "Separate drum unit: Brother printers",
+          "paragraphs": [
+            "The toner cartridge is one piece and the drum unit is another. Press the green lever and they come apart. Replace whichever one is due. A new toner cartridge doesn't come with a drum, so ask exactly what's included when you buy.",
+            "By Brother's figures, a DR-2385 drum unit lasts about 12,000 pages and a TN-2385 toner cartridge about 2,600. That works out at more than four toner cartridges to one drum unit. Brother also warns that the real number can be much lower."
+          ],
+          "image": {
+            "src": "/anh/trong-dr-2385-hop-muc-tn-2385.webp",
+            "alt": "Black Brother DR-2385 drum unit holding a grey TN-2385 toner cartridge, with the green drum surface showing through the slots on the right",
+            "caption": "A DR-2385 drum unit with a TN-2385 toner cartridge in it. The green strips on the right are the drum surface, seen through slots in the case."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "What Drum End Soon and Replace Drum mean",
+      "paragraphs": [
+        "\"Drum End Soon\" means the drum is close to its limit, and \"Replace Drum\" means it has reached it. A Brother keeps its own count and shows the message when it reaches the set number, but it carries on printing. While the pages are clean, keep using the drum and have a new one ready.",
+        "\"Drum !\" on the display doesn't mean you need a new drum yet. On a printer that has only lights, the same warning is \"Drum\" flashing with \"Ready\" off. The corona wire in the drum unit is dirty, or the unit isn't fitted properly. Let the printer cool, take the drum unit out and slide its green tab back and forth a few times. Return the tab to the arrow and refit the unit.",
+        "If you've fitted a new drum and the message is still there, the drum counter hasn't been reset. \"Replace Toner\" is about the toner, not the drum: see [Brother says Replace Toner](/may-in-brother-bao-replace-toner)."
+      ],
+      "image": {
+        "src": "/anh/may-in-pantum-bao-drum-end-soon.webp",
+        "alt": "Display of a Pantum BP5100DN printer showing two lines, Ready and Drum End Soon",
+        "caption": "A Pantum warning that the drum is close to its limit. The top line still says \"Ready\", so it can still print."
+      }
+    },
+    {
+      "heading": "When a whole new cartridge makes more sense",
+      "bullets": [
+        "The case is cracked, a catch is broken, or the cartridge sits loose in the printer.",
+        "The waste toner has been emptied, but toner still leaks into the printer.",
+        "The drum, blade and magnetic roller have all worn out together.",
+        "Each of the last few refills has needed another part replaced as well."
+      ],
+      "after": [
+        "If any of these applies, ask for two figures: the cost of replacing the part and the cost of a new cartridge. If they're close, take the new cartridge. If the case is still sound and only one part is worn, replace that part and carry on using it."
+      ]
+    },
+    {
+      "heading": "How many times a cartridge can be refilled",
+      "paragraphs": [
+        "There's no standard number, and even two cartridges of the same model differ. Brother lists temperature, humidity, the type of paper and the type of toner among the things that wear a drum faster or slower.",
+        "So don't count refills. Look at the printed page after each one. If the text is dark, the background is white and no mark repeats, the cartridge is still usable."
+      ]
+    },
+    {
+      "heading": "Replacing the drum yourself",
+      "paragraphs": [
+        "On a Brother you can do it yourself, because the drum unit comes right out of the printer. The steps here follow the DCP-L2520D manual. A cartridge with a built-in drum has to have its case opened and its waste toner cleared out, so don't open one at your desk.",
+        "If the printer has just been printing, let it cool first. Don't touch the surface of the drum, and don't leave the drum in the sun or under a lamp for long. Reset the drum counter only when you've fitted a new drum."
+      ],
+      "steps": [
+        {
+          "title": "Leave the printer on and pull out the whole assembly",
+          "text": "Open the front cover, pull out the drum unit with the toner cartridge in it, and set it down on a sheet of paper."
+        },
+        {
+          "title": "Move the toner cartridge to the new drum unit",
+          "text": "Press the green lever and take the toner cartridge out, then push it into the new drum unit until you hear it click."
+        },
+        {
+          "title": "Slide the green tab back and forth a few times",
+          "text": "Then return it to its place, with the arrow on the tab lined up with the arrow on the drum unit. If they don't line up, prints may come out with lines down the page."
+        },
+        {
+          "title": "Put it in the printer and reset the drum counter",
+          "text": "With the front cover still open, hold \"OK\" for two seconds, press the up arrow, then close the cover. The HL-L2321D has no display, so hold \"Go\" for about four seconds until all four lights are on, let go, then close the cover."
+        }
+      ],
+      "note": "If there's something stuck to the drum surface on a Brother, switch the printer off and wipe it gently with a dry cotton bud. Don't use water, and don't pick at it with anything sharp. If you aren't used to this, leave it to a technician, because a scratched drum has to be replaced."
+    },
+    {
+      "heading": "What to send so we can name the part",
+      "paragraphs": [
+        "Photograph the faulty page and the label on the machine, and send both to 0966.228.133 on Zalo, Vietnam's most used messaging app. Tell us how many times the cartridge has been refilled and which part was replaced most recently. If you bring the whole cartridge to 296 Dang Cuong, we can look at it more closely.",
+        "We do [toner refills and drum replacement in An Duong](/do-muc-may-in-an-duong), An Hai, An Phong and Hong An, four wards of Hai Phong."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why are there still black lines after a new drum?",
+      "answer": "A new drum doesn't cure a worn blade or overflowing waste toner, and both of those leave lines too. On a Brother, check that the green tab is back at the arrow."
+    },
+    {
+      "question": "Can I replace the blade and keep the old drum?",
+      "answer": "Yes, if the drum surface is still smooth. If the drum is already scratched, the lines will still be there after you replace the blade."
+    },
+    {
+      "question": "Which drum code should I buy?",
+      "answer": "Go by the code printed on the old drum unit. The HL-L2321D and DCP-L2520D sold in Vietnam take the DR-2385 drum unit and the TN-2385 toner cartridge."
+    },
+    {
+      "question": "Can I buy a new drum and keep it for later?",
+      "answer": "Yes, if you leave it in its packaging, somewhere dark and dry. Once it's unwrapped, fit it straight away, because even room lighting ruins a drum if it shines on it for long."
+    }
+  ],
+  "serviceLink": {
+    "to": "/do-muc-may-in-an-duong",
+    "label": "Toner refills in An Duong"
+  },
+  "lienQuan": [
+    "do-muc-xong-in-van-mo",
+    "may-in-bi-mo-soc-lem-muc",
+    "may-in-brother-bao-replace-toner"
+  ],
+  "nguon": [
+    {
+      "ten": "Brother DCP-L2520D: drum unit, code DR-2385, how long it lasts and how to store it",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-CFB2EFE4-A03F-4FA4-9C0A-436393471E01_520.html"
+    },
+    {
+      "ten": "Brother DCP-L2520D: toner cartridge, code TN-2385, number of pages",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-00996509-410B-47B1-879F-51DA241A3523_518.html"
+    },
+    {
+      "ten": "Brother DCP-L2520D: replacing the drum unit",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-5F414653-A427-4173-BF17-01A1C585A2CE_521.html"
+    },
+    {
+      "ten": "Brother DCP-L2520D: cleaning the drum surface",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-2C9FB259-6CCB-4E3A-9957-2D2B68EFD062_526.html"
+    },
+    {
+      "ten": "Brother DCP-L2520D: resetting the drum counter",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpl2520d_as&faqid=faq00002837_025"
+    },
+    {
+      "ten": "Canon LBP2900, user's guide: looking after the toner cartridge, the shutter over the drum (PDF)",
+      "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF"
+    },
+    {
+      "ten": "Brother HL-L2321D: drum unit and the code used in Vietnam",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hll2300d/asoce/manual/html/GUID-CFB2EFE4-A03F-4FA4-9C0A-436393471E01_220.html"
+    }
+  ]
+}

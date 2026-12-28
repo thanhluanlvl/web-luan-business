@@ -1,81 +1,77 @@
-import { Link } from 'react-router-dom';
-import { Globe, Mail, MapPin, MessageCircle, Navigation, Phone } from 'lucide-react';
-import { ADDRESS, EMAIL, FACEBOOK_URL, MAP_URL, PHONE_DISPLAY, PHONE_TEL, ZALO_URL } from '../lib/contact';
+import {
+  ADDRESS, BUSINESS_NAME, EMAIL, FACEBOOK_URL, MAP_URL, PHONE_DISPLAY, PHONE_TEL, ZALO_URL,
+} from '../lib/contact';
+import { dinhSo } from '../lib/text';
+import { useGoi } from '../ngon-ngu/dung';
+import DoiTieng from './DoiTieng';
+import Lien from './Lien';
+import RichText from './RichText';
 import './Footer.css';
 
-const serviceLinks = [
-  { to: '/dich-vu', label: 'Tất cả dịch vụ' },
-  { to: '/dich-vu-sua-chua-thiet-bi-an-duong', label: 'Sửa chữa thiết bị tại An Dương' },
-  { to: '/in-bat-hai-phong', label: 'In bạt tại Hải Phòng' },
-  { to: '/dich-vu-in-an-quang-cao-an-duong', label: 'In ấn & quảng cáo tại An Dương' },
-  { to: '/thiet-ke-ho-so-nang-luc', label: 'Thiết kế hồ sơ năng lực tại Hải Phòng' },
-  { to: '/tu-dong-hoa-doanh-nghiep-hai-phong', label: 'Tự động hóa doanh nghiệp tại Hải Phòng' },
-  { to: '/do-the-thao-giai-bong-da', label: 'Đồ thể thao & giải bóng đá' },
-  { to: '/cho-thue-may-photocopy-an-duong', label: 'Cho thuê máy photocopy' },
-  { to: '/bai-viet', label: 'Bài viết mới của tiệm' },
-  { to: '/kien-thuc-may-in-an-duong', label: 'Kiến thức xử lý lỗi máy in' },
-  { to: '/kien-thuc-in-an-quang-cao-an-duong', label: 'Kiến thức in ấn & biển hiệu' },
-  { to: '/download', label: 'Download phần mềm' },
-  { to: '/lien-he', label: 'Liên hệ & chỉ đường' },
+const cotChanTrang = ({ chu: { chung, chanTrang }, DICH_VU_KHAC, LINH_VUC, MENU_CHINH }) => [
+  {
+    title: chung.dichVu,
+    links: [
+      ...MENU_CHINH.map((item) => ({ to: item.to, label: Object.values(LINH_VUC).find((f) => f.trang === item.to).tenTrang })),
+      ...DICH_VU_KHAC,
+    ],
+  },
+  {
+    title: chung.baiViet,
+    links: [
+      { to: LINH_VUC['sua-may-in'].thuVien, label: chanTrang.baiMayIn },
+      { to: LINH_VUC['sua-photocopy'].thuVien, label: chanTrang.baiPhotocopy },
+      { to: LINH_VUC['in-bat'].thuVien, label: chanTrang.baiInBat },
+      { to: LINH_VUC['tu-dong-hoa'].thuVien, label: chanTrang.baiTuDongHoa },
+      { to: LINH_VUC['ho-so-nang-luc'].thuVien, label: chanTrang.baiHoSo },
+      { to: '/kien-thuc', label: chanTrang.tatCaBai },
+    ],
+  },
+  {
+    title: chanTrang.tiem,
+    links: [
+      { to: '/lien-he', label: chanTrang.duongDen },
+      { to: '/dich-vu', label: chanTrang.tatCaDichVu },
+      { to: '/download', label: chanTrang.phanMem },
+    ],
+    doiTieng: true,
+  },
 ];
 
 const Footer = () => {
+  const goi = useGoi();
+  const { ma, chu, tiem } = goi;
+  const goiDien = <a key="goi" href={PHONE_TEL}>{chu.chanTrang.goiNgay}</a>;
+  const zalo = <a key="zalo" href={ZALO_URL} target="_blank" rel="noopener noreferrer">{chu.chung.nhanZalo}</a>;
   return (
     <>
       <footer className="footer" id="contact">
-        <div className="container">
-          <div className="footer-cta">
-            <div>
-              <p className="footer-cta-eyebrow">Liên hệ trực tiếp</p>
-              <h2>Cần tư vấn hoặc báo giá?</h2>
-              <p>Gửi ảnh thiết bị đang lỗi, mã máy hoặc kích thước biển hiệu qua Zalo để được hướng dẫn và báo phương án nhanh.</p>
-            </div>
-            <div className="footer-cta-actions">
-              <a href={PHONE_TEL} className="btn-primary btn-lg"><Phone size={20} /> {PHONE_DISPLAY}</a>
-              <a href={ZALO_URL} target="_blank" rel="noopener noreferrer" className="btn-glass btn-lg">
-                <MessageCircle size={20} /> Nhắn Zalo
-              </a>
-            </div>
-          </div>
+        <div className="container footer-grid">
+          <address className="footer-shop">
+            <strong>{BUSINESS_NAME.replace('Nguyễn Thành Luân', 'Nguyễn\u00a0Thành\u00a0Luân')}</strong>
+            <a href={MAP_URL} target="_blank" rel="noopener noreferrer">{dinhSo(ADDRESS)}</a>
+            <span>{chu.muc.dienThoaiZalo}: <a href={PHONE_TEL}>{PHONE_DISPLAY}</a></span>
+            <span>Email: <a href={`mailto:${EMAIL}`}>{EMAIL}</a></span>
+            <span>Facebook: <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer">{dinhSo(tiem.facebook)}</a></span>
+            <span>{tiem.gio}. {tiem.chuNhat}</span>
+          </address>
 
-          <div className="footer-grid">
-            <div className="footer-col footer-about">
-              <p className="footer-brand">Hộ kinh doanh Nguyễn Thành Luân</p>
-              <p>Sửa chữa thiết bị, in bạt, in decal và thi công biển hiệu tại An Dương; địa chỉ rõ ràng, tư vấn đúng nhu cầu và báo phương án trước khi làm.</p>
-              <a href={MAP_URL} target="_blank" rel="noopener noreferrer" className="footer-map">
-                <Navigation size={16} /> Chỉ đường đến cửa hàng
-              </a>
-            </div>
-            <div className="footer-col">
-              <h3>Liên hệ</h3>
-              <ul className="contact-info">
-                <li><Phone size={18} /> <a href={PHONE_TEL}>{PHONE_DISPLAY}</a></li>
-                <li><MessageCircle size={18} /> <a href={ZALO_URL} target="_blank" rel="noopener noreferrer">Zalo: {PHONE_DISPLAY}</a></li>
-                <li><Globe size={18} /> <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer">Facebook: In ấn An Dương</a></li>
-                <li><Mail size={18} /> <a href={`mailto:${EMAIL}`}>{EMAIL}</a></li>
-                <li><MapPin size={18} /> <span>{ADDRESS}</span></li>
+          {cotChanTrang(goi).map((column) => (
+            <nav key={column.title} aria-label={column.title}>
+              <h2>{column.title}</h2>
+              <ul>
+                {column.links.map((item) => <li key={item.to}><Lien to={item.to}><RichText text={item.label} /></Lien></li>)}
+                {column.doiTieng && <li><DoiTieng dai /></li>}
               </ul>
-            </div>
-            <div className="footer-col">
-              <h3>Dịch vụ &amp; kiến thức</h3>
-              <ul className="footer-links">
-                {serviceLinks.map((item) => (
-                  <li key={item.to}><Link to={item.to}>{item.label}</Link></li>
-                ))}
-              </ul>
-            </div>
-          </div>
+            </nav>
+          ))}
         </div>
-        <div className="footer-bottom">
-          <div className="container">
-            <p>&copy; {new Date().getFullYear()} Hộ kinh doanh Nguyễn Thành Luân · {ADDRESS}</p>
-          </div>
-        </div>
+        <p className="container footer-note">© {BUSINESS_NAME}</p>
       </footer>
 
-      <nav className="mobile-callbar" aria-label="Liên hệ nhanh">
-        <a href={PHONE_TEL} className="is-call"><Phone size={19} /> Gọi ngay</a>
-        <a href={ZALO_URL} target="_blank" rel="noopener noreferrer"><MessageCircle size={19} /> Nhắn Zalo</a>
+      {/* Bản tiếng Anh để Zalo trước, vì qua điện thoại tiệm nói tiếng Việt */}
+      <nav className="callbar" aria-label={chu.chanTrang.lienHeNhanh}>
+        {ma === 'en' ? [zalo, goiDien] : [goiDien, zalo]}
       </nav>
     </>
   );

@@ -1,0 +1,303 @@
+{
+  "slug": "scan-ricoh-ve-may-tinh",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Máy photocopy Ricoh không scan được về máy tính: xem bốn chỗ",
+  "excerpt": "Tờ scan đi từ máy photo tới một thư mục chia sẻ trên máy tính. Bốn chỗ trên đường đó phải khớp, lệch một chỗ là tệp không về.",
+  "metaTitle": "Máy Ricoh không scan được về máy tính: đọc lỗi, dò từng chỗ",
+  "metaDescription": "Máy Ricoh đang scan về máy tính tự nhiên hỏng thường vì vừa đổi mật khẩu Windows, đổi địa chỉ mạng, cắm thêm Wi-Fi. Có bảng dòng chữ máy báo và thứ tự dò.",
+  "date": "2026-12-27",
+  "image": "/anh/so-do-scan-ve-may-tinh.webp",
+  "imageAlt": "Hình vẽ đường đi của tờ scan từ máy photocopy tới thư mục trên máy tính, đánh số bốn chỗ phải khớp",
+  "readingTime": "7 phút đọc",
+  "intro": [
+    "Máy photocopy Ricoh không scan được về máy tính thường vì một trong bốn chỗ vừa đổi: tên hoặc địa chỉ máy tính, quyền ghi thư mục, mật khẩu Windows, kiểu chia sẻ tệp. In và copy vẫn đẹp thì ít khi máy photo hỏng, lỗi thường nằm ở cài đặt.",
+    "Đang dùng mà tự nhiên hỏng thì hỏi trong phòng trước: có ai vừa đổi mật khẩu, thay máy tính, hay cắm thêm bộ phát Wi-Fi không."
+  ],
+  "tomTat": [
+    "Máy báo \"Authentication with the destination has failed\" là sai tên đăng nhập hoặc mật khẩu Windows.",
+    "Khai mật khẩu Windows, đừng khai mã PIN. Mã PIN chỉ mở được máy tại chỗ.",
+    "Máy tính nhận đang tắt hoặc đang ngủ thì tệp không về được.",
+    "Máy đời cũ chỉ biết SMB1 thì scan ra USB, đừng bật lại SMB1 trên Windows."
+  ],
+  "sections": [
+    {
+      "heading": "Bốn chỗ phải khớp nhau",
+      "paragraphs": [
+        "Bốn số dưới đây ứng với bốn số trên hình đầu bài."
+      ],
+      "steps": [
+        {
+          "title": "Tên hoặc địa chỉ máy tính",
+          "text": "Máy photo tìm máy tính theo tên hoặc địa chỉ mạng đã khai. Đổi một trong hai là nó đi nhầm chỗ."
+        },
+        {
+          "title": "Thư mục được phép ghi",
+          "text": "Thư mục phải đang chia sẻ và cho ghi. Chỉ cho đọc thì không chép tệp vào được."
+        },
+        {
+          "title": "Tài khoản có mật khẩu",
+          "text": "Tên đăng nhập và mật khẩu Windows của máy tính nhận, khai sẵn trong máy photo."
+        },
+        {
+          "title": "Kiểu chia sẻ hai bên cùng hiểu",
+          "text": "Hai máy chuyển tệp bằng kiểu chia sẻ tên là SMB, có đời 1, 2 và 3. Không chung đời nào thì không nối được."
+        }
+      ]
+    },
+    {
+      "heading": "Máy không scan được: đọc đúng dòng chữ đang báo",
+      "paragraphs": [
+        "Dòng tiếng Anh trên máy photo nói khá rõ hỏng ở đâu."
+      ],
+      "image": {
+        "src": "/anh/ricoh-bao-scan-sai-mat-khau-thu-muc.webp",
+        "alt": "Màn hình máy photocopy Ricoh hiện khung báo Authentication with the destination has failed khi scan",
+        "caption": "Khung báo trên một máy đời MP: máy tính nhận không cho đăng nhập. Xem lại tên đăng nhập và mật khẩu đã khai."
+      },
+      "table": {
+        "head": [
+          "Máy photo báo",
+          "Nghĩa là",
+          "Xem chỗ nào"
+        ],
+        "rows": [
+          [
+            "\"Authentication with the destination has failed\"",
+            "Máy tính không nhận tên đăng nhập hoặc mật khẩu",
+            "Mật khẩu Windows vừa đổi, hoặc khai nhầm mã PIN"
+          ],
+          [
+            "\"Cannot find the specified path\"",
+            "Không tìm thấy thư mục nhận",
+            "Tên máy, tên thư mục đã khai. Đúng cả thì xem dây mạng, tường lửa"
+          ],
+          [
+            "\"Connection with the destination has failed\"",
+            "Không vào được máy tính nhận",
+            "Máy tính có bật không, đường dẫn đã khai, tường lửa"
+          ],
+          [
+            "\"Insufficient memory in the destination hard disk\"",
+            "Ổ cứng máy tính nhận đã đầy",
+            "Dọn ổ đang chứa thư mục nhận"
+          ],
+          [
+            "\"All the pages are detected as blank\"",
+            "Máy thấy toàn trang trắng nên không tạo tệp",
+            "Lật lại tờ giấy: mặt kính úp chữ xuống, khay nạp ngửa chữ lên"
+          ]
+        ]
+      },
+      "after": [
+        "Khung báo tắt mất thì bấm \"Scanned Files Status\" để xem lại lần gửi nào hỏng. Máy đời IM ghi nút này là \"Scan Files Status\"."
+      ]
+    },
+    {
+      "heading": "Hôm qua còn chạy, hôm nay hỏng",
+      "table": {
+        "head": [
+          "Vừa có chuyện gì",
+          "Vì sao scan hỏng",
+          "Cách xử lý"
+        ],
+        "rows": [
+          [
+            "Đổi mật khẩu Windows",
+            "Máy photo còn giữ mật khẩu cũ",
+            "Khai mật khẩu mới trong sổ địa chỉ của máy photo"
+          ],
+          [
+            "Máy tính nhận địa chỉ mạng khác",
+            "Nút scan trỏ vào địa chỉ cũ",
+            "Đặt địa chỉ cố định cho máy tính, hoặc khai theo tên máy"
+          ],
+          [
+            "Có người cắm thêm bộ phát Wi-Fi",
+            "Hai máy nằm ở hai mạng riêng, không thấy nhau",
+            "Cho máy tính về chung mạng với máy photo"
+          ],
+          [
+            "Windows 11 Pro lên bản 24H2",
+            "Windows bắt hai bên ký khi chia sẻ tệp, máy không ký được thì bị từ chối",
+            "Xem mục máy đời cũ ở dưới"
+          ],
+          [
+            "Thay máy tính khác",
+            "Nút scan vẫn tìm máy cũ",
+            "Chia sẻ thư mục trên máy mới, khai lại nút"
+          ]
+        ]
+      },
+      "after": [
+        "Bộ phát Wi-Fi cắm thêm là chỗ hay bị bỏ sót. Đưa máy tính về lại mạng cũ rồi scan thử, chạy được là đúng nó. Muốn giữ bộ phát mới thì phải chỉnh cho cả phòng chung một mạng, xem trang [mạng, Wi-Fi](/lap-camera-mang-wifi-an-duong).",
+        "Máy in dùng chung cũng hay hỏng sau khi Windows cập nhật, cách sửa khác hẳn, xem [máy in chia sẻ báo lỗi trên Windows 11](/loi-may-in-chia-se-windows-11)."
+      ]
+    },
+    {
+      "heading": "Dò theo thứ tự này",
+      "image": {
+        "src": "/anh/cam-day-mang-vao-may-photocopy.webp",
+        "alt": "Dây mạng trắng cắm vào cổng Ethernet ở mặt sau máy photocopy, đèn màu cam ở cổng đang sáng",
+        "caption": "Cổng mạng ở mặt sau máy photo, ngay dưới cổng USB B. Đèn sáng là dây đã thông, lúc máy ngủ đèn có thể tắt."
+      },
+      "steps": [
+        {
+          "title": "Đánh thức máy tính nhận",
+          "text": "Mở máy, đăng nhập, scan thử lại một tờ. Máy đang ngủ hay tắt luôn cổng mạng nên tệp không về được."
+        },
+        {
+          "title": "Nhìn đèn ở cổng mạng của máy photo",
+          "text": "Máy đang thức mà đèn không sáng thì xem lại hai đầu dây, thử dây khác."
+        },
+        {
+          "title": "So địa chỉ hai máy",
+          "text": "Trên máy tính mở \"Command Prompt\", gõ `ipconfig`, đọc dòng \"IPv4 Address\". Mạng văn phòng nhỏ thì ba cụm số đầu của hai máy phải giống nhau."
+        },
+        {
+          "title": "Mở thư mục từ máy tính khác",
+          "text": "Gõ `\\\\TENMAY\\scan` vào thanh địa chỉ của cửa sổ thư mục, thay bằng tên thật. Đăng nhập đúng tài khoản đã khai trong máy photo, chép thử một tệp. Không vào được thì lỗi ở máy tính."
+        },
+        {
+          "title": "Bấm \"Connection Test\"",
+          "text": "Nút này nằm trong sổ địa chỉ của máy photo, ở chỗ khai thư mục. Nối được mà scan thật vẫn hỏng thì tài khoản thiếu quyền ghi, hoặc ổ cứng gần đầy."
+        },
+        {
+          "title": "Khai lại nút",
+          "text": "Máy khác vào thư mục bình thường mà máy photo vẫn không gửi được thì xóa nút cũ, khai lại từ đầu."
+        }
+      ],
+      "after": [
+        "Địa chỉ của máy photo mỗi đời nằm một chỗ. Bấm lần lượt thế nào thì xem bảng trong bài [cài máy photocopy in qua mạng](/cai-may-photocopy-in-qua-mang)."
+      ]
+    },
+    {
+      "heading": "Cài mới, hoặc cài lại từ đầu",
+      "paragraphs": [
+        "Ghi sẵn ra giấy tên máy tính, tên thư mục, tên đăng nhập và mật khẩu Windows. Khai xong thì hủy tờ giấy có mật khẩu đó."
+      ],
+      "steps": [
+        {
+          "title": "Chia sẻ thư mục",
+          "text": "Bấm chuột phải vào thư mục, chọn \"Properties\", thẻ \"Sharing\", \"Advanced Sharing\", đánh dấu \"Share this folder\"."
+        },
+        {
+          "title": "Cho tài khoản quyền ghi",
+          "text": "Bấm \"Permissions\", bỏ \"Everyone\", thêm tài khoản dùng để scan, đánh dấu \"Allow\" ở dòng \"Change\". Dùng tài khoản riêng cho việc scan thì thêm nó ở thẻ \"Security\" nữa."
+        },
+        {
+          "title": "Khai nút trên máy photo",
+          "text": "Đời MP mở \"Address Book Management\" ở màn hình chính (không thấy thì vuốt sang trái). MP 6002, 7502 bấm phím \"User Tools/Counter\" trước, riêng MP 6001 bấm phím đó xong còn phải qua \"System Settings\" > \"Administrator Tools\". Chọn tên (chưa có thì bấm \"New Program\" để thêm), khai tài khoản ở \"Auth. Info\", khai đường dẫn ở \"Folder\". Đời IM vào \"Address Book\", bấm \"Register\", gõ tên, rồi sang thẻ \"Destinations\", bấm \"Folder\". Cả hai đều chọn \"SMB\"."
+        },
+        {
+          "title": "Thử rồi mới lưu",
+          "text": "Bấm \"Connection Test\", nối được thì \"OK\". Scan thật một tờ, mở tệp lên xem."
+        }
+      ],
+      "after": [
+        "Muốn cả tập giấy nằm trong một tệp thì chọn kiểu tệp có chữ \"Multi-page\" trước khi bấm gửi."
+      ]
+    },
+    {
+      "heading": "Máy photo đời cũ gặp Windows 11",
+      "paragraphs": [
+        "Windows 11 cài mới không còn SMB1. Từ bản 24H2, Windows 11 Pro, Enterprise, Education còn bắt hai bên ký khi chia sẻ tệp. Máy photo vướng một trong hai chuyện đó thì hỏi thợ theo đúng đời máy, xem có bản nâng phần mềm không. Nâng rồi cũng phải scan thử mới biết.",
+        "Bảng Ricoh cập nhật tháng 10/2017 ghi các đời từ MP 2554 tới MP 6054, từ MP 2555 tới MP 6055 và nhiều đời máy màu MP C nâng được lên SMB2, SMB3. Đời không có tên trong bảng thì lúc đó chỉ biết SMB1."
+      ],
+      "image": {
+        "src": "/anh/may-photocopy-van-phong.webp",
+        "alt": "Mặt trước máy photocopy Ricoh, tên đời máy MP 6055 dán ở góc trái, phía trên màn hình",
+        "caption": "Tên đời máy dán ở góc trái, phía trên màn hình. Đời MP 6055 này có tên trong bảng của Ricoh."
+      },
+      "note": "Đừng bật lại SMB1 trên Windows cho xong việc. Microsoft khuyên không cài lại, vì kiểu cũ này có lỗ hổng để mã độc tống tiền chui vào. Tắt chuyện bắt ký cũng là hạ bảo vệ của cả máy tính.",
+      "sub": [
+        {
+          "heading": "Chưa nâng được thì scan ra USB",
+          "paragraphs": [
+            "Máy phải có khe cắm USB cạnh màn hình. Ricoh dặn USB phải là loại FAT16 hoặc FAT32. Định dạng lại USB là mất hết tệp bên trong, nhớ chép ra trước."
+          ],
+          "bullets": [
+            "Đời MP: mở \"Scanner (Classic)\", máy không có thì mở \"Scanner\", rồi cắm USB vào khe. Bấm \"Store File\", \"Store to Memory Device\" rồi \"OK\". Đặt tờ gốc, bấm \"Start\". Máy báo ghi xong mới rút USB.",
+            "Đời IM: mở \"Print/Scan (Memory Storage Device)\", chọn \"Scan to Storage Device\" rồi mới cắm USB. Bấm \"USB\", đặt tờ gốc, bấm \"Start\". Lưu xong thì bấm biểu tượng ngắt USB trên màn hình rồi hãy rút."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Dò hết mà tệp vẫn không về",
+      "paragraphs": [
+        "Chụp khung chữ máy báo, tem máy photo và màn hình `ipconfig`, gửi qua Zalo 0966.228.133. Mật khẩu thì đừng chụp. Tiệm nhận [sửa máy photocopy tại An Dương](/sua-may-photocopy-an-duong), An Hải, An Phong, Hồng An (Hải Phòng), gồm cả việc cài scan cho từng máy tính.",
+        "Màn hình hiện mã SC thì không phải lỗi mạng, xem [máy Ricoh báo lỗi SC](/ricoh-bao-loi-sc)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Một máy photo scan về nhiều máy tính được không?",
+      "answer": "Được. Mỗi máy tính một thư mục nhận, trên máy photo khai cho mỗi người một nút riêng, đặt tên nút theo người để khỏi gửi nhầm."
+    },
+    {
+      "question": "Phòng không có mạng, nối một sợi dây có scan được không?",
+      "answer": "Được. Tắt nguồn chính của máy photo rồi cắm thẳng dây mạng sang máy tính, khai tay địa chỉ cho cả hai cùng một dải, ví dụ `192.168.50.10` và `192.168.50.20`. Máy tính đang vào mạng bằng chính cổng dây đó thì khai xong là mất mạng, nên hỏi thợ trước."
+    },
+    {
+      "question": "Windows không đặt mật khẩu thì scan được không?",
+      "answer": "Thường là không, Windows mặc định không cho tài khoản trống mật khẩu đăng nhập qua mạng. Nên tạo một tài khoản riêng, loại thường, để nhận scan. Sau này đổi mật khẩu của mình khỏi phải khai lại."
+    },
+    {
+      "question": "Scan bản màu mà tệp ra đen trắng?",
+      "answer": "Máy đang để kiểu quét đen trắng. Đổi \"Original Type\" sang kiểu có chữ \"Full Color\" rồi scan lại."
+    },
+    {
+      "question": "Có nên tắt tường lửa cho scan chạy không?",
+      "answer": "Không. Trong phần cho phép ứng dụng qua tường lửa, bật \"File and Printer Sharing\" ở cột \"Private\", hoặc mở riêng cho địa chỉ của máy photocopy. Mạng trong phòng phải đang để \"Private\". Phần còn lại của tường lửa vẫn để bật."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Trang sửa máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "cai-may-photocopy-in-qua-mang",
+    "ricoh-bao-loi-sc",
+    "loi-may-in-chia-se-windows-11"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM C300/C400: Scanning Documents and Sending the Scanned Data to a Folder",
+      "url": "https://support.ricoh.com/services/device/ccmanual/IM_C300-re/en-GB/scanner/int/folder.htm"
+    },
+    {
+      "ten": "Ricoh IM C300/C400: When a Message Appears While Using the Scanner Function",
+      "url": "https://support.ricoh.com/services/device/ccmanual/IM_C300-re/en-GB/trouble/int/message_scanner.htm"
+    },
+    {
+      "ten": "Ricoh đời MP: Registering an SMB Folder",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001058/0001058597/view/netsys/int/smb.htm"
+    },
+    {
+      "ten": "Ricoh đời MP: Basic Procedure for Saving Scan Files on a Memory Storage Device",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001058/0001058597/view/scanner/int/media.htm"
+    },
+    {
+      "ten": "Ricoh IM C300/C400: Saving a Scanned Original on a USB Flash Memory Device or SD Card",
+      "url": "https://support.ricoh.com/services/device/ccmanual/IM_C300-re/en-GB/scanner/int/media.htm"
+    },
+    {
+      "ten": "Ricoh đời MP: Connecting to the Gigabit Ethernet Interface",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001058/0001058597/view/netsys/int/0005.htm"
+    },
+    {
+      "ten": "Ricoh: Effects of disabling SMBv1, bảng đời máy và phiên bản SMB (10/2017)",
+      "url": "https://www.ricoh.com/products/mfp20170727_1"
+    },
+    {
+      "ten": "Microsoft: SMB signing, Windows 11 24H2 bắt ký khi chia sẻ tệp",
+      "url": "https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing"
+    },
+    {
+      "ten": "Microsoft: SMBv1 isn't installed by default in Windows",
+      "url": "https://learn.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/smbv1-not-installed-by-default-in-windows"
+    }
+  ]
+}

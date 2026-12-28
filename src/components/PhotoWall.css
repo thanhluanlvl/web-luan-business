@@ -1,0 +1,130 @@
+.photo-wall {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 2.6vw, 2.25rem) clamp(12px, 1.6vw, 24px);
+}
+
+.photo-wall .is-wide { grid-column: span 2; }
+
+.photo-wall button {
+  position: relative;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  background: var(--paper-2);
+  cursor: zoom-in;
+}
+
+.photo-wall li button { aspect-ratio: 4 / 3; }
+
+/* Ảnh rộng gấp đôi phải cao bằng ảnh bên cạnh: 2 × (4/3) cộng khe */
+.photo-wall .is-wide button { aspect-ratio: auto; height: 100%; min-height: min(20vw, 17rem); } /* đứng một mình một hàng vẫn không bị xẹp */
+.photo-wall .is-wide figure { display: grid; grid-template-rows: minmax(0, 1fr) auto; height: 100%; }
+
+.photo-wall img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s cubic-bezier(0.22, 0.75, 0.2, 1); }
+.photo-wall .is-wide img { position: absolute; inset: 0; }
+
+@media (hover: hover) {
+  .photo-wall button:hover img { transform: scale(1.03); }
+}
+
+.photo-wall figcaption { padding-top: 0.7rem; color: var(--ink-2); font-size: var(--step--1); line-height: 1.5; }
+@media (min-width: 681px) { .photo-wall figcaption { min-height: calc(3em + 0.7rem); } } /* chừa sẵn hai dòng cho đáy ảnh thẳng hàng */
+.on-dark .photo-wall figcaption { color: var(--on-dark-2); }
+
+/* Dưới 680px còn hai cột; số ảnh thường bị lẻ thì tấm cuối (is-last) tự rộng ra cho hàng khỏi hụt */
+@media (max-width: 680px) {
+  .photo-wall { grid-template-columns: 1fr 1fr; grid-auto-flow: dense; gap: 1.35rem 12px; }
+  .photo-wall .is-last { grid-column: span 2; }
+  .photo-wall .is-wide figure { display: block; height: auto; }
+  .photo-wall .is-wide button, .photo-wall .is-last button { aspect-ratio: 16 / 10; height: auto; }
+  .photo-wall figcaption { padding-top: 0.5rem; font-size: 0.9375rem; line-height: 1.45; }
+}
+
+/* Xem ảnh lớn. Viết dialog.lightbox … vì khung này nằm trong bài: chữ, ảnh phải thắng kiểu của bài */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #120904;
+  color: var(--on-dark);
+}
+
+.lightbox:focus { outline: none; }
+.lightbox[open] { display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; }
+
+dialog.lightbox figure { display: grid; justify-items: center; gap: 0.9rem; padding: 64px clamp(16px, 6vw, 96px) 24px; max-height: 100%; }
+dialog.lightbox img { width: auto; max-height: calc(100vh - 170px); max-height: calc(100dvh - 170px); object-fit: contain; }
+.lightbox-keo { display: none; }
+dialog.lightbox figcaption { max-width: 44rem; color: var(--on-dark-2); font-size: 1rem; text-align: center; }
+
+.lightbox button {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  background: rgba(27, 14, 7, 0.7);
+  color: var(--gold-soft);
+}
+
+.lightbox button:hover { background: var(--lacquer-800); }
+.lightbox-close { top: 10px; right: 10px; }
+.lightbox-prev { left: 10px; top: 50%; transform: translateY(-50%); }
+.lightbox-next { right: 10px; top: 50%; transform: translateY(-50%); }
+
+@media (max-width: 700px) {
+  .lightbox-prev, .lightbox-next { top: auto; bottom: 12px; transform: none; }
+  .lightbox-prev { left: calc(50% - 60px); }
+  .lightbox-next { right: calc(50% - 60px); }
+  dialog.lightbox figure { padding: 64px 0 80px; } /* ảnh sát hai mép cho to hơn trong bài */
+  dialog.lightbox figcaption { padding-inline: 16px; }
+}
+
+/* Sơ đồ, hình màn hình xem trên điện thoại dựng đứng: cao gần kín màn hình, kéo ngang để đọc */
+@media (max-width: 700px) and (orientation: portrait) {
+  dialog.is-phong figure { display: block; justify-items: stretch; width: 100%; padding: 64px 0 20px; }
+  .is-phong .lightbox-anh { overflow-x: auto; padding-inline: 16px; }
+  dialog.is-phong img { max-width: none; max-height: none; height: calc(100vh - 230px); height: calc(100dvh - 230px); }
+  dialog.is-phong figcaption { padding: 0.8rem 16px 0; }
+  .is-phong .lightbox-keo { display: inline; color: var(--gold-soft); }
+}
+
+/* Trang giấy A4 trên điện thoại dựng đứng: phóng cho chữ đọc được, kéo cả hai chiều */
+@media (max-width: 700px) and (orientation: portrait) {
+  dialog.is-giay figure { display: block; justify-items: stretch; width: 100%; padding: 64px 0 20px; }
+  .is-giay .lightbox-anh { overflow: auto; max-height: calc(100vh - 170px); max-height: calc(100dvh - 170px); }
+  dialog.is-giay img { width: 190vw; max-width: none; max-height: none; }
+  dialog.is-giay figcaption { padding-top: 0.8rem; }
+  .is-giay .lightbox-keo { display: inline; color: var(--gold-soft); }
+}
+
+/* Màn hình nằm ngang: bớt lề cho hình to hơn hình trong bài */
+@media (min-width: 701px) and (orientation: landscape) {
+  dialog.lightbox figure { padding: 14px max(70px, 6vw); gap: 0.6rem; }
+  dialog.lightbox img { max-height: calc(100vh - 100px); max-height: calc(100dvh - 100px); }
+}
+
+/* Hình dựng đứng trên màn hình nằm ngang: cho rộng vừa mắt đọc rồi cuộn dọc, gò theo chiều cao thì còn nhỏ hơn hình trong bài */
+@media (orientation: landscape) {
+  .lightbox.is-doc[open] { place-items: start center; overflow-y: auto; }
+  dialog.is-doc figure { max-height: none; margin-block: auto; }
+  dialog.is-doc img { width: min(100%, 54rem); max-height: none; margin-inline: auto; }
+  .is-doc .lightbox-close { position: fixed; }
+}
+
+/* Điện thoại nằm ngang: sơ đồ rộng hết màn hình, kéo dọc để xem tiếp */
+@media (orientation: landscape) and (max-height: 500px) {
+  .lightbox.is-phong[open] { place-items: start center; }
+  dialog.is-phong figure { width: 100%; max-height: none; padding: 10px 66px 14px 16px; }
+  dialog.is-phong .lightbox-anh, dialog.is-phong img { width: 100%; max-height: none; }
+  .is-phong .lightbox-close { position: fixed; }
+}

@@ -1,0 +1,22 @@
+.contact-band {
+  padding-block: clamp(56px, 7vw, 96px);
+  background: radial-gradient(50rem 26rem at 18% 110%, #4a2c19 0%, transparent 70%), var(--lacquer-900);
+}
+
+.contact-band-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 2rem clamp(2rem, 6vw, 6rem);
+  align-items: center;
+}
+
+.contact-band h2 + p { max-width: 34rem; margin-top: 1rem; color: var(--on-dark-2); }
+.contact-band-where { margin-top: 1.25rem; color: var(--on-dark-2); font-size: var(--step--1); }
+
+@media (max-width: 860px) {
+  .contact-band-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .contact-band .actions a { flex: 1 1 100%; }
+}

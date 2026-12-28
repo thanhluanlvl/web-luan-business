@@ -1,0 +1,306 @@
+{
+  "slug": "may-photocopy-bao-het-muc",
+  "duongDan": "photocopier-add-toner-message",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "Photocopier says Add Toner: read the screen before you buy any",
+  "excerpt": "Sometimes the toner has run out, sometimes the cartridge isn't seated. What each message means, which models let you shake it, and who changes a full waste toner bottle.",
+  "metaTitle": "Photocopier Add Toner message: what to check on a Ricoh",
+  "metaDescription": "\"Add Toner\" on a photocopier means the cartridge is empty: leave the power on and replace it. \"Toner Cartridge Setting Error\" means it isn't seated: refit it.",
+  "date": "2026-12-28",
+  "image": "/anh/man-hinh-add-toner-ricoh.webp",
+  "imageAlt": "Ricoh photocopier display with Add Toner on a red bar. A panel on the right shows the front cover open, step 1 of 5 in replacing the toner",
+  "imagePosition": "25% center",
+  "imageCaption": "The smaller line under \"Add Toner\" says this toner has run out. The steps for replacing it are in the panel on the right.",
+  "readingTime": "6 min read",
+  "intro": [
+    "If your photocopier says it needs toner, read the line in large letters on the screen before you go out and buy any. \"Add Toner\" means the cartridge is empty. Replace it the way the pictures on the screen show you, and leave the machine switched on while you do it.",
+    "\"Toner Cartridge Setting Error\" means the cartridge isn't seated properly. Take it out, push it back in as far as it will go and close the cover fully. If the cartridge still feels heavy but the machine keeps asking for toner, look up your model in the table further down. Some models want the cartridge shaken, and others forbid it."
+  ],
+  "tomTat": [
+    "If you switch the machine off partway through a toner change, you lose the settings you've just made and the unfinished job won't carry on.",
+    "Shake a cartridge only if the manual for that model tells you to, and keep its opening facing up while you do.",
+    "If the waste toner bottle is full, you can change it yourself on a Ricoh IM. On a Ricoh MP, call a technician.",
+    "You can still scan when the toner has run out. There's no need to wait for a new cartridge."
+  ],
+  "sections": [
+    {
+      "heading": "\"Add Toner\" and three messages people mistake for it",
+      "paragraphs": [
+        "A customer once sent us a photo and asked whether the machine was out of toner. When we looked closely, the screen said the cartridge wasn't seated properly. If you see that message, don't buy toner yet. Refit the cartridge first.",
+        "The four messages in the drawing are worded as they appear on a Ricoh. The table under it adds a few more, some of them from other makes."
+      ],
+      "image": {
+        "src": "/anh/man-bon-cau-bao-muc-ricoh-en.webp",
+        "alt": "Drawing of four Ricoh messages: Add Toner, Toner Cartridge Setting Error, Waste Toner Bottle is almost full and Waste Toner Bottle is full, each with its meaning and what to do",
+        "caption": "Redrawn so it's easier to read. The real screen also shows which cover to open."
+      },
+      "table": {
+        "head": [
+          "The screen says",
+          "Machine",
+          "What it means"
+        ],
+        "rows": [
+          [
+            "\"Toner Cartridge is almost empty.\"",
+            "Ricoh MP 2555 to 6055, 6002, 7502, 6503 to 9003",
+            "Toner is running low. Get a new cartridge ready, but there's no need to fit it yet"
+          ],
+          [
+            "\"Check toner cartridge replacement(s).\"",
+            "Ricoh MP 6001 to 9001",
+            "Also means the toner is running low"
+          ],
+          [
+            "\"No Toner\"",
+            "Ricoh MP 2555 to 6055, 6503 to 9003",
+            "Out of toner, replace the cartridge. This one appears in the message area of the home screen"
+          ],
+          [
+            "\"Replace the toner.\"",
+            "Canon iR 2545",
+            "Out of toner. The machine stops printing until you replace the cartridge"
+          ],
+          [
+            "\"Change the toner cartridge.\"",
+            "Toshiba e-STUDIO 907",
+            "Time to replace the cartridge"
+          ],
+          [
+            "\"Install toner cartridge.\"",
+            "Konica Minolta bizhub 361i",
+            "The cartridge isn't fitted correctly. Take it out and refit it"
+          ]
+        ]
+      },
+      "after": [
+        "Brother printers have a \"No Toner\" message too, but there it means something quite different. See [Brother printer says Replace Toner](/may-in-brother-bao-replace-toner)."
+      ]
+    },
+    {
+      "heading": "Replacing an empty toner cartridge: leave the machine on",
+      "paragraphs": [
+        "On a Ricoh the toner cartridge is usually behind the front cover, and the picture on the screen shows exactly which cover to open. Many people call it the toner bottle or toner tube (bình mực or ống mực in Vietnamese). It's the same part."
+      ],
+      "steps": [
+        {
+          "title": "Put newspaper down and open the cover shown",
+          "text": "The machine in the photo at the top of this page splits the job into five steps, and you press \"Next\" after each one. On an IM, press \"Watch Video\" and then the play button to see how it's done."
+        },
+        {
+          "title": "Take the old cartridge out",
+          "text": "Slide it out slowly with one hand underneath, and keep it level. Don't touch anything inside the machine. Put the old cartridge in a bag and tie it shut. Don't burn it."
+        },
+        {
+          "title": "Compare the toner name on both cartridges",
+          "text": "The two have to match. Ricoh's manual warns that fitting the wrong type can damage the machine."
+        },
+        {
+          "title": "Push the new one all the way in and close the cover fully",
+          "text": "Before you push it in, check the pictures on the machine and on the cartridge to see whether it has to be shaken."
+        },
+        {
+          "title": "Wait while the machine loads the toner",
+          "text": "\"Please wait.\" means it's feeding in the new toner, so leave it alone. If it never finishes, see [photocopier stuck on Please wait](/may-photocopy-khong-len-nguon)."
+        }
+      ],
+      "after": [
+        "If toner spills on the floor, wipe it up gently with a wet cloth. Don't use a household vacuum cleaner. If it gets on your hands or clothes, or in your eyes, follow the table in [how to clean a photocopier](/ve-sinh-may-photocopy).",
+        "If you've closed the instructions by mistake, press \"Check Status\" and then \"Check\" under \"Machine Status\". On an MP that part is labelled \"Mach. Status\". Button names and positions can vary with the model and the language selected.",
+        "If you've replaced the cartridge correctly and \"Add Toner\" is still there, do what the IM series manual says and restart the machine, once. Switch it off and wait until the power light has gone out completely. Wait at least another ten seconds, then switch it on."
+      ]
+    },
+    {
+      "heading": "\"Toner Cartridge Setting Error\": refit it before buying toner",
+      "paragraphs": [
+        "The smaller line under it reads \"Toner Cartridge(s) are not set\". That means the cartridge isn't in its proper place, and the machine wants you to open the cover and refit it. The red arrow in the picture points to the cover to open. Go through the three steps below once only. If you keep pulling the cartridge out and pushing it back in, toner leaks inside the machine."
+      ],
+      "image": {
+        "src": "/anh/ricoh-bao-hop-muc-chua-khop.webp",
+        "alt": "Ricoh photocopier display with Toner Cartridge Setting Error on a red bar, Toner Cartridge(s) are not set: Black underneath, and a red arrow pointing to the front cover",
+        "caption": "Nothing on this screen says the toner has run out. \"Black\" is the black toner cartridge."
+      },
+      "steps": [
+        {
+          "title": "Open the front cover and take the cartridge out",
+          "text": "Pull it gently and keep it level."
+        },
+        {
+          "title": "Push it back in as far as it will go",
+          "text": "Some machines click when the cartridge is in place. If it catches on the way in, take it out, line it up straight and try again. Don't force it. If it won't seat on an MP 6001 to 9001, pull it out a little, turn it slightly to the right and push it in again."
+        },
+        {
+          "title": "Close the cover fully and wait about a minute",
+          "text": "If the message goes away, make one test copy and carry on using the machine."
+        }
+      ],
+      "after": [
+        "If the message is still there, something else may be faulty. Photograph the whole screen and send it to a technician. If you see the letters SC with some numbers after them, read [Ricoh SC error codes](/ricoh-bao-loi-sc) too."
+      ]
+    },
+    {
+      "heading": "Ricoh asks for toner but the cartridge isn't empty",
+      "paragraphs": [
+        "The cartridge is still heavy when you lift it, yet the machine wants toner. Many people call this a false alarm. Ricoh's manuals do explain how to clear it, but the instructions differ from model to model, and the same goes for other makes. If your machine allows shaking, keep the opening of the cartridge, the end the toner comes out of, facing up. Shake it with that end down and toner flies out onto the floor."
+      ],
+      "table": {
+        "head": [
+          "Model",
+          "What the maker's manual says"
+        ],
+        "rows": [
+          [
+            "Ricoh IM 2500 to 6000, MP 2555 to 6055, MP 6503 to 9003",
+            "Take the cartridge out, hold it with the opening up, shake it well and refit it"
+          ],
+          [
+            "Ricoh MP 6002, 7502, 9002",
+            "Take it out and refit it as the pictures on the machine show. The manual doesn't tell you to shake it"
+          ],
+          [
+            "Ricoh MP 6001 to 9001",
+            "Don't shake a cartridge that has been taken out"
+          ],
+          [
+            "Toshiba e-STUDIO 907",
+            "Never shake or swing the cartridge"
+          ]
+        ]
+      },
+      "after": [
+        "For any other model, look at the pictures on the cartridge or on the screen, and shake it only if they show shaking. If you've done it correctly once and the machine still asks for toner, have a technician look at it."
+      ]
+    },
+    {
+      "heading": "Waste toner bottle full: who replaces it",
+      "paragraphs": [
+        "The waste toner bottle collects the toner powder left over from each print. \"Waste Toner Bottle is almost full.\" means it's time to get a new bottle ready, the right one for your model. \"Waste Toner Bottle is full.\" means you have to fit a new one. Don't empty the old bottle and use it again.",
+        "Those two messages are from the IM series. An MP shows an icon instead, and Ricoh's manual tells you to call a technician rather than change the bottle yourself."
+      ],
+      "table": {
+        "head": [
+          "Model",
+          "Who replaces it"
+        ],
+        "rows": [
+          [
+            "Ricoh IM 2500 to 6000",
+            "You can. Press \"Watch Video\" to see how"
+          ],
+          [
+            "Ricoh MP series: 2555 to 6055, 6001, 6002, 7502, 6503 to 9003",
+            "Call a technician"
+          ],
+          [
+            "Canon iR 2545",
+            "You can, following the label inside the front cover"
+          ],
+          [
+            "Toshiba e-STUDIO 907",
+            "You can. Press \"Operation Guide\" for the pictures"
+          ],
+          [
+            "Konica Minolta bizhub 361i",
+            "You can, when the machine tells you to. Press \"Start Guidance\" for the pictures"
+          ]
+        ]
+      },
+      "after": [
+        "If you're doing it yourself, put newspaper down first and pull the bottle out gently. Put the cap on the old bottle, put it in a bag and tie the bag shut. Don't burn it, because toner powder catches fire. If an IM still says the bottle is full after the change, switch it off and on once, the same way as after a toner change."
+      ]
+    },
+    {
+      "heading": "You can still scan with no toner",
+      "paragraphs": [
+        "Scanning doesn't use toner. On an MP 2555 to 6055, press \"Home\", then the \"Scanner\" icon. When the toner message comes up, press \"Exit\" and scan as usual. On an MP 6001, 6002 or 7502, open the scan screen and press \"Exit\" there too. On the IM series you can still open the scanner when the toner has run out."
+      ]
+    },
+    {
+      "heading": "New cartridge, but copies are faint or the message stays",
+      "paragraphs": [
+        "If the message has gone but copies are still faint, don't fit yet another cartridge. Work through [our article on faint copies](/may-photocopy-bi-mo).",
+        "If the machine keeps asking for toner, copy the message below, fill it in and send it to a technician with a photo of the whole screen."
+      ],
+      "mau": [
+        "Photocopier model: [name on the front of the machine]\nThe screen says: [copy the line in large letters word for word]\nToner cartridge: replaced on [date] / not replaced yet. When lifted: heavy / light\nAlready tried: refitting the cartridge / shaking it as the manual says / switching off and on once\nCopies: dark / faint / the machine won't print"
+      ],
+      "after": [
+        "Our Zalo number is 0966.228.133 (Zalo is Vietnam's most used messaging app). You can also message us if all you need is a toner refill or a new cartridge. Include the model so that we get the right toner. We repair machines in the four wards of An Duong, An Hai, An Phong and Hong An (Hai Phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What does \"Add Toner\" mean?",
+      "answer": "It means the cartridge is empty and the machine wants a new one. The word in brackets beside it is the toner colour, so \"Black\" means black toner."
+    },
+    {
+      "question": "Should I change the cartridge as soon as the machine says toner is low?",
+      "answer": "Not yet. Have the right cartridge ready, and fit it when the machine says the toner has run out completely. Ricoh, Canon and Toshiba all give this advice."
+    },
+    {
+      "question": "Will switching the machine off and on clear the toner message?",
+      "answer": "Not if the cartridge really is empty. The IM series manual tells you to restart only if you've replaced the cartridge correctly, the machine has finished loading the toner and the message still hasn't gone."
+    },
+    {
+      "question": "If the toner runs out in the middle of a job, is the job lost?",
+      "answer": "Once you've replaced the cartridge, the machine prints the rest, as long as it isn't switched off in between. If it has been switched off, send the print job again."
+    },
+    {
+      "question": "How should I store a spare toner cartridge?",
+      "answer": "Lay it flat in a dry place, below 35 °C and out of the sun. Keep it away from stoves and flames, and out of reach of small children."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "may-photocopy-bi-mo",
+    "may-photocopy-khong-len-nguon",
+    "thay-trong-gat-hay-thay-hop-muc"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 to 6000: Replacing the Toner",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/toner.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Replacing the Waste Toner Bottle",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/wastetoner.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: Adding Toner (shaking the cartridge, spilled toner)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/intro/int/0242.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: When a Status Icon Is Displayed (waste toner bottle full, call a technician)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0004.htm"
+    },
+    {
+      "ten": "Toshiba e-STUDIO 907, 1057, 1207: Toner Cartridge (never shake it)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/13073/contents/01-072.htm"
+    },
+    {
+      "ten": "Ricoh MP 6002, 7502, 9002: Adding Toner (take the cartridge out and refit it)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001044/0001044959/view/maintain/int/0004.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001 to 9001: Adding Toner (don't shake a cartridge that has been taken out)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037577/view/intro/int/0089.htm"
+    },
+    {
+      "ten": "Canon iR 2520 to 2545: Replacing the Toner (toner cartridge, waste toner container)",
+      "url": "https://oip.manual.canon/USRMA-0620-zz-CS-enUS/contents/CS2545_mainte_0704_replacingthetoner.html"
+    },
+    {
+      "ten": "Konica Minolta bizhub 361i, 301i: Typical Messages and Remedies (toner cartridge not fitted correctly)",
+      "url": "https://manuals.konicaminolta.eu/bizhub-361i-301i/EN/contents/TS_09_02.html"
+    },
+    {
+      "ten": "Toshiba e-STUDIO 907, 1057, 1207: Waste Toner Box (replacing it yourself)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/13073/contents/01-073.htm"
+    }
+  ]
+}

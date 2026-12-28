@@ -1,0 +1,201 @@
+{
+  "slug": "xem-so-dem-may-photocopy",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Cách xem số đếm (Counter) máy photocopy Ricoh, chụp gửi cuối tháng",
+  "excerpt": "Đường bấm vào mục Counter trên từng đời Ricoh, Canon, Konica Minolta, Toshiba, Fujifilm. Đọc dòng Total, chụp cho rõ, kèm mẫu tin gửi bên cho thuê máy.",
+  "metaTitle": "Cách xem counter máy photocopy Ricoh, đọc dòng Total",
+  "metaDescription": "Xem counter máy photocopy Ricoh: dòng IM bấm \"Settings\" rồi \"Counter\", dòng MP bấm \"User Tools\" rồi \"Counter\". Lấy số ở dòng Total, chụp thẳng, rõ số rồi gửi.",
+  "date": "2026-12-27",
+  "image": "/anh/man-to-counter-ricoh.webp",
+  "imageAlt": "Tờ Counter của máy photocopy Ricoh, dòng Total khoanh đỏ, số máy đã che, bên phải ghi ba chỗ phải đọc được: số seri, ngày giờ, dòng Total",
+  "imageCaption": "Lấy số ở dòng \"Total\", chỗ khoanh đỏ. Tờ dựng lại, số là số ví dụ.",
+  "readingTime": "4 phút đọc",
+  "intro": [
+    "Xem số đếm máy photocopy Ricoh dòng IM thì bấm \"Settings\" rồi \"Counter\". Dòng MP thì bấm \"User Tools\", hoặc phím \"User Tools/Counter\" cạnh màn hình, rồi chọn \"Counter\". Số cần lấy là dòng \"Total\", trên màn hình thường ghi \"Total Counter\".",
+    "Muốn có tờ giấy để chụp gửi thì bấm \"Print Counter List\" ngay trong trang đó."
+  ],
+  "tomTat": [
+    "Máy photo đếm mặt giấy: in một mặt cộng 1, một tờ in hai mặt cộng 2.",
+    "Lấy dòng \"Total\", đừng lấy nhầm \"Copy\", \"Print\" hay \"Scan\".",
+    "Khổ A3 tính một hay hai bản thì hỏi bên cho thuê rồi ghi vào hợp đồng."
+  ],
+  "sections": [
+    {
+      "heading": "Xem số đếm máy photocopy trên từng đời máy",
+      "image": {
+        "src": "/anh/phim-user-tools-counter-ricoh.webp",
+        "alt": "Màn hình và dãy phím cứng của máy photocopy Ricoh MP 5002",
+        "caption": "Ricoh MP 5002: phím \"User Tools/Counter\" ở cột ngoài cùng bên phải."
+      },
+      "table": {
+        "head": [
+          "Máy",
+          "Xem số",
+          "In ra giấy"
+        ],
+        "rows": [
+          [
+            "Ricoh dòng IM",
+            "\"Settings\" rồi \"Counter\"",
+            "\"Print Counter List\""
+          ],
+          [
+            "Ricoh MP màn cảm ứng (2555 tới 6055)",
+            "\"User Tools\" ở màn hình chính (không thấy thì vuốt sang trái), rồi \"Counter\"",
+            "\"Print Counter List\" rồi \"Start\""
+          ],
+          [
+            "Ricoh MP có dãy phím số cạnh màn hình (6001, 6002, 6054, 7502)",
+            "Phím \"User Tools/Counter\" rồi \"Counter\"",
+            "\"Print Counter List\" rồi phím \"Start\""
+          ],
+          [
+            "Konica Minolta bizhub",
+            "Đời 451i: \"Utility\" rồi \"Counter\". Đời 754e: \"Counter\" ở đầu màn hình chính. Số tổng ở ô \"Total\"",
+            "\"Print List\" (754e phải chọn giấy) rồi phím \"Start\""
+          ],
+          [
+            "Canon iR 2202",
+            "Phím xem số đếm (sách ghi \"Counter Check\"), chọn dòng rồi \"OK\"",
+            "Chụp màn hình"
+          ],
+          [
+            "Toshiba 2018A tới 5018A",
+            "\"Counter\" ở màn hình chính, số tổng ở dòng \"Print Counter\"",
+            "\"Print Out Total Counter\""
+          ],
+          [
+            "Toshiba 2329A, 2829A",
+            "\"USER FUNCTIONS\", \"INFORMATION\", \"COUNTER\" rồi \"TOTAL COUNTER\"",
+            "\"USER FUNCTIONS\", \"LIST\" rồi \"COUNTER\""
+          ],
+          [
+            "Fujifilm Apeos 4570, 5570",
+            "Nút bánh răng, \"Device Status\" rồi \"Billing Information\". Số tổng ở \"Total Impressions\"",
+            "Chụp màn hình"
+          ]
+        ]
+      },
+      "after": [
+        "Bốn hãng cuối bảng ghi theo sách hãng. Tên nút và chỗ của nút có thể khác, tùy đời máy và ngôn ngữ đang để."
+      ]
+    },
+    {
+      "heading": "Đọc dòng Total, đừng nhầm sang dòng khác",
+      "paragraphs": [
+        "\"Total\" là tổng mọi mặt giấy máy đã in ra, cộng dồn từ lúc máy mới. \"Copy\" với \"Print\" chỉ là một phần của số đó, \"Scan\" là số trang quét.",
+        "Vài máy Ricoh có thêm dòng \"Prints\" (màn hình ghi \"Print\") ngay dưới \"Total\". Tiệm từng so hai tờ của một máy, cách nhau gần một tháng: \"Total\" tăng mà \"Prints\" đứng nguyên.",
+        "Máy màu Ricoh IM C tách hai dòng: \"Full Color Total\" là bản màu, \"Non-full Color Total\" là bản đen trắng. Chụp đủ cả hai."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-counter-ricoh.webp",
+        "alt": "Màn hình Counter của máy photocopy Ricoh, có dòng Total Counter, góc dưới là nút Print Counter List",
+        "caption": "Mục \"Counter\" trên máy màn cảm ứng: lấy số ở dòng \"Total Counter\". Con số trong hình đã đổi."
+      }
+    },
+    {
+      "heading": "Hai mặt cộng hai, còn A3 thì phải hỏi",
+      "paragraphs": [
+        "Một tờ in hai mặt cộng 2, vì máy đếm mặt giấy. Gộp bốn trang lên một mặt thì vẫn cộng 1.",
+        "A3 thì tùy dòng đếm. Canon iR 2202 có dòng \"Total 1\" tính khổ lớn là 1, dòng \"Total 2\" tính là 2. Sách Ricoh tiệm đã mở không ghi chỗ này, nên anh chị hỏi bên cho thuê A3 tính mấy, theo dòng nào, rồi ghi vào [hợp đồng thuê máy](/mau-hop-dong-thue-may-photocopy).",
+        "Muốn tự thử thì ghi lại số \"Total\" trên màn hình, photo một bản A3 một mặt, mở lại xem số tăng 1 hay 2."
+      ]
+    },
+    {
+      "heading": "Chụp tờ Counter sao cho đọc được",
+      "bullets": [
+        "Đặt tờ giấy phẳng, chụp thẳng từ trên xuống, đủ sáng, lấy trọn dòng \"Total\".",
+        "Có từ hai máy trở lên thì viết tên phòng lên góc tờ, vì tờ in ra chỉ có số máy (\"Serial No.\").",
+        "Nhắn kèm ngày chụp. Có máy đồng hồ chạy chậm, in buổi sáng mà dòng \"Data of Today\" ghi ngày hôm trước. Số thì vẫn đúng."
+      ],
+      "after": [
+        "Chụp thẳng màn hình Counter cũng được, miễn rõ dòng \"Total\"."
+      ]
+    },
+    {
+      "heading": "Tin nhắn gửi kèm ảnh",
+      "mau": [
+        "Số đếm máy photo tháng [tháng]\nMáy: [tên máy, phòng đặt máy]\nTotal: [số ở dòng Total]\nNgày chụp: [ngày/tháng]\nẢnh gửi kèm, chỗ nào mờ nhắn mình chụp lại."
+      ]
+    },
+    {
+      "heading": "Từ số đếm ra số bản trong tháng",
+      "paragraphs": [
+        "Lấy số lần này trừ số lần trước ra số bản đã in. Trừ tiếp định mức (số bản đã gồm trong tiền thuê) ra phần vượt."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-chot-so-dem.webp",
+        "alt": "Màn hình bộ đếm máy photocopy tô vàng dòng Total, bên cạnh là bảng tính số bản trong tháng",
+        "caption": "Dòng tô vàng là số cần lấy, bên phải là phép trừ. Màn hình dựng lại, số liệu là giả."
+      },
+      "after": [
+        "Hôm nhận máy thì chụp số lúc đó, ghi vào biên bản giao máy, vì máy giao tới ít khi là số 0."
+      ]
+    },
+    {
+      "heading": "Máy thuê của tiệm có nối mạng thì khỏi phải chụp",
+      "paragraphs": [
+        "Máy đã nối mạng và cài xong thì phần mềm của tiệm tự đọc số mỗi ngày. Máy chưa nối mạng thì vẫn chụp gửi.",
+        "Tiệm cho thuê máy trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng). Định mức và cách chốt số xem ở [trang cho thuê máy photocopy](/cho-thue-may-photocopy-an-duong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Scan có làm tăng số Total không?",
+      "answer": "Không. \"Total\" chỉ cộng mặt giấy in ra, trang quét có dòng đếm riêng."
+    },
+    {
+      "question": "In tờ Counter có bị tính thêm bản không?",
+      "answer": "Tùy máy, có loại đếm luôn cả những tờ báo cáo tự in ra. Muốn khỏi thêm bản nào thì chụp màn hình."
+    },
+    {
+      "question": "Quên chụp một tháng thì làm sao?",
+      "answer": "Nhớ ra lúc nào chụp lúc đó, ghi rõ ngày rồi hỏi bên cho thuê cách tính. Số cộng dồn nên không mất bản nào."
+    }
+  ],
+  "serviceLink": {
+    "to": "/cho-thue-may-photocopy-an-duong",
+    "label": "Trang cho thuê máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "mau-hop-dong-thue-may-photocopy",
+    "thue-hay-mua-may-photocopy",
+    "cach-dung-may-photocopy-ricoh"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Checking the Counter of the Machine",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/counter.htm"
+    },
+    {
+      "ten": "Ricoh MP 2554 đến 6054: Counter (máy có phím cứng và máy cảm ứng)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001053/0001053552/view/intro/int/0308.htm"
+    },
+    {
+      "ten": "Ricoh IM 550, 600: Confirming the Counter for Each User (gộp nhiều trang vẫn tính một)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001080/0001080399/view/setting/int/usercounter.htm"
+    },
+    {
+      "ten": "Canon iR 2202: Checking the Counter Information and Serial Number (khổ lớn tính 1 hoặc 2)",
+      "url": "https://oip.manual.canon/USRMA-0468-zz-CS-enUS/contents/SS2202_basic_0084_viewingthecounter.html"
+    },
+    {
+      "ten": "Konica Minolta bizhub 451i: Checking Counters",
+      "url": "https://manuals.konicaminolta.eu/bizhub-451i/EN/contents/MA_04_01.html"
+    },
+    {
+      "ten": "Toshiba e-STUDIO2329A, 2829A: User’s Guide, trang 174 và 182",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/19153/eS2829A_OM_EN_0001.pdf"
+    },
+    {
+      "ten": "Toshiba e-STUDIO2018A đến 5018A: MFP Management Guide, trang 128 đến 131",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/16494/eS5018A_UFG_EN_0001.pdf"
+    },
+    {
+      "ten": "Fujifilm Apeos 4570, 5570: Quick User Guide, trang 34 (chốt số theo màn hình máy)",
+      "url": "https://asset-fb.fujifilm.com/www/fbmy/files/2025-11/2388eb5724bc5f9aadce65beca6f4e77/Apeos_5570_4570.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+.faq details { border-top: 1px solid var(--line-strong); }
+.faq details:last-child { border-bottom: 1px solid var(--line-strong); }
+
+.faq summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 20px;
+  gap: 1.25rem;
+  align-items: center;
+  padding-block: 1.15rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary h3 { font-size: 1.14rem; }
+.faq summary:hover h3 { color: var(--son); }
+
+/* Dấu cộng thành dấu trừ khi mở */
+.faq summary::after {
+  content: '';
+  width: 16px;
+  height: 16px;
+  background:
+    linear-gradient(var(--son), var(--son)) center / 16px 2px no-repeat,
+    linear-gradient(var(--son), var(--son)) center / 2px 16px no-repeat;
+}
+
+.faq details[open] summary::after { background: linear-gradient(var(--son), var(--son)) center / 16px 2px no-repeat; }
+.faq details > p { max-width: 44rem; padding: 0 2.25rem 1.5rem 0; color: var(--ink-2); }

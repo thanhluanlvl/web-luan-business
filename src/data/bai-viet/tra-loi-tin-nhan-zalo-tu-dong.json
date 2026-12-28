@@ -1,0 +1,241 @@
+{
+  "slug": "tra-loi-tin-nhan-zalo-tu-dong",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Zalo",
+  "title": "Trả lời tin nhắn Zalo tự động: loại tài khoản nào có, bật ở đâu, câu mẫu",
+  "excerpt": "Zalo thường, zBusiness và Zalo OA khác nhau ở mục này. Kèm từng bước cài, câu mẫu chép dùng ngay, lời nhắn nghỉ Tết và cách tắt.",
+  "metaTitle": "Trả lời tin nhắn tự động Zalo: cách cài, câu mẫu, cách tắt",
+  "metaDescription": "Zalo bản thường không có mục trả lời tự động. Nâng lên zBusiness gói miễn phí thì có một mẫu, cài trong Tin nhắn. Kèm câu mẫu ngoài giờ, nghỉ Tết, hỏi giá.",
+  "date": "2026-12-27",
+  "image": "/anh/man-tra-loi-tu-dong-zalo.webp",
+  "imageAlt": "Mục Tin nhắn nhanh với ba câu soạn sẵn kèm phím tắt: giờ mở cửa, địa chỉ, nhận tin ngoài giờ, màn hình dựng lại",
+  "imageCaption": "Màn hình dựng lại. Giờ mở cửa trong hình là giờ của tiệm, anh chị thay giờ của mình vào.",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Zalo có sẵn mục trả lời tin nhắn tự động, nhưng phải lên tài khoản zBusiness mới dùng được. Gói miễn phí cho một mẫu máy tự gửi và ba mẫu tin nhắn nhanh. Zalo OA thì có tin nhắn chào mừng và truy vấn tự động.",
+    "Tên mục trong bài lấy theo Zalo trên máy tính bản tháng 12/2026 và trang của Zalo, xem ngày 27/12/2026."
+  ],
+  "tomTat": [
+    "Trả lời tự động thì máy gửi thay. Tin nhắn nhanh thì mình vẫn là người bấm gửi.",
+    "Câu tự động chỉ nói việc chắc làm được: đã nhận tin, mấy giờ mở cửa.",
+    "Cài cho ngoài giờ làm, đừng để chạy cả ngày.",
+    "Lời nhắn nghỉ Tết không tự hết hạn. Cài xong thì ghi ngày đổi lại vào lịch."
+  ],
+  "sections": [
+    {
+      "heading": "Loại tài khoản nào có trả lời tự động",
+      "table": {
+        "head": [
+          "Tài khoản",
+          "Có sẵn gì",
+          "Để ý"
+        ],
+        "rows": [
+          [
+            "Zalo thường",
+            "Không có trả lời tự động, không tạo được mẫu tin nhắn nhanh",
+            "Nâng lên zBusiness Basic thì có"
+          ],
+          [
+            "zBusiness Basic",
+            "1 mẫu trả lời tự động, 3 mẫu tin nhắn nhanh",
+            "Miễn phí, vẫn dùng số Zalo cũ. “Thông báo tin nhắn từ người lạ” thì từ gói Lite mới có"
+          ],
+          [
+            "zBusiness trả phí",
+            "Gói Pro 20 mẫu tự động, 50 mẫu nhanh. Gói Max gấp đôi",
+            "Gói Lite có số mẫu bằng Basic"
+          ],
+          [
+            "Zalo OA",
+            "Tin nhắn chào mừng, truy vấn tự động",
+            "Là tài khoản riêng của cửa hàng, khách phải nhắn vào đó"
+          ]
+        ]
+      },
+      "after": [
+        "Đăng ký ở [trang zBusiness của Zalo](https://business.zbox.vn/). Điều kiện là số điện thoại Việt Nam, đủ 18 tuổi, tài khoản tạo trên 14 ngày, có khi Zalo đòi định danh. Đã hủy gói miễn phí thì phải chờ một thời gian mới đăng ký lại được."
+      ]
+    },
+    {
+      "heading": "Bật trả lời tự động trên Zalo máy tính",
+      "steps": [
+        {
+          "title": "Mở đúng mục",
+          "text": "Vào “Cài đặt”, chọn “Tin nhắn”, tìm phần “Trả lời tự động” rồi bấm “Thiết lập”."
+        },
+        {
+          "title": "Viết câu trả lời",
+          "text": "Bấm “Tạo mới”, gõ vào ô “Nội dung tin”. Một, hai câu là vừa."
+        },
+        {
+          "title": "Chọn giờ",
+          "text": "Có sẵn cả ngày, 12:00 đến 13:30, hoặc 18:00 đến 7:30 hôm sau. Giờ nghỉ của mình khác thì chọn “Tùy chọn”, chỉnh được từng nửa tiếng."
+        },
+        {
+          "title": "Chọn gửi cho ai",
+          "text": "Chọn một trong bốn. “Tất cả mọi người” là cả bạn bè lẫn người lạ. “Người lạ” là người chưa kết bạn, khách mới thường ở nhóm này. “Bạn bè ngoại trừ” và “Bạn bè cụ thể” thì mình tự chọn tên."
+        },
+        {
+          "title": "Lưu, bật, nhắn thử",
+          "text": "Bật công tắc của mẫu vừa tạo, nhờ người khác nhắn vào đúng khung giờ xem có trả lời không."
+        }
+      ],
+      "after": [
+        "Muốn cả khách quen lẫn khách mới đều nhận được bằng một mẫu thì phải chọn “Tất cả mọi người”. Khi đó viết câu sao cho người nhà nhận được cũng không thấy lạ.",
+        "Không thấy mục này thì xem lại ba chỗ: tài khoản đã lên zBusiness chưa, gói còn hạn không, Zalo đã cập nhật chưa. Zalo bật mục này theo từng tài khoản, nên hai máy cùng bản vẫn có thể khác nhau.",
+        "Trên điện thoại, mục này thường nằm trong phần công cụ kinh doanh ở trang cá nhân, chỗ nằm đổi theo bản Zalo."
+      ]
+    },
+    {
+      "heading": "Câu mẫu chép dùng ngay",
+      "paragraphs": [
+        "Thay giờ mở cửa và phần trong ngoặc cho đúng cửa hàng mình. Dùng gói miễn phí thì để dành mẫu máy tự gửi cho câu ngoài giờ, còn ba mẫu tin nhắn nhanh thì chọn câu hay phải gõ nhất."
+      ],
+      "sub": [
+        {
+          "heading": "Khách hỏi giờ mở cửa",
+          "mau": [
+            "Dạ tiệm mở khoảng 7 giờ 30 tới 20 giờ, trưa nghỉ 12 giờ tới 13 giờ 30. Anh chị ghé giờ nào ạ?"
+          ]
+        },
+        {
+          "heading": "Khách hỏi địa chỉ",
+          "mau": [
+            "Dạ tiệm ở [số nhà, đường, phường]. Anh chị tới gần thì gọi [số điện thoại], em ra đón ạ."
+          ]
+        },
+        {
+          "heading": "Khách nhắn ngoài giờ",
+          "paragraphs": [
+            "Câu này để máy tự gửi, nên nói luôn là tin tự động."
+          ],
+          "mau": [
+            "Tin nhắn tự động: giờ này tiệm nghỉ rồi ạ. Anh chị cứ nhắn việc cần làm, mở cửa em trả lời."
+          ]
+        },
+        {
+          "heading": "Khách hỏi giá mà thiếu thông tin",
+          "paragraphs": [
+            "Mỗi nghề hỏi lại một kiểu. Trong khung là câu chung, dưới khung là câu của vài nghề hay gặp."
+          ],
+          "mau": [
+            "Dạ anh chị cho em xin [kích thước, số lượng, ngày cần], em tính rồi báo lại ạ."
+          ],
+          "bullets": [
+            "Sửa máy: “Anh chị chụp giúp em cái tem máy và chỗ bị lỗi ạ.”",
+            "Quán ăn: “Mình đi mấy người, mấy giờ tới ạ?”",
+            "Tạp hóa, vật liệu: “Anh chị lấy loại nào, mấy cái, nhận ở đâu ạ?”",
+            "Làm giấy tờ, văn phòng: “Anh chị cần giấy gì, cần trước ngày nào ạ?”"
+          ]
+        },
+        {
+          "heading": "Khách chỉ gửi ảnh, không nói gì",
+          "mau": [
+            "Dạ em nhận được ảnh rồi. Anh chị cần làm giống ảnh này hay sửa chỗ nào trong ảnh ạ?"
+          ]
+        },
+        {
+          "heading": "Mình đang dở tay",
+          "mau": [
+            "Dạ em đang dở việc, xong em nhắn lại. Anh chị cần gấp thì gọi [số điện thoại] giúp em ạ."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Tin nhắn nhanh: gõ phím tắt ra cả câu",
+      "paragraphs": [
+        "Tin nhắn nhanh do mình bấm gửi nên dùng được cả trong giờ làm. Cũng ở “Cài đặt”, “Tin nhắn”, phần “Tin nhắn nhanh” bấm “Quản lý” rồi “Tạo mới”: đặt phím tắt, viết nội dung, kèm ảnh nếu cần. Phím tắt chỉ gồm chữ cái và chữ số.",
+        "Lúc trò chuyện, gõ `/diachi` rồi bấm Enter là cả câu hiện vào ô chat. Sửa cách xưng hô cho đúng người rồi hãy gửi."
+      ]
+    },
+    {
+      "heading": "Nghỉ Tết thì cài thế nào",
+      "paragraphs": [
+        "Mùng một Tết Đinh Mùi là thứ Bảy 06/02/2027. Gói miễn phí có một mẫu, nên tối hôm đóng cửa anh chị thay câu ngoài giờ bằng câu nghỉ Tết ở dưới, rồi đổi giờ gửi sang cả ngày.",
+        "Zalo chỉ cho chọn giờ trong ngày, không có chỗ chọn ngày bắt đầu, ngày kết thúc. Máy cứ gửi câu nghỉ Tết tới khi mình sửa lại, nên đặt luôn báo thức vào sáng mở cửa."
+      ],
+      "mau": [
+        "Tin nhắn tự động: tiệm nghỉ từ [ngày] tới hết [ngày], mở lại sáng [ngày]. Anh chị cứ để lại tin, mở cửa em trả lời lần lượt ạ."
+      ],
+      "after": [
+        "Khách gửi tệp trong mấy ngày nghỉ thì hôm mở cửa tải về trước. Để lâu thì Zalo không còn giữ tệp, cách tìm lại có ở bài [tệp Zalo hết hạn](/file-zalo-het-han)."
+      ]
+    },
+    {
+      "heading": "Zalo OA dùng tin nhắn chào mừng và truy vấn",
+      "bullets": [
+        "“Tin nhắn chào mừng” gửi khi khách nhấn Quan tâm hoặc nhắn tin đầu tiên. Vào “Quản lý”, “Thiết lập tương tác”, “Tin nhắn chào mừng”, bấm “Chỉnh sửa” rồi chuyển trạng thái sang “Bật”. Gắn được tối đa ba nút, như nút gọi điện.",
+        "“Truy vấn tự động” trả lời khi khách gõ đúng một cú pháp như `#diachi`. Ít khách nhớ được cú pháp, nên gắn nó vào thanh menu để họ chỉ việc bấm. Cú pháp tạo rồi không đổi được, nội dung thì sửa được."
+      ]
+    },
+    {
+      "heading": "Câu tự động kiểu nào làm khách bực",
+      "bullets": [
+        "Hứa “trả lời sau ít phút” rồi cả buổi không ai nhắn.",
+        "Nói “sáng mai” mà khách lại nhắn lúc 5 giờ sáng, hoặc nhắn tối thứ Bảy trong khi Chủ nhật cửa hàng nghỉ. Viết “mở cửa em trả lời” thì hôm nào cũng đúng.",
+        "Để chạy cả trong giờ làm. Khách hỏi một câu đơn giản, nhận lại câu máy, tưởng cửa hàng không có ai.",
+        "Dài như tờ rơi. Khách hỏi địa chỉ mà phải đọc hết phần giới thiệu.",
+        "Để máy tự nhắc nợ. Tin nhắc nợ phải xem sổ rồi mới gửi, câu mẫu có ở bài [mẫu tin nhắn nhắc nợ](/mau-tin-nhan-nhac-no)."
+      ]
+    },
+    {
+      "heading": "Cách tắt, và lúc nào câu soạn sẵn không đủ",
+      "paragraphs": [
+        "Muốn tắt thì vào lại “Trả lời tự động”, bấm “Quản lý” (hoặc “Thiết lập”) rồi gạt công tắc của mẫu đó. Tin nhắn nhanh không phải tắt, mình không bấm thì nó không gửi.",
+        "Câu soạn sẵn không hỏi thêm được. Khách nhắn “chị cần cái bạt khai trương” thì phải có người hỏi bề ngang, hỏi ngày treo. Nhiều khách như vậy mà không trực kịp thì mới tính tới trợ lý AI, đọc trước bài [chatbot Zalo AI cho cửa hàng](/chatbot-zalo-ai-cho-cua-hang). Tiệm nhận dựng trợ lý kiểu này, xem trang [tự động hóa công việc văn phòng, cửa hàng](/tu-dong-hoa-doanh-nghiep-hai-phong)."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-tro-ly-zalo.webp",
+        "alt": "Trợ lý AI trên Zalo hỏi khách bề ngang chỗ treo và ngày khai trương, bên cạnh là ô việc vừa ghi",
+        "caption": "Trợ lý AI hỏi thêm phần khách chưa nói, câu soạn sẵn không làm được việc này. Màn hình dựng lại, tên và số liệu là giả."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Cài trả lời tự động có mất phí không?",
+      "answer": "Một mẫu thì không, dùng gói zBusiness Basic. Cần nhiều mẫu thì Zalo có gói trả phí, giá ghi ngay trên trang zBusiness."
+    },
+    {
+      "question": "Tin tự động có gửi vào nhóm không?",
+      "answer": "Trên Zalo máy tính, phần chọn người nhận chỉ có bạn bè và người lạ, không có mục chọn nhóm."
+    },
+    {
+      "question": "Đặt lời nhắn riêng cho từng người được không?",
+      "answer": "Được, chọn “Bạn bè cụ thể” rồi chọn tên. Mỗi lời nhắn tính là một mẫu, nên gói miễn phí chỉ đặt được một."
+    },
+    {
+      "question": "Có nên ghi rõ là tin nhắn tự động không?",
+      "answer": "Nên, nhất là câu nghỉ lễ. Khách biết chưa có người đọc thì họ gọi điện hoặc hỏi chỗ khác, khỏi ngồi chờ."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Trang tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng"
+  },
+  "lienQuan": [
+    "chatbot-zalo-ai-cho-cua-hang",
+    "mau-tin-nhan-nhac-no",
+    "file-zalo-het-han"
+  ],
+  "nguon": [
+    {
+      "ten": "Các gói zBusiness và quyền lợi từng gói (Zalo)",
+      "url": "https://business.zbox.vn/"
+    },
+    {
+      "ten": "Hướng dẫn tạo và gửi Tin nhắn nhanh (Zalo Help)",
+      "url": "https://help.zalo.me/huong-dan/chuyen-muc/zalo-cong-viec/zalo-quick-messages-gui-tin-nhan-trong-tich-tac/"
+    },
+    {
+      "ten": "Tin nhắn chào mừng tự động (Zalo Official Account)",
+      "url": "https://oa.zalo.me/home/documents/guides/tin-nhan-chao-mung-tu-dong-2026"
+    },
+    {
+      "ten": "Truy vấn tự động (Zalo Official Account)",
+      "url": "https://oa.zalo.me/home/documents/guides/truy-van-tu-dong_4451403806450074116"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "slug": "may-photocopy-bao-ket-giay",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Máy photocopy báo kẹt giấy mà không thấy giấy: đọc màn hình, gỡ đúng chỗ",
+  "excerpt": "Chữ cái trên màn hình chỉ chỗ giấy mắc, mỗi đời máy một khác. Không thấy tờ nào thì xem khay nạp bản gốc, tìm cửa còn hở rồi soi mẩu giấy vụn.",
+  "metaTitle": "Máy photo báo kẹt giấy nhưng không có giấy: gỡ ở đâu",
+  "metaDescription": "Máy photo báo kẹt giấy: để máy bật, mở đúng chỗ màn hình chỉ. Không thấy giấy thì xem khay nạp bản gốc, mở hẳn cửa trước rồi đóng lại, soi mẩu giấy vụn.",
+  "date": "2026-12-27",
+  "image": "/anh/man-hinh-ket-giay-j018-ricoh.webp",
+  "imageAlt": "Màn hình máy photocopy Ricoh báo kẹt giấy, ghi Paper Misfeed, ba chấm đỏ A, B, C trên đường giấy",
+  "imagePosition": "center 15%",
+  "imageCaption": "Màn hình báo ba chỗ A, B, C. Khung bên phải bảo đẩy lẫy ở hông phải của máy lên để mở cửa hông, màn hình ghi là \"Right Cover\".",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy photo báo kẹt giấy thì cứ để máy bật, xem chữ cái đang hiện trên màn hình rồi mở đúng chỗ đó. Tránh xa chỗ dán tem nóng, cầm hai mép tờ giấy bằng hai tay, kéo từ từ ra.",
+    "Không thấy tờ nào, hoặc gỡ hết rồi vẫn báo, thì nhìn lại chữ cái. Máy Ricoh hiện chữ P là tờ gốc mắc ở khay nạp phía trên. Chữ khác thì đóng kín mọi cửa, mở hẳn cửa trước rồi đóng lại, sau đó mới soi mẩu giấy vụn."
+  ],
+  "tomTat": [
+    "Chữ A, B, C mỗi đời máy chỉ một chỗ khác, cứ làm theo hình trên máy mình.",
+    "\"Paper Misfeed\" là kẹt giấy in, \"Original Misfeed\" là kẹt tờ gốc đem photo.",
+    "Gỡ xong lại kẹt ngay thì kiểm khay giấy: xếp quá vạch, thanh chặn lỏng, giấy ẩm, khai sai khổ.",
+    "Đã gọi thợ mà chưa cần in thì để nguyên tờ kẹt, chỗ giấy nằm là manh mối."
+  ],
+  "sections": [
+    {
+      "heading": "Chỗ nóng và chỗ đừng thò tay",
+      "paragraphs": [
+        "Trong máy photo có cụm sấy, chỗ nung cho mực bám vào giấy, rất nóng. Ở máy trong ảnh, nó nằm ngay sau cửa hông. Màn hình chỉ vào gần đó thì mở cửa ra, chờ nguội rồi mới lấy giấy."
+      ],
+      "image": {
+        "src": "/anh/khoang-may-photocopy-chot-xanh.webp",
+        "alt": "Cửa hông máy photocopy mở hết, chốt xanh ghi chữ C và B, ở giữa là tem cảnh báo nóng 120°C",
+        "caption": "Tem 120°C nằm ngay dưới chốt xanh C, gạt chốt này là tay đã sát chỗ nóng."
+      },
+      "bullets": [
+        "Đừng chạm chỗ dán tem nóng và phần kim loại quanh nó.",
+        "Đừng chạm cảm biến (bộ phận dò giấy), giắc cắm, đèn nhỏ, mấy món này dễ hỏng.",
+        "Đừng thò tay vào khay của khối dập ghim bên cạnh máy, dễ kẹp ngón.",
+        "Tháo nhẫn, vòng tay, dây chuyền trước. Trong máy có chỗ điện cao áp."
+      ],
+      "note": "Có khói hoặc mùi khét thì đừng gỡ nữa, rút điện ngay rồi gọi thợ."
+    },
+    {
+      "heading": "Cứ để máy bật trong lúc gỡ",
+      "paragraphs": [
+        "Sách Ricoh dặn đừng tắt máy khi gỡ giấy, vì tắt là mất hết chỗ vừa chỉnh để copy. Canon nói thêm: còn giấy mắc mà tắt máy thì lúc bật lên, máy có thể không nhận ra tờ giấy đó nữa.",
+        "Màn hình tối đi thì bấm \"Check Status\" (tình trạng máy) rồi \"Check\", hình chỉ cách gỡ sẽ hiện lại. Trên MP 6001, nút \"Check Status\" ghi là \"System Status\"."
+      ]
+    },
+    {
+      "heading": "Nhìn chữ cái trên màn hình, mở đúng chỗ đó",
+      "paragraphs": [
+        "Kẹt giấy, nhiều người gọi là dắt giấy hay giắt giấy, máy Ricoh ghi là \"Paper Misfeed\". Vệt xanh trên hình máy là đường giấy đi, chấm đỏ có chữ cái là chỗ máy báo kẹt.",
+        "Chữ cái mỗi đời máy một khác. Cùng hiện A1, máy trong ảnh dưới bảo kéo khay 1 ra, còn MP 6001 bảo mở cửa trước."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-ket-giay-j003-ricoh.webp",
+        "alt": "Màn hình máy photocopy Ricoh báo kẹt giấy ở khay 1, chấm đỏ A1, bên phải vẽ khay giấy kéo ra",
+        "caption": "Máy này hiện A1 thì kéo khay 1 ra lấy giấy, rồi đẩy khay vào lại."
+      },
+      "after": [
+        "IM 2500 tới 6000 và MP 2555 tới 6055 tự chiếu hình từng bước, có chữ \"Next\" thì bấm để sang bước sau. MP 6001, 6002, 7502 phải chạm vào ô ghi chữ cái của chỗ muốn gỡ thì hình mới hiện. Tên nút và chỗ của nút có thể khác theo đời máy và ngôn ngữ đang chọn.",
+        "Màn hình khó nhìn thì mở cửa trước, máy Ricoh thường có tem chỉ cách gỡ ở mặt trong. Hãng khác đánh dấu bằng chấm hoặc số, cũng làm theo hình. Màn hình hiện mã SC là chuyện khác, xem [máy Ricoh báo lỗi SC](/ricoh-bao-loi-sc)."
+      ]
+    },
+    {
+      "heading": "Cách lấy giấy bị kẹt trong máy photocopy",
+      "steps": [
+        {
+          "title": "Chụp màn hình trước khi gỡ",
+          "text": "Mở cửa ra thì chụp thêm chỗ giấy nằm. Gỡ không xong, gửi luôn hai tấm cho thợ."
+        },
+        {
+          "title": "Máy báo nhiều chỗ thì gỡ bên ngoài trước",
+          "text": "Bên ngoài là khay nạp bản gốc, khay tay (Bypass, khay gập bên hông) và khay giấy. Trong ruột máy để sau cùng, kẻo giấy rách, sót mảnh bên trong. Màn hình đã dẫn thứ tự thì theo màn hình."
+        },
+        {
+          "title": "Gạt đúng chốt xanh mà màn hình chỉ",
+          "text": "Chốt nào nằm sát tem nóng thì chờ nguội rồi hãy gạt. Chốt thường ghi cùng chữ với màn hình, kèm mũi tên chỉ hướng gạt. Chỗ nào màn hình không vẽ thì đừng mở."
+        },
+        {
+          "title": "Cầm hai mép, kéo chậm bằng hai tay",
+          "text": "Kéo đều theo hướng màn hình vẽ, nặng tay thì dừng, đừng giật, đừng khều bằng đồ cứng. Giấy mắc giữa khay và thân máy thì rút hẳn khay ra rồi mới lấy."
+        },
+        {
+          "title": "Giấy rách thì gom đủ mảnh",
+          "text": "Xếp các mảnh lại thành một tờ trên bàn. Sót một mẩu nhỏ trong máy là dễ kẹt tiếp."
+        },
+        {
+          "title": "Trả chốt về chỗ, đóng cửa",
+          "text": "Rút tay khỏi máy rồi mới ấn cửa tới khi sập hẳn, vì đóng xong máy có thể tự in tiếp ngay."
+        }
+      ],
+      "after": [
+        "Máy in để bàn gỡ kiểu khác, xem bài [máy in bị kẹt giấy](/may-in-bi-ket-giay-an-duong)."
+      ]
+    },
+    {
+      "heading": "Máy photo báo kẹt giấy nhưng không có giấy",
+      "paragraphs": [
+        "Chữ P thì xem mục kế tiếp. Chữ khác thì làm lần lượt, xong mỗi việc lại nhìn màn hình."
+      ],
+      "image": {
+        "src": "/anh/so-do-duong-giay-may-photocopy.webp",
+        "alt": "Hình vẽ đường giấy trong máy photocopy, từ khay giấy lên sau cửa hông, qua cụm sấy tới cửa ra giấy",
+        "caption": "Hình vẽ: giấy đi theo đường chấm, từ khay (2) tới cửa ra (5). Soi dọc đường đó, tránh cụm sấy (4)."
+      },
+      "steps": [
+        {
+          "title": "Đóng kín mọi cửa, mọi khay",
+          "text": "Đã đóng đúng cửa màn hình chỉ mà vẫn báo thì có khi cửa khác còn hở, xem cả cửa nhỏ bên hông ngang tầm khay giấy. Màn hình ghi \"Cover Open\" là có cửa chưa đóng, dòng IM bấm \"Check Status\" rồi \"Machine Information\" sẽ thấy cửa nào."
+        },
+        {
+          "title": "Mở hẳn cửa trước rồi đóng lại",
+          "text": "Ricoh chỉ cách này cho lúc giấy đã lấy hết mà câu báo còn nguyên. Mở hết cỡ, đừng chỉ hé ra."
+        },
+        {
+          "title": "Xem các chữ cái còn hiện",
+          "text": "Máy có thể báo mấy chỗ một lúc. Chỗ đầu không có giấy thì mở tiếp chỗ sau."
+        },
+        {
+          "title": "Soi mẩu giấy vụn",
+          "text": "Sát tem nóng thì chờ nguội đã. Bật đèn điện thoại soi khoang khay giấy, phía sau khay và đường giấy sau cửa hông, thấy mẩu nào thì nhặt nhẹ bằng tay."
+        }
+      ],
+      "after": [
+        "Làm đủ bốn việc mà vẫn báo thì gọi thợ. Lúc này phải xem tới cảm biến, thứ Ricoh dặn người dùng đừng chạm vào."
+      ]
+    },
+    {
+      "heading": "\"Original Misfeed\", chữ P: tờ gốc mắc ở khay nạp",
+      "paragraphs": [
+        "Câu này nói về tờ gốc đem photo. Nó mắc ở khay nạp bản gốc (ADF) phía trên máy, nên mở cửa hông tìm mãi không thấy.",
+        "Máy trong ảnh ghi \"Lift up ADF\" là nhấc cả khay nạp lên. Máy ghi \"Open ADF Cover\" thì mở nắp của khay nạp. Lấy tờ gốc ra, gỡ hết ghim, vuốt phẳng rồi nạp lại. Tờ nhàu hay mỏng quá thì úp lên mặt kính, xem [cách đặt bản gốc](/cach-dung-may-photocopy-ricoh)."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-ket-ban-goc-j017-ricoh.webp",
+        "alt": "Màn hình máy photocopy Ricoh báo Original Misfeed, chấm đỏ chữ P trên nóc máy, bên phải vẽ khay nạp nhấc lên",
+        "caption": "Chấm P nằm trên nóc máy, không nằm trên đường giấy màu xanh."
+      },
+      "after": [
+        "Một văn phòng ở An Dương lấy tờ gốc ra rồi, nhấn \"Reset\" mà máy vẫn báo, thợ xử lý xong mới hết. Gặp vậy thì thôi gỡ, gọi thợ."
+      ]
+    },
+    {
+      "heading": "Máy photo hay bị kẹt giấy: kiểm lại khay giấy",
+      "paragraphs": [
+        "Vừa gỡ xong lại kẹt thì xem khay giấy trước khi gọi thợ. Kéo khay ra rồi so với bảng dưới."
+      ],
+      "table": {
+        "head": [
+          "Kiểm chỗ này",
+          "Thế nào là đúng"
+        ],
+        "rows": [
+          [
+            "Chiều cao xấp giấy",
+            "Không quá vạch giới hạn trong khay"
+          ],
+          [
+            "Thanh chặn giấy",
+            "Vừa chạm mép giấy, không hở, không ép cong. Có khóa thì khóa lại"
+          ],
+          [
+            "Khổ khai trên máy",
+            "Đúng khổ, đúng chiều giấy đang để, cả ở khay tay. Khay có núm khổ giấy thì vặn theo"
+          ],
+          [
+            "Giấy",
+            "Khô, phẳng, chưa in ở máy khác, đã xòe cho tơi"
+          ],
+          [
+            "Phía sau khay",
+            "Rút hẳn khay ra xem, không còn tờ nào mắc lại"
+          ],
+          [
+            "Lúc đẩy khay vào",
+            "Từ từ tới hết cỡ, đẩy mạnh làm thanh chặn xê dịch"
+          ]
+        ]
+      },
+      "after": [
+        "Khai lại khổ giấy: IM 2500 tới 6000 vào \"Settings\" > \"Tray/Paper Settings\" > \"Paper Size/Paper Type\" rồi chọn khay. MP 2555 tới 6055 vào \"User Tools\" (không thấy thì vuốt màn hình chính sang trái) > \"Tray Paper Settings\". MP 6002, 7502 bấm phím \"User Tools/Counter\" > \"Tray Paper Settings\", riêng MP 6001 phải qua \"System Settings\" trước.",
+        "Tiệm từng gặp khay tay khai A3 mà đặt giấy A4 nằm ngang, kẹt hoài, khai lại A4 là chạy.",
+        "Kiểm đủ mà vẫn kẹt thì nghi giấy ẩm, thử một ram mới bóc, rồi thử khay khác. Chỉ một khay kẹt thì nghi khay đó, khay nào cũng kẹt thì để thợ xem bên trong. Giấy ra nhăn, ra cong thì xem [máy photocopy bị nhăn giấy](/may-photocopy-bi-nhan-giay)."
+      ]
+    },
+    {
+      "heading": "Chưa cần in gấp thì để nguyên tờ kẹt cho thợ",
+      "paragraphs": [
+        "Đã gọi thợ rồi thì thôi gỡ. Thợ nhìn tờ giấy nằm ở đâu là biết tìm bệnh từ chỗ nào. Gỡ sạch rồi máy lại chạy như thường, rất khó dò.",
+        "Một văn phòng ở An Dương có hôm gỡ ba bốn lần thì máy chạy, tưởng hết, rồi lại kẹt chỗ khác, thợ tới mấy lần mới xong. Nhắn thợ thì chép mẫu này, kèm ảnh màn hình và chỗ giấy mắc.",
+        "Tờ giấy nằm sát chỗ dán tem nóng mà phải chờ lâu thì nhắn hỏi thợ có nên tắt máy trong lúc chờ không."
+      ],
+      "mau": [
+        "Máy photo đời: [tên dán ở mặt trước máy]\nMàn hình ghi: [chép nguyên câu], chữ [A, B, C hay P], mã [J…]\nKẹt lúc: photo / in từ máy tính. Giấy ở khay: [1, 2 hay khay tay]\nKẹt từ: [hôm nào], một chỗ / mỗi lần một chỗ\nTờ kẹt: để nguyên / đã gỡ hết / rách còn thiếu mảnh\nTrước đó vừa: [thay giấy, đổ mực, chuyển chỗ, sửa máy]"
+      ],
+      "sub": [
+        {
+          "heading": "Đang cần in gấp",
+          "paragraphs": [
+            "Chụp chỗ giấy mắc, gỡ sạch rồi in tạm bằng khay khác có cùng khổ giấy. Trên máy tính bấm Ctrl+P, vào \"Printer Properties\" (cài đặt máy in), mục \"Input Tray\" (khay giấy) đổi từ \"Auto Tray Select\" (máy tự chọn) sang khay còn chạy, ví dụ \"Tray 2\". Copy thì chọn khay ngay trên màn hình máy photo."
+          ]
+        },
+        {
+          "heading": "Lúc nào thì gọi thợ",
+          "paragraphs": [
+            "Kéo nhẹ không nhúc nhích, giấy nhăn rúm ngay chỗ tem nóng, rách còn thiếu mảnh, hoặc cứ in là kẹt đúng một chỗ thì để thợ. Tiệm nhận sửa máy trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng). Anh chị gửi mẫu tin ở trên qua Zalo 0966.228.133."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Mã J003, J017, J018 trên máy Ricoh nghĩa là gì?",
+      "answer": "Tiệm chưa thấy Ricoh công bố bảng nghĩa mã J cho người dùng. Đọc câu chữ và chữ cái hiện cùng mã là đủ để gỡ, gọi thợ thì chụp cả mã."
+    },
+    {
+      "question": "Máy photocopy bị kẹt giấy, gỡ xong có phải bấm in lại không?",
+      "answer": "Thường không phải, máy tự chạy nốt phần còn thiếu, gửi lại ngay dễ ra hai lượt. Không thấy ra tờ nào thì xem lệnh cũ còn trong hàng chờ không rồi hãy gửi."
+    },
+    {
+      "question": "Mấy tờ đầu sau khi gỡ bị lem mực có sao không?",
+      "answer": "Thường không sao, mực trên mấy tờ đó chưa kịp bám chắc. Chạy vài tờ nháp, hết lem thì in bản chính. Chạy mãi vẫn lem thì nhắn thợ."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Trang sửa máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "may-photocopy-bi-nhan-giay",
+    "may-in-bi-ket-giay-an-duong",
+    "ricoh-bao-loi-sc"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 đến 6000: When Paper or an Original Is Jammed (gỡ giấy kẹt, kẹt hoài)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/jams_01.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Checking the Machine Status from the Control Panel (xem cửa nào đang mở)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/intro/int/checkstatus.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001 đến 9001: When A1 is Displayed (chữ A1 trên máy này là mở cửa trước)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037577/view/trouble/unv/0066.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: When You Have Problems Operating the Machine (đóng cửa rồi vẫn báo)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0005.htm"
+    },
+    {
+      "ten": "Canon iR 2520 đến 2545: Clearing Paper Jams (vì sao đừng tắt máy)",
+      "url": "https://oip.manual.canon/USRMA-0630-zz-CS-enLN/contents/CS2545_trouble_0803_clearingpaperjams.html"
+    },
+    {
+      "ten": "Toshiba e-STUDIO 855: Troubleshooting Guide, trang 12 và 13 (gỡ chỗ bên ngoài trước, tệp PDF)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/8349/es855-TroubleshootingGuide-v02.pdf"
+    }
+  ]
+}

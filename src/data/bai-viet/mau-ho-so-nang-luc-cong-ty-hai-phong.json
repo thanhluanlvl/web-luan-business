@@ -1,96 +1,146 @@
 {
   "slug": "mau-ho-so-nang-luc-cong-ty-hai-phong",
-  "title": "Thiết kế hồ sơ năng lực tại Hải Phòng: mẫu công ty nền móng, nội dung và giá",
+  "linhVuc": "ho-so-nang-luc",
   "category": "Hồ sơ năng lực",
-  "readingTime": "4 phút đọc",
-  "metaTitle": "Mẫu thiết kế hồ sơ năng lực tại Hải Phòng, có giá | 0966 228 133",
-  "metaDescription": "Mẫu thiết kế hồ sơ năng lực tại Hải Phòng cho công ty xây dựng, nền móng. Thiết kế riêng 50.000đ/trang, in 4.000đ/trang, bìa C300 cán mờ 15.000đ. HSNL Hải Phòng: 0966.228.133.",
-  "excerpt": "Đối tác lật hồ sơ của mình trước khi gặp mình. Đây là một mẫu tiệm tự thiết kế, kèm cách chuẩn bị tài liệu và giá từng trang.",
+  "title": "Mẫu hồ sơ năng lực công ty xây dựng, nền móng: xem từng trang",
+  "excerpt": "Mở từng trang ra xem: câu nào để to, số nào đứng riêng, ảnh chọn thế nào và vì sao. Kèm danh sách những thứ công ty xây dựng cần gửi để làm cuốn thật.",
+  "metaTitle": "Mẫu hồ sơ năng lực công ty xây dựng, nền móng",
+  "metaDescription": "Mẫu hồ sơ năng lực công ty xây dựng, nền móng do tiệm tự thiết kế: bìa, giới thiệu, thiết bị, dự án. Kèm danh sách nội dung cần chuẩn bị trước khi đặt làm.",
+  "date": "2026-12-23",
+  "updated": "2026-12-27",
+  "image": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/1.webp",
+  "imageAlt": "Bộ hồ sơ mẫu công ty nền móng do tiệm thiết kế: bìa có giàn khoan, trang giới thiệu, trang lĩnh vực và trang dự án xòe cạnh nhau",
+  "readingTime": "6 phút đọc",
   "intro": [
-    "Đi chào hàng hay dự thầu, cuốn hồ sơ năng lực thường đến tay đối tác trước cả người. Công ty làm tốt mà hồ sơ chỉ là vài trang chữ dàn đều thì người xem khó thấy được cái giỏi của mình.",
-    "Tiệm nhận thiết kế hồ sơ năng lực (HSNL) cho doanh nghiệp khắp Hải Phòng. Bộ mẫu trong bài do tiệm tự thiết kế cho một công ty nền móng giả định. Tên công ty, số liệu và dự án trong mẫu đều là ví dụ, để anh chị xem cách trình bày."
+    "Mẫu hồ sơ năng lực công ty xây dựng này có bốn trang chính: bìa, giới thiệu, lĩnh vực kèm thiết bị, dự án đã làm. Cuốn thật còn thêm nhân sự, an toàn lao động và pháp lý. Tiệm tự thiết kế cho một công ty nền móng giả định, để anh chị xem cách trình bày trước khi làm cuốn của mình."
+  ],
+  "tomTat": [
+    "Bìa để ít chữ, một tấm ảnh đúng nghề là người xem biết công ty làm gì.",
+    "Con số lớn đứng riêng, ghi rõ tính đến tháng nào.",
+    "Thiết bị gom theo nhóm, danh sách từng máy để ở phụ lục.",
+    "Mỗi dự án chỉ cần tên, ảnh, một dòng khối lượng và năm xong."
   ],
   "sections": [
     {
-      "heading": "Một bộ hồ sơ năng lực nên có gì?",
-      "bullets": [
-        "Bìa: tên công ty, ngành nghề và một tấm ảnh nói đúng việc mình làm.",
-        "Giới thiệu: thành lập năm nào, làm việc gì, vài con số lớn dễ nhớ.",
-        "Lĩnh vực hoạt động: mỗi việc một đoạn ngắn, có thông số cụ thể.",
-        "Thiết bị, nhân sự: bảng hoặc khối số liệu để bên mời thầu chấm nhanh.",
-        "Dự án đã làm: ảnh thật, quy mô, năm hoàn thành.",
-        "Pháp lý và liên hệ: đăng ký kinh doanh, chứng chỉ, số điện thoại, địa chỉ."
+      "heading": "Mẫu hồ sơ năng lực công ty xây dựng này lấy ý từ thước đo sâu",
+      "paragraphs": [
+        "Việc chính của công ty nền móng nằm dưới đất, làm xong là lấp. Mẫu này làm theo đúng hướng đó, càng lật càng xuống sâu. Bìa là mặt đất, ghi ± 0,00. Trang hai xuống 2 m, trang ba xuống 3 m, trang bốn xuống 4 m.",
+        "Nghề khác thì tìm ý khác. Công ty dựng nhà xưởng có thể cho khung thép cao dần qua từng trang. Đội điện nước lấy một đường ống chạy xuyên cả cuốn."
       ]
     },
     {
-      "heading": "Thiết kế theo nghề của từng công ty",
+      "heading": "Trang bìa: nhìn ảnh là biết nghề",
       "paragraphs": [
-        "Mẫu này làm cho nghề khoan cọc nên có vạch đo độ sâu chạy dọc các trang, càng lật càng xuống sâu. Công ty vận tải, cơ khí hay thương mại sẽ có ý tưởng khác, màu lấy theo logo của chính đơn vị."
+        "Nửa trên là hai giàn khoan đứng giữa ruộng. Nửa dưới có chữ “Hồ sơ năng lực”, câu “Vững từ dưới mặt đất.”, tên công ty, ba ngành việc và năm 2026. Một vạch trắng chạy từ ảnh xuống hết trang, như mũi khoan đi xuống lòng đất.",
+        "Bìa để ít chữ là cố ý. Người nhận cầm lên biết ngay công ty làm nền móng, còn địa chỉ, số điện thoại để ở trang cuối. Làm cuốn thật thì ảnh bìa phải chụp ở công trường của chính công ty."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/2.webp",
+        "alt": "Bìa hồ sơ mẫu ngành nền móng: hai giàn khoan cọc màu vàng giữa ruộng, nửa dưới nền xanh đen có vạch trắng chạy dọc",
+        "caption": "Bìa mẫu do tiệm thiết kế. Chỗ tên công ty để chờ tên của anh chị."
+      }
+    },
+    {
+      "heading": "Trang giới thiệu: hai đoạn chữ, bốn con số",
+      "paragraphs": [
+        "Chữ “Giới thiệu” để nhỏ ở góc. Chỗ to nhất dành cho một câu có nghĩa: “Mười lăm năm đứng dưới mọi công trình.” Đọc mỗi câu đó đã biết công ty làm lâu năm và chuyên phần móng.",
+        "Đoạn chữ thứ hai trả lời luôn điều chủ đầu tư hay lo: cọc nằm dưới đất rồi thì kiểm bằng cách nào. Mẫu ghi rõ là khoan lõi, nén mẫu và lưu hồ sơ.",
+        "Dải tối ở dưới có bốn số: 15 năm, hơn 320 công trình, 1.200 km cọc, 85 kỹ sư và cán bộ kỹ thuật, tính đến tháng 12/2025 (số ví dụ). Cuốn thật chọn số nào cũng được, miễn là có hợp đồng hoặc sổ sách đưa ra khi bị hỏi."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/3.webp",
+        "alt": "Trang giới thiệu của hồ sơ mẫu: câu tiêu đề lớn, hai đoạn chữ, ảnh ba kỹ sư xem bản vẽ và bốn con số trên nền xanh đen",
+        "caption": "Trang hai của mẫu, thước ở góc dưới bên phải ghi âm 2 m. Số liệu là ví dụ."
+      }
+    },
+    {
+      "heading": "Trang lĩnh vực và thiết bị: có thông số để người ta so",
+      "paragraphs": [
+        "Bốn lĩnh vực, mỗi lĩnh vực chừng hai dòng. Dòng về cọc xi măng đất ghi hẳn đường kính 600 tới 1.200 mm, sâu tới 35 m (số ví dụ). Chủ đầu tư có bản vẽ trong tay, nhìn số đó là biết công ty này làm nổi hay không.",
+        "Thiết bị không kê từng cái mà gom thành bốn nhóm: 12 giàn khoan, 6 trạm trộn vữa, 18 máy xúc và xe lu, 2 phòng thí nghiệm (số ví dụ). Danh sách từng máy, năm mua, máy nào đi thuê thì để ở phụ lục."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/4.webp",
+        "alt": "Trang lĩnh vực của hồ sơ mẫu: ảnh mũi khoan dính bùn chạy dọc bên trái, bốn lĩnh vực bên phải, khối thiết bị chính ở dưới",
+        "caption": "Trang ba của mẫu: bốn việc ở trên, bốn nhóm thiết bị ở dưới. Số liệu là ví dụ."
+      }
+    },
+    {
+      "heading": "Trang dự án: ảnh, khối lượng, năm hoàn thành",
+      "paragraphs": [
+        "Một dự án lớn chiếm nửa trên, hai dự án nhỏ nằm dưới. Mỗi dự án chỉ có tên, một dòng khối lượng và năm. Số cọc, độ sâu, diện tích nền đặt ngay dưới tên để người xem so luôn với việc của họ.",
+        "Cuốn thật nên chọn những việc giống việc mình đang muốn chào, không cần kể hết. Phần móng lấp đất rồi thì không chụp lại được nữa, nên nhớ chụp lúc người và máy đang làm. Khi cả công trình xong thì chụp thêm một tấm."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/5.webp",
+        "alt": "Trang dự án của hồ sơ mẫu: ảnh con đường hai chiều có dải cây ở giữa, bên dưới là ảnh bãi cọc và ảnh trạm trộn",
+        "caption": "Trang bốn của mẫu. Ba dự án do tiệm đặt ra để minh họa, chân trang có dòng ghi là tài liệu mẫu."
+      },
+      "after": [
+        "Muốn đọc rõ chữ trong trang nào thì bấm vào hình trang đó để xem lớn. Mẫu ngành vận tải có ở trang [thiết kế hồ sơ năng lực tại Hải Phòng](/thiet-ke-ho-so-nang-luc)."
       ]
     },
     {
-      "heading": "Anh chị cần gửi những gì?",
+      "heading": "Cuốn thật cần thêm những trang nào",
       "paragraphs": [
-        "Có gì gửi nấy qua Zalo, bên em sắp xếp lại. Thiếu mục nào bên em hỏi thêm, không tự điền số liệu thay công ty."
+        "Bốn trang trên mới là phần chính. Một cuốn đủ còn thư ngỏ, sơ đồ tổ chức, nhân sự, quy trình và pháp lý. Phần liên hệ trong mẫu nằm ở chân trang dự án, cuốn nhiều trang thì tách thành trang riêng.",
+        "Công ty xây dựng nên có thêm một trang về an toàn lao động: ai phụ trách, thợ được huấn luyện gì, trang bị những gì. Còn khi đi đấu thầu thì phần năng lực phải kê theo mẫu của gói thầu, xem bài [hồ sơ năng lực dự thầu](/ho-so-nang-luc-du-thau)."
+      ]
+    },
+    {
+      "heading": "Công ty xây dựng cần gửi gì để làm cuốn thật",
+      "paragraphs": [
+        "Giấy tờ chung, logo, thông tin công ty thì theo danh sách ở cuối bài [hồ sơ năng lực gồm những gì](/ho-so-nang-luc-gom-nhung-gi). Riêng nghề xây dựng, nhớ gửi mấy thứ sau."
       ],
       "bullets": [
-        "Đăng ký kinh doanh, giấy phép, chứng chỉ.",
-        "Logo, tốt nhất là tệp gốc.",
-        "Danh sách thiết bị, nhân sự, công trình đã làm.",
-        "Ảnh công trình, nhà xưởng, xe máy, càng rõ càng tốt.",
-        "Hồ sơ cũ nếu có."
+        "Từng công trình: hạng mục mình làm, khối lượng, năm xong, làm chính hay làm thầu phụ.",
+        "Cỡ lớn nhất từng làm: đường kính và chiều sâu cọc, khẩu độ nhà xưởng, số tầng.",
+        "Máy thi công: loại, số lượng, máy nào đi thuê.",
+        "Số kỹ sư, số thợ theo từng nghề, ai phụ trách an toàn.",
+        "Ảnh lúc đang thi công, gửi dạng tệp cho rõ."
+      ],
+      "after": [
+        "Tiệm ở An Dương, Hải Phòng, nhận làm cho doanh nghiệp khắp thành phố. Đang có gì thì gửi trước qua Zalo 0966.228.133. Mục nào thiếu thì tiệm hỏi lại, không tự điền số liệu thay công ty."
       ]
     },
     {
-      "heading": "Giá thiết kế hồ sơ năng lực tại Hải Phòng",
+      "heading": "Giá thiết kế và in",
       "bullets": [
         "Thiết kế riêng: 50.000đ/trang.",
-        "In: 4.000đ/trang.",
+        "In màu: 4.000đ/trang.",
         "Bìa giấy C300 cán mờ: 15.000đ."
       ],
-      "paragraphs": [
-        "Thiết kế xong bên em gửi bản xem trước. Anh chị đọc lại chữ và số liệu, duyệt rồi mới in."
+      "after": [
+        "Thiết kế xong tiệm gửi bản xem trước. Anh chị đọc lại chữ và số liệu, duyệt rồi mới in."
       ]
     }
   ],
   "faqs": [
     {
-      "question": "Công ty mới, chưa có nhiều dự án thì làm hồ sơ được không?",
-      "answer": "Được. Hồ sơ sẽ tập trung vào ngành nghề, con người, thiết bị và cách làm việc. Phần dự án chỉ ghi những gì đã làm thật."
+      "question": "Lấy nguyên mẫu này rồi đổi tên công ty được không?",
+      "answer": "Cách xếp trang thì lấy được. Ảnh, màu và ý tưởng nên làm riêng, vì cây thước đo sâu đặt vào hồ sơ của đội sơn hay đội điện nước thì lạc nghề."
+    },
+    {
+      "question": "Công trình làm thầu phụ có đưa vào được không?",
+      "answer": "Được. Ghi rõ hạng mục mình làm và ghi là thầu phụ. Người xem gọi hỏi chủ đầu tư là biết ngay, nên đừng ghi như mình làm cả công trình."
     },
     {
       "question": "Chỉ cần tệp PDF, không in có được không?",
       "answer": "Được. Anh chị nhận tệp PDF để gửi đối tác, khi nào cần thì in sau."
     },
     {
-      "question": "Tôi có hồ sơ cũ, muốn làm lại cho đẹp?",
-      "answer": "Gửi hồ sơ cũ qua Zalo 0966.228.133, bên em giữ nội dung đúng, dàn lại trang và cập nhật số liệu mới."
+      "question": "Có hồ sơ cũ, muốn làm lại cho đẹp thì gửi gì?",
+      "answer": "Gửi tệp cũ, hoặc ảnh chụp từng trang nếu không còn tệp. Tiệm giữ phần còn đúng, dàn lại trang, thay số liệu mới anh chị gửi."
     }
   ],
   "serviceLink": {
     "to": "/thiet-ke-ho-so-nang-luc",
-    "label": "Xem dịch vụ thiết kế hồ sơ năng lực tại Hải Phòng"
+    "label": "Trang thiết kế hồ sơ năng lực tại Hải Phòng"
   },
-  "galleryTitle": "Các trang trong bộ mẫu",
-  "image": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/1.webp",
-  "imageAlt": "Bộ mẫu hồ sơ năng lực công ty xây dựng do tiệm thiết kế",
-  "gallery": [
-    {
-      "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/2.webp",
-      "alt": "Trang bìa"
-    },
-    {
-      "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/3.webp",
-      "alt": "Trang giới thiệu và số liệu"
-    },
-    {
-      "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/4.webp",
-      "alt": "Trang lĩnh vực và thiết bị"
-    },
-    {
-      "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/5.webp",
-      "alt": "Trang dự án tiêu biểu"
-    }
+  "lienQuan": [
+    "ho-so-nang-luc-gom-nhung-gi",
+    "mau-ho-so-nang-luc-cong-ty-van-tai",
+    "ho-so-nang-luc-du-thau"
   ],
-  "date": "2026-12-23"
+  "imageCaption": "Mẫu tiệm tự thiết kế. Con số và dự án trong mẫu là ví dụ, không phải của công ty nào."
 }

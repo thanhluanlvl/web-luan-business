@@ -1,0 +1,153 @@
+{
+  "slug": "may-in-ra-giay-trang",
+  "linhVuc": "sua-may-in",
+  "category": "Máy in",
+  "title": "Máy in ra giấy trắng: máy laser xem hộp mực, máy phun xem đầu phun",
+  "excerpt": "Giấy chạy ra đều mà không có chữ. Một trang thử cho biết lỗi ở tệp hay ở máy, rồi máy laser đi một đường, máy phun đi một đường.",
+  "metaTitle": "Máy in in ra giấy trắng: cách thử để biết hỏng ở đâu",
+  "metaDescription": "Máy in in ra giấy trắng thì in trang thử từ chính máy. Có chữ là lỗi ở tệp, driver. Vẫn trắng thì máy laser xem băng niêm, hộp mực, máy phun xem đầu phun.",
+  "date": "2026-12-27",
+  "image": "/anh/canon-lbp2900-mo-nap.webp",
+  "imageAlt": "Máy in Canon LBP2900 mở nắp nhìn từ phía trước, hộp mực đen bên trong, tờ giấy trắng nằm ở khay dưới",
+  "imagePosition": "center 60%",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy in ra giấy trắng thì in một trang thử từ chính máy in, đừng bấm in từ máy tính. Trang đó có chữ là máy tốt, lỗi nằm ở tệp, ở driver hoặc ở cài đặt in.",
+    "Trang thử cũng trắng thì máy laser xem hộp mực, máy phun xem đầu phun. Hai loại máy này đưa mực lên giấy khác hẳn nhau, đừng lấy cách của máy này chữa máy kia."
+  ],
+  "tomTat": [
+    "Vừa thay hộp mực mà ra trắng thì xem băng niêm trước, rồi xem hộp đã khớp chưa.",
+    "Máy laser cạn mực thường nhạt dần, ít khi đang đậm mà trắng ngay.",
+    "Máy phun Epson: vệ sinh đầu phun tối đa ba lần rồi cho máy nghỉ ít nhất 12 giờ.",
+    "Trang trắng xen giữa các trang có chữ thường do tệp."
+  ],
+  "sections": [
+    {
+      "heading": "In một trang thử từ chính máy in",
+      "paragraphs": [
+        "Trang này máy tự in, không đi qua tệp hay máy tính. Mỗi máy bấm một kiểu:"
+      ],
+      "bullets": [
+        "Máy có mặt kính: đặt một tờ có chữ úp xuống kính, bấm nút copy.",
+        "Epson L3110: tắt máy, giữ nút dừng rồi bấm nút nguồn, máy lên thì thả cả hai. Máy in ra mẫu kiểm tra đầu phun.",
+        "Brother, HP: có bảng cách bấm từng đời ở bài [máy in không nhận lệnh in](/may-in-khong-nhan-lenh-in).",
+        "Canon LBP2900: sách hướng dẫn không có cách in thử bằng nút. Cắm sang máy tính khác đã cài driver rồi in."
+      ],
+      "table": {
+        "head": ["Kết quả", "Xem chỗ nào"],
+        "rows": [
+          ["Trang thử có chữ, in từ máy tính thì trắng", "Tệp, driver, cài đặt in"],
+          ["Trang thử cũng trắng, máy laser", "Băng niêm, hộp mực"],
+          ["Trang thử cũng trắng, máy phun", "Mức mực, đầu phun"],
+          ["Chỉ vài trang trắng xen giữa", "Trang trống trong tệp, trang phân cách"]
+        ]
+      },
+      "after": [
+        "Trang thử có chữ rồi thì in thêm trang thử của Windows. Vào \"Settings\" > \"Bluetooth & devices\" > \"Printers & scanners\", bấm tên máy in, bấm \"Print test page\" (Windows 10 thì vào \"Settings\" > \"Devices\", phải bấm \"Manage\" trước). Trang này cũng có chữ là driver ổn, chỉ còn tệp hoặc cài đặt của phần mềm đang in.",
+        "Trang thử đã trắng thì cài lại driver hay cài lại máy tính đều không ích gì. Tiệm từng gặp một máy Ricoh SP 230DNw như vậy: cài lại driver vẫn trắng, thợ mang hộp mực và cụm trống tới nơi mới xong."
+      ]
+    },
+    {
+      "heading": "Máy laser: xem hộp mực",
+      "paragraphs": [
+        "Tắt máy, chờ nguội rồi mới mở nắp lấy hộp. Đừng chạm vào ống trống bóng, đừng để hộp ngoài nắng."
+      ],
+      "image": {
+        "src": "/anh/cum-trong-hop-muc-ricoh-sp-230.webp",
+        "alt": "Hộp mực màu đen lắp trong cụm trống của máy in Ricoh SP 230, đã lấy ra khỏi máy",
+        "caption": "Hộp mực lắp trong cụm trống của máy Ricoh SP 230. Hộp phải khớp vào cụm rồi mới cho cả hai vào máy."
+      },
+      "steps": [
+        { "title": "Rút băng niêm", "text": "Hộp mới có dải nhựa chặn mực, còn nguyên thì mực không ra được. Đặt hộp nằm trên bàn, nắm đầu dải ở bên hông, kéo thẳng và từ từ cho ra hết. Giật mạnh hay dừng giữa chừng thì mực dễ bắn ra." },
+        { "title": "Lắp lại hộp cho khớp", "text": "Đẩy hộp vào hết cữ rồi mới đóng nắp. Máy có cụm trống rời thì hộp mực phải khớp vào cụm trống trước." },
+        { "title": "Đếm số tờ máy cuốn vào", "text": "Máy cuốn hai tờ dính nhau thì tờ dưới ra trắng. Canon cũng kể nguyên do này, cách chữa ở bài [máy in kéo nhiều giấy](/may-in-keo-nhieu-giay)." },
+        { "title": "Lắp lại hộp cũ nếu còn giữ", "text": "Hộp cũ in ra chữ, dù nhạt, là máy vẫn tốt. Lỗi nằm ở hộp vừa lắp." }
+      ],
+      "after": [
+        "Đủ bốn bước mà vẫn trắng thì hay do trục từ không kéo được mực, trống không giữ được điện, hoặc chỗ tiếp điện giữa hộp với máy bị bẩn. Phần này phải mở ra xem, nên để thợ."
+      ]
+    },
+    {
+      "heading": "Máy phun: xem đầu phun",
+      "paragraphs": [
+        "Máy phun để lâu không in thì mực khô lại ở đầu phun, có khi lẫn bọt khí. Nhìn mức mực trước, bình nào xuống dưới vạch thấp thì đổ thêm đúng màu. Còn mực thì in mẫu kiểm tra đầu phun rồi xem các vạch.",
+        "Epson dặn hai việc có thể làm hỏng máy: in tiếp khi mực đã dưới vạch thấp, và tắt máy lúc đang vệ sinh đầu phun."
+      ],
+      "image": {
+        "src": "/anh/binh-muc-may-in-phun.webp",
+        "alt": "Ba bình mực ghi chữ C, M, Y của máy in phun, nắp xanh đang mở, phía trước có ô trong suốt nhìn mức mực",
+        "caption": "Ba bình mực C, M, Y của máy in phun. Ô trong suốt phía trước là chỗ xem mực còn tới đâu."
+      },
+      "bullets": [
+        "Vạch đủ, không đứt: đầu phun tốt. Quay lại xem tệp và cài đặt in.",
+        "Vạch đứt quãng hoặc không có gì: vệ sinh đầu phun rồi in lại mẫu.",
+        "Epson L3110: giữ nút dừng năm giây là máy bắt đầu vệ sinh, đèn nguồn hết nháy là xong. Làm ba lần không khá thì tắt máy, chờ ít nhất 12 giờ rồi thử lại.",
+        "Canon dòng G3000: vệ sinh hai lần, rồi vệ sinh sâu một lần. Không khá thì tắt máy hơn 24 giờ, vẫn cắm điện, rồi vệ sinh sâu thêm lần nữa."
+      ],
+      "after": [
+        "Lần vệ sinh nào cũng tốn mực, nên làm đủ số lần trên rồi dừng. Canon khuyên mỗi tuần in một lần để đầu phun khỏi trục trặc."
+      ]
+    },
+    {
+      "heading": "Trang trắng xen giữa các trang có chữ",
+      "paragraphs": [
+        "Trang này có chữ, trang kia trắng thì nghĩ tới tệp trước. Mở bản xem trước khi in, thường thấy ngay trang trắng nằm ở đâu."
+      ],
+      "bullets": [
+        "Word: cuối tệp thừa mấy dòng trống hoặc một chỗ ngắt trang. Xóa đi là hết.",
+        "Excel: vùng in lan ra ngoài bảng. Vào \"Page Layout\" > \"Print Area\" > \"Clear Print Area\", bôi lại phần cần in rồi chọn \"Set Print Area\".",
+        "Lệnh in nào cũng kèm một tờ thừa: có thể đang bật trang phân cách. Mở \"Printer properties\", thẻ \"Advanced\", bấm \"Separator Page\", xóa chữ trong ô.",
+        "Máy Epson: phần mềm máy in có mục \"Skip Blank Page\", bật lên là máy bỏ qua trang trống."
+      ]
+    },
+    {
+      "heading": "Máy in hóa đơn nhiệt: lắp ngược cuộn giấy",
+      "paragraphs": [
+        "Máy in hóa đơn không dùng mực, giấy gặp nóng thì đen. Lắp ngược cuộn là ra giấy trắng tinh. Lấy móng tay cào lên giấy, mặt nào hiện vệt xám đen thì mặt đó phải quay về phía đầu in.",
+        "Cào cả hai mặt không thấy vệt là mua nhầm giấy thường. Giấy đúng mà vẫn trắng thì lau đầu in: tắt máy, chờ nguội, dùng tăm bông thấm cồn, để khô hẳn mới bật lại."
+      ]
+    },
+    {
+      "heading": "Lúc nào nên dừng tay",
+      "bullets": [
+        "Máy laser đã rút niêm, đã lắp lại hộp mà trang thử vẫn trắng.",
+        "Máy phun đã vệ sinh đủ số lần mà mẫu kiểm tra vẫn đứt quãng.",
+        "Trong máy có mùi khét hoặc tiếng kêu lạ. Lúc này rút điện luôn."
+      ],
+      "after": [
+        "Gửi Zalo 0966.228.133 ảnh tem máy, ảnh trang thử, kèm một câu: trắng từ hôm nào, trước đó vừa thay hộp, đổ mực hay để lâu không in. Tiệm nhận [sửa máy in tại An Dương](/sua-may-in-an-duong), An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Máy báo còn mực mà sao giấy vẫn trắng?",
+      "answer": "Con số mực thường là máy tự đoán, không phải đo trong hộp. Mực còn đầy mà không ra được thì giấy vẫn trắng, như lúc quên rút băng niêm."
+    },
+    {
+      "question": "Máy ra giấy trắng thì có nên đổ thêm mực không?",
+      "answer": "Chưa nên. Trắng hẳn thường do mực không ra được, đổ thêm cũng nằm lại trong hộp. Tìm đúng chỗ vướng rồi hãy đổ."
+    },
+    {
+      "question": "Chỉ trắng một phần trang thì do đâu?",
+      "answer": "Mất chữ ở đầu, ở cuối hay sát mép thì xem khổ giấy, tỉ lệ in và lề trong cài đặt in. Có dải trắng chạy dọc trang thì tra ở bài [nhìn vết trên giấy](/may-in-bi-mo-soc-lem-muc)."
+    },
+    {
+      "question": "Photo ra trắng mà in từ máy tính vẫn có chữ?",
+      "answer": "Xem tờ gốc đã úp mặt chữ xuống kính chưa. Đúng chiều rồi mà vẫn trắng thì nghi phần quét, phần in của máy vẫn tốt."
+    }
+  ],
+  "serviceLink": { "to": "/sua-may-in-an-duong", "label": "Trang sửa máy in tại An Dương" },
+  "lienQuan": ["may-in-bi-mo-soc-lem-muc", "do-muc-xong-in-van-mo", "may-in-khong-nhan-lenh-in"],
+  "nguon": [
+    { "ten": "Canon LBP3480: máy ra giấy trắng (băng niêm, cuốn nhiều tờ, sai khổ giấy)", "url": "https://downloads.canon.com/cpr/pdf/Manuals/eManuals/LBP3480_eManual/us_LBP3480_Manual/contents/13130190.html" },
+    { "ten": "HP: máy in ra giấy trắng, máy laser và máy phun", "url": "https://www.hp.com/us-en/tech-takes/printers/troubleshooting/printer-printing-blank-pages-fix.html" },
+    { "ten": "Canon LBP2900, sách hướng dẫn: băng niêm, giấy trắng (PDF)", "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF" },
+    { "ten": "Epson L3110 User's Guide: kiểm tra và vệ sinh đầu phun", "url": "https://files.support.epson.com/docid/cpd5/cpd55457.pdf" },
+    { "ten": "Canon G3000: ra giấy trắng, bản in nhạt, sọc trắng", "url": "https://ij.manual.canon/ij/webmanual/ErrorCode/G3000%20series/EN/ERR/err_ug_print01_0312.html" },
+    { "ten": "Microsoft: in trang thử Windows khi Word, Excel in lỗi", "url": "https://support.microsoft.com/en-us/windows/hardware/printer/fix-printing-problems-in-word-excel-or-other-apps" },
+    { "ten": "Microsoft Excel: đặt và xóa vùng in", "url": "https://support.microsoft.com/en-us/excel/set-or-clear-a-print-area-on-a-worksheet" },
+    { "ten": "Epson: tắt trang phân cách Separator Page", "url": "https://epson.com/faq/SPT_C11CC48201~faq-210511" },
+    { "ten": "Star Micronics: máy in nhiệt ra giấy trắng", "url": "https://starmicronics.com/help-center/knowledge-base/how-to-troubleshoot-blank-printing-on-thermal-printers/" }
+  ]
+}

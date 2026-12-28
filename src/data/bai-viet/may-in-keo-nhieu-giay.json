@@ -1,0 +1,241 @@
+{
+  "slug": "may-in-keo-nhieu-giay",
+  "linhVuc": "sua-may-in",
+  "category": "Máy in",
+  "title": "Máy in kéo nhiều tờ giấy một lúc, hoặc không kéo tờ nào",
+  "excerpt": "Cuốn cả xấp và không cuốn tờ nào là hai bệnh khác nhau. Thử giấy trước, rồi xem đệm tách giấy hay bánh kéo giấy đã mòn.",
+  "metaTitle": "Máy in kéo nhiều tờ giấy, không kéo giấy: xem chỗ nào",
+  "metaDescription": "Máy in kéo nhiều tờ giấy thường do giấy ẩm dính nhau hoặc đệm tách giấy mòn. Không kéo tờ nào thì xem bánh kéo giấy. Cách thử giấy và lau theo từng hãng.",
+  "date": "2026-12-27",
+  "image": "/anh/con-lan-keo-giay-may-in.webp",
+  "imageAlt": "Bàn tay cầm một bánh cao su kéo giấy màu xám đen đã tháo rời khỏi máy",
+  "imagePosition": "center 30%",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy in kéo nhiều tờ giấy một lúc thường vì giấy ẩm dính vào nhau, hoặc miếng đệm tách giấy đã mòn. Máy không kéo được tờ nào thì xem chỗ khác: bánh cao su kéo giấy đang bẩn hoặc đã chai.",
+    "Hai món này nằm sát nhau nên hay bị gọi lẫn. Thay bánh kéo giấy trong khi chỗ mòn là đệm tách thì máy vẫn cuốn cả xấp như cũ."
+  ],
+  "tomTat": [
+    "Kéo nhiều tờ: in thử bằng xấp giấy mới bóc. Vẫn bị mới nghi tới đệm tách giấy.",
+    "Nạp thêm giấy thì lấy hết giấy cũ ra, gộp chung rồi nạp một lượt.",
+    "Canon LBP2900: sách hãng dặn không chạm vào bánh kéo giấy, đừng tự lau.",
+    "Lau xong vài hôm lại trượt thì phải thay, đúng món của đời máy mình."
+  ],
+  "sections": [
+    {
+      "heading": "Nhìn kiểu kéo giấy, đoán chỗ mòn",
+      "paragraphs": [
+        "In một tệp chừng năm trang rồi đứng xem giấy đi vào. So với bảng này là biết nên bắt đầu từ đâu."
+      ],
+      "table": {
+        "head": [
+          "Máy làm gì",
+          "Nghi chỗ nào",
+          "Thử trước"
+        ],
+        "rows": [
+          [
+            "Kéo hai ba tờ dính nhau",
+            "Giấy ẩm, nạp quá đầy, đệm tách giấy bẩn",
+            "Đổi xấp giấy mới bóc, bớt giấy"
+          ],
+          [
+            "Cuốn cả xấp vào một lần",
+            "Đệm tách giấy mòn",
+            "Dừng in, gỡ giấy ra rồi mới thử tiếp"
+          ],
+          [
+            "Bánh quay mà giấy đứng yên",
+            "Bánh kéo giấy bẩn hoặc chai",
+            "Lau theo sách của đúng dòng máy"
+          ],
+          [
+            "Giấy vào lệch một bên",
+            "Thanh chặn lỏng, giấy cắt không vuông, bánh mòn một bên",
+            "Chỉnh thanh chặn, xoay ngược xấp giấy"
+          ],
+          [
+            "Một khay bị, khay khác vẫn tốt",
+            "Bánh và đệm của riêng khay đó",
+            "In tạm từ khay còn lại"
+          ]
+        ]
+      },
+      "image": {
+        "src": "/anh/canon-lbp2900-ket-giay.webp",
+        "alt": "Máy in Canon LBP2900 mở nắp, cả xấp giấy A4 bị cuốn vào và gồ lên ở miệng khay",
+        "position": "center 45%",
+        "caption": "Canon LBP2900 cuốn cả xấp giấy vào một lần. Kiểu này thường là đệm tách giấy đã mòn."
+      }
+    },
+    {
+      "heading": "Thử giấy trước khi động vào máy",
+      "paragraphs": [
+        "Giấy là thứ dễ thử nhất. Mỗi lần chỉ đổi một điều rồi in vài tờ, như vậy mới biết cái gì làm máy khỏi."
+      ],
+      "image": {
+        "src": "/anh/khay-giay-xep-phang-may-in-canon.webp",
+        "alt": "Khay giấy máy in Canon mở phía trước, xấp giấy trắng nằm phẳng giữa hai thanh chặn bên",
+        "caption": "Giấy phẳng, hai thanh chặn bên áp vừa sát. Còn thanh chặn ở đuôi khay thì phải đẩy vào cho chạm mép giấy."
+      },
+      "steps": [
+        {
+          "title": "Dùng xấp giấy vừa bóc gói",
+          "text": "Giấy để hở trong khay vài hôm là hút ẩm, mép gợn sóng, tờ nọ dính tờ kia. Xấp mới bóc chạy ngon thì bệnh nằm ở giấy."
+        },
+        {
+          "title": "Làm tơi xấp giấy",
+          "text": "Cầm hai đầu xấp giấy uốn cong lên, uốn ngược xuống, lặp vài lần cho các tờ rời nhau. Dỗ mép xuống mặt bàn cho bằng rồi mới nạp."
+        },
+        {
+          "title": "Để giấy thấp hơn vạch",
+          "text": "Trong khay có vạch hoặc móc báo mức cao nhất. Chồng giấy nằm dưới vạch, còn hở một khe nhỏ là vừa."
+        },
+        {
+          "title": "Chỉnh thanh chặn chạm nhẹ vào giấy",
+          "text": "Để hở thì tờ giấy đi lệch. Ép chặt thì giấy bị bó, bánh kéo không nổi."
+        },
+        {
+          "title": "Nạp thêm thì lấy giấy cũ ra",
+          "text": "Đừng đặt xấp mới đè lên mấy tờ còn lại. Gộp chung, dỗ bằng mép rồi nạp một lượt. Brother dặn đúng việc này để máy khỏi kéo nhiều tờ."
+        }
+      ],
+      "note": "Canon LBP2900 có hai chỗ nạp giấy. Đang in từ khay chính thì đừng đút giấy vào khe nạp tay, sách hãng ghi rõ máy sẽ kéo chồng rồi kẹt."
+    },
+    {
+      "heading": "Kéo nhiều tờ một lúc thì xem đệm tách giấy",
+      "paragraphs": [
+        "Bánh kéo giấy nằm trên, lăn cho tờ trên cùng đi vào. Đệm tách giấy nằm dưới, ghì tờ thứ hai ở lại. Đệm mòn nhẵn thì không ghì được nữa, máy lôi theo hai ba tờ, nặng thì lôi cả tập.",
+        "Chiếc Canon LBP2900 cuốn cả xấp trong ảnh ở mục đầu mắc đúng bệnh này, đời đó nên để thợ làm. Máy nào sách hãng cho lau thì lau đệm trước, cách lau ở mục dưới. Đệm đã mòn lõm, trơn bóng thì phải thay."
+      ],
+      "image": {
+        "src": "/anh/so-do-keo-giay-va-tach-giay.webp",
+        "alt": "Hình vẽ bánh kéo giấy ở trên, đệm tách giấy ở dưới, chỉ tờ trên cùng đi qua",
+        "caption": "Bánh trên kéo giấy, đệm dưới giữ lại tờ thứ hai. Mòn cái nào hỏng kiểu đó."
+      }
+    },
+    {
+      "heading": "Không kéo, kéo hụt thì xem bánh kéo giấy",
+      "paragraphs": [
+        "Bánh vẫn quay, giấy nhúc nhích rồi đứng yên, hoặc phải lấy tay đẩy giúp máy mới chịu ăn giấy. Đó là cao su đang trượt, vì bụi giấy bám hoặc vì đã chai.",
+        "Bánh cao su tháo rời trông như ảnh đầu bài. Mặt còn nhám thì còn bám giấy, đã trơn bóng thì hay trượt."
+      ],
+      "after": [
+        "Kéo hụt vài lần là nhiều máy báo hết giấy, dù khay còn đầy. Máy vẫn kéo bình thường mà cứ đòi giấy thì bệnh khác, xem [khay còn giấy mà máy báo hết](/may-in-bao-het-giay).",
+        "Bánh không quay, máy im lìm đúng lúc phải kéo giấy thì không phải chuyện cao su nữa. Xem máy có đang đòi khay khác, khổ giấy khác không. Không phải thì để thợ mở máy."
+      ]
+    },
+    {
+      "heading": "Lau cao su: mỗi hãng dặn một khác",
+      "paragraphs": [
+        "Tắt máy, rút điện, chờ nguội rồi mới lau. Khăn không xổ lông nhúng nước sạch, vắt thật ráo, đừng dùng chất tẩy. Lau xong để khô hẳn mới nạp giấy. Lau chỗ nào thì theo sách từng máy:"
+      ],
+      "table": {
+        "head": [
+          "Máy",
+          "Sách hãng dặn"
+        ],
+        "rows": [
+          [
+            "Brother HL-B2000D, HL-B2080DW",
+            "Rút hẳn khay. Lau miếng đệm tách giấy trên khay, rồi lau hai bánh kéo giấy trong máy"
+          ],
+          [
+            "HP LaserJet M406, M407",
+            "Lau các bánh phía trên khay bằng khăn thấm nước ấm, vắt ráo. Không xịt nước vào máy"
+          ],
+          [
+            "Canon LBP2900",
+            "Không chạm vào bánh kéo giấy trong bất cứ trường hợp nào"
+          ]
+        ]
+      },
+      "after": [
+        "Canon ghi câu này ở phần gỡ giấy kẹt: chạm vào bánh có thể làm hỏng bộ phận kéo giấy. Đời này kéo hụt thì tiệm khuyên mang ra thợ, đừng tự lau. Máy khác cũng đừng sờ tay trần vào mặt cao su, HP và Canon đều dặn vậy.",
+        "Lau xong chạy được vài hôm rồi lại trượt là cao su đã hết bám. Lúc đó phải thay, và mua đúng món của đời máy mình."
+      ]
+    },
+    {
+      "heading": "Lỡ cuốn cả tập thì lấy ra thế nào",
+      "paragraphs": [
+        "Máy vừa in xong thì quanh cụm sấy và khay ra rất nóng. Tháo nhẫn, vòng tay, chờ máy nguội rồi hãy thò tay vào.",
+        "Bấm hủy lệnh in trước. Với Canon LBP2900, mở nắp trên, nhấc hộp mực ra để chỗ tối, rồi mới gỡ giấy. Cầm đều hai bên tập giấy, kéo từ từ, thấy nặng thì rút bớt từng ít một."
+      ],
+      "image": {
+        "src": "/anh/rut-giay-khoi-khay-may-in.webp",
+        "alt": "Bàn tay rút mấy tờ giấy bị máy in cuốn vào cùng lúc",
+        "caption": "Cả tập giấy bị cuốn vào một lần. Kéo từ từ, giật mạnh là rách."
+      },
+      "after": [
+        "Gỡ xong, soát xem có tờ nào thiếu góc không. Đủ cả thì lắp lại hộp mực, đẩy vào hết cữ rồi đóng nắp trên. Còn mảnh nằm trong máy thì xem [cách gỡ giấy kẹt từng chỗ](/may-in-bi-ket-giay-an-duong)."
+      ]
+    },
+    {
+      "heading": "Giữ giấy ngày nồm",
+      "paragraphs": [
+        "Chỉ nạp đủ in trong ngày. Phần còn lại gói kín trong chính vỏ gói giấy, đặt nằm phẳng trên kệ, tránh nắng và đừng để sát sàn nhà.",
+        "Xấp trong khay đã gợn sóng thì bỏ 5 tới 10 tờ trên cùng, HP chỉ như vậy vì mấy tờ đó ẩm nhất. Giấy vừa mang từ chỗ lạnh hơn hẳn về, Canon khuyên để nguyên gói trong phòng chừng một ngày rồi mới bóc."
+      ]
+    },
+    {
+      "heading": "Khi nào nên gọi thợ",
+      "paragraphs": [
+        "Đã đổi giấy, đã lau đúng cách mà máy vẫn kéo chồng hoặc kéo hụt thì tới lúc thay đệm hoặc thay bánh. Anh chị quay một đoạn ngắn lúc máy kéo giấy, chụp thêm tem máy rồi gửi Zalo 0966.228.133. Thợ xem là biết nên mang món nào.",
+        "Tiệm nhận [sửa máy in tại An Dương](/sua-may-in-an-duong), An Hải, An Phong, Hồng An (Hải Phòng). Máy nhỏ thì mang thẳng ra 296 Đặng Cương cũng được."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Canon LBP2900 cuốn cả xấp giấy thì thay gì?",
+      "answer": "Món hay mòn là đệm tách giấy. Đổi giấy mới mà vẫn cuốn cả xấp thì nhờ thợ thay đệm, rồi in thử liền vài chục tờ. Bánh kéo giấy còn bám thì giữ lại."
+    },
+    {
+      "question": "Giấy đã in một mặt có dùng lại được không?",
+      "answer": "Canon và HP đều dặn không dùng giấy đã qua máy in laser hay máy photocopy, kể cả mặt sau. Giấy đó hay cong, dễ kéo chồng rồi kẹt. Để dành viết nháp thì hợp hơn."
+    },
+    {
+      "question": "Nên xòe giấy hay uốn giấy trước khi nạp?",
+      "answer": "Canon, Brother và Ricoh bảo xòe tơi. HP thì dặn uốn cong xấp giấy chứ đừng xòe, vì xòe sinh tĩnh điện làm giấy dính hơn. Không có sách của máy trong tay thì uốn vài lần rồi dỗ bằng là được."
+    },
+    {
+      "question": "Máy photocopy kéo hai tờ một lúc có giống máy in không?",
+      "answer": "Gần giống. Sách Ricoh Pro ghi bụi giấy bám bánh kéo làm giấy trượt, tách không hết nên đi hai tờ, lau sạch là bám lại. In thử từng khay để biết khay nào bị, rồi nhờ thợ lau đúng khay đó."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-in-an-duong",
+    "label": "Trang sửa máy in tại An Dương"
+  },
+  "lienQuan": [
+    "may-in-bi-ket-giay-an-duong",
+    "may-in-bao-het-giay",
+    "may-in-khong-nhan-lenh-in"
+  ],
+  "nguon": [
+    {
+      "ten": "Canon LBP2900 User's Guide: giấy dùng được, cách nạp giấy, gỡ giấy kẹt",
+      "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF"
+    },
+    {
+      "ten": "Canon LBP3580 e-Manual: lau miếng cao su trong khay giấy",
+      "url": "https://downloads.canon.com/cpr/pdf/Manuals/eManuals/LBP3580_eManual/E257SD_Manual/us_LBP3580_Manual/contents/13150080_010.html"
+    },
+    {
+      "ten": "Brother HL-B2080DW: Vệ sinh trục cuộn lấy giấy (tiếng Việt)",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hlb2080dw/vnm/html/GUID-1A443C91-E08C-416E-816D-A9D48E304824_67.html"
+    },
+    {
+      "ten": "Brother HL-B2080DW: Kẹt giấy, lấy giấy cũ ra khi nạp thêm (tiếng Việt)",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hlb2080dw/vnm/html/GUID-163C30CF-8F1B-4DD6-9E47-C668033D4334_38.html"
+    },
+    {
+      "ten": "HP LaserJet Enterprise M406, M407 User Guide: máy không kéo giấy hoặc kéo nhiều tờ",
+      "url": "https://kaas.hpcloud.hp.com/pdf-public/pdf_2968165_en-US-1.pdf"
+    },
+    {
+      "ten": "Ricoh Pro 8200EX, 8210, 8220, Troubleshooting (TCRU/ORU): đi hai tờ vì bụi giấy bám bánh kéo",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi/0001066/0001066857/VD2707xxx_03/D2707459.pdf"
+    }
+  ]
+}

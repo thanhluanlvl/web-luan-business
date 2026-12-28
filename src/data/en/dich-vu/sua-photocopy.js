@@ -1,0 +1,156 @@
+import { ANH_PHOTOCOPY } from '../anhViec.js';
+import { VUNG_AN_DUONG } from './chung.js';
+
+/* Bản tiếng Anh của trang sửa máy photocopy tại An Dương (src/data/dich-vu/sua-photocopy.js). Đổi nội dung bản tiếng Việt thì đổi cả ở đây. */
+export default {
+  slug: 'sua-may-photocopy-an-duong',
+  updated: '2026-12-28',
+  crumb: 'Photocopier repair',
+  linhVuc: 'sua-photocopy',
+  vung: 'an-duong',
+  tenDichVu: 'Photocopier repair in An Duong, Hai Phong',
+  tomTat: 'Faint copies, lines, paper jams, SC error codes, scans that never reach the computer. Toner refills, cleaning and replacement parts.',
+  metaTitle: 'Photocopier repair and toner refills in An Duong, Hai Phong',
+  metaDescription: 'Photocopier repair in An Duong, Hai Phong: lines, faint or black copies, paper jams, SC codes, no network printing. We check and quote first. Zalo 0966.228.133.',
+  title: 'Photocopier repair in An\u00a0Duong, Hai\u00a0Phong',
+  lead: "Our shop is at 296 Dang Cuong. We repair photocopiers in the four wards of An Duong, An Hai, An Phong and Hong An: faint copies, lines, paper jams, SC error codes, scans that never reach the computer. Message us on Zalo, Vietnam's most used messaging app, with a photo of the display and one of the last page that came out. We'll look at them, then arrange for a technician to come to you.",
+  image: '/anh/mo-cua-suon-may-photocopy.webp',
+  imageAlt: 'Photocopier with its side door fully open, showing the paper path, the fuser and the levers for freeing jammed paper',
+  imagePosition: 'center 45%',
+  // Bài về từng bệnh đã có liên kết ở khối đầu trang, ở đây để các bài mẹo dùng
+  baiViet: ['photo-can-cuoc-hai-mat-mot-to', 'cach-photo-a3-sang-a4', 'cach-dung-may-photocopy-ricoh', 've-sinh-may-photocopy', 'xem-so-dem-may-photocopy', 'thue-hay-mua-may-photocopy'],
+  soBai: 6,
+  blocks: [
+    {
+      kind: 'viec',
+      title: "What's wrong with your photocopier",
+      intro: "Click on your problem and try a few safe steps yourself first. If they don't help, send us a photo of the display and one of the last page that came out.",
+      items: [
+        { ten: 'Black lines or streaks on copies', moTa: 'If a page printed from a computer is clean but copies have lines, the dirt is in the scanning section. Clean the right spot and you can try again straight away.', to: '/may-photocopy-bi-soc-den' },
+        { ten: 'Faint or faded copies, letters partly missing', moTa: "Faint doesn't always mean you're out of toner. If copies are still faint after a refill, don't add any more. The next thing to check is the drum unit, the cylinder that takes the image and passes the toner to the paper.", to: '/may-photocopy-bi-mo' },
+        { ten: 'Black pages, black edges or a grey background', moTa: 'Print a test page from a computer. If that looks fine and the copy is black, look at the scanning section, or check whether the lid is fully closed.', to: '/may-photocopy-bi-den' },
+        { ten: 'Paper jams that keep coming back', moTa: 'The display marks the jam with a letter, so open the machine at exactly that point. On a Ricoh, P means the original is stuck in the document feeder, not that there is paper inside the machine.', to: '/may-photocopy-bao-ket-giay' },
+        { ten: 'Pages come out curled or creased', moTa: 'For curled pages, first turn over the stack of paper in the tray. For creased ones, load paper from a freshly opened pack. If nothing changes, think back to the day it started and whether anyone took anything off the machine that day.', to: '/may-photocopy-bi-nhan-giay' },
+        { ten: 'The display says it is out of toner', moTa: "An empty cartridge and one that isn't seated properly bring up two different messages. Read the wording carefully before you buy toner.", to: '/may-photocopy-bao-het-muc' },
+        { ten: 'No power, or stuck on "Please wait"', moTa: "A dark display doesn't always mean there is no power. Some machines are only asleep. If it says \"Please wait\", leave it alone for five minutes, or longer if it has only just been switched on. Some models must not be switched off at this point, so read the article first.", to: '/may-photocopy-khong-len-nguon' },
+        { ten: "An SC code, and the machine won't run", moTa: "Photograph the whole code first, including its last two digits. Then switch the machine off and on once, the proper way. If the code comes back, send the photo to a technician and don't keep switching it off and on.", to: '/ricoh-bao-loi-sc' },
+        { ten: "A computer can't print to the photocopier", moTa: "Sometimes it's only that the wrong printer is selected, or that a laptop's network cable is unplugged. Check things in order and you'll find the cause.", to: '/cai-may-photocopy-in-qua-mang' },
+        { ten: "Scans don't reach the computer", moTa: "The snag is often the receiving folder, or a Windows password that has just been changed but not updated on the photocopier.", to: '/scan-ricoh-ve-may-tinh' },
+      ],
+    },
+    {
+      kind: 'bang',
+      title: 'Three tests that show where the fault is',
+      intro: "When someone tells us their copies look bad, we always ask one question: do pages printed from a computer look bad too? Run all three tests with the same clear original, and number each sheet in the corner so you don't mix them up.",
+      image: { src: '/anh/so-do-thu-ba-duong-may-photocopy-en.webp', alt: 'Drawing of three test routes on a photocopier: original on the glass, original through the document feeder on top, print from a computer', caption: "Route 1 is the glass, route 2 the document feeder, route 3 a print from a computer. The rows of sheets show, from top to bottom, a dirty narrow strip of glass, a fault in the scanning section and a fault in the printing section." },
+      table: {
+        head: ['What you see', 'Where to look'],
+        rows: [
+          ['Copies are faint or black all over, but prints from a computer look fine', 'The scanning section. There is nothing wrong with the toner or the drum. For faint copies, raise the "Density" setting and set the original type to "Text". For black ones, close the lid fully and lower the density. If copies are still faint or black, switch the machine off, wait until the power light has gone out completely, then unplug it. Clean the glass with a soft dry cloth, plug the machine back in and switch it on. Choose the same settings again, because switching off clears them, and try once more'],
+          ['Copies made on the glass look fine, but copies through the feeder have lines', "The narrow strip of glass right beside the main glass is dirty. Switch the machine off, wait until the power light has gone out completely, then unplug it. Wipe the strip with a soft dry cloth. Don't use alcohol. Then plug the machine back in, switch it on and try again. The article on [black lines on copies](/may-photocopy-bi-soc-den) shows you where the strip is"],
+          ['Copies come out dark enough, but prints from a computer are faint', 'The print settings on the computer. Turn off "Toner Saving" and print again'],
+          ['All three look bad', 'The printing section: the toner, the drum, the wiper blade (which scrapes off leftover toner) or the fuser (which uses heat and pressure to fix the toner to the paper). Leave it to a technician'],
+          ["Copies and prints look fine, but scans don't reach the computer", "The machine isn't broken. Check the network, the receiving folder and the password"],
+        ],
+      },
+    },
+    { kind: 'anh', title: 'Parts we often have to open up', photos: ANH_PHOTOCOPY },
+    {
+      kind: 'chu',
+      title: 'What to do first when you need to print urgently',
+      paragraphs: [
+        'Photograph the display and the place where the paper is stuck before you put your hands in the machine. The spot where the sheet stopped tells the technician where to look for the fault.',
+        'If only one tray keeps jamming, print from another one for now. In the print window on the computer, click "Printer Properties" and change the paper tray from "Auto" to "Tray 2". That tray must hold paper of the same size.',
+        "If you switch to another printer, open the photocopier's print queue on the computer and delete the old jobs. A job that is still on the computer doesn't disappear when you turn the photocopier off. As soon as the machine is back on, it carries on and prints the whole lot.",
+        "If you have something important coming up with a lot to print, and the machine keeps playing up, call a technician a few days ahead. Don't leave it until the morning you need it.",
+      ],
+      image: { src: '/anh/giay-ket-giua-con-lan.webp', alt: 'Creased white sheet caught between a roller and the paper guide inside a photocopier with its door open', caption: 'Paper caught between a roller and the paper guide. Take a photo like this one before you pull it out.' },
+    },
+    {
+      kind: 'viec',
+      laDichVu: true,
+      title: 'Photocopier work we take on',
+      items: [
+        { ten: 'Repairs for paper jams and creased paper', moTa: "We follow the paper path from the tray to the fuser and find what is causing the jam. Only then do we say what needs replacing. If a feed roller, pressure roller or fuser is worn, we replace it.", to: '/may-photocopy-bao-ket-giay' },
+        { ten: 'Photocopier toner refills', moTa: 'We check what the machine is reporting and how much is left in the toner cartridge. Then we refill it or fit a new one, using the right type for that model.', to: '/may-photocopy-bao-het-muc' },
+        { ten: 'Drum unit and wiper blade replacement', moTa: "We look here when there is plenty of toner but copies are still faint, streaky or grey in the background. If the parts still have some life in them, we don't replace them.", to: '/may-photocopy-bi-mo' },
+        { ten: "Fault finding on a photocopier that won't turn on", moTa: 'We start with the wall socket, the plug and the extension lead, and only then look inside the machine. A photocopier should be plugged straight into the wall.', to: '/may-photocopy-khong-len-nguon' },
+        { ten: 'SC error code repairs', moTa: "The code points to where the machine noticed something unusual, which isn't always where the fault is. The technician opens that section and investigates before telling you what is wrong.", to: '/ricoh-bao-loi-sc' },
+        { ten: 'Photocopier cleaning', moTa: 'We vacuum up spilled toner, wipe the scanning section and clean the paper path. If your office scans a lot, or the machine stands somewhere dusty, have it done regularly.', to: '/ve-sinh-may-photocopy' },
+        { ten: 'Network printing and scanning setup', moTa: "Every computer can print, and each person's scans go to their own folder. We also save the copy settings your office uses most. If someone changes them by accident, pressing \"Reset\" brings them back.", to: '/cai-may-photocopy-in-qua-mang' },
+        { ten: 'Photocopier rental', moTa: 'If your machine is very old and keeps breaking down however often it is repaired, think about renting. When a rented machine shows an error, a technician comes to look at it.', to: '/cho-thue-may-photocopy-an-duong' },
+      ],
+    },
+    {
+      kind: 'chu',
+      title: 'Photocopier toner refills: read the display first',
+      paragraphs: [
+        '"Add Toner" on the display means the machine wants toner. "Toner Cartridge Setting Error" does not mean it has run out. Take the cartridge out, put it back properly and see whether the message is still there.',
+        '"Waste Toner Bottle" means the bottle that collects waste toner is full or nearly full, and adding new toner won\'t clear the message. The article on [photocopier toner messages](/may-photocopy-bao-het-muc) explains what each one means and which ones you can deal with yourself.',
+        'When you need a refill, send us a photo of the display and the model name on the front of the machine, because each model takes its own toner. After refilling it, the technician makes one copy and one print from a computer for you to look at.',
+      ],
+    },
+    {
+      kind: 'bang',
+      title: 'Photocopier models we have worked on',
+      table: {
+        head: ['Model', 'Work done'],
+        rows: [
+          ['Ricoh MP 6055', 'Set up printing and scanning, saved the most used settings, fixed black streaks and curled paper'],
+          ['Ricoh MP 7502, MP 6001', 'We use these every day, so we know every button: setting the paper size for a tray, jams at the bypass tray, the scan address book'],
+          ['Ricoh MP 3554, MP 2555', 'Replaced toner cartridges'],
+          ['Ricoh IM 2500', 'Connected it to the network, set up printing and scanning'],
+          ['Fuji ApeosPort', 'Got the computers printing to it over the network again'],
+        ],
+      },
+      ghiChu: "For any other make or model, send us a photo of the label on the machine and we'll tell you whether we can take it on.",
+    },
+    {
+      kind: 'buoc',
+      title: 'What to send so the technician only has to come once',
+      steps: [
+        { title: 'Photos of the label and the counter reading', text: 'The label is on the back or the side of the machine. The reading is under "Counter" on the display.' },
+        { title: 'A photo of the message on the display', text: 'Get the whole display in, with the full code and its last two digits, for example SC542-00.' },
+        { title: 'Two sheets side by side', text: 'One bad copy and one page printed from a computer. From these two we can guess which section is at fault.' },
+        { title: 'What happened just before', text: 'A toner refill, a move to another spot, a power cut, or someone working on the machine.' },
+      ],
+      mau: {
+        dan: 'Here is a sample message. Copy it and change the details to match your machine:',
+        tin: 'Could you look at our photocopier, please?\nModel: Ricoh MP 2555, photo of the label attached\nProblem: two black streaks on copies, but prints from a computer are clean\nCounter, Total line: 128450\nJust before: we moved it to another room yesterday\nOwned or rented: we own it\nWhere it is, and when someone is in: [house number, street, ward], 8 am to 11:30 am',
+      },
+    },
+    {
+      kind: 'chu',
+      title: 'What can be fixed remotely and what needs a visit',
+      paragraphs: [
+        "A technician can work remotely to set up printing on a new computer, set up scanning again, or sort out a computer that can't find the photocopier. The computer has to be online and the photocopier switched on.",
+        'For paper jams, lines on copies, faint copies, loud noises or an SC code, the machine has to be opened, so a technician comes to you. They look at your two test sheets first, show you which part is worn and tell you the cost. Nothing is replaced until you agree. When the work is done, they make a test copy and a test print in front of you.',
+        'If a printer or a computer in the same office is broken too, tell us about it in the same message. See [on-site repairs in An Duong](/dich-vu-sua-chua-thiet-bi-an-duong).',
+        "For a machine that is rented or still under warranty, call the rental company or the seller first. If you let someone else open it, it becomes very hard to sort anything out with that company later.",
+        'Tell us in your first message if your organisation needs a quotation, an acceptance report (biên bản nghiệm thu, signed when the work is accepted) or an invoice. We prepare the paperwork while the repair is going on.',
+      ],
+    },
+    {
+      kind: 'chu',
+      title: 'Keep repairing your photocopier, or rent one instead',
+      paragraphs: [
+        'Look at three things: how much you print each month, how many copies the machine has already made, and whether parts for that model are still easy to find. If it is still in good shape and only a few parts are worn, repair it.',
+        'When the same fault keeps coming back, ask the technician whether the cause has been found. One machine turned out curled pages for months, and new paper made no difference. It took some careful questions to find out that the support at the paper exit was missing.',
+        "Sometimes the cause is found, but then it is one thing today and another tomorrow, and the whole office stands waiting each time. In that case [renting a photocopier](/cho-thue-may-photocopy-an-duong) is less of a headache. You have someone to call when it breaks, the contract already says who looks after what, and you pay by the month. If you can't decide, the article on [renting or buying a photocopier](/thue-hay-mua-may-photocopy) has a table you can fill in with your own figures.",
+      ],
+    },
+    { kind: 'vung', title: 'Where our technicians come to you', items: VUNG_AN_DUONG },
+  ],
+  faqs: [
+    { question: 'Do you repair photocopiers at homes and offices?', answer: "Yes, in the four wards of An Duong, An Hai, An Phong and Hong An. Photocopiers are heavy, so we mostly repair them where they stand. Please don't try to carry yours to the shop. Send your address and a photo of the machine on Zalo 0966.228.133. We'll arrange a technician and let you know the time." },
+    { question: "I've cleaned the glass and copies still have black lines. What next?", answer: "Switch the machine off, wait until the power light has gone out completely, and only then pull the plug. Now wipe the narrow strip of glass right beside the main glass with a soft dry cloth. Don't use alcohol. Pages that go through the document feeder are scanned there. One speck of dust or correction fluid is enough to draw a line from one end of the page to the other. If pages printed from a computer have lines too, the mark is inside the machine, so have a technician check the drum and the wiper blade." },
+    { question: 'Why are copies still faint after a toner refill?', answer: "Toner isn't the only reason. A worn drum unit gives faint pages too, and adding more toner won't cure that. We've also seen a machine that seemed completely out of toner, and when the technician looked at it, it wasn't." },
+    { question: 'The photocopier says there is a paper jam, but there is no paper inside. Why?', answer: 'If a Ricoh shows the letter P, the original is stuck in the document feeder on top. For any other letter, close every door firmly. Open the front door all the way and close it again, and only then look for small scraps of paper. If the message is still there, follow the steps in the article on [paper jam messages](/may-photocopy-bao-ket-giay), or send us a photo of the display.' },
+    { question: 'Should I clear a paper jam myself or leave it for the technician?', answer: "If a technician is on the way, leave it alone, because the position of the paper shows where the fault is. If you have to clear it yourself, first look for the heat warning labels and keep your hands away from those parts. The fuser is hot enough to burn you. Leave the machine on, photograph the jam, open the machine the way the display shows, then pull the paper out slowly in the direction it travels. If it tears and a piece is left inside, leave that to the technician." },
+    { question: 'The photocopier shows an SC code. Can I switch it off and on myself?', answer: "Once, yes. Photograph the display first, because the code is lost when you switch off. Switch the machine off at the power switch and wait until the light has gone out completely. Wait at least ten more seconds, then switch it back on. The MP 6001, 7001, 8001 and 9001 are different. Switch off first at the round button under the word \"On\", and turn off the main power only when that button's light has gone out completely. If the same code comes back, send the photo to a technician. Don't keep switching it off and on." },
+    { question: 'Which makes of photocopier do you repair?', answer: "Ricoh is the one we see most. For other makes, send us a photo of the label on the machine and we'll tell you whether we can take it on." },
+    { question: 'How do you charge for photocopier repairs and toner refills?', answer: 'It depends on the model and on which parts are worn. We look at the machine, tell you clearly which parts have to be replaced and which are still usable, then give you the cost. We start only when you agree.' },
+    { question: 'Can you provide an invoice and an acceptance report for our office?', answer: 'Yes. Tell us beforehand whether you need a quotation, a contract and an acceptance report, or only an invoice.' },
+  ],
+  band: { title: 'If your photocopier is showing an error', text: 'Send photos of the display and your two test sheets on Zalo 0966.228.133.' },
+};

@@ -1,65 +1,240 @@
 {
   "slug": "tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong",
-  "title": "Tự động hóa doanh nghiệp tại Hải Phòng: việc nào giao được cho máy?",
-  "category": "Tự động hóa doanh nghiệp",
-  "readingTime": "4 phút đọc",
-  "metaTitle": "Tự động hóa doanh nghiệp tại Hải Phòng: việc nào giao cho AI? | 0966 228 133",
-  "metaDescription": "Doanh nghiệp tại Hải Phòng tự động hóa được việc gì: nhận tin khách, giao và nhắc việc, đối chiếu chuyển khoản, báo cáo cuối ngày. Cách bắt đầu và việc vẫn cần người.",
-  "excerpt": "Trả lời tin nhắn, nhắc việc, đối chiếu tiền về, làm báo cáo: những việc lặp lại mỗi ngày có thể để máy chạy. Người chủ chỉ còn quyết những việc cần quyết.",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Tự động hóa",
+  "title": "Trợ lý AI cho doanh nghiệp nhỏ: việc nào giao máy, việc nào để người làm",
+  "excerpt": "Bảng chia việc giữa máy và người, bảy câu tự hỏi trước khi giao, và những chỗ máy hay hỏng kèm cách chặn.",
+  "metaTitle": "Trợ lý AI cho doanh nghiệp nhỏ: việc nào giao được cho máy",
+  "metaDescription": "Trợ lý AI làm được việc lặp lại, có quy tắc, sai thì sửa được: nhận tin, ghi việc, dò tiền về, gom báo cáo. Chốt giá, ký hóa đơn, chuyển tiền vẫn là người.",
+  "date": "2026-12-23",
+  "updated": "2026-12-27",
+  "image": "/anh/tu-dong-hoa-hoa-don-nhap.webp",
+  "imageAlt": "Tờ hóa đơn bán hàng máy soạn ở dạng bản nháp, người bán chưa ký, bên cạnh là bốn bước với bước ba đang chờ người, màn hình dựng lại với tên giả",
+  "imageCaption": "Máy soạn nháp xong thì dừng, chờ người ký. Màn hình dựng lại, tên và số liệu là giả.",
+  "readingTime": "6 phút đọc",
   "intro": [
-    "Nhiều chủ doanh nghiệp nhỏ mất cả buổi cho những việc giống hệt hôm qua: đọc tin khách, chép vào sổ, nhắc thợ, dò tiền chuyển khoản, cộng công nợ. Đích đến là một doanh nghiệp tự vận hành phần việc đó mà không cần người ngồi canh.",
-    "Tiệm đang dùng chính hệ thống như vậy hằng ngày, nên bài này chỉ nói những việc đã chạy thật."
+    "Trợ lý AI cho doanh nghiệp nhỏ nên bắt đầu từ việc lặp lại, có quy tắc rõ, làm sai thì sửa lại được: nhận tin, ghi việc, nhắc việc, dò tiền về, gom báo cáo. Chốt giá, ký hóa đơn, chuyển tiền, nói chuyện với khách đang bực thì để người làm.",
+    "Tiệm đang dùng cách này cho việc của chính mình. Bảng dưới là những việc đang chạy thật."
+  ],
+  "tomTat": [
+    "Giao phần nhận tin, ghi chép, nhắc việc trước. Dò tiền về và soạn hóa đơn để sau, khi phần đầu đã chạy ổn.",
+    "Việc không gỡ lại được thì máy chỉ soạn nháp, người bấm nút cuối.",
+    "Máy hay hỏng mà không kêu, nên phải có cách biết là nó chưa chạy.",
+    "Cho máy làm song song với cách cũ, hai bên khớp nhau rồi mới bỏ sổ tay."
   ],
   "sections": [
     {
-      "heading": "Những việc máy làm được",
-      "bullets": [
-        "Đọc tin khách nhắn Zalo, trả lời bước đầu, hỏi thêm thông tin còn thiếu.",
-        "Biến tin nhắn thành việc, báo nhóm nhân viên và nhắc lại khi chưa xong.",
-        "Đối chiếu tiền chuyển khoản với công nợ của từng khách.",
-        "Đọc số máy photocopy cho thuê, tính phần vượt định mức.",
-        "Tổng hợp báo cáo cuối ngày: thu bao nhiêu, còn nợ ai, việc nào dở.",
-        "Kết nối vào máy tính ở xa để kiểm tra và xử lý lỗi thường gặp."
+      "heading": "Việc nào máy làm, việc nào người giữ",
+      "paragraphs": [
+        "Phần “Máy làm” là những việc đang chạy ở tiệm. Bấm vào tên việc là sang bài viết riêng về việc đó."
+      ],
+      "table": {
+        "head": [
+          "Việc",
+          "Máy làm",
+          "Người giữ"
+        ],
+        "rows": [
+          [
+            "[Tin khách nhắn Zalo](/chatbot-zalo-ai-cho-cua-hang)",
+            "Đọc cả cụm tin, hỏi phần còn thiếu, ghi thành việc",
+            "Chốt giá, giảm giá, gặp khách đang bực"
+          ],
+          [
+            "[Giao việc cho thợ](/giao-viec-tren-nhom-zalo)",
+            "Đánh mã, xếp theo khu vực, nhắc việc chưa ai nhận",
+            "Cử ai đi, đổi lịch"
+          ],
+          [
+            "[Tiền chuyển khoản](/doi-chieu-chuyen-khoan-cong-no)",
+            "Dò khoản vào với sổ nợ, ghi khoản khớp",
+            "Gỡ khoản chưa rõ, cho hoãn nợ, xem lại bảng nợ trước khi gửi"
+          ],
+          [
+            "[Phiếu mua hàng](/kho-bi-am)",
+            "Đọc ảnh phiếu, khớp mã hàng, cộng lại tổng",
+            "Xem mã mới và tờ lệch, duyệt trả tiền"
+          ],
+          [
+            "Hóa đơn, [sổ sách](/so-s1a-s2a-ho-kinh-doanh)",
+            "Gom các khoản trong sổ, soạn tờ nháp",
+            "Quyết xuất cho ai, ký phát hành"
+          ],
+          [
+            "[Báo cáo cuối ngày](/bao-cao-cuoi-ngay-cua-hang)",
+            "Gom tiền về, khách nợ, việc dở thành một tin",
+            "Trả lời những dòng cần chủ quyết"
+          ],
+          [
+            "[Ảnh, tệp khách gửi](/file-zalo-het-han)",
+            "Chép sang kho riêng khi tệp vừa tới",
+            "Chọn bản nào đem in"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Bảy câu tự hỏi trước khi giao việc cho máy",
+      "paragraphs": [
+        "Lấy đúng một việc ra hỏi, đừng hỏi chung cho cả cửa hàng."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-bay-cau-hoi.webp",
+        "alt": "Phiếu bảy câu tự hỏi, bốn câu đầu đã đánh dấu xong, ba câu về người duyệt, cách biết máy hỏng và cách quay lại làm tay còn bỏ trống",
+        "caption": "Việc trong phiếu này mới qua bốn câu, còn ba câu nữa mới cho chạy được. Màn hình dựng lại, tên và số liệu là giả."
+      },
+      "steps": [
+        {
+          "title": "Việc này có lặp lại hằng ngày, hằng tuần không?",
+          "text": "Cả năm mới làm vài lần thì công dựng nặng hơn công làm tay."
+        },
+        {
+          "title": "Viết ra được quy tắc bằng vài dòng không?",
+          "text": "Cầm giấy viết thử. Dòng nào cũng phải thêm chữ “tùy” thì việc đó chưa giao được."
+        },
+        {
+          "title": "Máy làm sai thì có sửa lại được không?",
+          "text": "Ghi nhầm một dòng sổ thì sửa. Chuyển nhầm tiền, ký nhầm hóa đơn thì khó gỡ, để người bấm."
+        },
+        {
+          "title": "Số liệu đầu vào đang nằm ở đâu, ai giữ?",
+          "text": "Tên khách trong Zalo một kiểu, trong Excel một kiểu thì dọn về một danh sách trước."
+        },
+        {
+          "title": "Ai là người duyệt?",
+          "text": "Ghi rõ một người, và người thay khi người đó vắng. Máy đưa câu hỏi lên mà không ai trả lời thì việc vẫn nằm đó."
+        },
+        {
+          "title": "Nó hỏng thì mình biết bằng cách nào?",
+          "text": "Phải có cái báo khi máy im. Quên câu này thì gặp đúng cảnh trong biểu đồ ở mục dưới."
+        },
+        {
+          "title": "Tắt máy đi có quay lại làm tay được không?",
+          "text": "Giữ lại mẫu sổ cũ, và ít nhất một người còn nhớ cách làm."
+        }
+      ],
+      "after": [
+        "Vướng câu một, câu hai hay câu bốn thì khoan giao. Vướng câu ba thì máy chỉ làm tới bản nháp. Ba câu cuối phải trả lời xong rồi mới cho chạy. Mỗi ngày chỉ vài tin, vài tờ phiếu, làm tay vẫn kịp thì cũng chưa cần tới máy."
       ]
     },
     {
-      "heading": "Việc nào vẫn cần người?",
+      "heading": "Những chỗ hay hỏng và cách chặn",
       "paragraphs": [
-        "Chốt giá lớn, duyệt chi tiền, việc thi công ngoài hiện trường và những chuyện khách cần gặp trực tiếp. Hệ thống tốt là hệ thống biết lúc nào phải dừng lại hỏi chủ."
+        "Kiểu hỏng khó thấy nhất là tin của khách không tới máy. Máy vẫn bật, phần gửi đi vẫn chạy, nên nhìn vào tưởng bình thường. Cảnh trong hình dưới phải 13 ngày mới có người biết.",
+        "Lúc lắp đừng chỉ thử phần gửi đi. Nhắn thử một tin thật rồi theo nó từ đầu tới cuối. Hằng ngày so số tin khách gửi với số tin máy nhận được."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-bieu-do-mat-tin.webp",
+        "alt": "Biểu đồ hai đường: tin khách gửi vẫn đều, tin trợ lý nhận được rơi xuống bằng không suốt 13 ngày rồi mới trở lại",
+        "caption": "Chỗ hai đường tách nhau là lúc tin bắt đầu không tới máy. Màn hình dựng lại, tên và số liệu là giả."
+      },
+      "table": {
+        "head": [
+          "Chỗ hỏng",
+          "Vì sao",
+          "Chặn bằng cách"
+        ],
+        "rows": [
+          [
+            "Mất mạng, tin tới trong lúc đó bị lỡ",
+            "Máy không nghe được, có khi không lấy lại được",
+            "Ghi lại đứt từ mấy giờ tới mấy giờ, người mở Zalo xem quãng đó"
+          ],
+          [
+            "Máy khởi động lại rồi im cả buổi sáng",
+            "Không có gì báo là nó chưa chạy lại",
+            "Im quá lâu thì có báo, chạy lại thì xử lý bù tin lỡ"
+          ],
+          [
+            "Ảnh mẫu khách gửi bị đọc thành số máy photocopy",
+            "Chưa quy định máy chỉ được đọc số ở đâu",
+            "Chỉ đọc số ở đúng một nhóm"
+          ],
+          [
+            "Gửi nhầm báo cáo của hôm khác",
+            "Tệp mỗi ngày trùng tên nhau",
+            "Tên tệp có ngày, đọc dòng đầu rồi mới gửi"
+          ],
+          [
+            "Tờ báo giá bị ghi thành phiếu mua",
+            "Máy đọc số mà không xem đó là giấy gì",
+            "Nhìn loại giấy trước, cộng đúng tổng rồi mới ghi"
+          ]
+        ]
+      },
+      "after": [
+        "Phần lớn những lỗi này máy không báo gì. Vì vậy phần báo hỏng phải làm cùng lúc với phần chạy, đừng để làm sau."
       ]
     },
     {
-      "heading": "Nên bắt đầu từ đâu?",
+      "heading": "Việc không gỡ lại được thì người bấm nút cuối",
       "paragraphs": [
-        "Chọn một việc lặp lại nhiều nhất và hay bị sót nhất, làm cho nó chạy ổn rồi mới sang việc khác. Làm một lúc tất cả thường rối và tốn tiền."
+        "Ở tiệm, máy không ký hóa đơn, không chuyển tiền, không tự in. Tờ hóa đơn trong ảnh đầu bài đi bốn bước, tới bước chủ xem lại rồi ký thì đứng đó chờ, bao lâu cũng chờ."
       ],
       "bullets": [
-        "Ghi lại một tuần: việc nào lặp lại mỗi ngày, mất bao nhiêu phút.",
-        "Chọn việc có quy tắc rõ ràng.",
-        "Chạy song song với cách cũ một thời gian để đối chiếu.",
-        "Đúng rồi mới giao hẳn cho máy."
+        "Khách thả tim vào bản nháp nghĩa là đã xem. Muốn coi là đồng ý thì phải có chữ, như “đúng rồi”.",
+        "Chỗ nào máy phải đoán thì để trống và hỏi. Ô trống nhìn thấy ngay, số điền bừa thì tới cuối tháng mới lộ.",
+        "Máy đọc lại sổ, thấy đúng dòng vừa ghi rồi mới được nói “đã ghi”."
+      ]
+    },
+    {
+      "heading": "Việc đầu tiên nên làm thế nào",
+      "steps": [
+        {
+          "title": "Ghi lại một tuần",
+          "text": "Việc nào ngày nào cũng làm, ai làm, hay sót ở đâu. Ghi ra giấy là đủ."
+        },
+        {
+          "title": "Chọn một việc ghi chép hoặc nhắc nhở",
+          "text": "Loại này sai thì sửa một dòng là xong, hợp để làm quen."
+        },
+        {
+          "title": "Viết quy tắc, kể cả ngoại lệ",
+          "text": "Ví dụ khách nào được lấy hàng trước trả tiền sau, phiếu không ghi số thì gọi là gì."
+        },
+        {
+          "title": "Làm hai đường",
+          "text": "Máy làm, người vẫn làm như cũ, tối so hai bên. Lệch chỗ nào thì sửa quy tắc chỗ đó."
+        },
+        {
+          "title": "Qua một kỳ cuối tháng rồi mới bỏ cách cũ",
+          "text": "Cuối tháng mới có đủ khách trả gộp, trả thiếu, đổi hàng, xin hóa đơn."
+        }
+      ],
+      "after": [
+        "Xong việc đầu hãy sang việc sau, dùng lại danh sách khách và danh mục hàng đã dọn. Đừng dựng mỗi việc một con bot. Hai con cùng trả lời một khách thì thế nào cũng có câu đá nhau."
       ]
     }
   ],
   "faqs": [
     {
-      "question": "Doanh nghiệp vài người có làm được không?",
-      "answer": "Được. Nơi ít người càng dễ thấy lợi vì mỗi người đang kiêm nhiều việc."
+      "question": "Có thay được nhân viên không?",
+      "answer": "Không. Việc nào trong bảng đầu bài cũng có phần người giữ, và phải có người đọc lại những gì máy ghi."
     },
     {
-      "question": "Có thay được hết nhân viên không?",
-      "answer": "Không nên nghĩ vậy. Máy thay phần việc lặp lại, còn quyết định, thi công và chăm khách khó vẫn cần người."
+      "question": "Có phải bỏ Excel, bỏ Zalo đang dùng không?",
+      "answer": "Ở tiệm thì không, thợ vẫn dùng nhóm Zalo như trước, máy chỉ đọc và ghi thêm. Nơi khác thì phải xem đang dùng phần mềm gì mới nói được."
     },
     {
       "question": "Chi phí bao nhiêu?",
-      "answer": "Tùy số việc và phần mềm đang dùng. Nhắn Zalo 0966.228.133 kể việc đang mất thời gian nhất để được tư vấn."
+      "answer": "Tùy việc và phần mềm đang dùng, nên tiệm không ghi một con số chung. Nhắn Zalo 0966.228.133 kể việc đang tốn giờ nhất, tiệm xem rồi báo riêng cho việc đó."
+    },
+    {
+      "question": "Đặt hết trên một máy tính ở cửa hàng được không?",
+      "answer": "Việc một người dùng thì được. Thứ cả cửa hàng dùng hằng ngày thì nên đặt ở máy chủ thuê, vì máy bàn mất điện là đứng hết."
+    },
+    {
+      "question": "Tiệm có làm tự động hóa nhà xưởng, PLC, robot không?",
+      "answer": "Không. Tiệm nhận [tự động hóa công việc văn phòng, cửa hàng](/tu-dong-hoa-doanh-nghiep-hai-phong) khắp Hải Phòng: tin nhắn, giấy tờ, sổ sách."
     }
   ],
   "serviceLink": {
     "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
-    "label": "Xem dịch vụ tự động hóa doanh nghiệp tại Hải Phòng"
+    "label": "Trang tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng"
   },
-  "image": "/bai-viet/tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong/1.webp",
-  "imageAlt": "Minh họa doanh nghiệp tự vận hành với trợ lý AI",
-  "date": "2026-12-23"
+  "lienQuan": [
+    "chatbot-zalo-ai-cho-cua-hang",
+    "giao-viec-tren-nhom-zalo",
+    "doi-chieu-chuyen-khoan-cong-no"
+  ]
 }

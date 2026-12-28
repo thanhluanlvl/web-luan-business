@@ -1,0 +1,210 @@
+{
+  "slug": "may-in-bi-mo-soc-lem-muc",
+  "linhVuc": "sua-may-in",
+  "category": "Máy in",
+  "title": "Máy in bị mờ, sọc đen, lem mực: nhìn vết trên giấy đoán chỗ hỏng",
+  "excerpt": "Tám kiểu vết hay gặp trên giấy, có hình để so. Mỗi kiểu kèm chỗ hay hỏng và việc nên thử trước khi gọi thợ.",
+  "metaTitle": "Máy in bị mờ, sọc đen, lem mực: tra vết tìm chỗ hỏng",
+  "metaDescription": "Máy in bị mờ, sọc đen, lem mực: so tờ in với tám kiểu vết. Nhạt đều thường là sắp hết mực, sọc đen dọc xem gạt và trống, vuốt tay lem thì xem giấy.",
+  "date": "2026-08-03",
+  "updated": "2026-12-27",
+  "image": "/anh/so-do-vet-loi-tren-giay.webp",
+  "imageAlt": "Tám tờ thông báo đánh số từ 1 tới 8: nhạt đều, sọc đen dọc, sọc trắng dọc, chấm lặp đều, đen hai mép, lem khi vuốt, nền xám, trắng trang",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy in bị mờ, sọc đen hay lem mực thì chính tờ in chỉ ra chỗ nên xem. Nhạt đều thường là sắp hết mực. Sọc đen chạy dọc thì nghĩ tới gạt mực và trống. Vuốt tay bị lem thì xem giấy và lô sấy.",
+    "Hình ở trên vẽ tám kiểu vết hay gặp. Tìm kiểu giống tờ in của anh chị, nhớ số của nó, rồi tra bảng bên dưới. Việc nào phải lấy hộp mực hay cụm trống ra thì tắt máy, chờ nguội đã."
+  ],
+  "tomTat": [
+    "In một trang từ chính máy in trước. Trang đó đẹp thì máy tốt, xem lại dây nối, tệp và cài đặt in.",
+    "Có sọc đen, có chấm lặp thì đừng đổ thêm mực, thêm mực không hết.",
+    "Chấm lặp lại đều thì lấy thước đo khoảng cách, thợ dựa vào đó đoán trục nào có vết.",
+    "Bảng này cho máy laser dùng bột mực. Máy in phun thì xem đầu phun."
+  ],
+  "sections": [
+    {
+      "heading": "In một trang từ máy in trước đã",
+      "paragraphs": [
+        "Brother dặn in trang thử trước khi nghĩ máy hỏng. Trang thử đẹp thì xem lại dây nối, rồi in một tệp khác. Cách in trang thử của mấy đời hay gặp có ở bài [máy in không nhận lệnh in](/may-in-khong-nhan-lenh-in).",
+        "Máy có mặt kính thì photo thêm một tờ. In đẹp mà photo có vệt là bẩn ở phần quét, hộp mực không sao. Máy photocopy ở văn phòng thì xem bài [photo bị sọc đen](/may-photocopy-bi-soc-den) hoặc [photo bị mờ](/may-photocopy-bi-mo)."
+      ]
+    },
+    {
+      "heading": "Máy in bị mờ, sọc đen, lem mực: tra theo số trên hình",
+      "table": {
+        "head": [
+          "Vết trên giấy",
+          "Hay gặp do",
+          "Thử trước"
+        ],
+        "rows": [
+          [
+            "1. Nhạt đều",
+            "Sắp hết mực, đang bật tiết kiệm mực",
+            "Tắt tiết kiệm mực, cầm ngang hộp mực lắc nhẹ, in lại"
+          ],
+          [
+            "2. Sọc đen dọc",
+            "Gạt mực mòn, trống xước, cụm trống bẩn",
+            "Máy Brother: kéo lẫy xanh lá trên cụm trống rồi đưa về chỗ cũ. Máy khác: gửi ảnh tờ in cho thợ"
+          ],
+          [
+            "3. Sọc trắng dọc",
+            "Mẩu giấy vướng cạnh hộp mực, mực sắp hết, trống mòn",
+            "Lấy hộp ra tìm mẩu giấy, lắc nhẹ, lắp lại"
+          ],
+          [
+            "4. Chấm lặp đều",
+            "Trống hoặc một trục có vết",
+            "Đo khoảng cách hai chấm"
+          ],
+          [
+            "5. Đen hai mép",
+            "Cụm trống bẩn",
+            "Máy Brother: kéo lẫy xanh lá rồi đưa về chỗ cũ"
+          ],
+          [
+            "6. Lem khi vuốt",
+            "Giấy ẩm, giấy dày, lô sấy chưa đủ nóng",
+            "Thay giấy khô, chọn đúng loại giấy lúc in"
+          ],
+          [
+            "7. Nền xám",
+            "Phòng nóng ẩm, để đậm quá, mực không hợp máy",
+            "Giảm độ đậm, thay giấy khô, in lại"
+          ],
+          [
+            "8. Trắng trang",
+            "Băng niêm chưa rút, hộp mực chưa khớp",
+            "Xem băng niêm còn trên hộp không, lắp lại hộp. Cách làm ở bài [máy in ra giấy trắng](/may-in-ra-giay-trang)"
+          ]
+        ]
+      },
+      "after": [
+        "Vết bắt đầu có ngay sau khi đổ mực thì hỏi lại nơi đổ trước. Mấy chỗ cần xem lúc đó nằm ở bài [đổ mực xong vẫn mờ](/do-muc-xong-in-van-mo)."
+      ]
+    },
+    {
+      "heading": "Sọc đen dọc: thêm mực không hết",
+      "paragraphs": [
+        "Sọc đen là mực thừa còn sót trên trống. Hộp liền như của Canon, HP có lưỡi gạt lo dọn chỗ đó. Lưỡi mẻ ở đâu thì sọc hiện ra ở đúng chỗ ấy, đổ đầy mực vẫn còn.",
+        "Máy Brother thì thử lẫy xanh lá trên cụm trống trước. Để lẫy lệch khỏi chỗ cũ là bản in có thể ra một sọc dọc, dù mực và trống đều tốt.",
+        "Thử rồi mà sọc vẫn nằm đúng một chỗ thì phải thay một món trong hộp. Chọn món nào thì xem bài [thay trống, thay gạt hay thay hộp mực](/thay-trong-gat-hay-thay-hop-muc)."
+      ]
+    },
+    {
+      "heading": "Chấm lặp đều: lấy thước đo",
+      "paragraphs": [
+        "Trống và các trục đều tròn. Có vết ở đâu thì cứ quay hết một vòng, chỗ đó in xuống giấy một dấu. Đo từ chấm này tới chấm kế tiếp, dọc theo chiều giấy chạy, ghi lại số mm.",
+        "Trên Brother DCP-L2520D, hai dấu cách nhau 94 mm là vết trên trống. Có khi chỉ là keo từ tờ nhãn dán dính vào. Brother bảo in 10 tới 15 tờ giấy trắng trước, không hết thì lau trống, lau không hết mới thay. Muốn lau thì tắt máy, chờ nguội rồi rút cụm trống ra, lau thật nhẹ bằng tăm bông khô. Không quen tay thì để thợ, xước là phải thay trống.",
+        "Đời máy khác thì con số khác. Nhắn số đo kèm ảnh tem máy, thợ lần ra được trục nào."
+      ]
+    },
+    {
+      "heading": "Đen hai mép: kéo lẫy xanh lá",
+      "paragraphs": [
+        "Kiểu này tiệm đã gặp ở máy Brother. Tắt máy, chờ nguội rồi rút cụm trống ra. Nắm lẫy xanh lá kéo qua lại vài lần để gạt bụi khỏi sợi dây corona chạy dọc bên trong. Kéo xong đưa lẫy về đúng chỗ cũ, để lệch là bản in lại ra sọc dọc."
+      ],
+      "image": {
+        "src": "/anh/hop-muc-va-cum-trong-may-in.webp",
+        "alt": "Cụm trống đen lắp hộp mực xám của máy in Brother DCP-L2520D, lẫy xanh lá có mũi tên nằm ở góc dưới bên phải",
+        "caption": "Cụm trống Brother DCP-L2520D. Mũi tên trên lẫy xanh lá phải thẳng với mũi tên trên vỏ đen ngay cạnh nó."
+      },
+      "after": [
+        "Làm hai lượt vẫn đen mép thì nhắn thợ, có khi cụm trống đã tới lúc thay."
+      ]
+    },
+    {
+      "heading": "Vuốt tay bị lem: đổi giấy trước",
+      "paragraphs": [
+        "Lô sấy nung cho bột mực chảy ra, bám vào giấy. Giấy ẩm hoặc dày quá thì nung không tới, mực nằm hờ trên mặt.",
+        "Lô sấy rất nóng sau khi in, đừng chạm vào và đừng tự tháo. Có mùi khét hay có khói thì rút điện ngay."
+      ],
+      "bullets": [
+        "Thay bằng xấp giấy khô mới bóc, in lại một tờ.",
+        "In giấy dày, giấy bìa: mở cài đặt in, tìm mục \"Media Type\", chọn loại giấy dày.",
+        "Brother DCP-L2520D: chờ máy nguội, mở nắp sau, gạt hai cần xanh lên hết cỡ rồi đóng nắp lại. Hai cần này chỉ hạ xuống lúc in phong bì.",
+        "Máy Brother còn có mục \"Improve Toner Fixing\" trong cài đặt in, bật lên cho mực bám chắc hơn."
+      ],
+      "after": [
+        "Vẫn lem thì đừng in cả tập. Bột mực rời dính vào các trục, những tờ sau cũng bẩn theo."
+      ]
+    },
+    {
+      "heading": "Vết không có trong hình",
+      "bullets": [
+        "Mờ một bên: mực hay dồn về một đầu hộp. Cầm ngang hộp lắc nhẹ, lắp lại, in thử.",
+        "Đen kín cả trang: rút hộp ra lắp lại, máy Brother thì kéo luôn lẫy xanh lá rồi đưa về chỗ cũ. Vẫn đen thì ngừng in, trống có thể đã hỏng.",
+        "Chấm đen lấm tấm, lưng giấy cũng bẩn: Canon LBP2900 có chế độ tự lau lô sấy. Đặt một tờ A4 trắng vào khay, mở \"Printer Status Window\", vào \"Options\" > \"Cleaning\", chờ chừng ba phút, đừng ngắt giữa chừng.",
+        "Sọc đen ngang: dây corona hoặc mặt trống bẩn.",
+        "Sọc trắng ngang: máy lâu không dùng thì in vài tờ giấy trắng, có khi tự hết.",
+        "Bóng chữ lặp lại mờ mờ: xem đã chọn đúng loại giấy chưa. Vẫn còn thì nghi trống hoặc lô sấy.",
+        "Giấy nhăn, giấy quăn: lật xấp giấy trong khay, xoay ngược đầu đuôi. Giấy nằm trong khay lâu ngày thì thay xấp mới."
+      ]
+    },
+    {
+      "heading": "Chụp tờ in gửi thợ",
+      "paragraphs": [
+        "Đặt tờ in phẳng trên bàn, chỗ sáng đều, chụp thẳng từ trên xuống cho thấy cả tờ. Chụp thêm một tấm gần chỗ có vết. Tờ lỗi cứ giữ lại, đừng vò.",
+        "Gửi Zalo 0966.228.133 kèm ảnh tem máy. Nhắn thêm vết có từ hôm nào, trước đó vừa đổ mực hay thay gì. Tiệm nhận [sửa máy in tại An Dương](/sua-may-in-an-duong), An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Vừa đổ mực mà bản in vẫn mờ thì sao?",
+      "answer": "Khoan đổ thêm. Hộp chưa khớp, băng niêm còn sót hay máy đang bật tiết kiệm mực đều ra chữ nhạt, xem lần lượt theo bài [đổ mực xong vẫn mờ](/do-muc-xong-in-van-mo)."
+    },
+    {
+      "question": "Sọc đen có tự hết không?",
+      "answer": "Bụi bám nhẹ thì in vài tờ có thể nhạt đi. Sọc nằm đúng một chỗ trên mọi tờ thì không tự hết, in nhiều có khi còn đậm thêm."
+    },
+    {
+      "question": "Photo bằng khay kéo giấy thì có vệt, đặt lên kính lại đẹp?",
+      "answer": "Lau dải kính hẹp nằm cạnh mặt kính lớn, dùng khăn mềm khô không xơ. Giấy kéo qua khay trên được đọc ở dải kính đó, dính một chấm bẩn là ra vệt dài suốt trang."
+    },
+    {
+      "question": "Bản in bị lem mà đang cần gấp thì in tiếp được không?",
+      "answer": "Vài tờ thì được, cầm nhẹ và đừng xếp chồng lên nhau. In cả tập thì mực dính vào trục, dọn mất công hơn."
+    },
+    {
+      "question": "Máy in phun bị sọc, nhạt màu có tra bảng này được không?",
+      "answer": "Không, máy phun không có trống hay lô sấy. In mẫu kiểm tra đầu phun trước, vạch đứt chỗ nào là tia mực chỗ đó đang tắc."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-in-an-duong",
+    "label": "Trang sửa máy in tại An Dương"
+  },
+  "lienQuan": [
+    "do-muc-xong-in-van-mo",
+    "thay-trong-gat-hay-thay-hop-muc",
+    "may-in-ra-giay-trang"
+  ],
+  "nguon": [
+    {
+      "ten": "Brother DCP-L2520D: bảng lỗi bản in và cách xử lý",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-EEC1EE16-C8ED-4BC3-B3C4-27B0AACF0D44_510.html"
+    },
+    {
+      "ten": "Brother HL-B2080DW: cải thiện chất lượng in (bản tiếng Việt)",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hlb2080dw/vnm/html/GUID-EEC1EE16-C8ED-4BC3-B3C4-27B0AACF0D44_44.html"
+    },
+    {
+      "ten": "Brother DCP-L2520D: vệ sinh dây corona bằng lẫy xanh lá",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-F406D846-93AB-4C32-ABE0-C31497BAAAE0_525.html"
+    },
+    {
+      "ten": "Brother DCP-L2520D: chấm lặp cách 94 mm, lau mặt trống",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-2C9FB259-6CCB-4E3A-9957-2D2B68EFD062_526.html"
+    },
+    {
+      "ten": "Brother: sọc đen dọc trang, lau dải kính quét",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=dcpl2520d_as&faqid=faq00000006_029"
+    },
+    {
+      "ten": "Canon LBP2900, sách hướng dẫn: vệ sinh máy, bản in lỗi (PDF)",
+      "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF"
+    }
+  ]
+}

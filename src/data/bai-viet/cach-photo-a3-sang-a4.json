@@ -1,0 +1,297 @@
+{
+  "slug": "cach-photo-a3-sang-a4",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Cách photo A3 sang A4, A4 sang A3 trên máy Ricoh và Toshiba",
+  "excerpt": "Bảng tỉ lệ thu phóng, nút nằm ở đâu trên Ricoh, Toshiba, Canon, Sharp, Fujifilm, và vì sao để giấy A3 vào khay mà máy vẫn ra A4.",
+  "metaTitle": "Cách photo A3 sang A4: 71%, A4 sang A3: 141%, bấm nút nào",
+  "metaDescription": "Photo A3 sang A4 bấm 71%, A4 sang A3 bấm 141%, khay giấy để tự chọn. Quên số thì bấm \"Fit to Paper Size\" hoặc \"Auto Reduce / Enlarge\", chọn khay, máy tự tính.",
+  "date": "2026-12-27",
+  "image": "/anh/so-do-ti-le-a3-a4.webp",
+  "imageAlt": "Hình vẽ ba tờ A3, A4, A5 đúng tỉ lệ, mũi tên ghi thu nhỏ 71%, 71%, 50% và phóng to 141%, 141%, 200%",
+  "imageCaption": "Ba khổ giấy vẽ đúng tỉ lệ với nhau. Mũi tên đỏ là thu nhỏ, mũi tên nâu là phóng to.",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Để photo A3 sang A4 trên máy Ricoh, úp tờ A3 lên mặt kính, chọn tỉ lệ 71%, để mục chọn giấy ở \"Auto\" rồi bấm \"Start\". Chiều ngược lại, A4 sang A3, thì chọn 141%. Máy tự tìm khay hợp khổ, tự xoay hình theo chiều giấy.",
+    "Không nhớ số, hoặc muốn tự tay chọn khay, thì bấm nút tự vừa khổ giấy, máy tự tính tỉ lệ. Nút đó trên Ricoh dòng IM ghi \"Fit to Paper Size\", đời MP ghi \"Auto Reduce / Enlarge\". Toshiba ghi \"AMS\", Canon và Fujifilm ghi \"Auto\", Sharp ghi \"Auto Image\"."
+  ],
+  "tomTat": [
+    "Thu xuống một khổ là 71%, phóng lên một khổ là 141%. A4 với A5 cũng hai số ấy.",
+    "Fujifilm, Sharp ghi 70% cho A3 về A4, vẫn là đúng nút đó.",
+    "Đã bấm thẳng 71% hay 141% mà lại tự chọn khay thì Ricoh không xoay hình. Giấy nằm khác chiều bản gốc là mất một phần chữ.",
+    "Để giấy A3 mà máy vẫn ra A4 thì khai lại khổ giấy của khay đó trên màn hình máy."
+  ],
+  "sections": [
+    {
+      "heading": "Photo A3 sang A4 là bao nhiêu phần trăm",
+      "paragraphs": [
+        "Tỉ lệ tính theo cạnh tờ giấy, không theo diện tích. Tờ A3 bằng hai tờ A4 ghép lại, nhưng mỗi cạnh chỉ dài gấp 1,41 lần, nên thu về là 71% chứ không phải 50%. Bấm 50% thì hình chỉ còn bằng tờ A5."
+      ],
+      "table": {
+        "head": [
+          "Hai khổ giấy",
+          "Thu nhỏ",
+          "Phóng to"
+        ],
+        "rows": [
+          [
+            "A3 và A4",
+            "71%",
+            "141%"
+          ],
+          [
+            "A4 và A5",
+            "71%",
+            "141%"
+          ],
+          [
+            "A3 và A5",
+            "50%",
+            "200%"
+          ],
+          [
+            "B4 và A4",
+            "82%",
+            "122%"
+          ]
+        ]
+      },
+      "after": [
+        "Bản gốc khổ lạ thì tự tính: lấy chiều rộng tờ giấy ra chia cho chiều rộng bản gốc rồi nhân 100. Tờ gốc rộng 25 cm, giấy A4 rộng 21 cm thì bấm 84%. Tính cả chiều cao nữa, lấy số nhỏ hơn thì không mất chữ. Máy Ricoh cho gõ từ 25% tới 400%."
+      ]
+    },
+    {
+      "heading": "Cách photo A3 sang A4 trên máy Ricoh",
+      "paragraphs": [
+        "Bấm \"Reset\" để xóa tỉ lệ người trước còn để lại. Bản gốc úp mặt chữ xuống kính, sát góc có dấu mũi tên. Tên nút và chỗ của nút có thể khác theo đời máy và ngôn ngữ đang chọn."
+      ],
+      "image": {
+        "src": "/anh/so-do-man-hinh-copier-ricoh.webp",
+        "alt": "Màn hình photo của máy Ricoh vẽ lại: trên cùng là hàng khay giấy, bên dưới có hàng nút thu phóng gồm giữ nguyên, tự vừa khổ, A3 về A4, A4 lên A3",
+        "caption": "Màn \"Copier (Classic)\": khay giấy ở hàng trên cùng, thu phóng ở hàng đánh số 4. Hình vẽ giản lược, chỗ của nút tùy đời máy."
+      },
+      "sub": [
+        {
+          "heading": "Dòng IM 2500 tới IM 6000",
+          "steps": [
+            {
+              "title": "Bấm \"Copy\", rồi \"Copy Ratio\"",
+              "text": "\"Copy Ratio\" là tỉ lệ, trên nút đang ghi 100%."
+            },
+            {
+              "title": "Bấm \"Fit to Paper Size\"",
+              "text": "Nghĩa là tự vừa khổ giấy, khỏi nhớ số. Danh sách ấy có sẵn cả \"71%\" và \"141%\", số khác thì bấm \"Others\" rồi gõ."
+            },
+            {
+              "title": "Chọn khay giấy ra",
+              "text": "Thu thì khay A4, phóng thì khay A3. Khay A4 đứng hay ngang đều được, máy tự xoay hình. Đã bấm thẳng \"71%\" hay \"141%\" thì bỏ qua bước này, để \"Paper Select\" (chọn giấy) ở \"Auto\"."
+            },
+            {
+              "title": "Bấm \"Start\"",
+              "text": "Ra thử một tờ, xem đủ chữ bốn mép rồi hãy chạy nhiều."
+            }
+          ],
+          "after": [
+            "Giấy cắt lẻ hay trang sách thì máy có thể không nhận ra khổ, khi đó khai ở \"Original Size\" (khổ bản gốc). Đang bật dập ghim, đục lỗ thì máy có thể không xoay hình."
+          ]
+        },
+        {
+          "heading": "Đời MP 2555 tới MP 6055",
+          "paragraphs": [
+            "Màn \"Copier (Classic)\" có sẵn hai nút ghi khổ giấy: A3 về A4 và A4 lên A3, giữa hai khổ là hình mũi tên. Bấm \"Auto Paper Select\" (tự chọn giấy) cho ô này sáng lên, bấm nút cần dùng, rồi bấm \"Start\". MP 2553 tới 3353, MP 2554 tới 6054 cũng bày mấy nút này ngay màn hình photo đầu tiên.",
+            "Muốn tự chọn khay thì chọn khay rồi bấm \"Auto Reduce / Enlarge\" (tự thu phóng). Bấm xong đừng đụng vào nút tỉ lệ nào nữa, đụng vào là máy bỏ chế độ này và thôi xoay hình.",
+            "Màn \"Copy\" thì bấm ô \"Reduce/Enlarge\" đang ghi 100% rồi chọn tỉ lệ, ô \"Select Tray\" (chọn khay) để ở \"Auto\"."
+          ],
+          "image": {
+            "src": "/anh/man-hinh-copier-may-photocopy-ricoh.webp",
+            "alt": "Màn hình Copier (Classic) trên máy photocopy Ricoh, hàng giữa có ô Full Size, Auto Reduce / Enlarge, ô A3 về A4, ô A4 lên A3 và số 100%",
+            "caption": "Máy trong ảnh đang chọn thẳng khay 1. Bấm \"Auto Paper Select\" ở bên trái cho sáng lên, rồi mới bấm ô A3 về A4 ở hàng dưới."
+          }
+        },
+        {
+          "heading": "Màn cũ: MP 6001, 6002, 7502",
+          "paragraphs": [
+            "Hai nút khổ giấy, \"Auto Paper Select\" và \"Auto Reduce / Enlarge\" nằm ngay màn hình photo đầu tiên, bấm như màn \"Copier (Classic)\" ở trên. Cần tỉ lệ khác thì bấm \"Reduce / Enlarge\", chọn số, rồi \"OK\".",
+            "MP 6001 lấy giấy ở khay tay (Bypass, khay gập bên hông máy) thì không tự tính được: chọn thẳng tỉ lệ, đặt giấy cùng chiều bản gốc. Phím xóa cài đặt trên máy này ghi \"Clear Modes\"."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Máy Toshiba, Canon, Sharp, Fujifilm bấm nút nào",
+      "paragraphs": [
+        "Mỗi máy có hai cách, để máy tự tính hoặc chọn thẳng tỉ lệ. Trước khi bấm \"Start\" thì nhìn lại khay giấy ra, đúng khổ rồi hãy bấm. Tên nút lấy theo sách hướng dẫn của hãng."
+      ],
+      "table": {
+        "head": [
+          "Máy",
+          "Máy tự tính",
+          "Chọn thẳng số hoặc khổ"
+        ],
+        "rows": [
+          [
+            "Toshiba e-STUDIO2329A, 2829A",
+            "\"COPY\" > \"ZOOM\" > \"AMS\" > \"OK\"",
+            "\"COPY\" > \"ZOOM\" > \"FIXED ZOOM\" > 71% hoặc 141% > \"OK\""
+          ],
+          [
+            "Toshiba e-STUDIO2018A tới 5018A",
+            "\"Zoom\" > khổ giấy ra > \"AMS\" > \"OK\"",
+            "\"Zoom\" > khổ bản gốc > khổ giấy ra > \"OK\""
+          ],
+          [
+            "Canon iR 2520, 2525, 2530",
+            "\"Paper Select\" > khổ giấy ra > \"Done\" > \"Copy Ratio\" > \"Auto\" > \"Done\"",
+            "\"Copy Ratio\" > tỉ lệ > \"Done\""
+          ],
+          [
+            "Canon iR-ADV C3525i III, C3530i III",
+            "\"Select Paper\" > giấy ra > \"OK\" > \"Copy Ratio\" > \"Auto\" > \"OK\"",
+            "\"Copy Ratio\" > tỉ lệ > \"OK\""
+          ],
+          [
+            "Sharp BP-70M65, BP-70C65",
+            "Chọn khay > \"Copy Ratio\" > \"Auto Image\"",
+            "\"Copy Ratio\" > khổ bản gốc > khổ giấy ra > \"OK\""
+          ],
+          [
+            "Fujifilm Apeos 4570, 5570",
+            "\"Copy\" > \"Reduce/Enlarge\" > \"Auto\" > chọn khay ở \"Paper Supply\"",
+            "\"Copy\" > \"Reduce/Enlarge\" > 70% hoặc 141% > chọn khay ở \"Paper Supply\""
+          ]
+        ]
+      },
+      "after": [
+        "\"AMS\" trên Toshiba là chế độ tự chọn tỉ lệ. Dòng e-STUDIO2018A tới 5018A thì chọn xong mới đặt bản gốc, máy hiện \"Change direction of original\" là bảo xoay bản gốc lại. Phóng A4 lên A3 thì đặt tờ A4 nằm ngang trên kính, sách Canon và sách dòng Toshiba này đều dặn vậy."
+      ]
+    },
+    {
+      "heading": "Photo ra lệch, mất chữ ở mép",
+      "paragraphs": [
+        "Xem lại chỗ đặt bản gốc trước, rồi mới chỉnh tỉ lệ."
+      ],
+      "bullets": [
+        "Bản gốc chưa sát góc: Ricoh thu phóng tính từ góc trên bên trái mặt kính, tờ giấy nằm lệch thì hình ra cũng lệch.",
+        "Bản gốc với giấy ra khác chiều: Ricoh chỉ xoay hình khi để máy tự chọn giấy hoặc bấm nút tự vừa khổ. Toshiba 2329A, 2829A mà bản gốc đứng, giấy ra nằm ngang thì dùng \"AMS\".",
+        "Chữ nằm sát mép quá: máy photo nào cũng chừa vài mm quanh tờ giấy không in tới."
+      ],
+      "after": [
+        "Chữ sát mép thì thu nhỏ thêm một chút. Photo cùng khổ, Ricoh có \"Create Margin\" thu còn 93% và đặt vào giữa tờ, Canon iR-ADV có \"Fit to Page\". Thu A3 về A4 thì gõ số nhỏ hơn 71%, chẳng hạn 69%, rồi thử nhích bản gốc ra khỏi góc vài mm cho hình vào giữa. Sharp có sẵn nút \"Slightly Reduce\" bớt thêm 3%.",
+        "Tờ ra có viền đen ở mép là chuyện khác, tiệm viết riêng ở bài [máy photocopy bị đen](/may-photocopy-bi-den)."
+      ]
+    },
+    {
+      "heading": "Để giấy A3 mà máy vẫn ra A4",
+      "paragraphs": [
+        "Chuyện này xảy ra ngay trên máy MP 7502 của tiệm. Giấy A3 nằm trong khay 3 mà bản in cứ ra A4, vì khay đó chưa được khai là A3. Vào chỗ khai giấy, đổi \"Tray 3\" thành \"A3\", máy in một mạch hết xấp A3 hai mặt.",
+        "Bỏ giấy khổ khác vào khay nào thì vào xem lại khay đó, đường vào ở bảng dưới. Đang để \"Auto Detect\" (tự nhận khổ) mà máy nhận nhầm thì chọn thẳng khổ giấy."
+      ],
+      "image": {
+        "src": "/anh/may-photocopy-ricoh-bon-khay.webp",
+        "alt": "Máy photocopy Ricoh MP 6054 nhìn từ phía trước, bốn ngăn kéo giấy có ghi số từ 1 tới 4",
+        "caption": "Số khay ghi trên mặt ngăn kéo, khai trên màn hình đúng số của ngăn vừa bỏ giấy."
+      },
+      "table": {
+        "head": [
+          "Máy Ricoh",
+          "Chỗ khai khổ giấy của khay"
+        ],
+        "rows": [
+          [
+            "IM 2500 tới IM 6000",
+            "\"Settings\" > \"Tray/Paper Settings\" > \"Paper Size/Paper Type\" > chọn khay > \"Paper Size\""
+          ],
+          [
+            "MP 2555 tới MP 6055",
+            "Vuốt màn hình chính sang trái, bấm \"User Tools\" > \"Tray Paper Settings\" > chọn khay > khổ giấy > \"OK\""
+          ],
+          [
+            "MP 6002, 7502",
+            "Phím \"User Tools/Counter\" > \"Tray Paper Settings\" > chọn khay > khổ giấy > \"OK\""
+          ],
+          [
+            "MP 6001",
+            "Phím \"User Tools/Counter\" > \"System Settings\" > thẻ \"Tray Paper Settings\" > \"Tray Paper Size\" của khay > khổ giấy > \"OK\""
+          ]
+        ]
+      },
+      "after": [
+        "Khay có hình ổ khóa bên cạnh (màn cũ là hình cái chìa) thì máy không tự lấy giấy ở đó, phải bấm chọn tay. Khay 1 của MP 6001, 6002, 7502 và khay sức chứa lớn (LCT) để cố định khổ A4, muốn đổi khổ phải gọi thợ.",
+        "Khay tay cũng phải khai đúng. Đang khai A3 mà đặt tờ A4 nằm ngang thì giấy bị kéo lệch rồi kẹt, cách gỡ có ở bài [máy photocopy báo kẹt giấy](/may-photocopy-bao-ket-giay)."
+      ]
+    },
+    {
+      "heading": "In A3 từ máy tính phải chọn khổ A3 trong hộp in",
+      "paragraphs": [
+        "Bỏ giấy A3 vào khay chưa đủ, trên máy tính cũng phải chọn A3. Tên các mục dưới đây theo driver (phần mềm điều khiển máy in) của Ricoh dòng IM, driver khác ghi hơi khác."
+      ],
+      "steps": [
+        {
+          "title": "Mở \"Printer Properties\"",
+          "text": "Bấm in, chọn tên máy photo rồi mở mục này."
+        },
+        {
+          "title": "Xem \"Document Size\"",
+          "text": "Đây là khổ của tệp. Tệp dàn trang A4 thì để A4, tệp A3 thì để A3."
+        },
+        {
+          "title": "Đổi \"Print On\" thành A3",
+          "text": "Đây là khổ giấy in ra. Mục \"Input Tray\" chọn khay có giấy A3, để \"Auto Tray Select\" thì máy tự tìm khay đã khai A3."
+        },
+        {
+          "title": "Bấm \"OK\" rồi in",
+          "text": "Tệp A4 muốn in to ra A3 thì trước khi bấm \"OK\", vào thẻ \"Layout/Edit\", mục \"Reduce/Enlarge\", chọn \"Fit to Paper Size\"."
+        }
+      ],
+      "after": [
+        "Máy tính chưa thấy máy photo thì xem bài [cài máy photocopy in qua mạng](/cai-may-photocopy-in-qua-mang).",
+        "Khai cả hai bên rồi mà giấy vẫn ra sai khổ thì chụp màn hình khay giấy và hộp in, gửi Zalo 0966.228.133 cho tiệm xem. Cần người tới tận máy thì tiệm đi [sửa máy photocopy](/sua-may-photocopy-an-duong) trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Có cả xấp A3 thì cho chạy qua khay nạp được không?",
+      "answer": "Được, xếp xấp giấy nằm ngang, mặt chữ quay lên, gỡ hết ghim. Tờ nào nhàu, rách thì photo riêng trên mặt kính."
+    },
+    {
+      "question": "Máy chỉ in khổ A4 thì photo tờ A3 thế nào?",
+      "answer": "Mặt kính máy đó không đủ chỗ cho cả tờ A3, phải quét từng nửa rồi ghép lại trên máy tính. Cần nguyên cả tờ thì photo trên máy khổ A3."
+    },
+    {
+      "question": "Photo A4 lên A3 có bị mờ không?",
+      "answer": "Chữ to ra nên nét có thể kém gọn, chấm bẩn trên bản gốc cũng to theo. Còn tệp trên máy tính thì in thẳng ra A3 sẽ nét hơn."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Trang sửa máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "cach-dung-may-photocopy-ricoh",
+    "photo-can-cuoc-hai-mat-mot-to",
+    "may-photocopy-bao-ket-giay"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Making Enlarged or Reduced Copies",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/copy/int/ratio.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: bảng tỉ lệ thu phóng có sẵn",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/copy/int/0172.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: khai khổ giấy trong khay",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/netsys/int/paper.htm"
+    },
+    {
+      "ten": "Toshiba e-STUDIO2329A, 2829A: sách hướng dẫn, trang 44 tới 47 (PDF)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/19153/eS2829A_OM_EN_0001.pdf"
+    },
+    {
+      "ten": "Canon iR-ADV C3525i III, C3530i III: Enlarging or Reducing Copies",
+      "url": "https://oip.manual.canon/USRMA-3763-zz-CS-3500-enUS/contents/devu-copy-basicope.html"
+    }
+  ]
+}

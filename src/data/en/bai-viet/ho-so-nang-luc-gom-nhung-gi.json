@@ -1,0 +1,232 @@
+{
+  "slug": "ho-so-nang-luc-gom-nhung-gi",
+  "duongDan": "what-goes-in-a-company-profile",
+  "linhVuc": "ho-so-nang-luc",
+  "category": "Company profiles",
+  "title": "What goes in a company profile: sections, page count and paperwork",
+  "excerpt": "Eleven sections in the order readers need them, with what to write and which papers to collect for each. Includes a checklist to copy and send to your designer.",
+  "metaTitle": "What goes in a company profile: 11 sections and paperwork",
+  "metaDescription": "A company profile has a cover, letter, intro, services, org chart, staff, equipment, process, projects, legal papers and contacts. Eight pages suit a new firm.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-muc-luc-ho-so-nang-luc-en.webp",
+  "imageAlt": "Twelve miniature company profile pages, each labelled with its section, from the cover, opening letter and introduction to legal documents and contact details",
+  "imagePosition": "center 51%",
+  "readingTime": "7 min read",
+  "intro": [
+    "A company profile (hồ sơ năng lực in Vietnamese) usually has eleven sections: cover, opening letter, introduction, services, organisation chart, staff, equipment, process, completed projects, legal documents and contact details. The drawing at the top of this page sets them out on twelve pages, with two of those for projects. That is how we usually arrange them. It isn't a required format.",
+    "If this is the first one you've been asked to put together, don't start writing yet. Collect the papers and photos listed in the table below, and write only when you have them all. It saves a lot of rewriting."
+  ],
+  "tomTat": [
+    "The first pages say what the company does, the middle pages prove it, and the licences go near the end.",
+    "If the booklet is stapled through the fold, the page count must be a multiple of 4, cover included.",
+    "Eight pages are enough for a new company, with one or two real jobs described in detail.",
+    "Don't print a figure until you have papers or records to back it up."
+  ],
+  "sections": [
+    {
+      "heading": "Company profile sections and the papers each one needs",
+      "paragraphs": [
+        "The table follows the order of the drawing, with the Vietnamese name of each section in brackets. “What to send” lists the papers and photos to collect."
+      ],
+      "table": {
+        "head": [
+          "Section",
+          "What to write",
+          "What to send"
+        ],
+        "rows": [
+          [
+            "Cover (bìa)",
+            "Full company name, line of business, year, and one photo that shows the work you do",
+            "Original logo file, photos of the workshop, vehicles or a project"
+          ],
+          [
+            "Opening letter (thư ngỏ)",
+            "Half a page: what the company does and what size of job it takes on",
+            "Name and job title of the person signing"
+          ],
+          [
+            "Introduction (giới thiệu)",
+            "Two short paragraphs and a few headline figures",
+            "Year founded, number of staff, machines and completed jobs"
+          ],
+          [
+            "Services (lĩnh vực hoạt động)",
+            "A few lines on each service, with specifications",
+            "List of the work you take on and the largest size you have done"
+          ],
+          [
+            "Organisation chart (sơ đồ tổ chức)",
+            "Which departments there are and who runs each one",
+            "List of departments, teams and job titles"
+          ],
+          [
+            "Staff (nhân sự)",
+            "Number of people in each trade, and a few key people",
+            "Staff list, degrees, certificates"
+          ],
+          [
+            "Equipment (thiết bị)",
+            "Grouped by type: machine name, quantity, size",
+            "List of machines and vehicles, with real photos"
+          ],
+          [
+            "Process (quy trình)",
+            "From taking the job to handing it over, and who looks after each step",
+            "The steps your company actually follows"
+          ],
+          [
+            "Completed projects (dự án)",
+            "Name of the job, quantities, year finished, photos",
+            "Contracts, photos, and acceptance reports (biên bản nghiệm thu), the papers signed when the client accepts the work"
+          ],
+          [
+            "Legal documents (pháp lý)",
+            "Copies of the documents, clear enough to read",
+            "Business registration, licences, certificates"
+          ],
+          [
+            "Contact details (liên hệ)",
+            "Address, phone number, and who handles new work",
+            "Your current phone number, email, and a QR code if you have one"
+          ]
+        ]
+      },
+      "after": [
+        "A small crew of tradespeople or a shop can leave out the opening letter and the organisation chart. If you have nothing to say in a section, drop it completely. Don't leave a page with two lines on it."
+      ]
+    },
+    {
+      "heading": "What order to put the pages in",
+      "paragraphs": [
+        "People usually leaf through the first few pages before they decide whether to read on. Those pages have to answer what they most want to know: what work the company does, on what scale, and where. Staff, machines and projects are the proof. Licences go near the end, for anyone who needs to check them.",
+        "You can change this order to suit your strengths. If your workshop has good machines but few projects, move the equipment page up to come straight after services. If your crew has plenty of good site photos, put the projects page ahead of staff."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/3.webp",
+        "alt": "Introduction page of a sample profile for a foundation contractor: a large headline, two short paragraphs, a photo of three engineers studying a drawing, and a band with four figures",
+        "caption": "The introduction page from our sample set. The headline means “Fifteen years standing under every structure”. The company name and figures are examples."
+      },
+      "after": [
+        "On that sample page, a small line under the four figures says which month they run to. Put one in your own profile too, because a printed copy is usually still in use the following year."
+      ]
+    },
+    {
+      "heading": "How many pages a company profile needs",
+      "paragraphs": [
+        "The binding decides the page count. When a booklet is stapled through the fold, each sheet folds into four pages, so the total has to be a multiple of 4, cover included. With a glued spine or spiral binding, any even number will do."
+      ],
+      "table": {
+        "head": [
+          "Page count",
+          "Who it suits",
+          "What goes in"
+        ],
+        "rows": [
+          [
+            "8 pages",
+            "A new company, a small crew of tradespeople, a shop",
+            "Cover, introduction, services, staff and equipment, process, completed jobs, legal documents, contact details"
+          ],
+          [
+            "12 pages",
+            "A company with a few projects behind it",
+            "As in the drawing at the top of this page"
+          ],
+          [
+            "16 or 20 pages",
+            "A company with many projects and machines",
+            "The same twelve pages, plus more projects and equipment"
+          ]
+        ]
+      },
+      "after": [
+        "Don't pad it out to make it thicker. Every extra page adds to the design and printing cost, and people skip a page that has nothing new on it. Long lists, such as machines or contracts, are better as an appendix or a separate file."
+      ]
+    },
+    {
+      "heading": "What to write when you have few projects",
+      "paragraphs": [
+        "If you have finished a job and have the quantities, dates and photos for it, give it a whole page. You can copy the sample at the end of this section and put your own job in its place. The sample is in Vietnamese, and the English below it is for you to check what it says."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/4.webp",
+        "alt": "Services page of a sample profile for a foundation contractor: a photo of a drill on the left, four services with specifications, and a panel listing the main equipment at the bottom",
+        "caption": "Our sample page, with example figures. It lists four services, from soil-cement piles to site infrastructure. No project is mentioned, yet you can still tell what the company is able to do."
+      },
+      "bullets": [
+        "Go into detail on the staff, equipment and process pages, because the projects section is still thin.",
+        "If the owner or the workers gained experience with a previous employer, call it personal experience. Don't list it as a company project.",
+        "Mark unfinished work as “in progress” (đang thi công) and give the month it started.",
+        "If nobody has agreed to be named yet, leave out the “Partners” (Đối tác) page."
+      ],
+      "sub": [
+        {
+          "heading": "Sample page for a completed job (example figures)",
+          "mau": [
+            "Việc: sơn lại khung và vách nhà xưởng, làm thầu phụ.\nKhối lượng: 1.200 m².\nThời gian: 12 ngày, tháng 8/2026.\nNgười làm: tám thợ, một giám sát.\nGiấy tờ: hợp đồng, biên bản nghiệm thu.\nẢnh: trước khi làm, đang làm, ngày bàn giao."
+          ],
+          "mauNghia": [
+            "Job: repainting the frame and walls of a factory building, as a subcontractor.\nQuantity: 1,200 m².\nTime: 12 days, August 2026.\nCrew: eight workers, one supervisor.\nPapers: contract, acceptance report.\nPhotos: before, during, and on the day of handover."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Common mistakes when you do it yourself",
+      "bullets": [
+        "Claiming a whole project when you did only part of it. State the part that was yours and nothing more.",
+        "Using pictures from the internet, the handshake or globe kind. Real photos of your workshop, your vehicles and people at work are better, even if they were only taken on a phone.",
+        "Enlarging photos that have already been compressed by Facebook or by Zalo, Vietnam's most used messaging app. A photo that fills an A4 page needs at least 2,500 pixels on its long side, so ask for the original.",
+        "Filling a page with text that all looks the same. Choose one thing on each page for people to remember, set it large, and cut down the rest.",
+        "Heading a page with nothing but “Staff”. A line that says something works better, for example “Eight welders, steel frames up to 12 m high”.",
+        "Writing 30 people on the introduction page when the organisation chart adds up to 27. Before you print, check that the number of people, the number of machines and the founding year agree on every page.",
+        "Putting text or a logo right at the edge, where trimming cuts it off. Move it in by at least 12 mm. A picture that runs to the edge of the page needs 3 mm extra on every side."
+      ]
+    },
+    {
+      "heading": "Company profile checklist to send to your designer",
+      "paragraphs": [
+        "Copy it into Zalo, fill in what you can and send it as it is. Where you have nothing yet, write “not yet” so that the designer knows to ask."
+      ],
+      "after": [
+        "To see what finished pages look like, open the [construction company profile sample](/mau-ho-so-nang-luc-cong-ty-hai-phong) (a foundation contractor) or [the one for a transport company](/mau-ho-so-nang-luc-cong-ty-van-tai). If you need it for bidding, read [company profiles for tenders](/ho-so-nang-luc-du-thau) as well.",
+        "Our shop is in An Duong. We do [company profile design in Hai Phong](/thiet-ke-ho-so-nang-luc), colour printing and binding for companies anywhere in the city. Send the checklist on Zalo to 0966.228.133, and we'll read it and tell you how many pages to plan for."
+      ],
+      "mau": [
+        "Full company name, short name, tax code, address:\nPhone, email, person who handles new work:\nWork we take on, and the largest size we have done:\nNumber of people (office, technical, workers):\nMachines and vehicles (name, quantity, owned or rented):\nCompleted jobs (name, place, quantities, month finished, main contractor or subcontractor):\nClients not to be named:\nPapers attached (business registration, licences, certificates):\nPhotos attached, sent as files so they aren't compressed (workshop, vehicles, people at work, projects):\nLogo (original file, or only a picture of it):\nWhat it is for (meeting clients, pitching for work, or going in with a bid):\nNumber of copies to print, or PDF only, and the date we need it:"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is “hồ sơ năng lực” the same as a company profile?",
+      "answer": "Mostly, yes. People use both names for the booklet that introduces a company. The capability and experience section of a bid is something else altogether, because it has to be filled in on the forms set for the tender package."
+    },
+    {
+      "question": "Does a household business or a small crew need a company profile?",
+      "answer": "Yes, if you often offer your services to companies or schools. One A3 sheet folded in half makes four pages, and that is enough: cover, the work you take on, the jobs you have done, and your registration certificate with a phone number. A household business (hộ kinh doanh) is one registered to a person or a family, not set up as a company."
+    },
+    {
+      "question": "Can I make a company profile myself in Word or PowerPoint?",
+      "answer": "Yes, especially if it will only be sent by email. If you want it printed, ask the print shop about bleed (the extra strip around each page that is trimmed off) before you lay out the pages. When it's finished, export a PDF and send that. The lines and fonts in a Word file tend to change when it is opened on another computer."
+    },
+    {
+      "question": "Should a company profile show revenue?",
+      "answer": "There's no need for it in a copy that goes out widely. If someone asks, send them your financial statements separately, because the figure changes every year."
+    },
+    {
+      "question": "How often does a company profile have to be redone?",
+      "answer": "You don't have to redo the whole booklet. When your address, phone number or licence changes, or you finish a big job, correct that page and print more. Remember to keep the original file."
+    }
+  ],
+  "serviceLink": {
+    "to": "/thiet-ke-ho-so-nang-luc",
+    "label": "Company profile design in Hai Phong"
+  },
+  "lienQuan": [
+    "mau-ho-so-nang-luc-cong-ty-hai-phong",
+    "mau-ho-so-nang-luc-cong-ty-van-tai",
+    "ho-so-nang-luc-du-thau"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "slug": "may-photocopy-bi-den",
+  "duongDan": "photocopier-black-or-grey-copies",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "Photocopies come out black, black-edged or grey: what to do first",
+  "excerpt": "Four common kinds of black or grey copy and what to do about each. Also the buttons that remove the dark band in a book copy on Ricoh, Canon, Konica and Toshiba.",
+  "metaTitle": "Photocopier making black or grey copies: what to check",
+  "metaDescription": "If only copies are black, shut the lid, lower \"Density\" and turn on \"Auto Density\". For books use centre erase. Prints black too: stop and call a technician.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-bon-kieu-den-khi-photo-en.webp",
+  "imageAlt": "Drawing of four copies: one black all over, one black round the edges, one with a black band down the middle of a book, and one with a speckled grey background. Under each is the first thing to do",
+  "imageCaption": "Drawing of the four common kinds: black all over, black edges, a black band along the spine of a book and a grey background. Under each is what to do first.",
+  "readingTime": "6 min read",
+  "intro": [
+    "If your copies are coming out black, stop copying and print a page from a computer to compare. A clean print means the trouble is on the copying side. Close the lid fully, lower \"Density\" and turn on \"Auto Density\" so that the machine removes the background colour by itself.",
+    "If the print is just as black, stop printing and have a technician look inside. Don't run another few dozen sheets in the hope that it will clear."
+  ],
+  "tomTat": [
+    "White text on a black background: press \"Reset\" first. The machine may be set to swap black and white.",
+    "Black edges are common when the lid isn't fully shut, or when the original is smaller than the paper in the tray.",
+    "For a black band down the middle of a book, start with a centre erase of 10 mm and widen it only if some black is left.",
+    "An original with an anti-copy pattern comes out with a grey background. That is not a fault in the machine."
+  ],
+  "sections": [
+    {
+      "heading": "Four kinds of black copy and what to do first",
+      "paragraphs": [
+        "Find the kind that looks like your copy, then see whether a page printed from a computer is clean or has the same trouble. If the machine isn't connected to a computer, print its counter page to compare (\"Print Counter List\" on a Ricoh). For the buttons to press, see [how to read the copy counter](/xem-so-dem-may-photocopy)."
+      ],
+      "table": {
+        "head": [
+          "The copy is",
+          "If the print is clean",
+          "If the print is the same"
+        ],
+        "rows": [
+          [
+            "Black all over",
+            "Press \"Reset\", close the lid fully and copy an ordinary page of text",
+            "Stop printing and call a technician"
+          ],
+          [
+            "Black at the edges",
+            "Close the lid fully and choose the right original size",
+            "Keep both sheets, photograph them and send the photo to a technician"
+          ],
+          [
+            "Black along the spine of a book",
+            "Press the spine gently to flatten it, and turn on centre erase",
+            "This kind only happens on copies"
+          ],
+          [
+            "Grey or speckled in the background",
+            "Lower \"Density\" and turn on \"Auto Density\"",
+            "Keep both sheets, photograph them and send the photo to a technician"
+          ]
+        ]
+      },
+      "after": [
+        "If the black is drawn out into lines or streaks, go to [black lines on photocopies](/may-photocopy-bi-soc-den). Button names and positions may differ with the model and the language selected."
+      ]
+    },
+    {
+      "heading": "The whole copy comes out black",
+      "paragraphs": [
+        "White text on a black background may mean that \"Positive / Negative\" is on, which swaps black and white. Press \"Reset\" to cancel it. On the MP 6001 that key is labelled \"Clear Modes\".",
+        "If the copy is solid black with no text to be seen, but prints are clean, close the lid fully and copy an ordinary page of text. If that is black too, there is most likely something wrong in the scanning section, so have a technician look at it.",
+        "When prints are black as well, the fault is inside the machine, usually in the drum unit. The drum is the cylinder that takes the image and passes the toner to the paper. We once had a Ricoh MP 6055 printing solid black, and replacing the small roller that charges the drum cured it. Another time the prints were dirty and black. One repair didn't clear it, and only a complete new drum unit did.",
+        "Both times the paper came out black, yet a different part had failed. So don't guess and buy parts in advance, and don't take the drum out to clean it yourself."
+      ]
+    },
+    {
+      "heading": "Black edges around the copy",
+      "paragraphs": [
+        "Wherever the glass isn't covered by paper and the lid isn't shut, the copy comes out black. It often happens when the original is smaller than the paper in the tray, when it is curled, or when something thick is holding the lid up."
+      ],
+      "steps": [
+        {
+          "title": "Put the original down again",
+          "text": "Raise the lid high so that the machine can detect the right size. Lay the original face down, tight into the marked corner at the back left. Keep your hands away from the hinges and close the lid fully."
+        },
+        {
+          "title": "Choose the right original size",
+          "text": "Ricoh IM series: under \"Paper Select\", choose the tray whose paper is the same size as the original. MP series, \"Copier\" screen: \"Original Settings\" > \"Original Size\" > choose the size > \"OK\" twice. The MP 6001 and 6002 keep this under \"Special Original\", and on the MP 6001 you press \"Regular Size\" before you choose the size."
+        },
+        {
+          "title": "Cover the bare glass",
+          "text": "If the lid still won't sit flat, take a blank sheet the same size as the paper in the tray. Try laying it over the back of the original before you close the lid."
+        },
+        {
+          "title": "Clean the white panel under the lid",
+          "text": "Dirt on this panel shows up on the copy as marks around the original. Switch the machine off, wait until the power light has gone out completely, and only then pull the plug. Wipe the panel with a soft dry cloth. Plug the machine back in and switch it on. Switching off clears the size you chose in step 2, so choose it again and make another copy."
+        }
+      ],
+      "after": [
+        "If there is still a border, turn on border erase. You get to it through the same menus as centre erase, shown in the table in the next section. On a Ricoh, choose \"Erase Border\" instead, on a Canon \"Original Frame Erase\" or \"Original Frame\", and on a Konica \"Frame Erase\". Keep the erased strip narrow, because any text inside it is erased as well."
+      ]
+    },
+    {
+      "heading": "Black band down the middle when copying a book",
+      "paragraphs": [
+        "The spine of an open book curves up off the glass, and that leaves a black band between the two pages. Don't press hard or the glass may break. Push down gently, just enough to flatten the spine a little. Then turn on centre erase, and the machine leaves that band white."
+      ],
+      "table": {
+        "head": [
+          "Machine",
+          "Press in this order"
+        ],
+        "rows": [
+          [
+            "Ricoh IM series",
+            "\"Copy\" > \"Erase Center/Border\" > \"Erase Center\" > \"Next\" > type the width > \"OK\". If you can't see the button, look under \"Edit / Stamp\""
+          ],
+          [
+            "Ricoh MP series, \"Copier\" screen",
+            "\"Edit / Stamp\" > \"Erase\" > \"Erase Center / Border\" > \"Erase Center\" > adjust the width > \"OK\" twice"
+          ],
+          [
+            "Canon iR 2520, 2525, 2530",
+            "\"Special Features\" > \"Frame Erase\" > \"Book Frame Erase\" > \"Next\" > size of the open book > \"Next\" > width > \"OK\" > \"Done\""
+          ],
+          [
+            "Canon iR 2206, 2224",
+            "\"Erase Frame\" > \"Book Frame\" > width > \"Apply\" > size of the open book"
+          ],
+          [
+            "Konica Minolta bizhub C224 to C554",
+            "\"Application\" > \"No. of Originals\" > \"Book Original\" > \"ON\" > \"Center Erase\" > width"
+          ],
+          [
+            "Toshiba e-STUDIO 2018A to 5018A",
+            "Choose the paper tray, then \"Edit\" > \"Book Center Erase\" > width > \"OK\". Some machines don't have this function"
+          ]
+        ]
+      },
+      "after": [
+        "Start with 10 mm and make one test copy. If some black is left, add a few millimetres. The machine blanks out the whole band, so if you set it too wide you lose the text next to the spine.",
+        "With a book more than 1 cm thick the machine may detect the wrong size, so choose the paper tray by hand. To get each page of the book on a sheet of its own, see [how to use a Ricoh photocopier](/cach-dung-may-photocopy-ricoh)."
+      ]
+    },
+    {
+      "heading": "Grey or speckled background on copies",
+      "paragraphs": [
+        "Newspaper and coloured paper have a background colour of their own, and the machine copies that as well. Start by turning on \"Auto Density\", which removes it. If the background is still grey, lower \"Density\" one step at a time and make a test copy at each step."
+      ],
+      "image": {
+        "src": "/anh/to-photo-nen-lam-tam.webp",
+        "alt": "Close-up of the edge of a white sheet speckled with grey toner, lying on a wooden table",
+        "caption": "Specks of toner all over the background. Click or tap the picture to enlarge it."
+      },
+      "bullets": [
+        "Ricoh IM series: go to \"Copy\", press \"Density\" and tick \"Auto Density\". To go lighter still, drag the slider to the left. If the tick disappears, put it back.",
+        "Ricoh MP series, \"Copier\" screen: the \"Auto Density\" button is on the left of the display and turns orange when it is on. The arrow to the left of the button makes copies lighter.",
+        "If the text on the back of thin paper shows through, lower the density in the same way.",
+        "If the background is solid grey or strange words appear in it, look at the original again. Some documents are printed with an anti-copy pattern, and no setting will change the result.",
+        "If the original is a photograph and comes out black, try changing \"Original Type\" to \"Photo\". For a Vietnamese citizen ID card (CCCD) that comes out black, see [copying both sides of an ID card](/photo-can-cuoc-hai-mat-mot-to)."
+      ],
+      "after": [
+        "If prints from a computer are grey or speckled too, leave it to a technician. On one job the machine had been printing faint. The technician fixed that, but the next day the background was speckled and it took another visit. After any repair, keep an eye on the pages for a few days. If something looks odd, send a photo to the person who did the work."
+      ]
+    },
+    {
+      "heading": "Send the technician both sheets and this message",
+      "paragraphs": [
+        "Photograph the copy and the computer print together in one picture. Send it to 0966.228.133 on Zalo, Vietnam's most used messaging app, with this message:"
+      ],
+      "mau": [
+        "Photocopier model: [name on the front of the machine]\nCopy: black all over / black edges / grey background\nPrint from a computer: clean / same trouble\nDisplay says: [copy the exact words, or write none]\nStarted: [date], just after [a toner change, a paper jam, a repair]"
+      ],
+      "after": [
+        "We repair machines in the four wards of An Duong, An Hai, An Phong and Hong An, in Hai Phong."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does it matter if a book is too thick for the lid to close?",
+      "answer": "The machine will still copy it, but you are likely to get a black border around the book. Don't force the lid down, and don't look at the glass while the light is moving. Turn on border erase and try one sheet."
+    },
+    {
+      "question": "Can I leave \"Auto Density\" on all the time?",
+      "answer": "Yes. For ordinary paperwork in black text, leave it on. Turn it off for an original whose background colour you want to keep. If text near the edges comes out faint with it on, see [faint copies](/may-photocopy-bi-mo)."
+    },
+    {
+      "question": "The text leaves black smudges when I rub it. Is this the same fault?",
+      "answer": "No, that is toner that hasn't stuck firmly to the paper. Try dry paper from a freshly opened ream. For thick paper, choose the right paper type on the machine. If it still smudges, call a technician."
+    },
+    {
+      "question": "My desktop printer makes copies with two black edges. What should I do?",
+      "answer": "If pages printed from a computer have both edges black too, a dirty drum unit is often the cause. Brother printers have a green tab that you slide to clean it yourself. To see how, go to [faded, streaky or smudged prints](/may-in-bi-mo-soc-lem-muc)."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "may-photocopy-bi-soc-den",
+    "may-photocopy-bi-mo",
+    "photo-can-cuoc-hai-mat-mot-to"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 to 6000: When the Copied Image Does Not Appear as Desired (dirty background, text showing through, anti-copy paper)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/copy_01.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Erasing Shadow and Border When Copying a Book-type Original (border erase, centre erase)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/copy/int/erase.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: Procedure for Erase Center (classic) (centre erase on the Copier screen)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/copy/int/0120.htm"
+    },
+    {
+      "ten": "Canon iR 2520, 2525, 2530: Erasing Shadows / Frame Lines (black borders when the original is smaller than the paper, or when copying a book)",
+      "url": "https://oip.manual.canon/USRMA-0620-zz-CS-enUS/contents/CS2545_copy_0215_erasingshadowsframelinesframeerase.html"
+    },
+    {
+      "ten": "Canon iR 2224: Additional Copying Features (border erase and centre erase with \"Erase Frame\")",
+      "url": "https://oip.manual.canon/USRMA-7979-zz-CS-enGB/contents/devu-copy-various.html"
+    },
+    {
+      "ten": "Konica Minolta bizhub C224 to C554: Book Original (border erase and centre erase when copying a book)",
+      "url": "https://manuals.konicaminolta.eu/bizhub-C554-C454-C364-C284-C224/EN/contents/id04-0097_S.html"
+    },
+    {
+      "ten": "Toshiba e-STUDIO 2018A to 5018A: Copying Guide, pages 94 to 100 (PDF)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/18226/eS5018A_OM_EN_0002.pdf"
+    }
+  ]
+}

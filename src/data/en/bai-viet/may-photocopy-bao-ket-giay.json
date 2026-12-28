@@ -1,0 +1,265 @@
+{
+  "slug": "may-photocopy-bao-ket-giay",
+  "duongDan": "photocopier-paper-jam-message",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "Photocopier says paper jam but there is no paper: where to look",
+  "excerpt": "The letter on the display marks where the paper is stuck, and it differs by model. If you see no paper, check the feeder, look for an open door, then hunt for scraps.",
+  "metaTitle": "Photocopier paper jam message but no paper: where to look",
+  "metaDescription": "Leave the machine on and open the part the display shows. If there is no paper, check the document feeder, open and shut the front door, then look for scraps.",
+  "date": "2026-12-28",
+  "image": "/anh/man-hinh-ket-giay-j018-ricoh.webp",
+  "imageAlt": "Ricoh photocopier display showing Paper Misfeed, with three red markers A, B and C along the paper path",
+  "imagePosition": "center 15%",
+  "imageCaption": "The display marks three places: A, B and C. The panel beside the diagram says to push up the lever on the right side of the machine to open the side door, which the display calls \"Right Cover\".",
+  "readingTime": "6 min read",
+  "intro": [
+    "When a photocopier reports a paper jam, leave it switched on, read the letter on the display and open the part it points to. Keep well away from anything with a hot-surface label. Hold the sheet by both edges, one in each hand, and pull it out slowly.",
+    "If there is no paper to be seen, or the message stays after you have taken it all out, look at the letter again. On a Ricoh, P means an original is stuck in the document feeder on top. For any other letter, shut every door, open the front door all the way and close it again. Only then start looking for scraps of paper."
+  ],
+  "tomTat": [
+    "A, B and C mean different places on different models, so follow the picture on your own machine.",
+    "\"Paper Misfeed\" means the paper being printed on is stuck. \"Original Misfeed\" means the page you are copying is stuck.",
+    "If it jams again straight after you clear it, check the tray for paper above the limit mark, loose guides, damp paper or the wrong size setting.",
+    "If you have called a technician and don't need to print yet, leave the jammed sheet where it is. Its position is a clue."
+  ],
+  "sections": [
+    {
+      "heading": "Hot parts and places to keep your hands out of",
+      "paragraphs": [
+        "Inside a photocopier is the fuser, the unit that heats the toner so that it sticks to the paper. It gets very hot. On the machine in the photo it sits right behind the side door. If the display points to somewhere near it, open the door and let it cool before you take the paper out."
+      ],
+      "image": {
+        "src": "/anh/khoang-may-photocopy-chot-xanh.webp",
+        "alt": "Photocopier with its side door wide open, showing turquoise levers marked C and B and, between them, a hot-surface label reading 120°C",
+        "caption": "The 120°C label is just below the turquoise lever marked C. When you move that lever, your hand is right next to the hot part."
+      },
+      "bullets": [
+        "Don't touch anything with a hot-surface label, or the metal around it.",
+        "Don't touch the sensors (the parts that detect paper), the connectors or the small lamps. They are easily damaged.",
+        "Don't put your hand into the tray of the finisher, the stapling unit beside the machine. It can trap your fingers.",
+        "Take off rings, bracelets and necklaces first. Some parts inside carry high voltage."
+      ],
+      "note": "If you see smoke or smell burning, leave the jam alone, pull the plug at once and call a technician."
+    },
+    {
+      "heading": "Leave the machine on while you clear the jam",
+      "paragraphs": [
+        "Ricoh's manual says not to switch off while you are clearing paper, because you lose the copy settings you have just made. Canon gives another reason: if you switch off with paper still stuck inside, the machine may not notice that sheet when it starts up again.",
+        "If the display goes dark, press \"Check Status\" and then \"Check\" to bring back the pictures that show how to clear the jam. On the MP 6001 the \"Check Status\" button is labelled \"System Status\"."
+      ]
+    },
+    {
+      "heading": "Read the letter on the display and open that part",
+      "paragraphs": [
+        "What most people call a paper jam, a Ricoh calls a \"Paper Misfeed\". The blue line on the diagram is the route the paper takes, and a red marker with a letter shows where the machine is reporting a jam.",
+        "The same letter can mean a different place on another model. When A1 comes up, the machine in this photo wants you to pull out tray 1, while the MP 6001 wants you to open the front door."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-ket-giay-j003-ricoh.webp",
+        "alt": "Ricoh photocopier display reporting a paper jam at tray 1, with a red marker A1 on the diagram and a drawing of the tray pulled out beside it",
+        "caption": "On this machine, A1 means pull out tray 1, remove the paper and push the tray back in."
+      },
+      "after": [
+        "The IM 2500 to 6000 and MP 2555 to 6055 show the pictures step by step on their own. If you see \"Next\", press it to go on. On the MP 6001, 6002 and 7502 the pictures only appear once you touch the box with the letter of the place you want to clear. Button names and positions may differ with the model and the language selected.",
+        "If the display is hard to make out, open the front door. Ricoh machines usually have a label on the inside showing how to clear a jam. Other makes mark the place with dots or numbers, and you follow the picture in the same way. An SC code on the display is a different matter: see [Ricoh SC error codes](/ricoh-bao-loi-sc)."
+      ]
+    },
+    {
+      "heading": "How to remove jammed paper from a photocopier",
+      "steps": [
+        {
+          "title": "Photograph the display before you start",
+          "text": "Once the door is open, take another photo of where the paper is lying. If you can't clear the jam, send both to the technician."
+        },
+        {
+          "title": "If several places are marked, clear the outside first",
+          "text": "Outside means the document feeder, the bypass tray (the fold-out tray on the side) and the paper trays. Leave the inside of the machine until last, or the sheet may tear and leave pieces behind. If the display gives an order, follow that."
+        },
+        {
+          "title": "Move only the coloured lever the display shows",
+          "text": "If the lever is close to a hot-surface label, let that part cool before you move it. Levers usually carry the same letter as the display, with an arrow showing which way to move them. Don't open anything the display doesn't show."
+        },
+        {
+          "title": "Hold both edges and pull slowly with two hands",
+          "text": "Pull evenly, in the direction the display shows. If it resists, stop. Don't yank it, and don't pick at it with anything hard. If the sheet is caught between a tray and the body of the machine, take the tray right out first."
+        },
+        {
+          "title": "If the sheet tears, collect every piece",
+          "text": "Lay the pieces out on a table until they make a whole sheet. One small scrap left in the machine can easily cause another jam."
+        },
+        {
+          "title": "Put the levers back and close the door",
+          "text": "Take your hands out of the machine, then push the door until it clicks shut. Printing may start again by itself the moment it closes."
+        }
+      ],
+      "after": [
+        "Desktop printers are cleared in a different way: see [printer paper jams](/may-in-bi-ket-giay-an-duong)."
+      ]
+    },
+    {
+      "heading": "Paper jam message but no paper in sight",
+      "paragraphs": [
+        "If the letter is P, go to the next section. For any other letter, work through this list in order and look at the display after each step."
+      ],
+      "image": {
+        "src": "/anh/so-do-duong-giay-may-photocopy-en.webp",
+        "alt": "Drawing of the paper path in a photocopier, from the paper tray up behind the side door, through the fuser and out at the paper exit",
+        "caption": "Drawing. The paper follows the dotted line from the tray (2) to the paper exit (5). Search along that line, but keep clear of the fuser (4)."
+      },
+      "steps": [
+        {
+          "title": "Shut every door and every tray",
+          "text": "If you have closed the door the display named and the message is still there, another one may be ajar. Look at the small door on the side too, level with the paper trays. \"Cover Open\" means a door isn't shut. On the IM series, press \"Check Status\" and then \"Machine Information\" to see which one."
+        },
+        {
+          "title": "Open the front door fully, then close it",
+          "text": "Ricoh recommends this when all the paper is out but the message hasn't cleared. Open the door as far as it goes, not just a crack."
+        },
+        {
+          "title": "Check which letters are still showing",
+          "text": "The machine can report several places at once. If there is no paper in the first one, open the next."
+        },
+        {
+          "title": "Look for scraps of paper",
+          "text": "Near a hot-surface label, let things cool first. Shine your phone torch into the tray opening, behind the tray and along the paper path behind the side door. Pick out any scrap gently with your fingers."
+        }
+      ],
+      "after": [
+        "If you have done all four steps and the message is still there, call a technician. The sensors have to be checked next, and Ricoh tells users not to touch those."
+      ]
+    },
+    {
+      "heading": "\"Original Misfeed\" or P: a page stuck in the feeder",
+      "paragraphs": [
+        "This message is about the original, the page you are copying. It is stuck in the document feeder (ADF) on top of the machine, which is why you find nothing behind the side door however long you look.",
+        "\"Lift up ADF\", as on the machine in the photo, means raise the whole feeder. \"Open ADF Cover\" means open the feeder's own cover. Take the original out, remove every staple, smooth it flat and load it again. If the page is too crumpled or too thin, lay it on the glass instead: see [how to place an original](/cach-dung-may-photocopy-ricoh)."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-ket-ban-goc-j017-ricoh.webp",
+        "alt": "Ricoh photocopier display showing Original Misfeed, with a red marker P on top of the machine and a drawing of the feeder lifted up beside it",
+        "caption": "The P marker is on top of the machine, not on the blue paper path."
+      },
+      "after": [
+        "One office in An Duong took the original out and pressed \"Reset\", but the message stayed until a technician sorted it out. If that happens to you, stop there and call a technician."
+      ]
+    },
+    {
+      "heading": "Photocopier keeps jamming: check the paper tray",
+      "paragraphs": [
+        "If it jams again as soon as you have cleared it, look at the paper tray before you call a technician. Pull the tray out and compare it with this table."
+      ],
+      "table": {
+        "head": [
+          "What to check",
+          "How it should be"
+        ],
+        "rows": [
+          [
+            "Height of the stack",
+            "No higher than the limit mark in the tray"
+          ],
+          [
+            "Paper guides",
+            "Just touching the edges of the paper, with no gap but without bending it. If they have a lock, lock it"
+          ],
+          [
+            "Paper size set on the machine",
+            "Matches the size and orientation of the paper loaded, in the bypass tray too. If the tray has a paper size dial, turn it to match"
+          ],
+          [
+            "The paper",
+            "Dry, flat, never printed on by another machine, and fanned to separate the sheets"
+          ],
+          [
+            "Behind the tray",
+            "Nothing left stuck there. Take the tray right out to look"
+          ],
+          [
+            "Pushing the tray in",
+            "Slowly and all the way. A hard push shifts the guides"
+          ]
+        ]
+      },
+      "after": [
+        "To set the paper size again on the IM 2500 to 6000, go to \"Settings\" > \"Tray/Paper Settings\" > \"Paper Size/Paper Type\" and choose the tray. On the MP 2555 to 6055 it is \"User Tools\" (swipe the home screen to the left if you can't see it) > \"Tray Paper Settings\". On the MP 6002 and 7502, press the \"User Tools/Counter\" key, then \"Tray Paper Settings\". On the MP 6001 you have to go through \"System Settings\" first.",
+        "We once found a bypass tray set to A3 with A4 paper lying sideways in it. It jammed over and over, and ran as soon as the setting was changed to A4.",
+        "If all of that is right and it still jams, the paper may be damp. Try a freshly opened ream, then try another tray. When only one tray jams, suspect that tray. When they all jam, have a technician look inside. For paper that comes out creased or curled, see [creased or curled paper](/may-photocopy-bi-nhan-giay)."
+      ]
+    },
+    {
+      "heading": "If you can wait, leave the jam for a technician",
+      "paragraphs": [
+        "Once you have called a technician, stop trying to clear it. Where the sheet is lying tells them where to start looking. If you clear it all and the machine runs normally again, the fault is very hard to trace.",
+        "One office in An Duong cleared the paper three or four times in a day before the machine ran, and thought that was the end of it. Then it jammed in a different place, and it took several visits to put right. When you message a technician, copy this form and add photos of the display and of the stuck paper.",
+        "If the sheet is right beside a hot-surface label and you have a long wait, ask the technician whether to switch the machine off in the meantime."
+      ],
+      "mau": [
+        "Photocopier model: [name on the front of the machine]\nDisplay says: [copy the exact words], letter [A, B, C or P], code [J…]\nJams when: copying / printing from a computer. Paper is in: [tray 1, 2 or bypass tray]\nStarted: [date], always in one place / a different place each time\nJammed sheet: left where it is / all removed / torn, some pieces missing\nJust before that: [new paper, toner refill, machine moved, repair]"
+      ],
+      "sub": [
+        {
+          "heading": "If you need to print now",
+          "paragraphs": [
+            "Photograph where the paper is stuck, clear all of it, and use another tray with the same size of paper for the time being. On the computer press Ctrl+P, open \"Printer Properties\" and change \"Input Tray\" from \"Auto Tray Select\" to a tray that still works, for example \"Tray 2\". For copies, choose the tray on the photocopier's own display."
+          ]
+        },
+        {
+          "heading": "When to call a technician",
+          "paragraphs": [
+            "Leave it to a technician if a gentle pull won't move the sheet, or if the paper is crumpled up right by a hot-surface label. Do the same if it has torn and a piece is missing, or if every print jams in exactly the same place. We repair machines in the four wards of An Duong, An Hai, An Phong and Hong An, in Hai Phong. Fill in the message form in this section and send it to 0966.228.133 on Zalo, Vietnam's most used messaging app."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What do the codes J003, J017 and J018 mean on a Ricoh?",
+      "answer": "We haven't seen Ricoh publish a list of J codes for users. The words and the letter shown with the code are enough to clear the jam. If you call a technician, get the code in the photo as well."
+    },
+    {
+      "question": "Do I have to print again after clearing a paper jam?",
+      "answer": "Usually not. The machine finishes the missing pages by itself, and if you send the job again straight away you may get it twice. If nothing comes out, check whether the old job is still in the print queue before you send it again."
+    },
+    {
+      "question": "Does it matter if the first few sheets after a jam are smudged?",
+      "answer": "Usually not. The toner on those sheets didn't have time to set. Run a few test sheets, and print the real thing once the smudging stops. If it doesn't stop, message a technician."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "may-photocopy-bi-nhan-giay",
+    "may-in-bi-ket-giay-an-duong",
+    "ricoh-bao-loi-sc"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 to 6000: When Paper or an Original Is Jammed (clearing jams, repeated jams)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/jams_01.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Checking the Machine Status from the Control Panel (finding out which door is open)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/intro/int/checkstatus.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001 to 9001: When A1 is Displayed (on this machine A1 means open the front door)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037577/view/trouble/unv/0066.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: When You Have Problems Operating the Machine (the message stays after the door is closed)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0005.htm"
+    },
+    {
+      "ten": "Canon iR 2520 to 2545: Clearing Paper Jams (why you shouldn't switch the machine off)",
+      "url": "https://oip.manual.canon/USRMA-0630-zz-CS-enLN/contents/CS2545_trouble_0803_clearingpaperjams.html"
+    },
+    {
+      "ten": "Toshiba e-STUDIO 855: Troubleshooting Guide, pages 12 and 13 (clear the outside first, PDF)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/8349/es855-TroubleshootingGuide-v02.pdf"
+    }
+  ]
+}

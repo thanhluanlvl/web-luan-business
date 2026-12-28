@@ -1,0 +1,247 @@
+{
+  "slug": "bao-cao-cuoi-ngay-cua-hang",
+  "duongDan": "end-of-day-shop-report",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Shop reports",
+  "title": "End-of-day shop report template: six lines that show where the money is",
+  "excerpt": "A Zalo message to copy, two sums that show whether anything is missing from the books, and an Excel sheet that adds up each day by itself.",
+  "metaTitle": "End-of-day shop report template: money in, out and owed",
+  "metaDescription": "Six lines each evening: sales, cash, bank transfers, new unpaid sales, money spent, unfinished jobs. With a Zalo message to copy and Excel formulas by date.",
+  "date": "2026-12-28",
+  "image": "/anh/tu-dong-hoa-bao-cao-ngay-en.webp",
+  "imageAlt": "End-of-day report on a phone for Monday at 8 pm: 6 payments in, 2 customers overdue, 9 jobs done, 2 jobs unfinished and one thing for the owner to decide",
+  "readingTime": "6 min read",
+  "intro": [
+    "An end-of-day report for a small shop needs only six lines: sales, cash, bank transfers, new unpaid sales, money spent and unfinished jobs. Write it as one message on Zalo, Vietnam's most used messaging app, and the owner can read it on a single phone screen.",
+    "A retail shop can use the six-line template below as it is. A business that takes in work and hands it back on an agreed day, like the one in the first picture, adds a section for jobs."
+  ],
+  "tomTat": [
+    "When a customer pays an old debt, write it down separately. Don't add it to today's sales.",
+    "With that taken out, cash plus transfers plus new unpaid sales must equal sales.",
+    "If the till is out, write down exactly how much. Don't top it up to make it right.",
+    "The first line is always the day and the date, so that nobody mistakes it for another day's report."
+  ],
+  "sections": [
+    {
+      "heading": "The six lines of an end-of-day report",
+      "table": {
+        "head": [
+          "Line",
+          "What to write",
+          "Where it comes from"
+        ],
+        "rows": [
+          [
+            "Sales (Bán được)",
+            "The total value of goods sold today, including anything sold on credit",
+            "Sales book or cash register"
+          ],
+          [
+            "Cash (Tiền mặt)",
+            "The amount received, and the amount counted in the till",
+            "Counted by hand at closing time"
+          ],
+          [
+            "Bank transfers (Chuyển khoản)",
+            "What customers paid in, with payments of old debts shown separately",
+            "Bank transaction history"
+          ],
+          [
+            "New unpaid sales (Khách nợ thêm)",
+            "Each person's name and the amount",
+            "List of unpaid bills"
+          ],
+          [
+            "Money spent (Đã chi)",
+            "Every amount taken out, small ones too",
+            "Invoices, and handwritten slips kept in the till"
+          ],
+          [
+            "Unfinished jobs (Việc dở)",
+            "What isn't finished, who is doing it, when it is due",
+            "The work group, the appointment book"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "End-of-day report message to copy and fill in",
+      "paragraphs": [
+        "This message is in Vietnamese, and the English under it is for you to check what it says. The figures are an example from an imaginary shop. Copy the whole message into Zalo and put in your own."
+      ],
+      "after": [
+        "Anything the owner has to decide goes in the last line, with the name of the person who is waiting. The owner can then answer straight after reading, with no need to phone back and ask."
+      ],
+      "mau": [
+        "Thứ Hai 14/12\nBán được: 8.450.000đ\nTiền mặt: thu 2.900.000đ. Két đếm được 3.540.000đ, thiếu 20.000đ\nChuyển khoản: 5.100.000đ, trong đó cô Nga trả nợ cũ 1.200.000đ\nKhách nợ thêm: 1.650.000đ (chị Hạnh 950.000đ, anh Toàn 700.000đ)\nĐã chi: 340.000đ tiền mặt (chở hàng 200.000đ, xăng 90.000đ, băng dính 50.000đ)\nViệc dở: giao tủ cho anh Nam, hẹn thứ Tư. Cần chủ quyết: chị Hạnh xin trả chậm tới cuối tháng"
+      ],
+      "mauNghia": [
+        "Monday 14 December\nSales: 8,450,000 VND\nCash: 2,900,000 VND received. Till count 3,540,000 VND, 20,000 VND short\nBank transfers: 5,100,000 VND, of which 1,200,000 VND is Ms Nga paying an old debt\nNew unpaid sales: 1,650,000 VND (Ms Hanh 950,000 VND, Mr Toan 700,000 VND)\nMoney spent: 340,000 VND in cash (delivery 200,000 VND, petrol 90,000 VND, tape 50,000 VND)\nUnfinished jobs: deliver the cabinet to Mr Nam, due Wednesday. For the owner to decide: Ms Hanh asks to put off payment until the end of the month"
+      ]
+    },
+    {
+      "heading": "Two sums that show whether anything is missing",
+      "paragraphs": [
+        "The first sum checks the sales. Using the figures in the sample message, take 5,100,000 VND in transfers and subtract the 1,200,000 VND that paid an old debt. That leaves 3,900,000 VND. Add 2,900,000 VND in cash and 1,650,000 VND in new unpaid sales, and you get 8,450,000 VND, exactly the sales figure.",
+        "The second sum checks the till. The day started with 1,000,000 VND in change, 2,900,000 VND came in and 340,000 VND went out, so there should be 3,560,000 VND in the till. The count was 3,540,000 VND, so the message says 20,000 VND short. Anything you paid for by bank transfer isn't taken off the till figure.",
+        "Count the till first, and only then work out what should be in it. If you already know the figure, it is easy to count until it fits."
+      ]
+    },
+    {
+      "heading": "Where to look when the figures don't match",
+      "table": {
+        "head": [
+          "What you see",
+          "Usual cause",
+          "Where to look"
+        ],
+        "rows": [
+          [
+            "Money in plus new unpaid sales is less than sales",
+            "Someone bought on credit and the name wasn't written down, or a customer paid into an account belonging to someone in your family",
+            "Ask whoever was at the counter, check that other account"
+          ],
+          [
+            "Money in plus new unpaid sales is more than sales",
+            "A payment of an old debt wasn't kept separate, or a sale wasn't written down",
+            "Go through each transfer received"
+          ],
+          [
+            "The till is short",
+            "Cash was taken for small purchases and not noted, or a customer got the wrong change",
+            "Ask the same evening, because by the next day people forget"
+          ],
+          [
+            "The till is over",
+            "A sale wasn't written down, or someone put extra change in",
+            "Look at what has just been sold, ask whoever is in charge of the till"
+          ]
+        ]
+      },
+      "after": [
+        "If you can't find the reason, record the difference as it is. Make it up out of your own pocket and at the end of the month you won't know which day it went wrong.",
+        "If a transfer comes in and you don't know who it is from, follow the steps in [matching bank transfers to customers](/doi-chieu-chuyen-khoan-cong-no)."
+      ]
+    },
+    {
+      "heading": "An Excel sheet that adds up each day",
+      "paragraphs": [
+        "Name the first sheet GHI (“ghi” means to write down) and give every item its own row. Row 1 holds the headings: A date, B description, C type, D how it was paid, E amount, F customer. Column C uses only three entries: “Bán” (sale), “Thu nợ cũ” (old debt collected) and “Chi” (money spent). Column D also has three: “Tiền mặt” (cash), “Chuyển khoản” (bank transfer) and “Nợ” (still owed). Keep them in Vietnamese, accents included, because the formulas look for exactly these words. Goods you buy on credit aren't money spent yet, so enter them on the day you pay.",
+        "On the second sheet, type the date you want to see in cell B1. Then paste these formulas into the cells below it:"
+      ],
+      "table": {
+        "head": [
+          "Cell",
+          "What it shows",
+          "Formula"
+        ],
+        "rows": [
+          [
+            "B2",
+            "Sales",
+            "`=SUMIFS(GHI!E:E;GHI!A:A;B1;GHI!C:C;\"Bán\")`"
+          ],
+          [
+            "B3",
+            "Cash received",
+            "`=SUMIFS(GHI!E:E;GHI!A:A;B1;GHI!D:D;\"Tiền mặt\";GHI!C:C;\"<>Chi\")`"
+          ],
+          [
+            "B4",
+            "Transfers received",
+            "`=SUMIFS(GHI!E:E;GHI!A:A;B1;GHI!D:D;\"Chuyển khoản\";GHI!C:C;\"<>Chi\")`"
+          ],
+          [
+            "B5",
+            "Old debts collected",
+            "`=SUMIFS(GHI!E:E;GHI!A:A;B1;GHI!C:C;\"Thu nợ cũ\")`"
+          ],
+          [
+            "B6",
+            "New unpaid sales",
+            "`=SUMIFS(GHI!E:E;GHI!A:A;B1;GHI!D:D;\"Nợ\";GHI!C:C;\"<>Chi\")`"
+          ],
+          [
+            "B7",
+            "Money spent",
+            "`=SUMIFS(GHI!E:E;GHI!A:A;B1;GHI!C:C;\"Chi\")`"
+          ],
+          [
+            "B8",
+            "Check cell, must be 0",
+            "`=B3+B4+B6-B5-B2`"
+          ]
+        ]
+      },
+      "after": [
+        "We tested this sheet in Excel with the exact figures from the sample message, and B8 came out at 0. When a typing mistake in column C or D throws the figures out, even a single extra space, B8 stops being 0 at once. If you leave out an entry altogether, B8 can't tell, and you have to rely on the till count and the bank's transaction history. B8 also stays at 0 when an old debt is entered as “Bán”. So wherever a row has the name of a customer who owes you money, look at column C again.",
+        "If Excel reports an error in the formula, change every semicolon to a comma. Google Sheets has the SUMIFS function too. If you paste the formulas there, look at B8 before you trust the figures."
+      ]
+    },
+    {
+      "heading": "If you take in jobs, add a section for them",
+      "paragraphs": [
+        "In a repair shop, a print shop or a door maker's workshop, the money is only half the report. The other half is which jobs are done, which ones nobody has taken and which are waiting for parts. Give each job a number so that it is quick to refer to, like 28 and 29 in the first picture."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-danh-sach-viec-en.webp",
+        "alt": "List of six jobs for Monday sorted by area. Job 28 is one day overdue and nobody has taken it, and job 29 is waiting for parts to arrive",
+        "caption": "Job 28 is marked “Nobody yet” and job 29 “Awaiting parts”. In the evening both lines go into the report. Redrawn and translated screen, the names and figures are made up."
+      },
+      "after": [
+        "You can only collect this in the evening if there is a place during the day where jobs are accepted and reported done. [Assigning tasks in a Zalo group](/giao-viec-tren-nhom-zalo) shows how to do that."
+      ]
+    },
+    {
+      "heading": "Let software collect the figures and send the report",
+      "paragraphs": [
+        "In our shop this runs at about 8 pm. The software compares the jobs given out with the jobs done, looks at purchase slips and money received, and sends the owner one message. The owner reads it and answers the questions the software isn't allowed to decide, such as prices, extra time to pay or a change of date.",
+        "Some days the software misses its run, so agree on this beforehand: if the report isn't there on time, ask straight away. The first line must have the date, and nothing is sent until that date has been checked. Otherwise the owner may read another day's figures.",
+        "The software can only add up what has been written down. If the sales book and the list of unpaid bills aren't filled in the same day, the report is incomplete even when it arrives on time. Do it by hand for a few weeks until it is a habit, and only then think about handing it over. Our page on [office and shop automation](/tu-dong-hoa-doanh-nghiep-hai-phong) lists the jobs that can be handed over."
+      ],
+      "note": "Decide beforehand who receives it. Staff need only their own jobs, and whoever is in charge of the till also gets the till figures for that shift. Total sales and the names of customers who owe money go to the owner privately."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a one-person shop need an end-of-day report?",
+      "answer": "It is a good idea. When you sell and also buy small items yourself, it is easy to forget what you spent. You can cut it down to three lines: money in, money out, who owes."
+    },
+    {
+      "question": "Can it replace sales software?",
+      "answer": "No. The software keeps each order and the stock count, while this message only sums up one day. If you already have software, take the figures from there and save yourself the typing."
+    },
+    {
+      "question": "Is it better to send it by Zalo or by email?",
+      "answer": "Zalo is handy for reading it the same evening. But keep the original figures in a spreadsheet. Don't use messages as your books, because finding anything again at the end of the month is hard work."
+    },
+    {
+      "question": "If the till is out by a few tens of thousands of VND, do I have to find out why?",
+      "answer": "Writing it down is enough. Don't lose the whole evening over it. If the till is out in the same direction every day, then you do have to find the cause."
+    },
+    {
+      "question": "Can I use this report for my tax return?",
+      "answer": "This one is for the owner to read. The books for tax have forms of their own. If you run a household business (hộ kinh doanh, a small business registered by one person or a family), see [books S1a and S2a](/so-s1a-s2a-ho-kinh-doanh) for how to fill them in."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Office and shop automation in Hai Phong"
+  },
+  "lienQuan": [
+    "giao-viec-tren-nhom-zalo",
+    "doi-chieu-chuyen-khoan-cong-no",
+    "so-s1a-s2a-ho-kinh-doanh"
+  ],
+  "nguon": [
+    {
+      "ten": "SUMIFS function (Microsoft, in Vietnamese)",
+      "url": "https://support.microsoft.com/vi-vn/excel/functions/sumifs-function"
+    },
+    {
+      "ten": "SUMIFS in Google Sheets (Google, in Vietnamese)",
+      "url": "https://support.google.com/docs/answer/3238496?hl=vi"
+    }
+  ],
+  "imageCaption": "Report from a business that takes in jobs. Money comes first, then the jobs, then what the owner has to decide. Redrawn and translated screen, the names and figures are made up."
+}

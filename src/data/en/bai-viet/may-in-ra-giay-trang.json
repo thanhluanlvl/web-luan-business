@@ -1,0 +1,215 @@
+{
+  "slug": "may-in-ra-giay-trang",
+  "duongDan": "printer-printing-blank-pages",
+  "linhVuc": "sua-may-in",
+  "category": "Printers",
+  "title": "Printer printing blank pages: check the cartridge or the print head",
+  "excerpt": "Paper comes through normally with nothing on it. A test page shows whether the file or the printer is at fault. From there, lasers and inkjets need different checks.",
+  "metaTitle": "Printer printing blank pages: how to find the fault",
+  "metaDescription": "Print a test page from the printer itself. If it has text, the fault is in the file or driver. If not, check the sealing tape, cartridge or inkjet print head.",
+  "date": "2026-12-28",
+  "image": "/anh/canon-lbp2900-mo-nap.webp",
+  "imageAlt": "Canon LBP2900 printer seen from the front with its top cover open, a black toner cartridge inside and white paper in the lower tray",
+  "imagePosition": "center 60%",
+  "readingTime": "6 min read",
+  "intro": [
+    "When your printer turns out blank pages, print a test page from the printer itself, not from the computer. If that page has text on it, the printer is fine. The fault is in the file, the driver or the print settings.",
+    "If the test page is blank too, check the toner cartridge on a laser printer, or the print head on an inkjet. These two put their toner or ink on the paper in completely different ways, so don't try the cure for one on the other."
+  ],
+  "tomTat": [
+    "If pages went blank just after you changed the toner cartridge, check the sealing tape first, then check that the cartridge is seated properly.",
+    "A laser printer running out of toner usually fades little by little. It seldom goes from dark to blank all at once.",
+    "On an Epson inkjet, clean the print head three times at most, then let the printer rest for at least 12 hours.",
+    "Blank pages in between printed ones usually come from the file."
+  ],
+  "sections": [
+    {
+      "heading": "Start with a test page from the printer itself",
+      "paragraphs": [
+        "The printer makes this page on its own, without a file or a computer. The buttons are different on each model:"
+      ],
+      "bullets": [
+        "Any machine with a glass: lay a printed page face down on it and press the copy button.",
+        "Epson L3110: switch it off, hold down the stop button and press the power button, then let go of both when the printer comes on. It prints a nozzle check pattern.",
+        "Brother and HP: the buttons for each model are in a table in [printer not responding](/may-in-khong-nhan-lenh-in).",
+        "Canon LBP2900: the manual gives no way to print a test page with a button. Plug the printer into another computer that already has the driver, and print from there."
+      ],
+      "table": {
+        "head": [
+          "What you get",
+          "Where to look"
+        ],
+        "rows": [
+          [
+            "The test page has text, but pages from the computer are blank",
+            "The file, the driver, the print settings"
+          ],
+          [
+            "The test page is blank too, on a laser printer",
+            "The sealing tape, the toner cartridge"
+          ],
+          [
+            "The test page is blank too, on an inkjet",
+            "The ink level, the print head"
+          ],
+          [
+            "Only a few blank pages among the printed ones",
+            "Empty pages in the file, a separator page"
+          ]
+        ]
+      },
+      "after": [
+        "If the test page has text, print the Windows test page as well. Go to \"Settings\" > \"Bluetooth & devices\" > \"Printers & scanners\", click the printer's name, then click \"Print test page\" (in Windows 10 it's \"Settings\" > \"Devices\", and you click \"Manage\" first). If that one has text too, the driver is fine. That leaves the file, or the settings in the program you're printing from.",
+        "If the printer's own test page is blank, reinstalling the driver, or even Windows itself, won't help. We once had a Ricoh SP 230DNw like that. It was still printing blank after the driver was reinstalled, and it was only fixed when a technician went out with a toner cartridge and drum unit."
+      ]
+    },
+    {
+      "heading": "Laser printer: check the toner cartridge",
+      "paragraphs": [
+        "Switch the printer off and let it cool before you open the cover and take the cartridge out. Don't touch the shiny drum, and don't leave the cartridge in the sun."
+      ],
+      "image": {
+        "src": "/anh/cum-trong-hop-muc-ricoh-sp-230.webp",
+        "alt": "Black toner cartridge fitted in the drum unit of a Ricoh SP 230 printer, taken out of the machine",
+        "caption": "The toner cartridge of a Ricoh SP 230 in its drum unit. It has to be fully seated there before the two go back into the printer."
+      },
+      "steps": [
+        {
+          "title": "Pull out the sealing tape",
+          "text": "A new cartridge has a plastic strip that holds the toner back. While the strip is in place, no toner can get out. Lay the cartridge on a table, take hold of the end of the strip at the side, and pull it straight out, slowly, until all of it is free. If you yank it or stop halfway, toner can easily spray out."
+        },
+        {
+          "title": "Refit the cartridge properly",
+          "text": "Push it in as far as it will go before you close the cover. If your printer has a separate drum unit, the cartridge has to be seated in that first."
+        },
+        {
+          "title": "Count the sheets going in",
+          "text": "When the printer picks up two sheets stuck together, the bottom one comes out blank. Canon lists this cause as well. The cure is in [why a printer pulls several sheets at once](/may-in-keo-nhieu-giay)."
+        },
+        {
+          "title": "Put the old cartridge back if you kept it",
+          "text": "If the old one prints text, even faintly, the printer is fine. The fault is in the cartridge you've just fitted."
+        }
+      ],
+      "after": [
+        "If it's still blank after all four steps, the usual causes are a magnetic roller that isn't picking up toner, a drum that isn't holding its charge, or dirty electrical contacts between the cartridge and the printer. Finding out which means opening things up, so leave that to a technician."
+      ]
+    },
+    {
+      "heading": "Inkjet printer: check the print head",
+      "paragraphs": [
+        "When an inkjet goes unused for a long time, ink dries in the print head, and sometimes there are air bubbles in there as well. Look at the ink levels first. If a tank is below the lower line, top it up with the right colour. If there's enough ink, print the nozzle check pattern and look at the lines in it.",
+        "Epson warns about two things that can damage the printer: carrying on printing when the ink is already below the lower line, and switching the printer off while it's cleaning the print head."
+      ],
+      "image": {
+        "src": "/anh/binh-muc-may-in-phun.webp",
+        "alt": "Three ink tanks marked C, M and Y on an inkjet printer, with the blue cover open and clear windows in front showing the ink level",
+        "caption": "The C, M and Y ink tanks of an inkjet printer. The clear windows in front show how much ink is left."
+      },
+      "bullets": [
+        "All the lines are there with no gaps: the print head is fine. Go back to the file and the print settings.",
+        "The lines are broken, or there's nothing at all: clean the print head and print the pattern again.",
+        "Epson L3110: hold the stop button for five seconds and the cleaning starts. It's finished when the power light stops flashing. If three cleanings haven't helped, switch the printer off, wait at least 12 hours and try again.",
+        "Canon G3000 series: clean the print head twice, then do one deep cleaning. If that hasn't helped, switch the printer off for more than 24 hours but leave it plugged in, then do one more deep cleaning."
+      ],
+      "after": [
+        "Every cleaning uses up ink, so stop once you've done the number given here. Canon recommends printing once a week to keep the print head out of trouble."
+      ]
+    },
+    {
+      "heading": "Blank pages in between printed pages",
+      "paragraphs": [
+        "If one page has text and another is blank, suspect the file first. Open the print preview, and you can usually see at once where the blank page is."
+      ],
+      "bullets": [
+        "Word: a few empty lines or a page break have been left at the end of the file. Delete them and the blank page goes.",
+        "Excel: the print area runs out past the table. Go to \"Page Layout\" > \"Print Area\" > \"Clear Print Area\", select the part you want printed, then choose \"Set Print Area\".",
+        "One extra sheet with every print job: a separator page may be switched on. Open \"Printer properties\", go to the \"Advanced\" tab, click \"Separator Page\" and delete the text in the box.",
+        "Epson printers: the printer software has a \"Skip Blank Page\" setting. Turn it on and the printer leaves out empty pages."
+      ]
+    },
+    {
+      "heading": "Thermal receipt printer: the roll is in backwards",
+      "paragraphs": [
+        "A receipt printer doesn't use ink. The paper itself turns black where it's heated. Put the roll in backwards and it comes out completely white. Scratch the paper with a fingernail, and whichever side shows a dark grey mark is the side that has to face the print head.",
+        "If neither side shows a mark, you've bought ordinary paper by mistake. If the paper is right and it still comes out blank, clean the print head. Switch the printer off, let it cool, wipe the head with a cotton bud moistened with alcohol, and let it dry completely before you switch it back on."
+      ]
+    },
+    {
+      "heading": "When to stop trying things yourself",
+      "bullets": [
+        "Laser printer: the sealing tape is out, you've refitted the cartridge, and the test page is still blank.",
+        "Inkjet: you've done all the cleanings, and the nozzle check pattern still has gaps.",
+        "There's a burning smell or a strange noise inside the printer. If so, unplug it straight away."
+      ],
+      "after": [
+        "Photograph the label on the machine and the test page, then send both to 0966.228.133 on Zalo, Vietnam's most used messaging app. Add a line saying which day it went blank and what came just before: a new cartridge, a toner refill, or a long time without printing. We do [printer repair in An Duong](/sua-may-in-an-duong), An Hai, An Phong and Hong An, four wards of Hai Phong."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "The printer says there's toner left. Why are the pages still blank?",
+      "answer": "The toner figure is usually the printer's own estimate, not a measurement from inside the cartridge. A full cartridge still gives blank pages if the toner can't get out, for example when the sealing tape was never pulled out."
+    },
+    {
+      "question": "Should I add more toner if pages come out blank?",
+      "answer": "Not yet. Completely blank pages usually mean the toner can't get out, so whatever you add will stay in the cartridge too. Find what's blocking it, then refill."
+    },
+    {
+      "question": "Only part of the page is blank. What causes that?",
+      "answer": "If text is missing at the top, at the bottom or close to the edges, check the paper size, the scale and the margins in the print settings. If a white band runs down the page, look it up in [what the marks on the page mean](/may-in-bi-mo-soc-lem-muc)."
+    },
+    {
+      "question": "Copies come out blank but prints from the computer have text. Why?",
+      "answer": "Check that the original is face down on the glass. If it is, and the copy is still blank, suspect the scanning section. The printing section is fine."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-in-an-duong",
+    "label": "Printer repair in An Duong"
+  },
+  "lienQuan": [
+    "may-in-bi-mo-soc-lem-muc",
+    "do-muc-xong-in-van-mo",
+    "may-in-khong-nhan-lenh-in"
+  ],
+  "nguon": [
+    {
+      "ten": "Canon LBP3480: blank pages (sealing tape, several sheets fed at once, wrong paper size)",
+      "url": "https://downloads.canon.com/cpr/pdf/Manuals/eManuals/LBP3480_eManual/us_LBP3480_Manual/contents/13130190.html"
+    },
+    {
+      "ten": "HP: printer printing blank pages, laser and inkjet",
+      "url": "https://www.hp.com/us-en/tech-takes/printers/troubleshooting/printer-printing-blank-pages-fix.html"
+    },
+    {
+      "ten": "Canon LBP2900 User's Guide: sealing tape, blank pages (PDF)",
+      "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF"
+    },
+    {
+      "ten": "Epson L3110 User's Guide: checking and cleaning the print head",
+      "url": "https://files.support.epson.com/docid/cpd5/cpd55457.pdf"
+    },
+    {
+      "ten": "Canon G3000: blank pages, faint prints, white streaks",
+      "url": "https://ij.manual.canon/ij/webmanual/ErrorCode/G3000%20series/EN/ERR/err_ug_print01_0312.html"
+    },
+    {
+      "ten": "Microsoft: print the Windows test page when Word or Excel won't print properly",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/printer/fix-printing-problems-in-word-excel-or-other-apps"
+    },
+    {
+      "ten": "Microsoft Excel: set or clear a print area",
+      "url": "https://support.microsoft.com/en-us/excel/set-or-clear-a-print-area-on-a-worksheet"
+    },
+    {
+      "ten": "Epson: turn off the Separator Page",
+      "url": "https://epson.com/faq/SPT_C11CC48201~faq-210511"
+    },
+    {
+      "ten": "Star Micronics: blank printing on a thermal printer",
+      "url": "https://starmicronics.com/help-center/knowledge-base/how-to-troubleshoot-blank-printing-on-thermal-printers/"
+    }
+  ]
+}

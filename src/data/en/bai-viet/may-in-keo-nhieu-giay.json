@@ -1,0 +1,242 @@
+{
+  "slug": "may-in-keo-nhieu-giay",
+  "duongDan": "printer-pulling-multiple-sheets",
+  "linhVuc": "sua-may-in",
+  "category": "Printers",
+  "title": "Printer pulling multiple sheets at once, or not picking up paper",
+  "excerpt": "Pulling in the whole stack and pulling in nothing are two different faults. Test the paper first, then see whether the separation pad or the feed roller is worn.",
+  "metaTitle": "Printer pulling multiple sheets or no paper: what to check",
+  "metaDescription": "Several sheets at once usually means damp paper or a worn separation pad. If none go in, check the feed roller. With paper tests and cleaning advice by brand.",
+  "date": "2026-12-28",
+  "image": "/anh/con-lan-keo-giay-may-in.webp",
+  "imageAlt": "A hand holding a dark grey rubber feed roller that has been taken out of the machine",
+  "imagePosition": "center 30%",
+  "readingTime": "6 min read",
+  "intro": [
+    "When a printer pulls several sheets at once, the paper is usually damp and sticking together, or the separation pad is worn. When it can't pull in any paper at all, look elsewhere: the rubber feed roller is dirty or has gone hard.",
+    "The two parts sit right next to each other, so people often mix up the names. If the pad is worn and you replace the feed roller, the printer will go on pulling in the whole stack."
+  ],
+  "tomTat": [
+    "Several sheets at once: test with a freshly opened pack. Suspect the separation pad only if it still happens.",
+    "Topping up the tray: take out all the old paper, put it together with the new and load it in one go.",
+    "Canon LBP2900: the manual says not to touch the feed roller, so don't clean it yourself.",
+    "If the rubber slips again a few days after cleaning, it has to be replaced, with the right part for your model."
+  ],
+  "sections": [
+    {
+      "heading": "Watch how the paper feeds to find the worn part",
+      "paragraphs": [
+        "Print a file of about five pages and watch the paper go in. Compare what you see with this table and you'll know where to start."
+      ],
+      "table": {
+        "head": [
+          "What the printer does",
+          "What to suspect",
+          "Try first"
+        ],
+        "rows": [
+          [
+            "Takes two or three sheets stuck together",
+            "Damp paper, an overfilled tray or a dirty separation pad",
+            "Change to freshly opened paper and load less of it"
+          ],
+          [
+            "Takes the whole stack in one go",
+            "A worn separation pad",
+            "Stop printing and get the paper out before you try again"
+          ],
+          [
+            "The roller turns but the paper stays put",
+            "A dirty or hardened feed roller",
+            "Clean it the way the manual for your exact model says"
+          ],
+          [
+            "The paper goes in crooked",
+            "Loose guides, paper that isn't cut square, or a roller worn on one side",
+            "Adjust the guides, then turn the stack round"
+          ],
+          [
+            "One tray does it and the other is fine",
+            "The roller and pad belonging to that tray",
+            "Print from the other tray for now"
+          ]
+        ]
+      },
+      "image": {
+        "src": "/anh/canon-lbp2900-ket-giay.webp",
+        "alt": "Canon LBP2900 printer with its lid open and a whole stack of A4 dragged in and buckled at the mouth of the tray",
+        "position": "center 45%",
+        "caption": "A Canon LBP2900 that has pulled in the whole stack at once. This is usually a worn separation pad."
+      }
+    },
+    {
+      "heading": "Test the paper before you touch the printer",
+      "paragraphs": [
+        "Paper is the easiest thing to test. Change one thing at a time and print a few sheets after each change, so you know which one cured it."
+      ],
+      "image": {
+        "src": "/anh/khay-giay-xep-phang-may-in-canon.webp",
+        "alt": "Front paper tray of a Canon printer folded down, with a stack of white paper lying flat between the two side guides",
+        "caption": "The paper is flat and both side guides just touch it. The guide at the end of the tray still has to be pushed in until it meets the edge of the paper."
+      },
+      "steps": [
+        {
+          "title": "Use paper from a freshly opened pack",
+          "text": "Paper left out in the tray for a few days absorbs moisture. The edges go wavy and the sheets stick to each other. If the fresh pack feeds without trouble, the paper was at fault."
+        },
+        {
+          "title": "Loosen the stack",
+          "text": "Hold the stack by both ends, bend it up, then bend it down, and repeat a few times until the sheets come apart. Tap the edges level on the table before you load it."
+        },
+        {
+          "title": "Keep the paper below the limit mark",
+          "text": "The tray has a line or a hook showing the maximum height. The stack should sit below it with a small gap to spare."
+        },
+        {
+          "title": "Set the guides so they lightly touch the paper",
+          "text": "Leave a gap and the sheets go in crooked. Squeeze the guides tight and the paper is pinched, so the roller can't pull it."
+        },
+        {
+          "title": "Take the old paper out before you top up",
+          "text": "Don't drop a new stack on top of the last few sheets. Put them together, tap the edges level and load them all at once. Brother gives exactly this advice to stop the printer pulling several sheets."
+        }
+      ],
+      "note": "The Canon LBP2900 takes paper in two places. While it's printing from the main tray, don't put paper in the manual feed slot. The manual says plainly that the printer will pull in overlapping sheets and jam."
+    },
+    {
+      "heading": "Several sheets at once: check the separation pad",
+      "paragraphs": [
+        "The feed roller sits on top and rolls the top sheet in. The separation pad sits underneath and holds the second sheet back. Once the pad has worn smooth it can't hold anything, so the printer drags in two or three sheets, or in a bad case the whole stack.",
+        "The Canon LBP2900 pictured in the first section has exactly this fault, and on that model the job is best left to a technician. If the manual for your printer allows cleaning, clean the pad first, as described further down. If the pad has a dip worn into it and has gone smooth and shiny, it has to be replaced."
+      ],
+      "image": {
+        "src": "/anh/so-do-keo-giay-va-tach-giay-en.webp",
+        "alt": "Drawing of a feed roller above and a separation pad below, with only the top sheet passing between them",
+        "caption": "The roller on top pulls the paper in, and the pad below holds back the second sheet. A worn roller takes no paper. A worn pad lets several sheets through at once."
+      }
+    },
+    {
+      "heading": "Printer not picking up paper: check the feed roller",
+      "paragraphs": [
+        "The roller still turns, but the paper twitches and stops, or goes in only when you push it by hand. That is the rubber slipping, either because paper dust has stuck to it or because it has gone hard.",
+        "The photo at the top of this page shows a rubber feed roller out of the machine. If the surface is still rough, it still grips. Once it's smooth and shiny, it tends to slip."
+      ],
+      "after": [
+        "After a few missed feeds, many printers say they're out of paper even though the tray is full. If yours feeds normally but keeps asking for paper, that's a different fault: see [why a printer says out of paper with paper in the tray](/may-in-bao-het-giay).",
+        "When the roller doesn't turn and the printer goes quiet just as it should be pulling paper, the rubber isn't to blame. See whether the printer is asking for another tray or another paper size. If it isn't, let a technician open it up."
+      ]
+    },
+    {
+      "heading": "Cleaning the roller and pad: what each brand says",
+      "paragraphs": [
+        "Switch the printer off, unplug it and let it cool before you clean anything. Dip a lint-free cloth in clean water and wring it out well. Don't use cleaning chemicals. Let the rubber dry completely before you load paper. Which parts to clean varies from printer to printer, so follow the manual:"
+      ],
+      "table": {
+        "head": [
+          "Printer",
+          "What the manual says"
+        ],
+        "rows": [
+          [
+            "Brother HL-B2000D, HL-B2080DW",
+            "Pull the tray right out. Wipe the separation pad on the tray, then the two feed rollers inside the printer"
+          ],
+          [
+            "HP LaserJet M406, M407",
+            "Wipe the rollers above the tray with a cloth dipped in warm water and wrung out. Don't spray water into the printer"
+          ],
+          [
+            "Canon LBP2900",
+            "Do not touch the feed roller under any circumstances"
+          ]
+        ]
+      },
+      "after": [
+        "Canon says this in its section on clearing jams: touching the roller can damage the paper feed mechanism. If this model keeps failing to pick up paper, our advice is to take it to a technician and not to clean it yourself. On other printers too, keep bare fingers off the rubber. HP and Canon both say so.",
+        "If the printer runs for a few days after cleaning and then slips again, the rubber has no grip left. It has to be replaced at that point, and you need the right part for your model."
+      ]
+    },
+    {
+      "heading": "How to get a whole stack back out",
+      "paragraphs": [
+        "Just after printing, the area around the fuser and the output tray is very hot. Take off rings and bracelets, and wait for the printer to cool before you put your hand in.",
+        "Cancel the print job first. On a Canon LBP2900, open the top cover, lift out the toner cartridge and put it somewhere dark before you free the paper. Hold the stack evenly on both sides and pull slowly. If it feels heavy, draw out a few sheets at a time."
+      ],
+      "image": {
+        "src": "/anh/rut-giay-khoi-khay-may-in.webp",
+        "alt": "A hand pulling out several sheets that a Canon printer drew in all at once",
+        "caption": "The whole stack went in at once. Pull slowly, because a sharp tug will tear it."
+      },
+      "after": [
+        "Once the paper is out, check whether any sheet is missing a corner. If every sheet is whole, put the toner cartridge back, push it in as far as it goes and close the top cover. If there's still a piece inside, see [how to clear a paper jam, area by area](/may-in-bi-ket-giay-an-duong)."
+      ]
+    },
+    {
+      "heading": "Keeping paper dry in damp weather",
+      "paragraphs": [
+        "In northern Vietnam's damp spring weather (nồm), load only what you'll print that day. Wrap the rest tightly in its own packaging and lay it flat on a shelf, out of the sun and well off the floor.",
+        "If the stack in the tray has already gone wavy, remove the top 5 to 10 sheets. HP advises this because those are the dampest. When paper has just come from somewhere much colder, Canon recommends leaving the pack sealed in the room for about a day before you open it."
+      ]
+    },
+    {
+      "heading": "When to call a technician",
+      "paragraphs": [
+        "If the printer still pulls several sheets at once or fails to pick up after fresh paper and correct cleaning, it's time for a new pad or a new roller. Take a short video of the printer pulling paper and a photo of the label on the machine. Send both to 0966.228.133 on Zalo, Vietnam's most used messaging app. The technician can tell from those which part to bring.",
+        "We do [printer repair in An Duong](/sua-may-in-an-duong), An Hai, An Phong and Hong An, four wards of Hai Phong. You can also bring a small printer straight to us at 296 Dang Cuong."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What needs replacing when a Canon LBP2900 pulls in the whole stack?",
+      "answer": "The part that usually wears is the separation pad. If the printer still takes the whole stack with fresh paper, have a technician change the pad, then print a few dozen sheets in a row as a test. If the feed roller still grips, keep it."
+    },
+    {
+      "question": "Can I reuse paper that's already printed on one side?",
+      "answer": "Canon and HP both say not to use paper that has been through a laser printer or a photocopier, even on the blank side. It is often curled, so sheets easily go in together and then jam. It's better kept for rough notes."
+    },
+    {
+      "question": "Should I fan the paper or flex it before loading?",
+      "answer": "Canon, Brother and Ricoh say to fan it. HP says to flex the stack and not to fan it, because fanning builds up static that makes the sheets cling more. If you don't have the manual for your printer, flex the stack a few times and tap it level."
+    },
+    {
+      "question": "Is it the same fault when a photocopier takes two sheets at once?",
+      "answer": "More or less. The Ricoh Pro manual says paper dust on the feed roller makes the paper slip, so the sheets don't separate fully and two go through. Once the roller is clean, it grips again. Print from each tray in turn to find the one at fault, then have a technician clean the feed roller for that tray."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-in-an-duong",
+    "label": "Printer repair in An Duong"
+  },
+  "lienQuan": [
+    "may-in-bi-ket-giay-an-duong",
+    "may-in-bao-het-giay",
+    "may-in-khong-nhan-lenh-in"
+  ],
+  "nguon": [
+    {
+      "ten": "Canon LBP2900 User's Guide: usable paper, loading paper, clearing paper jams",
+      "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF"
+    },
+    {
+      "ten": "Canon LBP3580 e-Manual: cleaning the rubber pad in the paper tray",
+      "url": "https://downloads.canon.com/cpr/pdf/Manuals/eManuals/LBP3580_eManual/E257SD_Manual/us_LBP3580_Manual/contents/13150080_010.html"
+    },
+    {
+      "ten": "Brother HL-B2080DW: cleaning the paper feed rollers (in Vietnamese)",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hlb2080dw/vnm/html/GUID-1A443C91-E08C-416E-816D-A9D48E304824_67.html"
+    },
+    {
+      "ten": "Brother HL-B2080DW: paper jams, and taking out the old paper when adding more (in Vietnamese)",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hlb2080dw/vnm/html/GUID-163C30CF-8F1B-4DD6-9E47-C668033D4334_38.html"
+    },
+    {
+      "ten": "HP LaserJet Enterprise M406, M407 User Guide: printer picks up no paper or several sheets",
+      "url": "https://kaas.hpcloud.hp.com/pdf-public/pdf_2968165_en-US-1.pdf"
+    },
+    {
+      "ten": "Ricoh Pro 8200EX, 8210, 8220, Troubleshooting (TCRU/ORU): two sheets feeding because of paper dust on the feed roller",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi/0001066/0001066857/VD2707xxx_03/D2707459.pdf"
+    }
+  ]
+}

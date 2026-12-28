@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect, useCallback } from 'react';
 import { MessageSquare, X, Send, Bot, User } from 'lucide-react';
+import { useGoi } from '../ngon-ngu/dung';
 import './Chatbot.css';
 
 // Khung chat web: tin khách vào bảng ChatHist.web_chat_tin (qua /api/chat → n8n), trợ lý Linh đọc và trả lời,
@@ -9,8 +10,6 @@ const HOI_KHI_MO_MS = 3000;       // đang mở khung chat
 const HOI_KHI_DONG_MS = 10000;    // đã đóng nhưng còn chờ Linh trả lời
 const HOI_KHI_RANH_MS = 15000;    // đang mở nhưng lâu không có gì mới
 const NHAC_GAP_SAU_MS = 120000;   // chờ quá chừng này chưa có trả lời → nhắc số điện thoại (một lần)
-const PHONE = '0966.228.133';
-const LOI_CHAO = 'Dạ em là Linh, trợ lý của anh Luân (296 Đặng Cương, An Dương). Anh/chị cần sửa máy tính, máy in, đổ mực, in bạt, biển bảng… cứ nhắn em ạ.';
 
 const createSessionId = () => {
   const random = window.crypto?.randomUUID?.() || `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}`;
@@ -35,12 +34,17 @@ const getSessionId = () => {
 const apiUrl = () => '/api/chat';
 
 const Chatbot = () => {
+  const { chat } = useGoi().chu;
   const [isOpen, setIsOpen] = useState(false);
-  const [messages, setMessages] = useState([{ id: 'chao', text: LOI_CHAO, sender: 'bot' }]);
+  const [messages, setMessages] = useState([{ id: 'chao', text: chat.chao, sender: 'bot' }]);
   const [input, setInput] = useState('');
   const [waiting, setWaiting] = useState(false);   // khách đã nhắn, Linh chưa trả lời
   const [unread, setUnread] = useState(0);
-  const messagesEndRef = useRef(null);
+  const vungTinRef = useRef(null);
+  const khungRef = useRef(null);
+  const oNhapRef = useRef(null);
+  const nutMoRef = useRef(null);
+  const daMoRef = useRef(false);
   const sessionIdRef = useRef(null);
   const lastIdRef = useRef(0);          // id tin lớn nhất đã thấy trong bảng
   const seenRef = useRef(new Set());
@@ -50,18 +54,26 @@ const Chatbot = () => {
   const loadedRef = useRef(false);
   const isOpenRef = useRef(false);
   const busyRef = useRef(false);
+  const dangGuiRef = useRef([]);        // chữ của tin đang gửi dở: bong bóng đã hiện, máy chủ có trả về trước thì đừng thêm nữa
 
   const sid = () => {
     if (!sessionIdRef.current) sessionIdRef.current = getSessionId() || createSessionId();
     return sessionIdRef.current;
   };
 
+  // Có tin mới thì cuộn xuống tin cuối
   useEffect(() => {
-    messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+    const vung = vungTinRef.current;
+    vung.scrollTo({ top: vung.scrollHeight, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }, [messages, waiting]);
 
+  // Mở thì con trỏ vào ô nhập (điện thoại thì vào khung, để bàn phím không tự bật lên), đóng thì trả về nút mở
   useEffect(() => {
     isOpenRef.current = isOpen;
+    if (isOpen) {
+      daMoRef.current = true;
+      (window.matchMedia('(pointer: fine)').matches ? oNhapRef : khungRef).current.focus({ preventScroll: true });
+    } else if (daMoRef.current) nutMoRef.current.focus({ preventScroll: true });
   }, [isOpen]);
 
   const moKhung = () => {
@@ -84,6 +96,7 @@ const Chatbot = () => {
       else khachSauCung = Math.max(khachSauCung, id);
       if (seenRef.current.has(id)) continue;
       seenRef.current.add(id);
+      if (t.chieu !== 'linh' && dangGuiRef.current.includes(String(t.noi_dung).trim())) continue;
       moi.push({ id: `s${id}`, text: t.noi_dung, sender: t.chieu === 'linh' ? 'bot' : 'user', gio: t.gio });
       if (t.chieu === 'linh') coLinh = true;
     }
@@ -111,11 +124,11 @@ const Chatbot = () => {
   }, []);
 
   const hoiTinMoi = useCallback(async () => {
-    if (busyRef.current) return;
+    if (busyRef.current || dangGuiRef.current.length) return;
     busyRef.current = true;
     try {
       const data = await goi({ action: 'nhan' });
-      nhanTin(data.tin);
+      if (!dangGuiRef.current.length) nhanTin(data.tin);
     } catch (e) {
       console.warn('Chat: chưa lấy được tin mới', e);
     } finally {
@@ -152,7 +165,7 @@ const Chatbot = () => {
         nhacGapRef.current = true;
         setMessages(prev => [...prev, {
           id: `gap-${Date.now()}`, sender: 'bot',
-          text: `Dạ em vẫn đang xem ạ. Nếu gấp anh/chị gọi hoặc Zalo ${PHONE} giúp em nhé.`
+          text: chat.chuaKip
         }]);
       }
       const ranh = !waiting && Date.now() - lastActivityRef.current > 10 * 60 * 1000;
@@ -160,7 +173,7 @@ const Chatbot = () => {
     };
     timer = setTimeout(vong, isOpen ? HOI_KHI_MO_MS : HOI_KHI_DONG_MS);
     return () => clearTimeout(timer);
-  }, [isOpen, waiting, hoiTinMoi]);
+  }, [isOpen, waiting, hoiTinMoi, chat]);
 
   const handleSend = async (e) => {
     e.preventDefault();
@@ -169,49 +182,66 @@ const Chatbot = () => {
     const tam = { id: `tam-${Date.now()}`, text, sender: 'user' };
     setMessages(prev => [...prev, tam]);
     setInput('');
+    // Nút Gửi bị khóa ngay sau khi bấm: đưa con trỏ về ô nhập để phím Esc còn đóng được khung
+    if (window.matchMedia('(pointer: fine)').matches) oNhapRef.current?.focus({ preventScroll: true });
     setWaiting(true);
     waitSinceRef.current = Date.now();
     nhacGapRef.current = false;
     lastActivityRef.current = Date.now();
+    dangGuiRef.current.push(text);
     try {
       const data = await goi({ action: 'gui', message: text });
       if (data.moi_id) seenRef.current.add(Number(data.moi_id));
       nhanTin(data.tin);
       if (data.bi_chan) {
         setMessages(prev => [...prev, { id: `chan-${Date.now()}`, sender: 'bot',
-          text: `Dạ anh/chị nhắn hơi nhanh, đợi em trả lời chút ạ. Gấp thì gọi/Zalo ${PHONE} giúp em nhé.` }]);
+          text: chat.doiChut }]);
       }
     } catch (error) {
       console.error('Chat: lỗi gửi tin', error);
       setWaiting(false);
-      setMessages(prev => [...prev, { id: `loi-${Date.now()}`, sender: 'bot',
-        text: `Dạ tin chưa gửi được (mạng chập chờn). Anh/chị thử gửi lại, hoặc gọi/Zalo ${PHONE} giúp em nhé.` }]);
+      // Trả chữ về ô nhập cho khách khỏi gõ lại, bỏ bong bóng của tin chưa đi
+      setInput(cu => cu || text);
+      setMessages(prev => [...prev.filter(m => m.id !== tam.id && !String(m.id).startsWith('loi-')), { id: `loi-${Date.now()}`, sender: 'bot',
+        text: chat.chuaGui }]);
+    } finally {
+      dangGuiRef.current.splice(dangGuiRef.current.indexOf(text), 1);
     }
   };
 
   return (
     <div className="chatbot-container">
       <button
+        ref={nutMoRef}
+        type="button"
         className={`chatbot-toggle ${isOpen ? 'hidden' : ''}`}
         onClick={moKhung}
-        aria-label="Nhắn tin cho Linh"
+        aria-label={unread > 0 ? chat.moCoTin(unread) : chat.mo}
+        aria-expanded={isOpen}
       >
         <MessageSquare size={26} />
         {unread > 0 && <span className="chatbot-unread">{unread}</span>}
       </button>
 
-      <div className={`chatbot-window ${isOpen ? 'open' : ''}`}>
+      <div
+        ref={khungRef}
+        className={`chatbot-window ${isOpen ? 'open' : ''}`}
+        role="dialog"
+        aria-label={chat.hop}
+        tabIndex={-1}
+        onKeyDown={(e) => { if (e.key === 'Escape') setIsOpen(false); }}
+      >
         <div className="chatbot-header">
           <div className="chatbot-title">
             <Bot size={22} className="tech-icon" />
-            <span>Linh — trợ lý tiệm anh Luân</span>
+            <span>{chat.ten}</span>
           </div>
-          <button className="chatbot-close" onClick={() => setIsOpen(false)} aria-label="Đóng">
+          <button type="button" className="chatbot-close" onClick={() => setIsOpen(false)} aria-label={chat.dong}>
             <X size={20} />
           </button>
         </div>
 
-        <div className="chatbot-messages">
+        <div className="chatbot-messages" ref={vungTinRef} aria-live="polite">
           {messages.map(msg => (
             <div key={msg.id} className={`chat-bubble-wrapper ${msg.sender}`}>
               <div className="chat-avatar">
@@ -225,23 +255,22 @@ const Chatbot = () => {
           {waiting && (
             <div className="chat-bubble-wrapper bot">
               <div className="chat-avatar"><Bot size={16} /></div>
-              <div className="chat-bubble bot typing">
-                <span>.</span><span>.</span><span>.</span>
-              </div>
+              <div className="chat-bubble bot typing" aria-hidden="true"><span /><span /><span /></div>
             </div>
           )}
-          <div ref={messagesEndRef} />
         </div>
 
         <form className="chatbot-input-area" onSubmit={handleSend}>
           <input
+            ref={oNhapRef}
             type="text"
-            placeholder="Nhắn cho Linh..."
+            aria-label={chat.noiDung}
+            placeholder={chat.goY}
             value={input}
             maxLength={1500}
             onChange={(e) => setInput(e.target.value)}
           />
-          <button type="submit" disabled={!input.trim()} aria-label="Gửi">
+          <button type="submit" disabled={!input.trim()} aria-label={chat.gui}>
             <Send size={18} />
           </button>
         </form>

@@ -1,0 +1,238 @@
+{
+  "slug": "chuyen-so-thanh-chu-excel",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Excel",
+  "title": "Chuyển số thành chữ trong Excel: cài hàm VND hoặc dán bốn công thức",
+  "excerpt": "Để Excel đọc số tiền và viết ra bằng chữ: bộ cài cho máy của mình, bốn công thức cho máy không được cài gì. Cả hai đã chạy thử trên Excel thật, kết quả ghi trong bảng.",
+  "metaTitle": "Chuyển số thành chữ trong Excel: hàm VND, sửa lỗi #NAME?",
+  "metaDescription": "Excel không có sẵn hàm đọc số tiền tiếng Việt. Cài hàm VND rồi gõ =VND(B2), hoặc dán bốn công thức không cần cài. Kèm cách sửa lỗi #NAME? và regAPI.",
+  "date": "2026-12-27",
+  "image": "/anh/man-so-thanh-chu-excel.webp",
+  "imageAlt": "Bảng tính Excel có cột số tiền và cột bằng chữ, ô C2 gõ hàm VND, dòng tạm ứng 15.000.000 ra chữ Mười lăm triệu đồng",
+  "imageCaption": "Màn hình dựng lại, chữ là kết quả hàm VND đọc ra.",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Muốn chuyển số thành chữ trong Excel thì phải cài thêm hàm hoặc dán công thức, vì Excel không có sẵn hàm đọc số tiền bằng tiếng Việt. Hàm BAHTTEXT có sẵn thì lại đọc ra tiếng Thái.",
+    "Máy của mình thì tải bộ cài ở [trang phần mềm của tiệm](/download), không mất tiền, cài xong gõ `=VND(B2)` là ra chữ. Máy cơ quan không cho cài thì dùng bốn công thức ở phần dưới."
+  ],
+  "tomTat": [
+    "Đã cài hàm thì gõ `=VND(B2)`. Số 15.000.000 ra “Mười lăm triệu đồng”.",
+    "Không cài được thì dán bốn công thức một lần, gửi tệp sang máy khác vẫn ra chữ.",
+    "Báo `#NAME?` nghĩa là Excel trên máy đó không biết hàm VND.",
+    "Thấy chữ “xu” ở cuối là số trong ô còn phần lẻ, bọc `ROUND` vào là hết."
+  ],
+  "sections": [
+    {
+      "heading": "Cài hàm VND vào Excel",
+      "paragraphs": [
+        "Bộ cài viết cho Excel 2007 tới Microsoft 365 trên Windows, cả bản 32-bit và 64-bit, không cần quyền quản trị máy. Máy đang bật vnTools thì nên biết trước: bộ cài sẽ tắt nó đi, vì hai bên trùng tên hàm."
+      ],
+      "steps": [
+        {
+          "title": "Tải bộ cài",
+          "text": "Vào [trang phần mềm](/download), tới mục “Chuyển số thành chữ cho Excel” bấm “Tải về”, sang trang kế bấm lại lần nữa. Mở tệp nén vừa tải, bấm đúp `ThanhLuan_ChuyenSo_Setup.exe` bên trong."
+        },
+        {
+          "title": "Windows chặn thì xem lại nguồn tải",
+          "text": "Có máy hiện “Windows protected your PC”, tức là Windows chặn tệp lạ. Tệp do người khác gửi qua Zalo hay chép từ USB thì đừng chạy, lên trang của tiệm tải bản mới. Máy cơ quan thì hỏi người quản trị trước. Đúng tệp vừa tải từ trang của tiệm thì mới bấm “More info” rồi “Run anyway”."
+        },
+        {
+          "title": "Bấm “OK” để cài",
+          "text": "Máy hỏi có cài hàm đọc số thành chữ không thì bấm “OK”. Excel đang mở thì lưu bài, đóng hết Excel rồi bấm “Retry” để thử lại."
+        },
+        {
+          "title": "Gõ thử",
+          "text": "Báo cài xong thì bấm “Yes” để mở Excel. Gõ một số vào ô B2, gõ `=VND(B2)` vào ô C2."
+        }
+      ],
+      "after": [
+        "Muốn gỡ thì vào “Cài đặt”, “Ứng dụng”, tìm “ThanhLuan - Chuyển số thành chữ cho Excel”."
+      ]
+    },
+    {
+      "heading": "Gõ hàm VND thế nào, ra chữ gì",
+      "paragraphs": [
+        "Kết quả trong bảng chép từ lần chạy thử ngày 27/12/2026, trên máy ngăn bằng dấu chấm phẩy."
+      ],
+      "table": {
+        "head": [
+          "Số trong ô B2",
+          "Gõ vào ô bên cạnh",
+          "Ra chữ"
+        ],
+        "rows": [
+          [
+            "8.537.500",
+            "`=VND(B2)`",
+            "Tám triệu, năm trăm ba mươi bảy ngàn, năm trăm đồng"
+          ],
+          [
+            "21.000",
+            "`=VND(B2; 0)`",
+            "Hai mươi mốt ngàn"
+          ],
+          [
+            "1.250.000.000",
+            "`=VND(B2)&\" chẵn\"`",
+            "Một tỷ, hai trăm năm mươi triệu đồng chẵn"
+          ],
+          [
+            "1.005.000",
+            "`=\"Bằng chữ: \"&VND(B2)&\"./.\"`",
+            "Bằng chữ: Một triệu, không trăm lẻ năm ngàn đồng./."
+          ],
+          [
+            "45.000",
+            "`=SUBSTITUTE(VND(B2); \"ngàn\"; \"nghìn\")`",
+            "Bốn mươi lăm nghìn đồng"
+          ],
+          [
+            "-5.000",
+            "`=VND(B2)`",
+            "Âm năm ngàn đồng"
+          ],
+          [
+            "25",
+            "`=VND(B2; 1; ; \"mét vuông\")`",
+            "Hai mươi lăm mét vuông"
+          ],
+          [
+            "109,57",
+            "`=USD(B2; 1)`",
+            "One hundred nine dollars and fifty seven cents"
+          ],
+          [
+            "27/12/2026",
+            "`=DATETOTEXT(B2)`",
+            "Chủ nhật, ngày 27 tháng 12 năm 2026"
+          ]
+        ]
+      },
+      "after": [
+        "Trong ngoặc, chỗ đầu là ô chứa số. Chỗ thứ hai là 1 hoặc 0, có hay không có chữ “đồng”, bỏ trống thì máy tự thêm. Chỗ thứ ba chỉ cần cho phông chữ đời cũ: 2 là TCVN3 (phông .VnTime), 3 là VNI. Chỗ thứ tư là tên đơn vị."
+      ],
+      "note": "Thấy “bảy mươi xu” ở cuối là vì số trong ô còn phần lẻ mà Excel không hiện ra, như 1.234.567 cộng thuế 10% là 1.358.023,70. Gõ `=VND(ROUND(B2; 0))` thì hết."
+    },
+    {
+      "heading": "Máy mình dùng dấu chấm phẩy hay dấu phẩy",
+      "paragraphs": [
+        "Windows đặt kiểu Việt Nam thường ngăn bằng dấu chấm phẩy, kiểu Mỹ thì ngăn bằng dấu phẩy. Gõ `=SUM(` rồi nhìn dòng gợi ý hiện dưới ô: giữa “number1” và “[number2]” là dấu gì thì máy dùng dấu đó.",
+        "Công thức trong bài đều viết với dấu chấm phẩy. Máy ngăn bằng dấu phẩy thì dán vào Notepad, thay hết `;` thành `,` rồi chép sang Excel. Riêng số lẻ như 1,1 thì phải đổi dấu phẩy thành dấu chấm trước."
+      ]
+    },
+    {
+      "heading": "Không cài được thì dán bốn công thức",
+      "paragraphs": [
+        "Cách này chỉ dùng hàm có sẵn của Excel, làm một lần cho mỗi tệp. Trong tệp phải có thêm một trang tính phụ, đặt tên đúng là `Chu`. Mỗi lần dán thì bấm đúp vào ô trước, dán xong bấm Enter."
+      ],
+      "steps": [
+        {
+          "title": "Gõ mười chữ",
+          "text": "Trong trang `Chu`, gõ từ ô E1 xuống ô E10, mỗi ô một chữ: không, một, hai, ba, bốn, năm, sáu, bảy, tám, chín."
+        },
+        {
+          "title": "Dán vào ô A1",
+          "text": "`=ROW()-1`"
+        },
+        {
+          "title": "Dán vào ô B1",
+          "text": "`=INDEX(E$1:E$10; INT(A1/100)+1)&\" trăm\"&IF(MOD(A1; 100)=0; \"\"; IF(MOD(A1; 100)<10; \" lẻ\"; IF(MOD(A1; 100)<20; \" mười\"; \" \"&INDEX(E$1:E$10; INT(MOD(A1; 100)/10)+1)&\" mươi\")))&IF(MOD(A1; 10)=0; \"\"; \" \"&IF(AND(MOD(A1; 10)=1; MOD(A1; 100)>20); \"mốt\"; IF(AND(MOD(A1; 10)=5; MOD(A1; 100)>10); \"lăm\"; INDEX(E$1:E$10; MOD(A1; 10)+1))))`"
+        },
+        {
+          "title": "Dán vào ô C1",
+          "text": "`=UPPER(MID(B1; IF(A1>99; 1; IF(A1>9; 12; 15)); 1))&MID(B1; IF(A1>99; 2; IF(A1>9; 13; 16)); 99)`"
+        },
+        {
+          "title": "Kéo ba ô đó xuống dòng 1000",
+          "text": "Gõ `A1:C1000` vào ô tên ở góc trên bên trái bảng tính, bấm Enter, rồi bấm Ctrl + D. Giờ trang này có chữ cho mọi số từ 0 tới 999."
+        },
+        {
+          "title": "Sang trang hóa đơn, dán vào ô C2",
+          "text": "`=IF(B2=0; \"Không\"; TRIM(IF(B2>=10^9; INDEX(Chu!C:C; INT(B2/10^9)+1)&\" tỷ \"; \"\")&IF(MOD(INT(B2/10^6); 1000)>0; INDEX(Chu!B:C; MOD(INT(B2/10^6); 1000)+1; IF(B2<10^9; 2; 1))&\" triệu \"; \"\")&IF(MOD(INT(B2/1000); 1000)>0; INDEX(Chu!B:C; MOD(INT(B2/1000); 1000)+1; IF(B2<10^6; 2; 1))&\" ngàn \"; \"\")&IF(MOD(B2; 1000)>0; INDEX(Chu!B:C; MOD(B2; 1000)+1; IF(B2<1000; 2; 1)); \"\")))&\" đồng\"` Công thức này đọc số tiền ở ô B2. Tiền nằm ô khác thì đổi hết B2 thành ô đó."
+        }
+      ],
+      "after": [
+        "Số 8.537.500 ra “Tám triệu năm trăm ba mươi bảy ngàn năm trăm đồng”, giống hàm VND, chỉ thiếu dấu phẩy giữa các cụm. Tiệm đã so hai cách trên 10.000 số, từ 0 tới dưới một ngàn tỷ, không lệch số nào."
+      ],
+      "note": "Công thức này chỉ dùng cho số nguyên. Tiền cộng thuế ra phần lẻ thì làm tròn ngay ở ô số, như `=ROUND(A2*1,1; 0)`, kẻo ô số hiện một đằng mà chữ đọc thiếu một đồng. Số âm cũng ra sai, ô trống ra “Không đồng”."
+    },
+    {
+      "heading": "Báo #NAME? hoặc báo lỗi regAPI",
+      "paragraphs": [
+        "`#NAME?` nghĩa là Excel không biết tên hàm vừa gõ. Hay gặp nhất là tệp làm ở máy đã cài hàm rồi đem sang máy chưa cài. Mở ra vẫn thấy chữ cũ, tới lúc sửa số thì ô chữ mới thành `#NAME?`. Cài hàm lên máy này là hết.",
+        "“Compile error in hidden module: regAPI” là lỗi ở phần mã ẩn của bộ hàm. Thường là do bộ hàm viết cho Office 32-bit mà chạy trong Office 64-bit. Muốn biết máy mình là bản nào thì vào “File”, “Account”, “About Excel”, dòng đầu có ghi. Dùng bộ hàm chạy được cả hai bản thì hết lỗi này.",
+        "Bảng tính cũ viết cho vnTools thì không phải gõ lại công thức. Cài bộ hàm của tiệm rồi mở bảng đó ra. Hiện thanh vàng thì chỉ bấm “Enable Content” khi đó là tệp của mình hoặc biết chắc ai làm, rồi lưu lại một lần."
+      ]
+    },
+    {
+      "heading": "Gửi tệp cho người khác mà chữ còn nguyên",
+      "paragraphs": [
+        "Trước khi gửi, lưu thêm một bản. Trong bản đó chọn các ô bằng chữ, bấm Ctrl + C, bấm chuột phải, chọn “Values” ở phần “Paste Options”, tức là chỉ dán kết quả. Công thức thành chữ thường, máy nào mở cũng thấy như nhau.",
+        "Tệp gốc còn công thức thì giữ lại để tháng sau làm tiếp. Tệp làm bằng bốn công thức ở trên thì gửi thẳng được. Chỉ để đọc và in thì lưu ra PDF cho gọn."
+      ]
+    },
+    {
+      "heading": "Đọc lại ô số trước khi in và ký",
+      "paragraphs": [
+        "Dòng chữ ăn theo ô số, nên số sai thì chữ sai theo mà nhìn vẫn rất khớp. Trước khi in phiếu thu hay hợp đồng, cộng lại ô tổng một lần, xong mới đọc dòng chữ."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-hoa-don-nhap.webp",
+        "alt": "Tờ hóa đơn bán hàng đóng chữ bản nháp, bên cạnh là bốn bước, đang dừng ở bước chủ xem lại rồi ký",
+        "caption": "Tờ hóa đơn máy soạn, còn là bản nháp cho tới khi chủ xem lại rồi ký. Màn hình dựng lại, tên và số liệu là giả."
+      },
+      "after": [
+        "Ở tiệm cũng vậy. Máy gom khoản trong sổ thành tờ nháp, khách đọc trước, chủ tiệm xem lại rồi mới ký. Mấy việc khác giao được cho máy thì kể ở trang [tự động hóa công việc văn phòng](/tu-dong-hoa-doanh-nghiep-hai-phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Máy Mac, WPS, Google Sheets dùng được không?",
+      "answer": "Tiệm chưa thử ba loại đó, nên chưa dám nói là chạy. Bộ cài chỉ viết cho Excel trên Windows, từ bản 2007 trở lên."
+    },
+    {
+      "question": "Có mất tiền không?",
+      "answer": "Không. Bộ hàm do tiệm tự viết, tải ở trang phần mềm rồi dùng."
+    },
+    {
+      "question": "Ô số để trống mà ô chữ báo lỗi thì làm sao?",
+      "answer": "Gõ `=IF(B2=\"\"; \"\"; VND(B2))`. Ô số trống thì ô chữ cũng trống, có số mới hiện chữ."
+    },
+    {
+      "question": "Đổi số rồi mà dòng chữ không đổi theo?",
+      "answer": "Excel đang để tính tay. Vào “Formulas”, “Calculation Options”, chọn “Automatic”. Nếu ô chữ đã dán thành chữ thường thì phải gõ lại công thức."
+    }
+  ],
+  "serviceLink": {
+    "to": "/download",
+    "label": "Trang tải phần mềm của tiệm, có bộ chuyển số thành chữ"
+  },
+  "lienQuan": [
+    "so-s1a-s2a-ho-kinh-doanh",
+    "doi-chieu-chuyen-khoan-cong-no",
+    "bao-cao-cuoi-ngay-cua-hang"
+  ],
+  "nguon": [
+    {
+      "ten": "Microsoft: hàm BAHTTEXT đọc số bằng tiếng Thái",
+      "url": "https://support.microsoft.com/en-us/excel/functions/bahttext-function"
+    },
+    {
+      "ten": "Microsoft: cách xử lý lỗi #NAME?",
+      "url": "https://support.microsoft.com/en-us/excel/how-to-correct-a-name-error"
+    },
+    {
+      "ten": "Microsoft: tránh công thức hỏng, gồm dấu ngăn phẩy và chấm phẩy",
+      "url": "https://support.microsoft.com/en-us/excel/how-to-avoid-broken-formulas-in-excel"
+    },
+    {
+      "ten": "Microsoft: các kiểu dán, trong đó có Paste Values",
+      "url": "https://support.microsoft.com/en-us/excel/paste-options"
+    },
+    {
+      "ten": "Microsoft: lỗi Compile error in hidden module khi mã viết cho Office 32-bit chạy trên bản 64-bit",
+      "url": "https://learn.microsoft.com/en-us/office/vba/Language/Reference/User-Interface-Help/compile-error-in-hidden-modulemodule-name"
+    }
+  ]
+}

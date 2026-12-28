@@ -1,0 +1,301 @@
+{
+  "slug": "chatbot-zalo-ai-cho-cua-hang",
+  "duongDan": "zalo-ai-chatbot-for-shops",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Zalo",
+  "title": "Zalo AI chatbot for shops: what it can answer, when to call a person",
+  "excerpt": "Which jobs you can give it, when it has to stop, which type of Zalo account to connect it to, and why customers must be told they are talking to AI.",
+  "metaTitle": "Zalo AI chatbot for shops: what it can do, what to prepare",
+  "metaDescription": "A Zalo AI chatbot reads a run of messages, asks what is missing and logs the job. Prices, discounts, appointments and upset customers still need a person.",
+  "date": "2026-12-28",
+  "image": "/anh/tu-dong-hoa-tro-ly-zalo-en.webp",
+  "imageAlt": "AI assistant on Zalo asking a customer for the width of the space for a banner and the opening date, beside the job it has just logged and a question for the owner. Redrawn and translated screen with made-up names",
+  "imageCaption": "The customer wants a banner for a shop opening. The assistant asks how wide the space is and when the shop opens. It logs the job, then asks the owner whether to quote from the price list for framed banners. Redrawn and translated screen, the names and figures are made up.",
+  "readingTime": "7 min read",
+  "intro": [
+    "An AI chatbot on Zalo, Vietnam's most used messaging app, reads what a customer writes, asks for whatever is missing and logs it as a job. It can take the messages and keep the notes. Agreeing a price, giving a discount, fixing a time and talking to an upset customer still need a person.",
+    "We have an assistant like this taking messages every day. Here is how we split the work between the assistant and our people, and where to set limits from the start."
+  ],
+  "tomTat": [
+    "Many messages need no reply. When a customer says hello, says thank you or chats about private matters, the assistant should stay quiet.",
+    "Write a “stop and ask” list first. Until you have one, don't let the assistant send anything by itself.",
+    "In a Zalo Official Account (OA), the “Zalo Chatbot” section follows a script you write. Zalo's AI ChatBot is a different product and is charged separately.",
+    "Vietnam's Law on Artificial Intelligence requires you to let customers know they are talking to a machine."
+  ],
+  "sections": [
+    {
+      "heading": "How an AI chatbot differs from a ready-made reply",
+      "paragraphs": [
+        "A ready-made reply doesn't read the message. A customer who writes during the hours you set, or types the exact keyword, always gets the same sentence back. AI reads the whole exchange. When someone abbreviates, leaves out the accents or cuts one thought into four messages, it can usually still piece it together.",
+        "The table compares the two. The conversation is made up."
+      ],
+      "image": {
+        "src": "/anh/man-tra-loi-tu-dong-zalo-en.webp",
+        "alt": "Zalo's Quick messages section with three ready-made replies: opening hours, address and a message for outside opening hours",
+        "caption": "Three ready-made replies in Zalo on a computer: opening hours, address, and a message for outside hours. A customer who asks anything else needs a person. Redrawn and translated screen."
+      },
+      "table": {
+        "head": [
+          "Customer writes",
+          "Ready-made reply",
+          "AI assistant"
+        ],
+        "rows": [
+          [
+            "“I need a banner for my shop opening”, “It goes up in front of my place”, and a photo",
+            "“We've got your message.”",
+            "“Could you tell me how wide the space is and what date you open?”"
+          ],
+          [
+            "“Is that thing from the other day ready yet?”",
+            "“We've got your message” again",
+            "Finds that customer's job, then answers"
+          ],
+          [
+            "“OK”",
+            "Yet another automatic line",
+            "Stays quiet"
+          ]
+        ]
+      },
+      "after": [
+        "If you get only a few messages a day, mostly about opening hours and the address, [Zalo's built-in automatic replies](/tra-loi-tin-nhan-zalo-tu-dong) are enough. You don't need AI yet."
+      ]
+    },
+    {
+      "heading": "What a Zalo AI chatbot can do",
+      "paragraphs": [
+        "This is the path one message takes in our shop."
+      ],
+      "steps": [
+        {
+          "title": "Waiting until the customer has finished",
+          "text": "Customers often send “em ơi” to get your attention, then a photo, and only then what they want. The assistant waits for them to pause and reads the whole lot as one request."
+        },
+        {
+          "title": "Checking who is writing",
+          "text": "The assistant looks up the person's name, their office or company, and which of their jobs is still open. It also checks how to address them, because the Vietnamese word for “you” depends on age, sex and position."
+        },
+        {
+          "title": "Deciding whether to answer",
+          "text": "A hello, a thank-you, an “ok” or private chat gets no reply. If the message contains a job, the assistant accepts it and asks for the missing details."
+        },
+        {
+          "title": "Logging the job",
+          "text": "Each job has a number, the customer's name, what is wanted and the date it is needed. Job 214 in the first picture still lacks the wording and the height."
+        },
+        {
+          "title": "Following the job until it is done",
+          "text": "A job for a technician goes into the work group. If it is overdue and nobody has reported back, the assistant sends a reminder. [Assigning tasks in a Zalo group](/giao-viec-tren-nhom-zalo) shows how to word messages for technicians."
+        }
+      ],
+      "after": [
+        "Outside opening hours the assistant still takes messages and logs them. If someone has to go out to the customer, that waits until we open, when the owner sets a time."
+      ]
+    },
+    {
+      "heading": "When the chatbot must stop and call a person",
+      "paragraphs": [
+        "We keep a list of things the assistant isn't allowed to decide. When one comes up, it acknowledges the message, says it will ask, and passes the question to the owner."
+      ],
+      "table": {
+        "head": [
+          "Customer writes",
+          "Why it stops",
+          "What it says"
+        ],
+        "rows": [
+          [
+            "“How much is it?”",
+            "The price depends on the size and how it is made. A rough range is fine, but the final figure must come from the owner",
+            "“I'll ask the owner about the price and get back to you.”"
+          ],
+          [
+            "“Can you take a bit off?”",
+            "Discounts are for the owner to decide",
+            "“I'll make a note and put it to the owner.”"
+          ],
+          [
+            "“Can it be done by tomorrow?”",
+            "The assistant doesn't know what the technicians are tied up with tomorrow",
+            "“I'll ask the technician and message you back.”"
+          ],
+          [
+            "“Send me the statement of what my office owes”",
+            "Sent to the wrong person, it reveals another customer's money matters",
+            "“Let me check it, then I'll send it to you.”"
+          ],
+          [
+            "“What kind of business are you running?”",
+            "An upset customer needs a person to listen",
+            "“I'm sorry. I'll ask the owner to call you back.”"
+          ]
+        ]
+      },
+      "after": [
+        "Each time it goes to the owner, the assistant asks just one question and suggests what to do, as in the “For the owner to answer” box in the first picture. Send a whole batch of questions and the owner can easily miss the one that matters."
+      ]
+    },
+    {
+      "heading": "Chatbot habits that can annoy customers",
+      "bullets": [
+        "Answering every message separately, and asking for something the customer has just said. Make the assistant read back over the latest conversation, including anything the owner typed, before it may ask.",
+        "Offering other services when the customer has asked for one small thing. In our shop we took the sales talk out altogether.",
+        "One bot on the website and another on the Facebook page, each with its own answers. Let every channel share one assistant and one job list."
+      ],
+      "after": [
+        "Sometimes an assistant goes silent and nobody knows, or it sends a file from another day. The safeguards are in [what to hand to an AI assistant and what to keep](/tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong)."
+      ]
+    },
+    {
+      "heading": "Which type of Zalo account to connect the chatbot to",
+      "paragraphs": [
+        "This table follows Zalo's own pages as we read them on 27 December 2026. OA is short for Zalo Official Account, the type meant for shops and companies. Zalo changes its plans often, so open the original page again before you choose."
+      ],
+      "table": {
+        "head": [
+          "Connection",
+          "What you get",
+          "Keep in mind"
+        ],
+        "rows": [
+          [
+            "OA, “Zalo Chatbot” section",
+            "Answers that follow the “Kịch bản” (Script) and “Quy tắc tự động” (Automatic rules) you set up",
+            "Only on the “Tăng trưởng” (Growth) and “Toàn diện” (Complete) plans. [See the plan prices](https://zalo.solutions/oa/pricing)"
+          ],
+          [
+            "OA plus AI ChatBot from Zalo AI",
+            "You upload Excel, PDF or Word files, and it answers customers from them",
+            "Charged separately. [The product page](https://ai.zalo.solutions/products/ai-chatbot) says nothing about logging jobs or passing them to technicians"
+          ],
+          [
+            "OA with an outside assistant through “Open API”",
+            "Works the way you want: asks for more details, logs jobs, reminds technicians",
+            "“Open API” is also limited to those two plans"
+          ],
+          [
+            "Zalo Bot",
+            "Zalo's platform for building your own bot, which can be connected to AI",
+            "The free plan allows at most 3 bots, 50 people per bot and 3,000 messages a month, so it suits a trial or internal use"
+          ],
+          [
+            "A personal Zalo account you already sell from",
+            "Regular customers go on writing to the same place",
+            "Zalo bans software it hasn't approved (terms of use, section 4.7), and breaking the rule can get the account locked"
+          ]
+        ]
+      },
+      "after": [
+        "Settle which row of the table you will use before you build anything. If the Zalo number you sell from is locked, you lose the very place your regular customers write to."
+      ]
+    },
+    {
+      "heading": "What to prepare before you build a chatbot",
+      "bullets": [
+        "The questions customers ask most, each with the right answer.",
+        "What to ask for each type of job. For a banner, that is the size, the wording and the date it goes up. For a printer, ask for a photo of the label on the machine and of a bad printout.",
+        "A list of the people who write often: who they are, where they work, how to address them, and who may be told about money.",
+        "A Zalo account for sales that is separate from your private one, with a list of the groups the assistant may read and the groups it must ignore.",
+        "The “stop and ask” list, which the owner writes to suit what the shop sells.",
+        "A few old replies with the customers' names taken out, so that the assistant can learn how your shop talks."
+      ]
+    },
+    {
+      "heading": "Customers must know they are talking to AI",
+      "paragraphs": [
+        "Vietnam's Law on Artificial Intelligence, No. 134/2025/QH15, has been in force since 1 March 2026. Article 11, clause 1 requires an AI system that talks directly with people to be set up so that they know they are dealing with an AI system.",
+        "Whoever puts the system into use under their own name has to see to this, even if someone else wrote the software (Article 3, clause 4). A shop that only rents one must also keep the notice in place for as long as it uses the system (Article 11, clause 5).",
+        "If customers could easily take the system for a person, the law puts it in the medium-risk group (Article 9, clause 1). For this group, whoever runs the system under their own name must send its classification result to the Ministry of Science and Technology before it goes into use (Article 10, clause 3). It is sent through the National Single-Window Artificial Intelligence Portal (Cổng thông tin điện tử một cửa về trí tuệ nhân tạo).",
+        "Systems that were running before 1 March 2026 get another 12 months, which takes them to the beginning of March 2027. For healthcare, education and finance it is 18 months. If you build one now, all of this has to be in place from the start.",
+        "The two messages here are in Vietnamese, because they go to your customers. The English under each one is for you to check what it says. The first goes into your opening message to each customer, as in the first picture. The second is for when a customer asks whether they are talking to a person or a machine."
+      ],
+      "mau": [
+        "Dạ em là trợ lý AI của [tên cửa hàng], em nhận tin và ghi việc giúp. Cần gặp người thì anh chị nhắn “gặp chủ” ạ.",
+        "Dạ em là trợ lý AI ạ. Em chuyển tin này cho chủ cửa hàng nhé."
+      ],
+      "mauNghia": [
+        "I'm the AI assistant at [shop name]. I take messages and note down what you need. If you want a person, write “gặp chủ” (speak to the owner).",
+        "I'm an AI assistant. I'll pass this message on to the shop owner."
+      ],
+      "note": "This is our own plain-language summary of the text in the Official Gazette (Công báo), which we read on 27 December 2026. If you aren't sure how it applies to you, ask the Department of Science and Technology (Sở Khoa học và Công nghệ)."
+    },
+    {
+      "heading": "Test it before it sends on its own",
+      "steps": [
+        {
+          "title": "The assistant writes, a person sends",
+          "text": "At first it only prepares the reply. The owner reads it, corrects it and presses send. Every correction is written down as a rule."
+        },
+        {
+          "title": "Write to it from another phone",
+          "text": "Pretend to be a new customer: send a few separate messages, send a photo, ask the price. See whether the messages reach the assistant and how it logs the job."
+        },
+        {
+          "title": "Allow one type of question at a time",
+          "text": "Start by letting it answer questions about the address and opening hours by itself. When one type runs smoothly, add the next."
+        },
+        {
+          "title": "Keep a way to switch it off",
+          "text": "Once the owner has replied to a customer, the assistant steps back from that conversation. You also need one place to turn it off completely, and everyone in the shop should know where it is."
+        }
+      ],
+      "after": [
+        "Wait until message-taking runs smoothly before you hand over anything else. Our page on [office and shop automation](/tu-dong-hoa-doanh-nghiep-hai-phong) lists the jobs that can be handed over."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What are the costs of a Zalo AI chatbot?",
+      "answer": "Zalo's plan fee if you go through an OA, the fee for using AI, the work of building it, and the upkeep afterwards. Upkeep is often forgotten: changing prices, adding products, correcting answers that are off. Message us on Zalo at 0966.228.133 and tell us about the work in your shop. We need to look at it before we can give you a figure."
+    },
+    {
+      "question": "What if the AI gives a customer the wrong price?",
+      "answer": "Don't let it make up prices. For items with a fixed price, have it read the exact figure from the list. Items that have to be measured or looked at on site go to a person."
+    },
+    {
+      "question": "Can I do without a person watching the messages?",
+      "answer": "No. You still need a person to answer the questions the assistant passes up, and to open Zalo and check after every internet outage."
+    },
+    {
+      "question": "What should I ask before I pay someone to build a chatbot?",
+      "answer": "Ask where the customer data is kept, who corrects it when it answers wrongly, and what you get back if you stop the service."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Office and shop automation in Hai Phong"
+  },
+  "lienQuan": [
+    "tra-loi-tin-nhan-zalo-tu-dong",
+    "giao-viec-tren-nhom-zalo",
+    "tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong"
+  ],
+  "nguon": [
+    {
+      "ten": "Law on Artificial Intelligence No. 134/2025/QH15, Articles 3, 9, 10, 11, 34, 35 (Official Gazette No. 40, 22 January 2026, in Vietnamese)",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-134-2025-qh15-468694.htm"
+    },
+    {
+      "ten": "How to use Zalo Chatbot (Zalo Official Account, in Vietnamese)",
+      "url": "https://oa.zalo.me/home/documents/guides/huong-dan-su-dung-zalo-chatbot"
+    },
+    {
+      "ten": "Zalo OA plans compared, with prices (Zalo Business Solutions, in Vietnamese)",
+      "url": "https://zalo.solutions/oa/pricing"
+    },
+    {
+      "ten": "AI ChatBot for Zalo OA (Zalo AI, in Vietnamese)",
+      "url": "https://ai.zalo.solutions/products/ai-chatbot"
+    },
+    {
+      "ten": "Zalo Bot Platform, plans and limits (in Vietnamese)",
+      "url": "https://bot.zaloplatforms.com"
+    },
+    {
+      "ten": "Zalo terms of use, sections 4.7 and 14.2, in force from 5 September 2026 (in Vietnamese)",
+      "url": "https://zalo.vn/dieukhoan/"
+    }
+  ]
+}

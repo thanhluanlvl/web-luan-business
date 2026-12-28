@@ -1,0 +1,304 @@
+{
+  "slug": "scan-ricoh-ve-may-tinh",
+  "duongDan": "ricoh-scan-to-computer-not-working",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "Ricoh scan to computer not working: four things to check",
+  "excerpt": "A scan travels from the photocopier to a shared folder on your computer. Four things along the way have to match. If one is off, the file never arrives.",
+  "metaTitle": "Ricoh scan to computer not working: what each error means",
+  "metaDescription": "When a Ricoh suddenly won't scan to a computer, suspect a new Windows password, network address or Wi-Fi router. Look up the message, then check step by step.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-scan-ve-may-tinh-en.webp",
+  "imageAlt": "Drawing of the path a scan takes from a photocopier to a folder on a computer, with the four things that have to match numbered 1 to 4",
+  "readingTime": "7 min read",
+  "intro": [
+    "When a Ricoh photocopier won't scan to a computer, it's usually because one of four things has just changed: the computer's name or address, permission to write to the folder, the Windows password, or the type of file sharing. If prints and copies still look good, the photocopier itself is rarely broken. The fault is usually in the settings.",
+    "If it was working and suddenly stopped, ask around the office first. Somebody may have just changed a password, replaced a computer or plugged in another Wi-Fi router."
+  ],
+  "tomTat": [
+    "\"Authentication with the destination has failed\" means the Windows user name or password is wrong.",
+    "Enter the Windows password, not the PIN. A PIN only unlocks the computer you're sitting at.",
+    "If the computer that receives the scans is off or asleep, the file can't get there.",
+    "If an older photocopier only supports SMB1 (an old Windows way of sharing files), scan to a USB stick. Don't turn SMB1 back on in Windows."
+  ],
+  "sections": [
+    {
+      "heading": "Four things that have to match",
+      "paragraphs": [
+        "The four numbers below match the four numbers in the drawing at the top of this page."
+      ],
+      "steps": [
+        {
+          "title": "The computer's name or address",
+          "text": "The photocopier looks for the computer by the name or network address it was given. Change either of them and it goes to the wrong place."
+        },
+        {
+          "title": "A folder it's allowed to write to",
+          "text": "The folder has to be shared, and writing has to be allowed. If it's read-only, no file can be copied into it."
+        },
+        {
+          "title": "An account with a password",
+          "text": "This is the Windows user name and password of the receiving computer, stored in the photocopier."
+        },
+        {
+          "title": "A sharing method both sides understand",
+          "text": "The two machines pass files using a sharing method called SMB, which comes in versions 1, 2 and 3. If they have no version in common, they can't connect."
+        }
+      ]
+    },
+    {
+      "heading": "Ricoh scan error messages and what they mean",
+      "paragraphs": [
+        "The message on the photocopier's screen tells you fairly clearly where the trouble is."
+      ],
+      "image": {
+        "src": "/anh/ricoh-bao-scan-sai-mat-khau-thu-muc.webp",
+        "alt": "Ricoh photocopier display showing a box that says Authentication with the destination has failed during a scan",
+        "caption": "The message on an MP series machine: the receiving computer has refused the login. Check the user name and password that were entered."
+      },
+      "table": {
+        "head": [
+          "Message on the photocopier",
+          "What it means",
+          "Where to look"
+        ],
+        "rows": [
+          [
+            "\"Authentication with the destination has failed\"",
+            "The computer doesn't accept the user name or password",
+            "A Windows password that has just been changed, or a PIN entered by mistake"
+          ],
+          [
+            "\"Cannot find the specified path\"",
+            "The receiving folder can't be found",
+            "The computer name and folder name that were entered. If both are right, check the network cable and the firewall"
+          ],
+          [
+            "\"Connection with the destination has failed\"",
+            "The machine can't connect to the receiving computer",
+            "Whether the computer is on, the path that was entered, the firewall"
+          ],
+          [
+            "\"Insufficient memory in the destination hard disk\"",
+            "The hard disk on the receiving computer is full",
+            "Clear some space on the drive that holds the receiving folder"
+          ],
+          [
+            "\"All the pages are detected as blank\"",
+            "The machine sees nothing but blank pages, so it doesn't make a file",
+            "Turn the paper over: printed side down on the glass, printed side up in the feeder"
+          ]
+        ]
+      },
+      "after": [
+        "If the message has already gone, press \"Scanned Files Status\" to see which scans failed to send. On IM machines this button is labelled \"Scan Files Status\"."
+      ]
+    },
+    {
+      "heading": "Scanning worked yesterday but not today",
+      "table": {
+        "head": [
+          "What has just happened",
+          "Why scanning fails",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "The Windows password was changed",
+            "The photocopier still has the old password",
+            "Enter the new password in the photocopier's address book"
+          ],
+          [
+            "The computer was given a different network address",
+            "The scan button points to the old address",
+            "Set a fixed address for the computer, or enter its name instead"
+          ],
+          [
+            "Someone plugged in another Wi-Fi router",
+            "The two machines are on separate networks and can't see each other",
+            "Put the computer back on the same network as the photocopier"
+          ],
+          [
+            "Windows 11 Pro was updated to 24H2",
+            "Windows now requires both sides to sign file sharing traffic digitally (SMB signing), and a machine that can't is refused",
+            "See the section on older photocopiers below"
+          ],
+          [
+            "The computer was replaced",
+            "The scan button still looks for the old one",
+            "Share a folder on the new computer and set up the button again"
+          ]
+        ]
+      },
+      "after": [
+        "An extra Wi-Fi router is often overlooked. Put the computer back on the old network and try a scan. If it works, you've found the cause. To keep the new router, the whole office has to be set up as one network. See our [network and Wi-Fi page](/lap-camera-mang-wifi-an-duong).",
+        "Shared printers often stop working after a Windows update too, but the fix is completely different. See [shared printer errors on Windows 11](/loi-may-in-chia-se-windows-11)."
+      ]
+    },
+    {
+      "heading": "Work through these checks in order",
+      "image": {
+        "src": "/anh/cam-day-mang-vao-may-photocopy.webp",
+        "alt": "White network cable plugged into the Ethernet port on the back of a photocopier, with the orange light on the port lit",
+        "caption": "The network port is on the back of the photocopier, just below the USB B port. If the light is on, the cable is connected. It may go out while the machine is asleep."
+      },
+      "steps": [
+        {
+          "title": "Wake up the receiving computer",
+          "text": "Turn it on, sign in and try scanning one page again. A sleeping computer often shuts down its network port as well, so the file can't get through."
+        },
+        {
+          "title": "Look at the light on the photocopier's network port",
+          "text": "If the machine is awake and the light is off, check both ends of the cable, then try another cable."
+        },
+        {
+          "title": "Compare the two addresses",
+          "text": "On the computer, open \"Command Prompt\", type `ipconfig` and read the \"IPv4 Address\" line. On a small office network, the first three groups of numbers have to be the same on both machines."
+        },
+        {
+          "title": "Open the folder from another computer",
+          "text": "Type `\\\\COMPUTERNAME\\scan` into the address bar of a folder window, putting the real computer name in place of COMPUTERNAME and the real folder name in place of scan. Sign in with the same account that's stored in the photocopier and try copying a file. If you can't get in, the fault is on the computer's side."
+        },
+        {
+          "title": "Press \"Connection Test\"",
+          "text": "This button is in the photocopier's address book, where the folder is entered. If it connects but a real scan still fails, the account isn't allowed to write to the folder, or the hard disk is nearly full."
+        },
+        {
+          "title": "Set up the scan button again",
+          "text": "If other computers open the folder normally and the photocopier still can't send to it, delete the old button and enter everything again from the beginning."
+        }
+      ],
+      "after": [
+        "The photocopier's own address is in a different place on each series. For the buttons to press, see the table in [setting up a photocopier for network printing](/cai-may-photocopy-in-qua-mang)."
+      ]
+    },
+    {
+      "heading": "Set up scan to folder on a Ricoh from scratch",
+      "paragraphs": [
+        "Before you start, write down the computer's name, the folder's name, and the Windows user name and password. When you've finished, destroy the paper with the password on it."
+      ],
+      "steps": [
+        {
+          "title": "Share the folder",
+          "text": "Right-click the folder and choose \"Properties\". On the \"Sharing\" tab, press \"Advanced Sharing\" and tick \"Share this folder\"."
+        },
+        {
+          "title": "Allow the account to write to it",
+          "text": "Press \"Permissions\", remove \"Everyone\", add the account used for scanning and tick \"Allow\" on the \"Change\" line. If you use a separate account just for scanning, add it on the \"Security\" tab as well."
+        },
+        {
+          "title": "Set up the button on the photocopier",
+          "text": "On an MP, open \"Address Book Management\" on the home screen (swipe to the left if you can't see it). On an MP 6002 or 7502, press the \"User Tools/Counter\" key first. On an MP 6001, press that key, then \"System Settings\" and \"Administrator Tools\". Choose the name (or press \"New Program\" to add one), then enter the account under \"Auth. Info\" and the path under \"Folder\". On an IM, open \"Address Book\", press \"Register\" and type a name, then open the \"Destinations\" tab and press \"Folder\". Choose \"SMB\" on both."
+        },
+        {
+          "title": "Test before you save",
+          "text": "Press \"Connection Test\". If it connects, press \"OK\". Then scan a real page and open the file to check it."
+        }
+      ],
+      "after": [
+        "If you want a whole stack of paper in one file, choose a file type with \"Multi-page\" in its name before you send."
+      ]
+    },
+    {
+      "heading": "Older photocopiers and Windows 11",
+      "paragraphs": [
+        "A new installation of Windows 11 no longer has SMB1, and from 24H2 the Pro, Enterprise and Education editions also require SMB signing, where both sides digitally sign what they send each other. If your photocopier is caught by either of these, give a technician the exact model and ask whether there's a firmware update for it. Even after the update, the only way to know is to try a scan.",
+        "Ricoh updated its table of models in October 2017. It says the MP 2554 to MP 6054, the MP 2555 to MP 6055 and many MP C colour models can be upgraded to SMB2 and SMB3. Models not named in the table supported only SMB1 at that time."
+      ],
+      "image": {
+        "src": "/anh/may-photocopy-van-phong.webp",
+        "alt": "Front of a Ricoh photocopier with the model name MP 6055 at the left, above the screen",
+        "caption": "The model name is at the left, above the screen. This one, the MP 6055, is in Ricoh's table."
+      },
+      "note": "Don't turn SMB1 back on in Windows just to get the scan through. Microsoft advises against reinstalling it, because this old version has security holes that let ransomware in. Turning off the signing requirement also lowers the protection of the whole computer.",
+      "sub": [
+        {
+          "heading": "If it can't be upgraded yet, scan to USB",
+          "paragraphs": [
+            "The machine must have a USB slot beside the screen. Ricoh says the USB stick has to be FAT16 or FAT32. Reformatting a stick wipes every file on it, so copy them off first."
+          ],
+          "bullets": [
+            "MP series: open \"Scanner (Classic)\", or \"Scanner\" if your machine doesn't have that one, and put the stick in the slot. Press \"Store File\", \"Store to Memory Device\", then \"OK\". Place the page and press \"Start\". Don't take the stick out until the machine says it has finished writing.",
+            "IM series: open \"Print/Scan (Memory Storage Device)\" and choose \"Scan to Storage Device\", and only then put the stick in. Press \"USB\", place the page and press \"Start\". When the file has been saved, press the USB eject symbol on the screen before you take the stick out."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "If the file still doesn't arrive",
+      "paragraphs": [
+        "Photograph the message on the machine, the label on the photocopier and the `ipconfig` screen. Send the pictures to us on Zalo 0966.228.133 (Zalo is Vietnam's most used messaging app). Don't photograph the password. We do [photocopier repair](/sua-may-photocopy-an-duong) in the four wards of An Duong, An Hai, An Phong and Hong An (Hai Phong), and that includes setting up scanning for each computer.",
+        "If the screen shows an SC code, it isn't a network fault. See [Ricoh SC error codes](/ricoh-bao-loi-sc)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can one photocopier scan to several computers?",
+      "answer": "Yes. Give each computer its own receiving folder and set up a separate button on the photocopier for each person. Name each button after the person so scans don't go to the wrong person."
+    },
+    {
+      "question": "We have no network in the office. Can I scan over a single cable?",
+      "answer": "Yes. Switch off the photocopier's main power and run a network cable straight to the computer. Then enter an address by hand on each of them, both in the same range, for example `192.168.50.10` and `192.168.50.20`. If the computer gets online through that same cable port, it will lose its connection once the address is entered, so ask a technician first."
+    },
+    {
+      "question": "Can I scan to a computer that has no Windows password?",
+      "answer": "Usually not. By default, Windows doesn't let an account with a blank password sign in over the network. It's better to create a separate standard account for receiving scans. Then, when you change your own password later, you don't have to enter it again on the photocopier."
+    },
+    {
+      "question": "Why does a colour page arrive as a black and white file?",
+      "answer": "The machine is set to scan in black and white. Change \"Original Type\" to a setting with \"Full Color\" in its name and scan again."
+    },
+    {
+      "question": "Should I turn the firewall off to get scanning to work?",
+      "answer": "No. In the list of apps allowed through the firewall, turn on \"File and Printer Sharing\" in the \"Private\" column, or open it for the photocopier's address only. The office network has to be set to \"Private\". Leave the rest of the firewall on."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "cai-may-photocopy-in-qua-mang",
+    "ricoh-bao-loi-sc",
+    "loi-may-in-chia-se-windows-11"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM C300/C400: Scanning Documents and Sending the Scanned Data to a Folder",
+      "url": "https://support.ricoh.com/services/device/ccmanual/IM_C300-re/en-GB/scanner/int/folder.htm"
+    },
+    {
+      "ten": "Ricoh IM C300/C400: When a Message Appears While Using the Scanner Function",
+      "url": "https://support.ricoh.com/services/device/ccmanual/IM_C300-re/en-GB/trouble/int/message_scanner.htm"
+    },
+    {
+      "ten": "Ricoh MP series: Registering an SMB Folder",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001058/0001058597/view/netsys/int/smb.htm"
+    },
+    {
+      "ten": "Ricoh MP series: Basic Procedure for Saving Scan Files on a Memory Storage Device",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001058/0001058597/view/scanner/int/media.htm"
+    },
+    {
+      "ten": "Ricoh IM C300/C400: Saving a Scanned Original on a USB Flash Memory Device or SD Card",
+      "url": "https://support.ricoh.com/services/device/ccmanual/IM_C300-re/en-GB/scanner/int/media.htm"
+    },
+    {
+      "ten": "Ricoh MP series: Connecting to the Gigabit Ethernet Interface",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001058/0001058597/view/netsys/int/0005.htm"
+    },
+    {
+      "ten": "Ricoh: Effects of disabling SMBv1, table of models and SMB versions (October 2017)",
+      "url": "https://www.ricoh.com/products/mfp20170727_1"
+    },
+    {
+      "ten": "Microsoft: SMB signing, required for file sharing in Windows 11 24H2",
+      "url": "https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing"
+    },
+    {
+      "ten": "Microsoft: SMBv1 isn't installed by default in Windows",
+      "url": "https://learn.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/smbv1-not-installed-by-default-in-windows"
+    }
+  ]
+}

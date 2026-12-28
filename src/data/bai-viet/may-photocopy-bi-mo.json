@@ -1,0 +1,231 @@
+{
+  "slug": "may-photocopy-bi-mo",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Máy photocopy bị mờ, mờ một bên: thử gì trước khi gọi thợ",
+  "excerpt": "So tờ photo với tờ in từ máy tính là biết nên tự chỉnh hay gọi thợ. Có phần riêng cho mờ một bên, và cho máy đổ mực rồi vẫn mờ.",
+  "metaTitle": "Máy photo bị mờ, mờ một bên: chỉnh chỗ nào trước",
+  "metaDescription": "In từ máy tính vẫn đậm mà photo mờ thì tăng \"Density\", đổi \"Original Type\", lau mặt kính. In cũng mờ thì thử giấy mới, xem máy có báo hết mực không.",
+  "date": "2026-12-27",
+  "image": "/anh/so-do-hai-to-photo-va-in.webp",
+  "imageAlt": "Hình vẽ hai cặp tờ giấy đặt cạnh nhau. Cặp trên tờ photo mờ, tờ in từ máy tính đậm. Cặp dưới cả hai tờ đều mờ. Bên phải ghi việc nên làm",
+  "imageCaption": "Mỗi cặp gồm một tờ photo và một tờ in từ máy tính. Giống cặp nào thì làm theo mấy dòng bên phải. Hình vẽ.",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy photocopy bị mờ thì in một tờ từ máy tính rồi đặt cạnh tờ photo. Tờ in đậm mà tờ photo mờ thì tăng độ đậm (\"Density\"), đổi loại bản gốc (\"Original Type\") và lau mặt kính.",
+    "Cả hai tờ cùng mờ thì nạp ram giấy mới bóc, rồi nhìn màn hình xem máy có báo hết mực không. Làm hết mà vẫn mờ thì để thợ xem mực và trống (ống tròn nhận hình rồi chuyển mực sang giấy)."
+  ],
+  "tomTat": [
+    "Màn hình không đòi mực thì đừng đổ vội. Giấy ẩm, độ đậm để thấp, trống yếu cũng làm chữ nhạt.",
+    "Chỉnh mỗi lần một chỗ, photo thử một tờ rồi mới chỉnh tiếp.",
+    "Mờ một bên thì ghi rõ bên nào rồi báo thợ, đừng tăng đậm cả tờ để bù."
+  ],
+  "sections": [
+    {
+      "heading": "Máy photocopy bị mờ: so tờ photo với tờ in từ máy tính",
+      "paragraphs": [
+        "Chọn một trang chữ đen bình thường. Photo một tờ, rồi in một tờ từ máy tính ra đúng máy đó. Tờ photo phải qua mặt kính, tờ in thì không, nên so hai tờ là biết chỗ cần xem.",
+        "Máy chưa nối máy tính thì in tờ số đếm ngay trên máy (Ricoh ghi \"Print Counter List\"), tờ đó cũng không qua mặt kính. Chỗ bấm có ở bài [xem số đếm máy photocopy](/xem-so-dem-may-photocopy)."
+      ],
+      "table": {
+        "head": [
+          "Hai tờ ra thế nào",
+          "Làm gì trước"
+        ],
+        "rows": [
+          [
+            "Photo mờ, in vẫn đậm",
+            "Tăng \"Density\", đổi \"Original Type\", lau mặt kính và tấm trắng dưới nắp"
+          ],
+          [
+            "Cả hai cùng mờ",
+            "Thử ram giấy mới bóc, xem máy có báo hết mực không. Vẫn mờ thì gọi thợ"
+          ],
+          [
+            "In mờ, photo vẫn đậm",
+            "Tắt \"Toner Saving\" (tiết kiệm mực) trong cửa sổ cài đặt lúc bấm in"
+          ]
+        ]
+      },
+      "after": [
+        "\"Toner Saving\" của Ricoh dòng IM nằm ở thẻ \"Image Quality\" (chất lượng hình). MP 2555 tới 6055 thì vào thẻ \"Detailed Settings\", phần \"Print Quality\".",
+        "Muốn thử riêng cả khay nạp bản gốc (ADF) trên nắp máy thì sang bài [máy photocopy bị sọc đen](/may-photocopy-bi-soc-den), ở đó so đủ ba tờ."
+      ]
+    },
+    {
+      "heading": "Photo bị nhạt mà in từ máy tính vẫn đậm",
+      "paragraphs": [
+        "Nhấn \"Reset\" rồi photo lại một tờ trước đã, có khi người dùng trước để nhạt rồi quên. Vẫn mờ thì làm lần lượt mấy bước dưới hình."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-copier-may-photocopy-ricoh.webp",
+        "alt": "Màn hình Copier của máy photocopy Ricoh, cột bên trái có các nút Text, Text / Photo, Photo, Pale, Generation Copy, bên dưới là Auto Density nằm giữa hai mũi tên",
+        "caption": "Màn \"Copier (Classic)\" của Ricoh dòng MP. Cột bên trái là loại bản gốc, hai mũi tên cạnh \"Auto Density\" để giảm hoặc tăng độ đậm."
+      },
+      "steps": [
+        {
+          "title": "Tăng \"Density\" một, hai nấc",
+          "text": "Tắt \"Auto Density\" (tự bỏ màu nền) trước. Ricoh dòng IM: vào \"Copy\", bấm \"Density\", bỏ dấu ở ô đó rồi kéo thanh trượt sang phải. Dòng MP, màn \"Copier\": nút đó đang sáng màu cam thì bấm cho tắt, rồi bấm mũi tên bên phải nó."
+        },
+        {
+          "title": "Đổi loại bản gốc cho đúng tờ đang đặt",
+          "text": "Toàn chữ thì chọn \"Text\". Chữ bút chì, liên giấy than mờ thì dòng MP chọn \"Pale\", dòng IM chọn \"Light\" ở cuối danh sách. Tờ gốc đã qua photo nhiều lần thì chọn \"Generation Copy\"."
+        },
+        {
+          "title": "Lau mặt kính và tấm trắng dưới nắp",
+          "text": "Đừng dùng cồn hay nước lau kính. Tắt máy, chờ đèn nguồn tắt hẳn rồi mới rút phích. Lau bằng khăn mềm khô, chưa sạch thì dùng khăn ẩm vắt thật kiệt rồi lau lại cho khô. Cắm phích, bật máy. Tắt máy là mất chỗ vừa chỉnh, nên chỉnh lại độ đậm với loại bản gốc rồi photo lại một tờ."
+        },
+        {
+          "title": "Ép tờ gốc sát mặt kính",
+          "text": "Tờ gốc nhàu hoặc dán ghép hay bị nhòe, mất chữ ở đúng chỗ đó. Đè một xấp giấy trắng lên trên, đậy nắp rồi photo lại."
+        }
+      ],
+      "after": [
+        "Làm đủ mà photo vẫn mờ, in từ máy tính vẫn đẹp, thì để thợ. Thợ có chỗ chỉnh riêng cho phần photo."
+      ]
+    },
+    {
+      "heading": "Canon, Toshiba, Konica, Fuji chỉnh ở nút nào",
+      "table": {
+        "head": [
+          "Máy",
+          "Chỉnh đậm nhạt",
+          "Chọn loại bản gốc"
+        ],
+        "rows": [
+          [
+            "Canon iR 2224",
+            "\"Density\"",
+            "\"Original Type\""
+          ],
+          [
+            "Konica Minolta bizhub",
+            "\"Density\"",
+            "\"Original Type\""
+          ],
+          [
+            "Toshiba e-STUDIO 2329A, 2829A",
+            "\"COPY\" > \"EXPOSURE\"",
+            "\"COPY\" > \"ORIGINAL MODE\""
+          ],
+          [
+            "Fuji Xerox DocuCentre S2110",
+            "Phím \"Lighten/Darken\"",
+            "Phím \"Original Type\""
+          ]
+        ]
+      },
+      "after": [
+        "S2110 ngược chiều với Ricoh: đèn báo càng về bên trái càng đậm, mỗi lần bấm đèn nhảy sang phải một nấc. Đèn đang nằm ở nấc cuối \"Toner Saver\" (tiết kiệm mực) thì bấm thêm một lần là về nấc đậm nhất.",
+        "Tên nút và chỗ của nút có thể khác theo đời máy và ngôn ngữ đang chọn."
+      ]
+    },
+    {
+      "heading": "Cả hai cùng mờ, đổ mực rồi vẫn mờ",
+      "paragraphs": [
+        "Xem giấy trước. Giấy ẩm, giấy mặt sần làm chữ nhạt, có chỗ mất chữ lốm đốm. Lấy hết giấy cũ trong khay ra, nạp giấy ở ram mới bóc rồi in lại đúng trang vừa in.",
+        "Vẫn mờ thì nhìn màn hình. Có câu \"Add Toner\" hoặc \"No Toner\" là máy đòi mực, làm theo bài [máy photocopy báo hết mực](/may-photocopy-bao-het-muc). Không có câu đó thì đừng đổ vội. Một văn phòng ở An Dương từng nhắn tiệm là máy hết sạch mực, thợ tới xem thì không phải.",
+        "Đổ rồi vẫn mờ thì đừng đổ thêm. Có lần tiệm gặp một máy Ricoh MP 6055 như vậy, lần đó thay cụm trống mới hết mờ. Cụm này để thợ kiểm tra, đừng tự tháo.",
+        "Máy in để bàn dùng hộp mực kiểu khác, xem bài [đổ mực xong máy in vẫn mờ](/do-muc-xong-in-van-mo) hoặc tra hình ở bài [máy in bị mờ, sọc, lem mực](/may-in-bi-mo-soc-lem-muc)."
+      ]
+    },
+    {
+      "heading": "Máy photo mờ một bên, mờ một mặt",
+      "paragraphs": [
+        "Cầm tờ giấy theo chiều đọc, ghi lại nhạt bên trái, bên phải, nửa trên hay nửa dưới. Máy photo cỡ lớn thường kéo tờ A4 vào theo cạnh dài, nên nhạt nửa trên hoặc nửa dưới cũng là mờ một bên. Rồi so tiếp với tờ in từ máy tính:"
+      ],
+      "bullets": [
+        "Tờ in cũng nhạt đúng bên đó thì chỗ hỏng nằm trong máy, gửi cả hai tờ cho thợ.",
+        "Chỉ tờ photo nhạt thì lau kính, xoay ngược đầu tờ gốc, đậy kín nắp rồi photo lại. Vẫn đúng mấy chữ cũ nhạt là do tờ gốc. Đổi sang chữ ở đầu kia nhạt là do máy, để thợ xem.",
+        "Chỉ nhạt chừng 1 cm sát mép thì xem \"Auto Density\" có đang bật không. Sách Ricoh ghi bật chỗ này thì hình sát mép có thể nhạt đi, tắt rồi thử lại.",
+        "Photo hai mặt, mặt trước rõ mà mặt sau loang trắng hoặc nhòe thì nghĩ tới giấy ẩm, đổi ram mới."
+      ],
+      "note": "Đừng tăng độ đậm để bù cho bên nhạt, bên đang rõ sẽ đen quá."
+    },
+    {
+      "heading": "Mấy tờ đầu rõ rồi nhạt dần, có tờ mất gần hết chữ",
+      "paragraphs": [
+        "Càng in càng nhạt thì có thể mực cấp xuống không kịp. Đếm xem tới tờ thứ mấy thì nhạt, giữ lại tờ đầu và tờ cuối cho thợ.",
+        "Chữ chỉ còn vài mẩu như ảnh dưới thì ngừng photo, in một tờ từ máy tính để so rồi gửi cả hai cho thợ. Đừng tắt bật máy nhiều lần."
+      ],
+      "image": {
+        "src": "/anh/to-photo-mat-chu.webp",
+        "alt": "Tờ photo gần như trắng, chữ chỉ còn vài mẩu đứt quãng, một bàn tay đang cầm mép giấy",
+        "caption": "Tờ photo khách chụp gửi tiệm, chữ gần như mất hết."
+      }
+    },
+    {
+      "heading": "Gửi thợ hai tờ thử và mấy dòng này",
+      "paragraphs": [
+        "Đặt hai tờ cạnh nhau, chụp thẳng từ trên xuống, tắt đèn flash. Gửi Zalo 0966.228.133 kèm tin:"
+      ],
+      "mau": [
+        "Máy photo đời: [tên dán ở mặt trước máy]\nMờ: cả tờ / một bên / càng in càng nhạt\nTờ photo: mờ / đậm\nTờ in từ máy tính: mờ / đậm\nĐã thử: [giấy mới, tăng đậm, lau kính]\nĐổ mực lần gần nhất: [ngày]\nSố đếm: [dòng Total trong mục Counter]\nMàn hình đang báo: [chép nguyên chữ, không có thì ghi không]"
+      ],
+      "after": [
+        "Tiệm nhận sửa máy trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Scan cũng mờ như photo thì chỉnh ở đâu?",
+      "answer": "Scan và photo dùng chung mặt kính nên lau kính trước. Độ đậm của bản scan chỉnh riêng, dòng Ricoh IM vào màn \"Scanner\", bấm \"Send Settings\" rồi \"Density\"."
+    },
+    {
+      "question": "Photo ra giấy trắng tinh, không có chữ nào thì sao?",
+      "answer": "Xem lại mặt đặt tờ gốc: trên mặt kính thì úp chữ xuống, khay nạp trên nắp thì ngửa chữ lên. Đặt đúng mà vẫn trắng thì in thử từ máy tính, tờ in có chữ là nghi phần quét. Tờ in cũng trắng thì xem bài [máy in ra giấy trắng](/may-in-ra-giay-trang)."
+    },
+    {
+      "question": "Để \"Density\" đậm luôn cho chắc có được không?",
+      "answer": "Không nên. Tờ gốc bình thường sẽ ra nền xám, giấy mỏng còn hiện cả chữ mặt sau. Tăng cho tờ gốc nhạt thôi, xong nhấn \"Reset\". Nền đã xám thì xem bài [máy photocopy bị đen](/may-photocopy-bi-den)."
+    },
+    {
+      "question": "Trời nồm máy photo mờ hơn có phải hỏng không?",
+      "answer": "Chưa chắc, giấy hút ẩm thì chữ cũng nhạt. Thử ram mới bóc trước, giấy còn thừa thì gói kín lại."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Trang sửa máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "may-photocopy-bi-den",
+    "may-photocopy-bi-soc-den",
+    "may-photocopy-bao-het-muc"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 đến 6000: When the Copied Image Does Not Appear as Desired (bản photo xấu)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/copy_01.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Copying at the Image Quality Suitable for the Original (độ đậm, loại bản gốc)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/copy/int/quality.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: Procedure for manual image density (classic) (chỉnh độ đậm bằng tay)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/copy/int/0077.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: When You Cannot Make Clear Copies (bản photo nhạt, bẩn)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0044.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Conserving Toner When Printing (tiết kiệm mực khi in từ máy tính)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/printer/int/tonersaving.htm"
+    },
+    {
+      "ten": "Fuji Xerox DocuCentre S2110: User Guide, trang 95, 96, 171 đến 178 (PDF)",
+      "url": "https://support-fb.fujifilm.com/driver_downloads/DCS2110_UG_EN.pdf"
+    },
+    {
+      "ten": "Toshiba e-STUDIO2329A, 2829A: sách hướng dẫn, trang 40, 41 (PDF)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/19153/eS2829A_OM_EN_0001.pdf"
+    },
+    {
+      "ten": "Canon iR 2224: Additional Copying Features (độ đậm, loại bản gốc)",
+      "url": "https://oip.manual.canon/USRMA-7979-zz-CS-enGB/contents/devu-copy-various.html"
+    }
+  ]
+}

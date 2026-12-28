@@ -7,9 +7,8 @@
 
 .admin-card {
   background: var(--white);
-  padding: 3rem;
-  border-radius: 1rem;
-  box-shadow: var(--shadow-lg);
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border-radius: var(--radius);
   max-width: 600px;
   margin: 0 auto;
   border: 1px solid var(--border-color);

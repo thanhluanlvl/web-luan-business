@@ -1,0 +1,298 @@
+{
+  "slug": "cach-dung-may-photocopy-ricoh",
+  "duongDan": "how-to-use-a-ricoh-photocopier",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "How to use a Ricoh photocopier: two-sided copies, sorting, saved settings",
+  "excerpt": "A quick table for the IM and MP series: two-sided copies, sorted sets, books and urgent jobs, plus how to save the settings your office uses most.",
+  "metaTitle": "How to use a Ricoh photocopier: 2-sided, sorting, books",
+  "metaDescription": "On a Ricoh, press \"1 Sided 2 Sided\" for two-sided copies and \"Sort\" for complete sets. Save your usual settings as the default and \"Reset\" brings them back.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-man-hinh-copier-ricoh-en.webp",
+  "imageAlt": "Drawing of a Ricoh Copier screen with six places numbered: paper trays, density, two-sided copying, reduce and enlarge, sort, and the Reset key",
+  "imageCaption": "1 paper trays, 2 density and original type, 3 two-sided and combined pages, 4 reduce and enlarge, 5 sort, 6 \"Reset\". This is a simplified drawing, and where the buttons sit depends on the model.",
+  "readingTime": "7 min read",
+  "intro": [
+    "To use a Ricoh photocopier, press \"Reset\" first to clear whatever the last person changed, then place your original. For two-sided copies press \"1 Sided 2 Sided\", and for sorted sets press \"Sort\". Type the number of copies and press \"Start\".",
+    "If your office usually copies the same way, save those settings as the default. When somebody changes them later, press \"Reset\" and the machine goes straight back to your office's settings."
+  ],
+  "tomTat": [
+    "Originals go face up in the feeder on top, face down on the glass. Books and anything still stapled go on the glass.",
+    "For a large number of sets, press \"Sample Copy\" to run one as a test. Check it before you let the rest run.",
+    "Settings you haven't saved are forgotten after about a minute without use, and also when the machine is switched off and on."
+  ],
+  "sections": [
+    {
+      "heading": "Which button does what on a Ricoh photocopier",
+      "paragraphs": [
+        "The table covers the two Ricoh series we often see, IM and MP. The model name is on the front of the machine, near the screen. MP models with a touchscreen (2555 to 6055) have both a \"Copy\" screen and a \"Copier (Classic)\" screen. The MP entries here follow \"Copier (Classic)\", because it shows all the buttons and looks like the older MP machines.",
+        "On the real button there is an arrow between \"1 Sided\" and \"2 Sided\". MP machines add \"TtoT\", which means the page turns sideways like a book, or \"TtoB\", which means it flips up like a wall calendar."
+      ],
+      "table": {
+        "head": [
+          "What you want",
+          "IM series, \"Copy\" screen",
+          "MP series, \"Copier\" screen"
+        ],
+        "rows": [
+          [
+            "Clear the last person's settings",
+            "\"Reset\"",
+            "\"Reset\", or \"Clear Modes\" on the MP 6001"
+          ],
+          [
+            "One-sided original, two-sided copy",
+            "\"1 Sided 2 Sided\"",
+            "\"1 Sided 2 Sided\""
+          ],
+          [
+            "Two-sided original, two-sided copy",
+            "\"2 Sided 2 Sided\"",
+            "\"2 Sided 2 Sided\""
+          ],
+          [
+            "Two original pages on one side of a sheet",
+            "\"1 sided Comb 2 orig\"",
+            "\"1 sided Comb 2 orig\""
+          ],
+          [
+            "Copies sorted into sets",
+            "\"Sort/Stack\", then \"Sort\". Some machines only say \"Sort\"",
+            "\"Sort\". If it isn't there: \"Finishing\", \"Finisher\", then \"Sort\", then \"OK\""
+          ],
+          [
+            "Run one test set",
+            "\"Sample Copy\"",
+            "\"Sample Copy\""
+          ],
+          [
+            "Copy a book onto two-sided sheets",
+            "\"Open Book 2 Sided\"",
+            "\"Dup./Combine/Series\", then \"Spread Dplx.\""
+          ],
+          [
+            "Remove the black band at a book's spine",
+            "\"Erase Center/Border\"",
+            "\"Edit / Stamp\", \"Erase\", then \"Erase Center / Border\""
+          ],
+          [
+            "Slip in an urgent job",
+            "\"Interrupt\"",
+            "\"Interrupt mode\" or the \"Interrupt\" key"
+          ]
+        ]
+      },
+      "after": [
+        "If you can't find a button on an IM, swipe up, because the rest are further down. If an MP shows only a few large buttons, it's on the simplified screen. Press \"Simplified Scrn.\" at the bottom right to bring them all back (the machine's own label is missing an i). Button names and positions can vary with the model and the language selected."
+      ]
+    },
+    {
+      "heading": "Save your usual settings so \"Reset\" brings them back",
+      "paragraphs": [
+        "Say your office always uses A4 from tray 1 and copies on both sides. The steps below are for MP machines with a touchscreen, and the IM series and machines with physical keys come straight after. Our technicians have done it this way. When they saved the settings and pressed \"Reset\" to test, the machine went back to exactly what they had saved."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-copier-may-photocopy-ricoh.webp",
+        "alt": "Copier (Classic) screen on a Ricoh photocopier, with the Recall/Program/Change Program button at the bottom left",
+        "caption": "The \"Copier (Classic)\" screen on a real machine. Along the bottom, from the left: \"Recall/Program/Change Program\", \"Interrupt mode\", \"Simplified Scrn.\". The \"TtoB\" button is at the end of the two-sided row."
+      },
+      "steps": [
+        {
+          "title": "Turn interrupt mode off if it's on",
+          "text": "If \"Interrupt mode\" at the bottom edge of the screen is on, press it again to switch it off."
+        },
+        {
+          "title": "Open \"Copier (Classic)\" with all its buttons showing",
+          "text": "If \"Simplified Scrn.\" is on, press it to turn it off. The simplified screen and the full screen each remember their own settings, so what you save on one is only remembered there. If you swipe across the home screen and there's no \"Copier (Classic)\", save from the \"Copy\" screen instead, as explained just below."
+        },
+        {
+          "title": "Choose the settings you want",
+          "text": "Set the tray, two-sided copying, sorting and density. The number of copies is saved too, so put it back to 1."
+        },
+        {
+          "title": "Press \"Recall/Program/Change Program\"",
+          "text": "This button saves settings and calls them up again. It's on the bottom edge, at the left of the screen."
+        },
+        {
+          "title": "Press \"Program as Defaults\", \"Program\", then \"Yes\"",
+          "text": "\"Program as Defaults\" is on the right, under \"Exit\". If you can't see it, press the \"Program\" tab first."
+        },
+        {
+          "title": "Press \"Reset\" to test it",
+          "text": "The machine should go back to exactly what you just saved. If it doesn't, look at step 2 again."
+        }
+      ],
+      "after": [
+        "Your usual scan settings can be made the default in just the same way, from the \"Scanner (Classic)\" screen. To put everything back as it was when the machine was new, go to \"Recall/Program/Change Program\" again, then \"Program as Defaults\", and press \"Restore Factory Defaults\" and \"Yes\".",
+        "To keep a few more sets of settings, press \"Program\" inside \"Recall/Program/Change Program\", choose an empty number, give it a name and press \"OK\". Next time, leave it on \"Recall\" and press that number."
+      ],
+      "sub": [
+        {
+          "heading": "IM series, and the \"Copy\" screen on an MP",
+          "paragraphs": [
+            "Once the settings are right, look along the very bottom row of the screen, next to the house symbol. An IM has a gear there, an MP has three horizontal lines. Press it, choose \"Set Current Settings as Default\" (\"Setting\" on an MP), then press \"Program\" and \"Exit\".",
+            "If the machine won't let you, its administrator may have locked this part, so ask them. The IM series can't save the page orientation of two-sided copies. You have to choose that again whenever you need it.",
+            "To keep other sets of settings on an IM, choose \"Set Current Settings to Program\". Next time, bring them back with \"Recall Program\"."
+          ]
+        },
+        {
+          "heading": "MP machines with physical keys beside the screen",
+          "paragraphs": [
+            "On machines such as the MP 6001, 6002, 6054 and 7502, press the \"Program\" key, then choose \"Program as Defaults\", \"Program\" and \"Yes\" on the screen. The \"Simple Screen\" key turns the simplified screen on and off. On the MP 6001 that key is called \"Simplified Display\"."
+          ],
+          "image": {
+            "src": "/anh/phim-user-tools-counter-ricoh.webp",
+            "alt": "Physical keys on a Ricoh photocopier: Reset, Program and Interrupt along the top, the number keys, then Sample Copy, Stop and Start, with Energy Saver, User Tools/Counter and Simple Screen in the right-hand column",
+            "caption": "\"Reset\", \"Program\" and \"Interrupt\" are above the number keys, \"Sample Copy\" is above \"Start\", and \"Simple Screen\" is at the bottom of the right-hand column."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Face up in the feeder, face down on the glass",
+      "paragraphs": [
+        "A stack of loose sheets goes in the document feeder (ADF) on top of the machine. Load it printed side up with the first page on top, no higher than the mark. Take out all the staples first. If there's wet correction fluid on a page, wait for it to dry, or it will stick to the glass.",
+        "Books, torn sheets and anything with sticky tape on it go face down on the glass. Put the corner of the paper against the mark at the top left. If you're placing several sheets one after another, tell the machine when the last one has been scanned. Press \"Finish Scn\" on an IM, or the # key on an MP."
+      ]
+    },
+    {
+      "heading": "Two-sided copies that turn sideways or flip up",
+      "paragraphs": [
+        "Two-sided copying, or duplex, means printing on both sides of a sheet of paper. If what you want is both sides of a card on one side of the paper, see [copying both sides of an ID card on one page](/photo-can-cuoc-hai-mat-mot-to).",
+        "When the original is already two-sided, you have to press \"2 Sided 2 Sided\". If you press \"1 Sided 2 Sided\" by mistake, the machine skips the back of the original.",
+        "As it comes from the factory, the machine makes copies that turn sideways, which suits documents bound on the left. To make them flip up like a wall calendar:"
+      ],
+      "bullets": [
+        "MP series: if the main copy screen has a button marked \"TtoB\", just press that. If not, open \"Dup./Combine/Series\", then \"Duplex\", choose \"1 Sided 2 Sided\", press \"Orientation\", choose \"Top to Bottom\" under \"Copy:\", then press \"OK\" until you're back on the main copy screen.",
+        "IM series: open \"2 Sided/Combine\", choose \"Open to Top\" in the \"Print Side Setting\" column, then press \"OK\"."
+      ],
+      "after": [
+        "If your stack is several one-sided documents together, try putting a blank sheet after any document with an odd number of pages. The next document will then start on a new sheet."
+      ]
+    },
+    {
+      "heading": "Sort into sets and test one with \"Sample Copy\"",
+      "paragraphs": [
+        "For two sets or more, turn on \"Sort\". Each set comes out complete, ready to pick up and staple. With \"Stack\", the machine makes every copy of page one before it moves on to the next page, and you have to put the sets together by hand.",
+        "If you need a few dozen sets, run one as a test first. If it's wrong, you've only wasted one."
+      ],
+      "steps": [
+        {
+          "title": "Turn on \"Sort\", type the number of sets, place the originals",
+          "text": "\"Sample Copy\" doesn't work until sorting is on."
+        },
+        {
+          "title": "Press \"Sample Copy\" instead of \"Start\"",
+          "text": "It's near the \"Start\" button. The machine makes exactly one set, then stops and waits."
+        },
+        {
+          "title": "Look through that set",
+          "text": "Check the page order, the backs of the sheets and the density, and whether any text near the edges is missing."
+        },
+        {
+          "title": "If it's right, press \"Continue\"",
+          "text": "The machine runs the remaining sets, and the test set counts towards the total. If it isn't right, press \"Suspend\" and change the settings."
+        }
+      ]
+    },
+    {
+      "heading": "Copying a book with the pages separated",
+      "paragraphs": [
+        "A book has to go on the glass, opened and turned face down. Don't press hard on it, or the glass may break. To have both pages side by side on one side of the paper, copy it like an ordinary sheet. If you want the pages separated, there are two ways:"
+      ],
+      "bullets": [
+        "The two pages become the two sides of one sheet: on an IM, press \"Open Book 2 Sided\", then \"OK\". On an MP, open \"Dup./Combine/Series\", then \"Spread Dplx.\", choose \"Spread 2 Sided\" and press \"OK\".",
+        "Each page comes out on its own sheet: on an IM, press \"Series\", choose \"Book\" under \"Original\" and press \"OK\". On an MP, open \"Dup./Combine/Series\", then \"Series/Poster\" (\"Series\" on older machines), choose \"Spread 1 Sided\" and press \"OK\"."
+      ],
+      "after": [
+        "If an IM doesn't show these two buttons, open \"Series/Book\". The MP 6001 has no \"Spread\" button. On that machine, open \"Book\" and choose \"Book 2 Sided\" for two-sided sheets, or open \"Series\" and choose \"Book 1 Sided\" for one page per sheet.",
+        "To copy at 100%, use paper half the size of the open book. If the open book is as big as an A4 sheet, choose the A5 tray. If it's as big as A3, choose the A4 tray. Thick books often leave a black band along the spine, and ways to reduce it are in [black or grey copies](/may-photocopy-bi-den)."
+      ]
+    },
+    {
+      "heading": "Slip an urgent copy into a long job",
+      "steps": [
+        {
+          "title": "Press \"Interrupt\"",
+          "text": "On an MP with a touchscreen it says \"Interrupt mode\". On machines with physical keys, it's the \"Interrupt\" key."
+        },
+        {
+          "title": "Take out the originals of the unfinished job",
+          "text": "Wait until the machine has stopped scanning before you remove them. Keep them to one side so they don't get mixed up."
+        },
+        {
+          "title": "Place the urgent original and copy it",
+          "text": "Press \"InterruptStart\" on an IM, or \"Start\" on an MP."
+        },
+        {
+          "title": "Take your papers and turn interrupt off",
+          "text": "Press \"Cancel Interrupt\" on an IM. On an MP, press the same button you pressed at the beginning."
+        },
+        {
+          "title": "Put the first originals back, press \"Start\"",
+          "text": "The machine carries on from where it stopped, with the same settings."
+        }
+      ]
+    },
+    {
+      "heading": "Resizing, counter readings and switching off",
+      "paragraphs": [
+        "To reduce A3 to A4 or enlarge A4 to A3, see [how to copy A3 to A4](/cach-photo-a3-sang-a4). For the copy count at the end of the month, see [how to read the copy counter](/xem-so-dem-may-photocopy). Before you switch the machine off completely, read [how to switch off a Ricoh photocopier](/may-photocopy-khong-len-nguon). The MP 6001 has two off switches, and using them in the wrong order can damage the hard disk.",
+        "If you can't find a button on your own machine, photograph both the screen and the label with the model name. Send the pictures to us on Zalo 0966.228.133 (Zalo is Vietnam's most used messaging app). We repair machines in the four wards of An Duong, An Hai, An Phong and Hong An (Hai Phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "The back of my two-sided copy is upside down. Where do I change that?",
+      "answer": "On an MP, open \"Dup./Combine/Series\", then \"Duplex\", and choose \"1 Sided 2 Sided\" (\"2 Sided 2 Sided\" for a two-sided original). Press \"Orientation\", choose \"Top to Top\" under \"Copy:\", then press \"OK\" until you're back on the main copy screen. On an IM, open \"2 Sided/Combine\", choose \"Open to Right/Left\" in the \"Print Side Setting\" column and press \"OK\". If that's already set and the back is still upside down, the original is lying in a different direction from the one set on the machine. Place it the right way up for reading and try one sheet."
+    },
+    {
+      "question": "Why did my settings disappear while I was fetching paper?",
+      "answer": "The machine comes set to clear any changes after 60 seconds without use. Settings you've saved as the default stay, even after it's switched off and on again."
+    },
+    {
+      "question": "I pressed the wrong button. How do I stop the machine?",
+      "answer": "Press \"Stop\", or the \"Clear/Stop\" key on an MP 6001. When the machine has come to a complete stop, press \"Reset\" (\"Clear Modes\" on an MP 6001) and set it up again from the beginning."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "cach-photo-a3-sang-a4",
+    "photo-can-cuoc-hai-mat-mot-to",
+    "xem-so-dem-may-photocopy"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh MP 2555 to 6055: Changing the Default Functions of the Initial Screen (saving default settings)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/intro/int/default.htm"
+    },
+    {
+      "ten": "Ricoh MP 2554 to 6054: Changing the Default Functions of the Initial Screen (machines with physical keys)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001053/0001053552/view/intro/int/default.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Changing the Default Value of Each Function (saving defaults on the IM series)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/intro/int/default.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Basic Procedure for Copying Documents (copying, interrupting a job)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/copy/int/basic.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: Sample Copy (running one test set)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/copy/int/0057.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Copying Facing Pages of a Book Type Original (copying books)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/copy/int/spread.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001 to 9001: Series Copies (copying books on older machines)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037578/view/copy/int/0136.htm"
+    }
+  ]
+}

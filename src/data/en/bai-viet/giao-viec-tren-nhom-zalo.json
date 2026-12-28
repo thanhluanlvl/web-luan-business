@@ -1,0 +1,179 @@
+{
+  "slug": "giao-viec-tren-nhom-zalo",
+  "duongDan": "assign-tasks-in-a-zalo-group",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Zalo",
+  "title": "How to assign tasks in a Zalo group so that nothing gets lost",
+  "excerpt": "A message template to copy, rules for accepting a job and reporting it done, and a list each evening of what is still open. Use the group you already have.",
+  "metaTitle": "Assign tasks in a Zalo group: message format and follow-up",
+  "metaDescription": "One message per job, with a number, place, time and one person's name. Tap the heart to accept, send the number when done. With a template and an evening list.",
+  "date": "2026-12-28",
+  "image": "/anh/tu-dong-hoa-danh-sach-viec-en.webp",
+  "imageAlt": "List of six jobs for the day sorted by area, with a number, place, time and who has taken each one. Job 28 is overdue and nobody has taken it. Redrawn and translated screen with made-up names",
+  "imageCaption": "Each line has a number, the job, the place, the time and who has taken it. The line at the bottom says that a heart accepts a job and that “31 done” closes job 31. Redrawn and translated screen, the names and figures are made up.",
+  "readingTime": "5 min read",
+  "intro": [
+    "Tasks given out in a group on Zalo, Vietnam's most used messaging app, often get lost. They sit in the middle of ordinary chat, and nobody clearly says “I'll take it”. To stop that, write one message per job, with a number, the place, the time and one person's name. That person taps the heart to accept, and sends the number back when the job is done.",
+    "The sample messages below use jobs from the list in the first picture, so that they are easy to follow."
+  ],
+  "tomTat": [
+    "One message, one job. Put two in the same message and the second is easily missed.",
+    "Until someone taps the heart, treat the job as not given out.",
+    "Reporting a job done means saying what was done. A bare “ok” won't do.",
+    "Every evening, put the unfinished jobs into one message and say who has each one."
+  ],
+  "sections": [
+    {
+      "heading": "Why tasks get lost in a group chat",
+      "paragraphs": [
+        "In our shop, jobs used to be passed on by word of mouth or written in the general group, mixed up with everything else. Two days later nobody could remember who had taken which one.",
+        "Most of the trouble comes from how the message is written. Write “guys, please sort this out” and everyone thinks somebody else has already done it."
+      ]
+    },
+    {
+      "heading": "Task message template, ready to copy",
+      "paragraphs": [
+        "The template is in Vietnamese, because it goes to your staff. The English under it is for you to check what it says. Fill in the parts in square brackets, and leave out the “Mang” (Bring) part when there is nothing to bring. The table takes four typical messages, given here in English, and rewrites them in the same pattern. The rewritten ones are in Vietnamese, with the meaning in brackets."
+      ],
+      "mau": [
+        "[Số]. [Làm gì]. Gặp [ai], [nơi]. [Giờ hẹn]. Mang [đồ]. [Tên] đi nhé."
+      ],
+      "mauNghia": [
+        "[Number]. [What to do]. Ask for [who], [where]. [Time]. Bring [what]. [Name], please go."
+      ],
+      "table": {
+        "head": [
+          "Typical message",
+          "What is missing",
+          "Rewritten"
+        ],
+        "rows": [
+          [
+            "“Ms Lan's printer is broken, go and have a look”",
+            "What is wrong with it, what time, who goes",
+            "“31. Máy in kéo nhiều tờ một lúc. Gặp chị Lan, Đặng Cương. 8 giờ. Mang bánh kéo giấy. Tuấn đi nhé.” (31. Printer pulls in several sheets at once. Ask for Ms Lan, Dang Cuong. 8 am. Bring a feed roller. Tuan, please go.)"
+          ],
+          [
+            "“We're putting up the banner for the school today”",
+            "Which school, who to ask for, what to bring",
+            "“33. Lắp băng rôn cổng trường. Gặp thầy Hải, Đặng Cương. 9 giờ. Mang thang, dây. Tuấn đi nhé.” (33. Put up the banner at the school gate. Ask for Mr Hai, Dang Cuong. 9 am. Bring a ladder and rope. Tuan, please go.)"
+          ],
+          [
+            "“Whoever is free, go and refill Ms Nga's toner”",
+            "There is no name, so nobody takes it",
+            "“28. Đổ mực, vệ sinh máy. Gặp cô Nga, An Đồng. Sáng nay. Minh đi nhé.” (28. Refill the toner, clean the machine. Ask for Ms Nga, An Dong. This morning. Minh, please go.)"
+          ],
+          [
+            "“Set up scanning for Mr Toan, measure up for Ms Hanh's sign, get both done”",
+            "Two jobs in one message",
+            "“35. Cài scan về máy tính. Gặp anh Toàn, An Đồng. 10 giờ. Minh đi nhé.” (35. Set up scanning to the computer. Ask for Mr Toan, An Dong. 10 am. Minh, please go.) Ms Hanh's job gets its own message, number 36."
+          ]
+        ]
+      },
+      "after": [
+        "A job that is overdue and that nobody has taken, like number 28 in the first picture, usually began as a “whoever is free” message.",
+        "Numbers go up one by one and carry on into the next day, so that when you say “31” the whole group knows which job you mean. If you have a photo of the label on the machine or of the place where the banner goes, send it straight after the job message. The technician then knows what to bring. When there are a lot of jobs, sort them by area so that one round takes care of them all."
+      ]
+    },
+    {
+      "heading": "Rules for accepting a job and reporting it done",
+      "paragraphs": [
+        "Tell the whole group these rules before you start:"
+      ],
+      "bullets": [
+        "To accept a job, tap the heart on that exact message. When you want one particular person, type @ and choose the name, and they get a notification of their own.",
+        "When it is done, send the number and what you did: “31 xong, thay bánh kéo giấy” (31 done, feed roller replaced).",
+        "For a delivery, say what it was, how many, and who received it: “Giao hai hộp mực, cô Nga nhận” (Delivered two toner cartridges, received by Ms Nga).",
+        "If only part of the job is done, report that part and open a new number for the rest.",
+        "If you are held up, say by what: “29 chờ hàng” (29 is waiting for parts). The person who gave out the job has to know before they can tell the customer."
+      ],
+      "after": [
+        "A message that says only “đã giao” (delivered) isn't enough to close a job. In our shop, if it isn't clear what was delivered or who received it, we ask first and close it afterwards."
+      ]
+    },
+    {
+      "heading": "Keep the work group separate from the chat group",
+      "paragraphs": [
+        "We have two groups. One is only for giving out jobs and sending reminders, the other only for reporting jobs done. That way, in the morning you scroll up a few messages and see everything for the day.",
+        "Keep amounts of money and what customers owe out of the technicians' group. Ordinary chat belongs in another group."
+      ]
+    },
+    {
+      "heading": "Zalo's Reminder, Pin and Assign task features",
+      "bullets": [
+        "“Nhắc hẹn” (Reminder): on a phone, open the group, tap the three dots in the message bar and choose “Nhắc hẹn”. Fill in the name of the job, the time and how often it repeats, then tap “Tạo” (Create). It suits jobs with a fixed time and jobs that come round every week or month.",
+        "“Ghim” (Pin): press and hold a message and choose “Ghim”, and it stays at the top of the group. Pin one message only, today's job list. Tomorrow morning, unpin it and pin the new one.",
+        "“Giao việc” (Assign task): some accounts show this button in Zalo on a computer, others don't. If yours does, you can use it to choose who does the job and set a deadline. If it doesn't, use “Nhắc hẹn”."
+      ]
+    },
+    {
+      "heading": "Every evening, list what is still open",
+      "paragraphs": [
+        "In the evening, go through the list once. Look for jobs not yet reported done, jobs waiting for parts and jobs nobody has taken. Put them in one message and send it to the group where jobs are given out.",
+        "For the list in the first picture, the message would be: “Còn dở: việc 28 chưa ai nhận, quá hẹn một ngày. Việc 29 chờ hàng, Tuấn giữ. Mai bốn việc, việc đầu 8 giờ.” (Still open: job 28 not taken, one day overdue. Job 29 waiting for parts, Tuan has it. Four jobs tomorrow, the first at 8 am.)"
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-bao-cao-ngay-en.webp",
+        "alt": "End-of-day report on a phone. One line gives the unfinished jobs, job 28 not taken and job 29 waiting for parts, and another says there are four jobs tomorrow",
+        "caption": "The version sent privately to the owner also has the money and anything the owner needs to decide. Redrawn and translated screen, the names and figures are made up."
+      },
+      "after": [
+        "A job that is waiting for parts has to be in this message every day. Take it out and it gets forgotten. A promise to a customer is a job too. If you have written “I'll give you a price tomorrow”, open a number for it straight away.",
+        "For sales, money received and who still owes, follow our [end-of-day shop report template](/bao-cao-cuoi-ngay-cua-hang)."
+      ]
+    },
+    {
+      "heading": "When to let software log jobs and send reminders",
+      "paragraphs": [
+        "With two or three people and a few jobs a day, doing it by hand with the template is enough. Think about software when the person giving out jobs spends all day copying them from customers' messages into the group.",
+        "In our shop, an AI assistant reads customers' messages, writes each job as one numbered line and sorts them by area. It sends out the day's list in the morning, and early in the afternoon it reminds us of jobs nobody has taken. The owner still decides who goes. The assistant doesn't pick people by itself. [Zalo AI chatbot for shops](/chatbot-zalo-ai-cho-cua-hang) explains how it reads customers' messages. For other jobs you can hand over, see our page on [office and shop automation](/tu-dong-hoa-doanh-nghiep-hai-phong).",
+        "Software needs rules as well. Send one message after another and the technicians stop reading. Remind them about jobs they have already finished and nobody believes the reminders any more. Our reminders go out as a single message, and only after they have been checked against the job records and the customers' messages. At night and on Sundays the technicians are left to rest."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What if a job needs two people?",
+      "answer": "Still name one main person, and put the other down as going along. If you write it to both, each can easily think it is the other one's job."
+    },
+    {
+      "question": "What if a technician finishes and doesn't report it?",
+      "answer": "Ask once in the evening, number by number, and write down the answers for them. Ask every evening and people get used to it."
+    },
+    {
+      "question": "Should customers be added to the work group?",
+      "answer": "No. The group has other customers' names, addresses and jobs in it. If a customer wants to know how far along their job is, message them separately."
+    },
+    {
+      "question": "What about older technicians who don't like typing?",
+      "answer": "They only need to do two things: tap the heart to accept, and send one line when the job is done. A voice message is fine too. Whoever keeps the list writes it down."
+    },
+    {
+      "question": "At the end of the month, how do I see what was done?",
+      "answer": "Don't dig through the group. Each evening, copy the finished jobs into a spreadsheet with the number, the job, the place, who did it and the date it was finished."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Office and shop automation in Hai Phong"
+  },
+  "lienQuan": [
+    "chatbot-zalo-ai-cho-cua-hang",
+    "bao-cao-cuoi-ngay-cua-hang",
+    "tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong"
+  ],
+  "nguon": [
+    {
+      "ten": "Reminders in a group (Zalo Help, in Vietnamese)",
+      "url": "https://help.zalo.me/huong-dan/chuyen-muc/tro-chuyen-nhom/huong-dan-tao-lich-hen-tren-zalo/"
+    },
+    {
+      "ten": "Pinning important messages in a chat (Zalo Help, in Vietnamese)",
+      "url": "https://help.zalo.me/huong-dan/chuyen-muc/nhan-tin-va-goi/nhan-tin/huong-dan-ghim-nhung-tin-nhan-quan-trong/"
+    },
+    {
+      "ten": "Mentioning a member in a group (Zalo Help, in Vietnamese)",
+      "url": "https://help.zalo.me/huong-dan/chuyen-muc/tro-chuyen-nhom/lam-sao-de-de-cap-den-ai-do-trong-nhom/"
+    }
+  ]
+}

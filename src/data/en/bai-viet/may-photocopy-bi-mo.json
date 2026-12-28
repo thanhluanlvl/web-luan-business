@@ -1,0 +1,232 @@
+{
+  "slug": "may-photocopy-bi-mo",
+  "duongDan": "photocopier-faint-copies",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "Faint photocopies, all over or on one side: what to try first",
+  "excerpt": "A copy beside a computer print shows whether to adjust the machine yourself or call a technician. Also covers copies faint on one side, or still faint after a refill.",
+  "metaTitle": "Photocopier making faint copies: what to adjust first",
+  "metaDescription": "If only copies are faint, raise \"Density\", change \"Original Type\" and clean the glass. If prints are faint too, try fresh paper and look for a toner message.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-hai-to-photo-va-in-en.webp",
+  "imageAlt": "Drawing of two pairs of sheets. In the upper pair the copy is faint and the page printed from a computer is dark. In the lower pair both sheets are faint. What to do is written beside each pair",
+  "imageCaption": "Drawing. Each pair is one copy and one page printed from a computer. Find the pair that looks like yours and follow the lines beside it.",
+  "readingTime": "6 min read",
+  "intro": [
+    "If your photocopier is making faint copies, print a page from a computer and lay it beside a copy. When the print is dark and the copy is faint, raise \"Density\", change \"Original Type\" and clean the glass.",
+    "When both are faint, load paper from a freshly opened ream, then see whether the display says the toner has run out. If you have done all that and the pages are still faint, have a technician check the toner and the drum. The drum is the cylinder that takes the image and passes the toner to the paper."
+  ],
+  "tomTat": [
+    "If the display isn't asking for toner, don't rush to add any. Damp paper, a low density setting and a worn drum make text faint too.",
+    "Change one thing at a time, and make a test copy before you change the next.",
+    "If only one side is faint, note which side and tell the technician. Don't darken the whole page to make up for it."
+  ],
+  "sections": [
+    {
+      "heading": "Compare a copy with a page printed from a computer",
+      "paragraphs": [
+        "Take an ordinary page of black text. Make one copy of it, then print a page from a computer on the same machine. The copy is scanned through the glass and the print isn't, so putting the two side by side tells you where to look.",
+        "If the machine isn't connected to a computer, print its counter page from the panel (\"Print Counter List\" on a Ricoh). That page doesn't go over the glass either. For the buttons to press, see [how to read the copy counter](/xem-so-dem-may-photocopy)."
+      ],
+      "table": {
+        "head": [
+          "What the two sheets show",
+          "What to do first"
+        ],
+        "rows": [
+          [
+            "Copy faint, print dark",
+            "Raise \"Density\", change \"Original Type\", clean the glass and the white panel under the lid"
+          ],
+          [
+            "Both faint",
+            "Try a freshly opened ream, and see whether the machine says it is out of toner. If the pages are still faint, call a technician"
+          ],
+          [
+            "Print faint, copy dark",
+            "Turn off \"Toner Saving\" in the settings window that opens when you print"
+          ]
+        ]
+      },
+      "after": [
+        "On the Ricoh IM series, \"Toner Saving\" is on the \"Image Quality\" tab. On the MP 2555 to 6055 it is on the \"Detailed Settings\" tab, under \"Print Quality\".",
+        "To test the document feeder (ADF) on top of the lid as well, go to [black lines on photocopies](/may-photocopy-bi-soc-den), which compares three sheets instead of two."
+      ]
+    },
+    {
+      "heading": "Copies are faint but computer prints are dark",
+      "paragraphs": [
+        "Press \"Reset\" and make another copy before you do anything else. Sometimes the last person set it light and forgot. If the copy is still faint, go through these steps in order."
+      ],
+      "image": {
+        "src": "/anh/man-hinh-copier-may-photocopy-ricoh.webp",
+        "alt": "Copier screen on a Ricoh photocopier. Down the left are the buttons Text, Text / Photo, Photo, Pale and Generation Copy, and below them Auto Density between two arrows",
+        "caption": "The \"Copier (Classic)\" screen on a Ricoh MP. The buttons down the left are the original types. The two arrows beside \"Auto Density\" make copies lighter or darker."
+      },
+      "steps": [
+        {
+          "title": "Raise \"Density\" by one or two steps",
+          "text": "First turn off \"Auto Density\", which removes background colour by itself. On the Ricoh IM series, go to \"Copy\", press \"Density\", clear that tick box and drag the slider to the right. On the \"Copier\" screen of the MP series the button is orange when it is on. Press it to turn it off, then press the arrow to the right of it."
+        },
+        {
+          "title": "Choose the original type that matches your page",
+          "text": "For text only, choose \"Text\". For pencil writing or a faint carbon copy, choose \"Pale\" on the MP series, or \"Light\" at the end of the list on the IM series. For an original that has already been copied several times over, choose \"Generation Copy\"."
+        },
+        {
+          "title": "Clean the glass and the white panel under the lid",
+          "text": "Don't use alcohol or glass cleaner. Switch the machine off, wait until the power light has gone out completely, and only then pull the plug. Wipe with a soft dry cloth. If that isn't enough, use a damp cloth wrung out very well, then wipe dry. Plug the machine back in and switch it on. Switching off clears the density and the original type, so set them again and make another copy."
+        },
+        {
+          "title": "Press the original flat against the glass",
+          "text": "Where an original is crumpled or has pieces pasted on, the text at that spot often comes out blurred or missing. Lay a stack of blank paper on top of it, close the lid and copy it again."
+        }
+      ],
+      "after": [
+        "If you have done all this and copies are still faint while prints look fine, leave it to a technician. There is a separate adjustment for copying that they can make."
+      ]
+    },
+    {
+      "heading": "Buttons to use on Canon, Toshiba, Konica and Fuji",
+      "table": {
+        "head": [
+          "Machine",
+          "To make copies lighter or darker",
+          "To choose the original type"
+        ],
+        "rows": [
+          [
+            "Canon iR 2224",
+            "\"Density\"",
+            "\"Original Type\""
+          ],
+          [
+            "Konica Minolta bizhub",
+            "\"Density\"",
+            "\"Original Type\""
+          ],
+          [
+            "Toshiba e-STUDIO 2329A, 2829A",
+            "\"COPY\" > \"EXPOSURE\"",
+            "\"COPY\" > \"ORIGINAL MODE\""
+          ],
+          [
+            "Fuji Xerox DocuCentre S2110",
+            "\"Lighten/Darken\" key",
+            "\"Original Type\" key"
+          ]
+        ]
+      },
+      "after": [
+        "The S2110 works the opposite way round to a Ricoh. The further left the light is, the darker the copy, and each press moves the light one step to the right. If it is already on the last step, \"Toner Saver\", one more press takes it back to the darkest.",
+        "Button names and positions may differ with the model and the language selected."
+      ]
+    },
+    {
+      "heading": "Copies and prints both faint, even after a refill",
+      "paragraphs": [
+        "Start with the paper. Damp or rough paper makes text faint, with small patches missing here and there. Take all the old paper out of the tray, load some from a freshly opened ream and print the same page again.",
+        "If it is still faint, look at the display. \"Add Toner\" or \"No Toner\" means the machine wants toner, so follow the article on [photocopier toner messages](/may-photocopy-bao-het-muc). If you see neither, don't rush to add any. An office in An Duong once messaged us that their machine was completely out of toner, and when a technician got there it wasn't.",
+        "If you have refilled it and the pages are still faint, don't add more. We once had a Ricoh MP 6055 like that, and it took a new drum unit to put it right. Let a technician check that unit, and don't take it out yourself.",
+        "Desktop printers use a different kind of cartridge. See [faded prints after a toner refill](/do-muc-xong-in-van-mo), or match your page against the pictures in [faded, streaky or smudged prints](/may-in-bi-mo-soc-lem-muc)."
+      ]
+    },
+    {
+      "heading": "Copies faint on one side, or only on the back",
+      "paragraphs": [
+        "Hold the sheet the way you would read it and note where it is faint: left, right, top half or bottom half. Large photocopiers usually feed A4 long edge first, so a faint top half or bottom half also counts as one side. Then compare it with the page printed from a computer:"
+      ],
+      "bullets": [
+        "The print is faint on that same side: the fault is inside the machine. Send both sheets to the technician.",
+        "Only the copy is faint: clean the glass, turn the original round so that its top is at the other end, close the lid fully and copy it again. If the same words are still faint, the original is the cause. If the words at the other end have gone faint instead, it is the machine, and a technician should look at it.",
+        "Only about 1 cm along the edge is faint: see whether \"Auto Density\" is on. Ricoh's manual says it can make the image near the edges lighter. Turn it off and try again.",
+        "On a two-sided copy, the front is clear but the back has white patches or looks blurred: suspect damp paper, and change to a new ream."
+      ],
+      "note": "Don't raise the density to make up for the faint side. The side that is clear now will come out too black."
+    },
+    {
+      "heading": "Copies get fainter sheet by sheet or lose their text",
+      "paragraphs": [
+        "If every sheet is fainter than the one before, the toner supply may not be keeping up. Count how many sheets come out before they fade, and keep the first and the last for the technician.",
+        "If only fragments of the text are left, as in this photo, stop copying. Print one page from a computer to compare and send both to the technician. Don't keep switching the machine off and on."
+      ],
+      "image": {
+        "src": "/anh/to-photo-mat-chu.webp",
+        "alt": "Almost blank photocopy with only broken fragments of text left on it, and a hand holding the edge of the sheet",
+        "caption": "A copy that a customer photographed and sent to us. Nearly all the text is gone."
+      }
+    },
+    {
+      "heading": "What to send the technician with the two sheets",
+      "paragraphs": [
+        "Lay the two sheets side by side, turn the flash off and photograph them from straight above. Send the photo to 0966.228.133 on Zalo, Vietnam's most used messaging app, with this message:"
+      ],
+      "mau": [
+        "Photocopier model: [name on the front of the machine]\nFaint: whole page / one side / fainter with every sheet\nCopy: faint / dark\nPrint from a computer: faint / dark\nAlready tried: [new paper, higher density, cleaning the glass]\nLast toner refill: [date]\nCounter reading: [the Total line under Counter]\nDisplay says: [copy the exact words, or write none]"
+      ],
+      "after": [
+        "We repair machines in the four wards of An Duong, An Hai, An Phong and Hong An, in Hai Phong."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My scans are as faint as my copies. What should I adjust?",
+      "answer": "Scanning and copying use the same glass, so clean that first. Scans have their own density setting. On the Ricoh IM series, go to the \"Scanner\" screen and press \"Send Settings\", then \"Density\"."
+    },
+    {
+      "question": "What if the copy comes out completely blank?",
+      "answer": "Check which way up the original is: text down on the glass, text up in the feeder on top of the lid. If that is right and the copy is still blank, print a page from a computer. If the print has text on it, suspect the scanning section. If the print is blank too, see [printer printing blank pages](/may-in-ra-giay-trang)."
+    },
+    {
+      "question": "Can I leave \"Density\" set dark all the time to be safe?",
+      "answer": "Better not. Ordinary originals will come out with a grey background, and thin ones will show the text from the back as well. Raise it only for a pale original, then press \"Reset\". If the background is already grey, see [black or grey copies](/may-photocopy-bi-den)."
+    },
+    {
+      "question": "Copies are fainter in damp spring weather. Is the machine faulty?",
+      "answer": "Not necessarily. Paper that has taken up moisture gives fainter text too. Try a freshly opened ream first, and wrap up any leftover paper tightly."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "may-photocopy-bi-den",
+    "may-photocopy-bi-soc-den",
+    "may-photocopy-bao-het-muc"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 to 6000: When the Copied Image Does Not Appear as Desired (poor copies)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/copy_01.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Copying at the Image Quality Suitable for the Original (density, original type)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/copy/int/quality.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: Procedure for manual image density (classic) (setting the density by hand)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/copy/int/0077.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: When You Cannot Make Clear Copies (faint or dirty copies)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0044.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 to 6000: Conserving Toner When Printing (saving toner when you print from a computer)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/printer/int/tonersaving.htm"
+    },
+    {
+      "ten": "Fuji Xerox DocuCentre S2110: User Guide, pages 95, 96 and 171 to 178 (PDF)",
+      "url": "https://support-fb.fujifilm.com/driver_downloads/DCS2110_UG_EN.pdf"
+    },
+    {
+      "ten": "Toshiba e-STUDIO2329A, 2829A: user manual, pages 40 and 41 (PDF)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/19153/eS2829A_OM_EN_0001.pdf"
+    },
+    {
+      "ten": "Canon iR 2224: Additional Copying Features (density, original type)",
+      "url": "https://oip.manual.canon/USRMA-7979-zz-CS-enGB/contents/devu-copy-various.html"
+    }
+  ]
+}

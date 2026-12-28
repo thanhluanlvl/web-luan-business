@@ -1,0 +1,275 @@
+{
+  "slug": "may-in-bao-het-giay",
+  "linhVuc": "sua-may-in",
+  "category": "Máy in",
+  "title": "Máy in báo hết giấy khi khay vẫn còn giấy",
+  "excerpt": "Nghe máy có kéo giấy không, đọc đúng dòng chữ trên màn hình, rồi chỉnh lại khay và khổ giấy. Có bảng tra cho Brother, Canon, HP.",
+  "metaTitle": "Máy in báo hết giấy nhưng vẫn còn giấy: xem chỗ nào",
+  "metaDescription": "Máy in báo hết giấy nhưng vẫn còn giấy thì nghe xem máy có kéo giấy không. Không kéo mà báo luôn thì lệnh in đang đòi khay khác hoặc khổ giấy khác A4.",
+  "date": "2026-12-27",
+  "image": "/anh/chon-kho-giay-tren-may-in.webp",
+  "imageAlt": "Màn hình máy in hiện Paper Settings, khay 1 đang khai A4 Plain, bên dưới là nút OK và bốn nút mũi tên",
+  "imagePosition": "center 35%",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy in báo hết giấy nhưng vẫn còn giấy thì đứng cạnh nghe trước đã. Máy có kéo mà giấy không lên là bánh kéo giấy đang trượt. Máy không kéo lần nào mà báo luôn thì thường là lệnh in đang đòi khay khác, hoặc khổ giấy khác.",
+    "Đang vội thì hủy lệnh đang chờ, mở lại hộp in, chọn khổ A4 và đúng khay đang có giấy rồi in thử một trang."
+  ],
+  "tomTat": [
+    "Brother hiện \"Manual Feed\": lệnh in đang chọn khe nạp tay. Đổi nguồn giấy về \"Tray1\".",
+    "Chữ LTR trên máy Canon là khổ Letter của Mỹ. Đổi khổ giấy của tệp và driver về A4.",
+    "HP đòi \"Load Tray 1\" kèm một khổ giấy: khay 1 trống, hoặc đang khai khác khổ lệnh cần.",
+    "Canon LBP2900 nạp giấy xong phải bấm nút giấy đang nháy thì máy mới in tiếp."
+  ],
+  "sections": [
+    {
+      "heading": "Nghe xem máy có kéo giấy không",
+      "paragraphs": [
+        "Gửi một trang rồi đứng cạnh máy. Bánh quay, giấy nhúc nhích mà không lên, máy thử vài lần rồi mới báo: bánh kéo giấy bẩn hoặc mòn. Cách lau và lúc nào phải thay nằm ở bài [máy in kéo nhiều tờ, hoặc không kéo tờ nào](/may-in-keo-nhieu-giay).",
+        "Dòng báo hiện ra ngay, không nghe tiếng kéo, thì khoan nghĩ tới chuyện thay bánh. Máy đang chờ giấy ở khay khác, chờ khổ khác, hoặc không nhận ra khay đang có giấy. Các mục dưới đây đi theo hướng này."
+      ]
+    },
+    {
+      "heading": "Đọc đúng dòng chữ máy đang báo",
+      "paragraphs": [
+        "Cùng là đòi giấy nhưng mỗi dòng chữ nói một việc. Đọc cả phần đứng sau, nhất là khổ giấy và số khay."
+      ],
+      "table": {
+        "head": [
+          "Máy hiện",
+          "Nghĩa là",
+          "Làm gì trước"
+        ],
+        "rows": [
+          [
+            "Brother: \"Manual Feed\"",
+            "Lệnh in lấy giấy ở khe nạp tay, khe đó đang trống",
+            "Đổi nguồn giấy về \"Tray1\""
+          ],
+          [
+            "Brother: \"No Paper\"",
+            "Khay trống, hoặc giấy đặt chưa đúng",
+            "Lấy hết giấy ra, xếp lại, chỉnh thanh chặn"
+          ],
+          [
+            "Brother: \"Size Mismatch\". Canon: \"Size/Settings Mismatch\"",
+            "Giấy trong khay khác khổ đã khai",
+            "Nạp đúng khổ, rồi khai khổ đó cho khay"
+          ],
+          [
+            "Canon: \"No Paper\" hoặc \"Load paper\" kèm chữ LTR",
+            "Lệnh đang đòi khổ Letter",
+            "Đổi khổ giấy của tệp và driver về A4"
+          ],
+          [
+            "Canon LBP2900, LBP6030: đèn giấy nháy",
+            "Hết giấy hoặc giấy không vào. Với LBP6030 còn có thể là sai khổ",
+            "Nạp lại, bấm nút đang nháy"
+          ],
+          [
+            "HP P1102: đèn cảnh báo nháy, đèn kia tắt",
+            "Hết giấy, kẹt giấy, nắp hở hoặc chưa có hộp mực",
+            "Nạp giấy, mở nắp hộp mực rồi đóng lại cho máy in tiếp"
+          ],
+          [
+            "HP: \"Load Tray 1\" kèm loại giấy, khổ giấy",
+            "Khay 1 trống, hoặc đang khai khác khổ lệnh cần",
+            "Khai lại khổ cho khay, nạp đúng giấy"
+          ],
+          [
+            "HP: \"Unexpected size\", mã 41.3 hoặc 41.03",
+            "Tờ giấy dài hơn hoặc ngắn hơn khổ đã khai",
+            "Xem lại khổ khai và thanh chặn đuôi giấy"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Brother hiện Manual Feed dù khay đầy giấy",
+      "paragraphs": [
+        "Có khi lần trước in bìa cứng hay phong bì qua khe nạp tay rồi quên trả lại. Nạp thêm giấy vào khay cũng không ăn thua, vì lệnh in không lấy giấy ở đó. Đang cần ngay một tờ thì đặt tờ giấy vào khe nạp tay, máy in luôn."
+      ],
+      "steps": [
+        {
+          "title": "Bỏ lệnh đang chờ",
+          "text": "Máy có nút \"Go\" thì giữ nút đó chừng hai giây. Máy có màn hình chữ như DCP-L2520D thì bấm \"Stop/Exit\". Lệnh còn nằm trên máy tính thì xóa nốt."
+        },
+        {
+          "title": "Mở phần cài đặt in",
+          "text": "Vào \"Printers & scanners\", bấm tên máy in, chọn \"Printing preferences\" (Windows 10 phải bấm \"Manage\" trước)."
+        },
+        {
+          "title": "Đổi nguồn giấy",
+          "text": "Ở \"Paper Source\", đặt cả \"First Page\" lẫn \"Other Pages\" về \"Tray1\". Quên ô thứ hai thì trang đầu ra, từ trang hai máy lại đòi giấy."
+        },
+        {
+          "title": "In thử hai trang",
+          "text": "Ra đủ cả hai là xong."
+        }
+      ],
+      "after": [
+        "\"Auto Select\" chỉ chạy đúng khi khổ và loại giấy khai trên máy khớp với lệnh in. Chưa chắc khớp thì để \"Tray1\"."
+      ]
+    },
+    {
+      "heading": "Tệp để khổ Letter, khay để giấy A4",
+      "paragraphs": [
+        "Letter là khổ giấy văn phòng của Mỹ, 215,9 × 279,4 mm. A4 là 210 × 297 mm, hẹp hơn một chút và dài hơn gần 2 cm. Trên màn hình khó nhận ra, nhưng máy in coi là hai khổ khác nhau. Tệp tải trên mạng và mẫu đơn nước ngoài hay để khổ này."
+      ],
+      "table": {
+        "head": [
+          "Đang in từ",
+          "Đổi về A4 ở đâu"
+        ],
+        "rows": [
+          [
+            "Word",
+            "Bấm Ctrl + A, vào \"Layout\" > \"Size\" > \"A4\""
+          ],
+          [
+            "Excel",
+            "\"Page Layout\" > \"Size\" > \"A4\", làm ở từng trang tính"
+          ],
+          [
+            "Acrobat Reader",
+            "Trong hộp in chọn \"Fit\", bỏ tích \"Choose paper source by PDF page size\""
+          ],
+          [
+            "Chrome, Edge",
+            "Trong hộp in mở \"More settings\", ô \"Paper size\" chọn \"A4\""
+          ],
+          [
+            "Mọi phần mềm",
+            "Mở \"Printing preferences\" của máy in, đặt khổ giấy là A4"
+          ]
+        ]
+      },
+      "after": [
+        "Driver của Canon dòng LBP24x có hai ô nằm cạnh nhau. \"Page Size\" là khổ của tệp, \"Output Size\" là khổ giấy thật trong khay. Đặt \"Output Size\" là A4 thì tệp Letter tự co cho vừa tờ A4."
+      ]
+    },
+    {
+      "heading": "Khổ khai cho khay khác giấy đang để",
+      "paragraphs": [
+        "Nhiều máy không tự đo tờ giấy, chỉ tin vào khổ anh chị khai cho từng khay. Đổi giấy xong quên khai lại thì lệnh in tới, máy thấy không khay nào hợp khổ.",
+        "Ảnh đầu bài chụp một máy đang hỏi lại đúng việc đó: khay 1 khai A4, giấy thường. Đúng với giấy đang để thì bấm \"OK\". Sai thì bấm mũi tên phải để sửa."
+      ],
+      "bullets": [
+        "HP báo 41.3 hoặc 41.03: xem lệnh in có chọn nhầm khổ A5 không. Hủy lệnh kẹt, khai lại khổ của khay rồi in lại. Trên HP M404 bấm \"OK\", vào \"Setup\" > \"Paper setup\", chọn khay rồi chọn \"Paper Size\".",
+        "Máy photocopy Ricoh: khai khổ cho từng khay ở \"Tray Paper Settings\", cả khay tay. Tiệm từng gặp khay tay còn khai A3 mà đặt giấy A4 vào, giấy bị kéo lệch rồi kẹt.",
+        "Vừa in A3 hay A5 xong: trả giấy về A4 thì trả luôn khổ khai trên máy."
+      ]
+    },
+    {
+      "heading": "Khổ đúng hết rồi thì xem giấy và khay",
+      "paragraphs": [
+        "Lấy xấp giấy ra, đặt lại từ đầu và xem từng chỗ một."
+      ],
+      "bullets": [
+        "Đẩy xấp giấy vào tới khi chạm hẳn bên trong. Lùi ra một chút là bánh kéo không với tới.",
+        "Kéo thanh chặn đuôi giấy vào sát mép, đừng ép tới mức giấy cong lên.",
+        "Khay rời thì rút ra, đẩy lại cho vào hết cữ."
+      ],
+      "image": {
+        "src": "/anh/may-in-hp-p1102.webp",
+        "alt": "Máy in HP LaserJet P1102 mở khay phía trước, xấp giấy trắng nằm giữa hai thanh chặn",
+        "caption": "Khay hở phía trước như chiếc HP này thì giấy dễ bị lùi ra. Đẩy vào tới khi chạm hẳn."
+      },
+      "sub": [
+        {
+          "heading": "Cảm biến không nhận ra giấy",
+          "paragraphs": [
+            "Máy biết khay có giấy nhờ một cảm biến nhỏ, nhiều đời máy có thêm lẫy nhựa cho giấy đè lên. Lẫy gãy, vụn giấy chèn hoặc bụi bám thì khay đầy máy vẫn thấy trống.",
+            "Tắt máy, rút điện rồi soi đèn vào chỗ giấy đi vào. Thấy vụn giấy thì nhặt bằng tay, đừng dùng nhíp hay vật nhọn. Lẫy gãy thì để thợ thay, đừng dán băng dính ép nó xuống: hết giấy thật máy vẫn tưởng còn."
+          ],
+          "image": {
+            "src": "/anh/cam-bien-giay-may-photocopy.webp",
+            "alt": "Tay thợ cầm một cảm biến giấy nhỏ vừa tháo khỏi máy photocopy",
+            "caption": "Cảm biến giấy tháo từ một máy photocopy. Nó bẩn hay hỏng thì máy đọc sai khay có giấy hay không."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Máy in vẫn báo hết giấy, lúc này nên gọi thợ",
+      "paragraphs": [
+        "Nhắn Zalo 0966.228.133 kèm mấy điều này để thợ biết nên mang món gì:"
+      ],
+      "bullets": [
+        "Ảnh dòng chữ trên màn hình. Máy chỉ có đèn thì quay một đoạn ngắn lúc đèn đang nháy.",
+        "Tên máy trên tem.",
+        "Bị ở khay nào, khay còn lại có in được không.",
+        "Bị với mọi tệp hay chỉ một tệp, có nghe tiếng kéo giấy không."
+      ],
+      "after": [
+        "Sai nguồn giấy, sai khổ trong driver thì thợ chỉnh từ xa được. Phải thay cảm biến hay bánh kéo giấy thì tiệm nhận [sửa máy in tại An Dương](/sua-may-in-an-duong), An Hải, An Phong, Hồng An (Hải Phòng).",
+        "Máy không báo gì về giấy mà vẫn đứng yên thì xem bài [máy in không nhận lệnh in](/may-in-khong-nhan-lenh-in)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Máy in báo No Paper LTR nghĩa là gì?",
+      "answer": "LTR là cách Canon viết tắt khổ Letter. Máy đang chờ giấy Letter mà trong khay là A4. Hủy lệnh đó, đổi khổ giấy về A4 rồi in lại."
+    },
+    {
+      "question": "Đã thay quả đào mà máy vẫn báo hết giấy là sao?",
+      "answer": "Quả đào là tên thợ hay gọi bánh kéo giấy. Bánh mới có quay mà giấy vẫn trượt thì xem có đúng món của đời máy không. Bánh không quay lần nào thì lỗi ở khay, khổ giấy hoặc cảm biến."
+    },
+    {
+      "question": "In khổ A5 thì để giấy ở khay nào?",
+      "answer": "Tùy máy: có máy nhận A5 ngay ở khay chính, có máy chỉ nhận ở khe nạp tay, xem trong sách máy. Kéo thanh chặn ôm sát tờ A5 và chọn A5 ở cả tệp lẫn driver."
+    },
+    {
+      "question": "Hủy lệnh rồi mà máy vẫn đòi giấy thì làm sao?",
+      "answer": "Lệnh còn nằm trong bộ nhớ máy in. Tắt máy in nửa phút rồi bật lại. Bật lên vẫn đòi thì trên máy tính còn lệnh cũ, xóa nốt trong hàng đợi in."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-in-an-duong",
+    "label": "Trang sửa máy in tại An Dương"
+  },
+  "lienQuan": [
+    "may-in-keo-nhieu-giay",
+    "may-in-khong-nhan-lenh-in",
+    "may-in-bi-ket-giay-an-duong"
+  ],
+  "nguon": [
+    {
+      "ten": "Brother, các thông báo trên máy dòng HL-L2300",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hll2300d/asoce/manual/html/GUID-D508418E-CC5B-42EE-8001-EFFA0AFD6A51_201.html"
+    },
+    {
+      "ten": "Brother, đổi nguồn giấy trong driver",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hll2300d/asoce/manual/html/GUID-6F465D0E-2C99-4B04-B2E1-AD3CC986FC5A_40.html"
+    },
+    {
+      "ten": "Canon, các câu báo trên màn hình máy in",
+      "url": "https://oip.manual.canon/USRMA-8778-zz-SSS-240-enUS/contents/devu-trb-msg_dis.html"
+    },
+    {
+      "ten": "Canon LBP6030, đèn và nút giấy ở mặt trước",
+      "url": "https://oip.manual.canon/USRMA-0282-zz-SS-enGB/contents/03010010.html"
+    },
+    {
+      "ten": "Canon, ô Page Size và Output Size trong driver",
+      "url": "https://oip.manual.canon/USRMA-0403-zz-DR-enGB/contents/dwu-pg_set-set.html"
+    },
+    {
+      "ten": "Canon LBP2900, sách hướng dẫn (PDF)",
+      "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF"
+    },
+    {
+      "ten": "HP LaserJet P1102, bảng đèn trong sách hướng dẫn (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c04697535.pdf"
+    },
+    {
+      "ten": "HP LaserJet Pro M404, sách hướng dẫn (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c06177490.pdf"
+    },
+    {
+      "ten": "HP LaserJet M5039xs, bảng thông báo trên màn hình (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c01952820.pdf"
+    }
+  ]
+}

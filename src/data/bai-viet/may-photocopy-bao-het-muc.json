@@ -1,0 +1,305 @@
+{
+  "slug": "may-photocopy-bao-het-muc",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Máy photocopy báo hết mực, Add Toner: đọc kỹ màn hình rồi hãy thay",
+  "excerpt": "Máy photo đòi mực có khi là hết thật, có khi hộp mực chưa vào khớp. Bảng nghĩa từng câu trên màn hình, đời nào lắc hộp, hộp mực thải đầy thì ai thay.",
+  "metaTitle": "Máy photocopy Ricoh báo hết mực ảo, Add Toner: xem gì trước",
+  "metaDescription": "Máy photo báo hết mực: \"Add Toner\" là hộp đã hết, thay hộp theo hình trên máy, đừng tắt nguồn. \"Toner Cartridge Setting Error\" là hộp chưa khớp, rút ra lắp lại.",
+  "date": "2026-12-27",
+  "image": "/anh/man-hinh-add-toner-ricoh.webp",
+  "imageAlt": "Màn hình máy photocopy Ricoh báo Add Toner trên thanh đỏ, bên phải là hình mở cửa trước, bước 1 trong 5 bước thay mực",
+  "imagePosition": "25% center",
+  "imageCaption": "Dòng nhỏ dưới chữ \"Add Toner\" nghĩa là loại mực này đã hết, cách thay nằm ở khung bên phải.",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy photocopy báo hết mực thì đọc dòng chữ to trên màn hình trước khi đi mua mực. Ghi \"Add Toner\" là hộp mực đã hết, thay hộp theo hình máy chỉ, trong lúc thay cứ để máy bật.",
+    "Ghi \"Toner Cartridge Setting Error\" là hộp mực chưa vào khớp: rút ra, lắp lại hết cỡ, đóng kín cửa. Hộp nhấc lên còn nặng mà máy vẫn đòi mực thì tra bảng theo đời máy ở dưới, có đời phải lắc, có đời cấm lắc."
+  ],
+  "tomTat": [
+    "Đang thay mực mà tắt máy là mất chỗ vừa cài, bản in dở không chạy tiếp.",
+    "Chỉ lắc hộp mực khi sách của đời máy đó bảo lắc, lúc lắc thì miệng hộp hướng lên.",
+    "Hộp mực thải đầy: dòng IM tự thay được, dòng MP thì gọi thợ.",
+    "Hết mực vẫn scan được, không phải chờ thay xong."
+  ],
+  "sections": [
+    {
+      "heading": "\"Add Toner\" và ba câu dễ nhầm với hết mực",
+      "paragraphs": [
+        "Có khách gửi ảnh hỏi tiệm máy báo hết mực phải không. Nhìn kỹ thì màn hình ghi hộp mực chưa vào khớp. Gặp câu đó thì khoan mua mực, lắp lại hộp trước đã.",
+        "Bốn câu trong hình là chữ trên máy Ricoh. Bảng dưới hình thêm mấy câu nữa, có cả máy hãng khác."
+      ],
+      "image": {
+        "src": "/anh/man-bon-cau-bao-muc-ricoh.webp",
+        "alt": "Hình vẽ bốn câu báo trên máy Ricoh: Add Toner, Toner Cartridge Setting Error, Waste Toner Bottle is almost full, Waste Toner Bottle is full, bên cạnh ghi nghĩa và việc cần làm",
+        "caption": "Hình vẽ lại cho dễ đọc. Màn hình thật có thêm hình chỉ cửa phải mở."
+      },
+      "table": {
+        "head": [
+          "Màn hình ghi",
+          "Máy",
+          "Nghĩa là"
+        ],
+        "rows": [
+          [
+            "\"Toner Cartridge is almost empty.\"",
+            "Ricoh MP 2555 tới 6055, 6002, 7502, 6503 tới 9003",
+            "Mực sắp hết, lo sẵn hộp mới, chưa phải thay"
+          ],
+          [
+            "\"Check toner cartridge replacement(s).\"",
+            "Ricoh MP 6001 tới 9001",
+            "Cũng là mực sắp hết"
+          ],
+          [
+            "\"No Toner\"",
+            "Ricoh MP 2555 tới 6055, 6503 tới 9003",
+            "Hết mực, thay hộp. Câu này nằm ở ô báo trên màn hình chính"
+          ],
+          [
+            "\"Replace the toner.\"",
+            "Canon iR 2545",
+            "Hết mực, máy ngừng in tới khi thay hộp"
+          ],
+          [
+            "\"Change the toner cartridge.\"",
+            "Toshiba e-STUDIO 907",
+            "Tới lúc thay hộp"
+          ],
+          [
+            "\"Install toner cartridge.\"",
+            "Konica bizhub 361i",
+            "Hộp lắp chưa đúng, rút ra lắp lại"
+          ]
+        ]
+      },
+      "after": [
+        "Máy in Brother cũng có câu \"No Toner\" nhưng nghĩa khác hẳn, xem bài [máy in Brother báo Replace Toner](/may-in-brother-bao-replace-toner)."
+      ]
+    },
+    {
+      "heading": "Hết mực thật thì thay hộp, máy cứ để bật",
+      "paragraphs": [
+        "Máy Ricoh thường để hộp mực sau cửa trước, hình trên màn hình chỉ đúng cửa phải mở. Nhiều người gọi là bình mực hay ống mực, vẫn là món đó."
+      ],
+      "steps": [
+        {
+          "title": "Trải giấy báo, mở cửa theo hình",
+          "text": "Máy trong ảnh đầu bài chia sẵn năm bước, xong bước nào bấm \"Next\". Dòng IM bấm \"Watch Video\" rồi bấm nút phát để xem phim chỉ cách thay."
+        },
+        {
+          "title": "Rút hộp cũ ra",
+          "text": "Rút từ từ, một tay đỡ bên dưới, giữ hộp nằm ngang. Đừng sờ vào trong máy. Hộp cũ cho vào túi buộc kín, đừng đốt."
+        },
+        {
+          "title": "So tên mực trên hai hộp",
+          "text": "Tên loại mực phải giống nhau. Sách Ricoh cảnh báo lắp sai loại có thể hỏng máy."
+        },
+        {
+          "title": "Đẩy hộp mới vào hết cỡ, đóng kín cửa",
+          "text": "Trước khi đẩy vào, nhìn hình trên máy, trên hộp xem hộp mới có phải lắc không."
+        },
+        {
+          "title": "Chờ máy nạp mực",
+          "text": "Hiện \"Please wait.\" là máy đang nạp mực mới, cứ để yên. Chờ mãi không xong thì xem bài [máy photocopy đứng ở Please wait](/may-photocopy-khong-len-nguon)."
+        }
+      ],
+      "after": [
+        "Mực rơi ra sàn thì lau nhẹ bằng khăn ướt, đừng dùng máy hút bụi trong nhà. Dính tay, dính áo hay bay vào mắt thì làm theo bảng ở bài [cách vệ sinh máy photocopy](/ve-sinh-may-photocopy).",
+        "Lỡ tắt mất màn chỉ dẫn thì bấm \"Check Status\" (xem tình trạng máy), rồi bấm \"Check\" ở phần \"Machine Status\", dòng MP ghi \"Mach. Status\". Tên nút và chỗ của nút có thể khác theo đời máy và ngôn ngữ đang chọn.",
+        "Thay đúng rồi mà vẫn hiện \"Add Toner\" thì làm theo sách của dòng IM, tắt bật lại một lần: tắt nguồn, chờ đèn nguồn tắt hẳn, đợi thêm ít nhất mười giây rồi bật lên."
+      ]
+    },
+    {
+      "heading": "\"Toner Cartridge Setting Error\": lắp lại hộp, khoan mua mực",
+      "paragraphs": [
+        "Dòng nhỏ bên dưới ghi \"Toner Cartridge(s) are not set\", nghĩa là hộp mực chưa nằm đúng chỗ, máy bảo mở cửa lắp lại. Mũi tên đỏ trên hình chỉ cửa phải mở. Ba bước dưới đây làm một lần thôi, rút ra đẩy vào mãi là mực rò trong máy."
+      ],
+      "image": {
+        "src": "/anh/ricoh-bao-hop-muc-chua-khop.webp",
+        "alt": "Màn hình máy photocopy Ricoh, thanh đỏ ghi Toner Cartridge Setting Error, dòng dưới ghi Toner Cartridge(s) are not set: Black, mũi tên đỏ chỉ vào cửa trước",
+        "caption": "Trong ảnh không có chữ nào nói hết mực. \"Black\" là hộp mực đen."
+      },
+      "steps": [
+        {
+          "title": "Mở cửa trước, rút hộp mực ra",
+          "text": "Rút nhẹ tay, giữ hộp nằm ngang."
+        },
+        {
+          "title": "Đẩy hộp vào lại cho hết cỡ",
+          "text": "Vào khớp thì có máy kêu tách một tiếng. Đang vướng thì rút ra, chỉnh cho thẳng rồi đẩy lại, đừng cố ấn mạnh. MP 6001 tới 9001 mà chưa vào khớp thì kéo hộp ra một chút, xoay nhẹ sang phải rồi đẩy lại."
+        },
+        {
+          "title": "Đóng kín cửa, chờ chừng một phút",
+          "text": "Câu báo mất đi thì photo thử một tờ rồi dùng tiếp."
+        }
+      ],
+      "after": [
+        "Lắp lại rồi mà vẫn báo thì có khi hỏng chỗ khác, chụp trọn màn hình gửi thợ. Thấy có chữ SC kèm mấy con số thì xem thêm bài [máy Ricoh báo lỗi SC](/ricoh-bao-loi-sc)."
+      ]
+    },
+    {
+      "heading": "Máy photocopy Ricoh báo hết mực mà hộp vẫn còn mực",
+      "paragraphs": [
+        "Nhấc hộp lên còn nặng mà máy vẫn đòi mực, nhiều người gọi là báo ảo. Sách Ricoh có chỉ cách gỡ, nhưng mỗi đời dặn một khác, máy hãng khác cũng vậy. Máy nào cho lắc thì giữ miệng hộp, tức đầu mực chảy ra, hướng lên trên. Chúc đầu đó xuống mà lắc là mực văng ra sàn."
+      ],
+      "table": {
+        "head": [
+          "Đời máy",
+          "Sách hãng dặn"
+        ],
+        "rows": [
+          [
+            "Ricoh IM 2500 tới 6000, MP 2555 tới 6055, MP 6503 tới 9003",
+            "Rút hộp ra, miệng hộp hướng lên, lắc kỹ rồi lắp lại"
+          ],
+          [
+            "Ricoh MP 6002, 7502, 9002",
+            "Rút ra lắp lại theo hình trên máy, sách không bảo lắc"
+          ],
+          [
+            "Ricoh MP 6001 tới 9001",
+            "Đừng lắc hộp đã rút ra"
+          ],
+          [
+            "Toshiba e-STUDIO 907",
+            "Cấm lắc, cấm vung hộp mực"
+          ]
+        ]
+      },
+      "after": [
+        "Đời khác thì nhìn hình dán trên hộp hoặc hình trên màn hình, có hình lắc mới lắc. Làm đúng một lần mà máy vẫn đòi mực thì để thợ xem."
+      ]
+    },
+    {
+      "heading": "Máy photo báo đầy mực thải thì ai thay",
+      "paragraphs": [
+        "Hộp mực thải hứng bột mực thừa sau mỗi lần in. \"Waste Toner Bottle is almost full.\" là hộp sắp đầy, lo sẵn hộp mới đúng đời máy. \"Waste Toner Bottle is full.\" là đã đầy, phải thay hộp mới, đừng đổ ra dùng lại.",
+        "Hai câu đó là của dòng IM. Dòng MP báo bằng biểu tượng, sách Ricoh dặn gọi thợ chứ không giao cho người dùng."
+      ],
+      "table": {
+        "head": [
+          "Đời máy",
+          "Ai thay"
+        ],
+        "rows": [
+          [
+            "Ricoh IM 2500 tới 6000",
+            "Tự thay, bấm \"Watch Video\" xem cách làm"
+          ],
+          [
+            "Ricoh dòng MP: 2555 tới 6055, 6001, 6002, 7502, 6503 tới 9003",
+            "Gọi thợ"
+          ],
+          [
+            "Canon iR 2545",
+            "Tự thay theo nhãn dán trong cửa trước"
+          ],
+          [
+            "Toshiba e-STUDIO 907",
+            "Tự thay, bấm \"Operation Guide\" xem hình"
+          ],
+          [
+            "Konica bizhub 361i",
+            "Máy bảo thay thì tự thay, bấm \"Start Guidance\" xem hình"
+          ]
+        ]
+      },
+      "after": [
+        "Tự thay thì trải giấy báo trước, rút nhẹ tay, đậy nắp hộp cũ rồi cho vào túi buộc kín. Đừng đốt hộp cũ, bột mực bắt lửa. Thay xong mà dòng IM vẫn báo đầy thì tắt bật lại một lần như lúc thay hộp mực."
+      ]
+    },
+    {
+      "heading": "Hết mực vẫn scan được",
+      "paragraphs": [
+        "Scan không dùng tới mực. MP 2555 tới 6055 bấm \"Home\", bấm biểu tượng \"Scanner\", câu báo mực hiện lên thì bấm \"Exit\" rồi scan như thường. MP 6001, 6002, 7502 mở màn scan rồi cũng bấm \"Exit\". Dòng IM hết mực vẫn vào scan được."
+      ]
+    },
+    {
+      "heading": "Thay mực rồi vẫn mờ, hoặc vẫn báo",
+      "paragraphs": [
+        "Màn hình hết báo mà bản ra vẫn mờ thì đừng thay thêm hộp nữa, làm theo bài [máy photocopy bị mờ](/may-photocopy-bi-mo).",
+        "Máy vẫn đòi mực thì chép mẫu này gửi thợ, kèm ảnh chụp trọn màn hình."
+      ],
+      "mau": [
+        "Máy photo đời: [tên dán ở mặt trước máy]\nMàn hình ghi: [chép nguyên dòng chữ to]\nHộp mực: mới thay [hôm nào] / chưa thay. Nhấc lên: nặng / nhẹ\nĐã thử: lắp lại hộp / lắc theo sách / tắt bật một lần\nBản ra: đậm / mờ / máy không cho in"
+      ],
+      "after": [
+        "Zalo của tiệm là 0966.228.133. Chỉ cần đổ mực hay thay hộp cũng nhắn được, nhớ ghi đời máy để tiệm lấy đúng loại mực. Tiệm nhận sửa máy trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Add Toner là gì?",
+      "answer": "Là thêm mực: hộp mực trong máy đã hết, máy đòi hộp mới. Chữ trong ngoặc cạnh đó là màu mực, \"Black\" là mực đen."
+    },
+    {
+      "question": "Máy mới báo sắp hết mực thì có nên thay luôn không?",
+      "answer": "Chưa cần. Lo sẵn một hộp đúng loại, đợi máy báo hết hẳn rồi hãy thay. Ricoh, Canon, Toshiba đều dặn như vậy."
+    },
+    {
+      "question": "Tắt máy bật lại thì máy có thôi báo hết mực không?",
+      "answer": "Hộp hết thật thì không. Sách của dòng IM chỉ bảo tắt bật khi đã thay hộp đúng cách, máy nạp mực xong rồi mà câu báo còn nguyên."
+    },
+    {
+      "question": "Đang in dở thì hết mực, bản in có mất không?",
+      "answer": "Thay hộp xong máy in nốt phần còn lại, miễn là đừng tắt nguồn giữa chừng. Tắt rồi thì gửi lệnh in lại."
+    },
+    {
+      "question": "Hộp mực mua để dành thì cất thế nào?",
+      "answer": "Đặt nằm ngang ở chỗ khô, dưới 35 độ, tránh nắng. Để xa bếp lửa và xa tầm tay trẻ nhỏ."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Trang sửa máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "may-photocopy-bi-mo",
+    "may-photocopy-khong-len-nguon",
+    "thay-trong-gat-hay-thay-hop-muc"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Replacing the Toner (thay hộp mực)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/toner.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Replacing the Waste Toner Bottle (thay hộp mực thải)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/wastetoner.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: Adding Toner (thêm mực, lắc hộp, mực rơi)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/intro/int/0242.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: When a Status Icon Is Displayed (hộp mực thải đầy thì gọi thợ)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0004.htm"
+    },
+    {
+      "ten": "Toshiba e-STUDIO 907, 1057, 1207: Toner Cartridge (cấm lắc hộp mực)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/13073/contents/01-072.htm"
+    },
+    {
+      "ten": "Ricoh MP 6002, 7502, 9002: Adding Toner (rút hộp ra lắp lại)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001044/0001044959/view/maintain/int/0004.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001 đến 9001: Adding Toner (đừng lắc hộp đã rút ra)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037577/view/intro/int/0089.htm"
+    },
+    {
+      "ten": "Canon iR 2520 đến 2545: Replacing the Toner (thay hộp mực, hộp mực thải)",
+      "url": "https://oip.manual.canon/USRMA-0620-zz-CS-enUS/contents/CS2545_mainte_0704_replacingthetoner.html"
+    },
+    {
+      "ten": "Konica Minolta bizhub 361i, 301i: Typical Messages and Remedies (câu báo hộp mực lắp chưa đúng)",
+      "url": "https://manuals.konicaminolta.eu/bizhub-361i-301i/EN/contents/TS_09_02.html"
+    },
+    {
+      "ten": "Toshiba e-STUDIO 907, 1057, 1207: Waste Toner Box (tự thay hộp mực thải)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/13073/contents/01-073.htm"
+    }
+  ]
+}

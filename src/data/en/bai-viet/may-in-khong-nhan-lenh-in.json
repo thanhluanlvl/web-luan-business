@@ -1,0 +1,260 @@
+{
+  "slug": "may-in-khong-nhan-lenh-in",
+  "duongDan": "printer-not-responding",
+  "linhVuc": "sua-may-in",
+  "category": "Printers",
+  "title": "Printer not responding to print jobs: how to track down the fault",
+  "excerpt": "Print a test page on the printer itself to see if the fault is there or in the computer. Then check the default printer, stuck jobs and the Offline status.",
+  "metaTitle": "Printer not responding: check the printer, then the PC",
+  "metaDescription": "Print a test page with the printer's own buttons. If it comes out, the printer is fine: look at the cable, a stuck job, or Windows using the wrong printer.",
+  "date": "2026-12-28",
+  "image": "/anh/so-do-hang-doi-lenh-in-en.webp",
+  "imageAlt": "Windows print queue: the first job shows Error - Printing, three more jobs are waiting behind it, and the Canon LBP2900 is set to Use Printer Offline",
+  "readingTime": "7 min read",
+  "intro": [
+    "When your printer isn't responding, leave the computer alone for now and print a test page with the buttons on the printer itself. If that page comes out, the printer is fine. The fault is in the cable or in Windows, or the job is going to a different printer. If nothing comes out, check the paper, the covers and the toner cartridge, and look for a paper jam.",
+    "The sections below go from quick checks to slower ones, and you don't have to take the printer apart for any of them. If you notice a burning smell, smoke or a hot power cable, unplug the printer at once and don't try any of the steps."
+  ],
+  "tomTat": [
+    "If the printer's own test page comes out, the fault is on the computer side. Don't take the printer apart.",
+    "Windows can change your default printer by itself, even to Microsoft Print to PDF.",
+    "When the first job in the queue fails, every job behind it has to wait. Delete it before you press print again.",
+    "If only one file won't print, the problem is in that file. The printer isn't broken."
+  ],
+  "sections": [
+    {
+      "heading": "Print a test page from the printer itself",
+      "paragraphs": [
+        "The buttons are different on every model. If yours isn't in the table, open the maker's manual and look for \"test page\" or \"configuration page\"."
+      ],
+      "table": {
+        "head": [
+          "Printer",
+          "How to print a test page without the computer"
+        ],
+        "rows": [
+          [
+            "Any all-in-one with a glass",
+            "Put a page on the glass and press the copy button"
+          ],
+          [
+            "Brother HL-L2321D, HL-L2320D",
+            "Close the cover, wait until only the \"Ready\" light is on, then press \"Go\" three times"
+          ],
+          [
+            "Brother DCP-L2520D",
+            "\"Menu\" > \"Printer\" > \"Test Print\", press \"OK\", then \"Start\""
+          ],
+          [
+            "HP Laser 107a, 107w",
+            "Hold the Resume/Cancel button for about 10 seconds, and let go when the power light blinks slowly"
+          ],
+          [
+            "HP P1102w",
+            "Hold the cancel button for about 5 seconds. The P1102 without Wi-Fi doesn't have this button"
+          ],
+          [
+            "HP M404",
+            "Press \"OK\", then go to \"Setup\" > \"Reports\" > \"Printer Configuration Report\""
+          ],
+          [
+            "Canon LBP2900",
+            "The manual gives no way to do this with a button. Plug the printer into another computer that already has the driver, and print from there"
+          ]
+        ]
+      },
+      "sub": [
+        {
+          "heading": "If the test page doesn't come out either",
+          "paragraphs": [
+            "Look at the lights and the message on the printer. No paper, an open cover or a toner cartridge that isn't seated properly will each stop it dead. If it says \"Jam\", see [printer paper jam](/may-in-bi-ket-giay-an-duong).",
+            "A Brother that shows \"Print Unable\" or \"Cannot Print\" with a code has detected a mechanical fault. Switch it off for a few minutes, then back on, once only. If the message is still there, photograph it and send it to a technician. Don't keep switching it on and off."
+          ],
+          "image": {
+            "src": "/anh/may-in-brother-cannot-print.webp",
+            "alt": "Display of a Brother DCP-B7640DW printer reading Cannot Print 3A",
+            "caption": "If your printer shows this, write down the exact code that comes after \"Cannot Print\"."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "The job is going to another printer",
+      "paragraphs": [
+        "If you press print and the computer asks where to save a file, the job has gone to Microsoft Print to PDF. Windows has a setting that makes the last printer you used the default. Export a PDF one day, and the next day's print jobs may go the same way."
+      ],
+      "steps": [
+        {
+          "title": "Open the list of printers",
+          "text": "Go to \"Settings\" > \"Bluetooth & devices\" > \"Printers & scanners\". In Windows 10 it's \"Settings\" > \"Devices\"."
+        },
+        {
+          "title": "Stop Windows switching printers",
+          "text": "Turn off \"Let Windows manage my default printer\"."
+        },
+        {
+          "title": "Find the printer that's really plugged in",
+          "text": "Click each printer name in turn and click \"Print test page\" (in Windows 10, click \"Manage\" first). The name that produces a page is the real one. If you see the same name twice, once with \"(Copy 1)\" after it, try both."
+        },
+        {
+          "title": "Make it the default",
+          "text": "On the name that printed, click \"Set as default\". Get rid of any spare names with \"Remove\". In Windows 10, go back to the list, click the spare name and choose \"Remove device\"."
+        }
+      ],
+      "after": [
+        "Chrome and Edge don't follow the Windows default. Their print window opens with the printer you used last, so check the printer box before you click \"Print\". Invoicing software that runs in a browser prints through the same window.",
+        "When the default is a printer that has been unplugged, Word and Excel are slow to open as well."
+      ]
+    },
+    {
+      "heading": "A print job is stuck and won't delete",
+      "paragraphs": [
+        "Print jobs line up in a queue, like the one in the picture at the start of this page. When the first job fails, all the others wait. Pressing print again only makes the queue longer, and once it clears you get every one of those copies.",
+        "Start by switching the printer off for ten seconds and on again. We once had a Brother with one stuck job, and as soon as it was switched back on, the three jobs waiting behind it printed by themselves. If that doesn't work, go to \"Printers & scanners\", click the printer's name, click \"Open print queue\" (\"Open queue\" in Windows 10), right-click the job marked \"Error\" and choose \"Cancel\".",
+        "If the job sits at \"Deleting\" and never goes, save your work and restart the computer with \"Restart\". Only clear the queue by hand, using the four steps below, if the job is still there after that. This deletes every job waiting on that computer, including jobs from people who print through it over the network, so ask around before you do it."
+      ],
+      "steps": [
+        {
+          "title": "Stop the print service",
+          "text": "Press Windows + R, type `services.msc` and press Enter. Right-click \"Print Spooler\" and choose \"Stop\"."
+        },
+        {
+          "title": "Delete the print job files",
+          "text": "Open the folder `C:\\Windows\\System32\\spool\\PRINTERS`. If Windows asks for permission, click \"Continue\". Delete only the files inside this folder. Keep the folder itself, and don't touch anything else in System32."
+        },
+        {
+          "title": "Start the service again",
+          "text": "Go back to \"Print Spooler\", right-click it and choose \"Start\"."
+        },
+        {
+          "title": "Send one job only",
+          "text": "Print a single page. Once it's out, send the other jobs."
+        }
+      ]
+    },
+    {
+      "heading": "The printer shows as Offline",
+      "paragraphs": [
+        "Offline means the computer can't reach the printer. That doesn't mean the printer is broken. Switch the printer off, unplug it for half a minute, plug it back in and switch it on. Wait until it's ready before you try a page. If that doesn't help, go by how the printer is connected."
+      ],
+      "bullets": [
+        "USB: push the cable in firmly at both ends, and plug it straight into the computer without a USB hub. We've seen a printer unplugged to make room for a memory card and then forgotten. Once the cable was back in, the waiting jobs printed by themselves.",
+        "Wi-Fi: the computer and the printer have to be on the same network. If you have two with similar names, it's easy to join the wrong one. After a new router or a new password, the printer has to be connected to the network again from the beginning.",
+        "Network cable: when the router restarts, it sometimes gives the printer a different address, and the computer goes on using the old one. Give the printer a fixed address and it won't happen again.",
+        "Windows 10: in the queue window, the \"Printer\" menu has a line called \"Use Printer Offline\". If it's ticked, untick it. The new queue window in Windows 11 doesn't have this line."
+      ],
+      "after": [
+        "If the whole office has lost the network, look at the router and the cables first. That part is on our [network and Wi-Fi page](/lap-camera-mang-wifi-an-duong)."
+      ]
+    },
+    {
+      "heading": "Only one file won't print",
+      "paragraphs": [
+        "Open a different file and print one page. If it comes out, the printer and the connection are both good, and the fault is in the first file."
+      ],
+      "bullets": [
+        "PDF: in the Acrobat Reader print window, click \"Advanced\", tick \"Print as image\", click \"OK\" and print again.",
+        "Word: make a copy of the file and print it a few pages at a time to find the place where it stops. We once had a file of more than twenty pages that stopped because of one damaged row in a table. With that row repaired in the copy, all of it printed.",
+        "A file on a USB stick or a network drive: copy it to the computer, then print it."
+      ]
+    },
+    {
+      "heading": "The job has arrived but nothing prints",
+      "paragraphs": [
+        "If the paper light is blinking, or the display says \"Manual Feed\" or \"Load paper\", the job has arrived. The printer is asking for a different tray or a different paper size. How to put that right is in [printer says out of paper when the tray isn't empty](/may-in-bao-het-giay).",
+        "When the printer is plugged into someone else's computer, that computer has to be on. If Windows gives you the code 0x0000011b or 0x00000709, go to [shared printer errors in Windows 11](/loi-may-in-chia-se-windows-11)."
+      ]
+    },
+    {
+      "heading": "The computer can't see any printer",
+      "paragraphs": [
+        "If you've tried another cable and another port and the list is still empty, reinstall the driver. Go to the maker's support site, look up the exact name on the label on the machine, and choose your version of Windows. Don't download from third-party driver sites.",
+        "In Windows 11, a printer you've been using sometimes vanishes from the list. On the \"Printers & scanners\" page, find \"Printer preferences\" and see whether \"Windows protected print mode\" is on. Turning this mode on makes Windows remove printers that use the maker's own driver.",
+        "Microsoft recommends having it on because it's safer. Turn it off only if you have to use an older printer that needs the maker's driver, such as the Canon LBP2900, and then install the printer again. On an office computer, ask your administrator first."
+      ]
+    },
+    {
+      "heading": "Printer still not responding: what to send the technician",
+      "paragraphs": [
+        "Copy this form, fill it in and send it with photos to 0966.228.133 on Zalo, Vietnam's most used messaging app. With these lines filled in, a technician can judge whether to fix it remotely or come to you."
+      ],
+      "image": {
+        "src": "/anh/may-in-hp-laserjet.webp",
+        "alt": "Front of an HP LaserJet P2035 printer with its name plate",
+        "caption": "Photograph the printer's name so it can be read clearly, like this."
+      },
+      "after": [
+        "Stuck jobs, drivers and default printer settings can mostly be sorted out remotely. When someone has to come, we do [printer repair in An Duong](/sua-may-in-an-duong) and in three other wards of Hai Phong: An Hai, An Phong and Hong An."
+      ],
+      "mau": [
+        "Printer: [make, and model name on the label]\nConnected by: USB / network cable / Wi-Fi / through another computer\nTest page from the printer's own buttons: comes out / doesn't come out\nThe printer is showing: [what message, which light is blinking]\nProblem started: [date]\nJust before that: new toner / new Wi-Fi / Windows reinstalled / an update"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does my printer print only 1 page and then stop?",
+      "answer": "Try printing two pages of a different file. If both come out, the fault is in the first file, so print it as an image or a few pages at a time. If it still stops after the first page, see whether the second sheet is being picked up and what the printer is showing."
+    },
+    {
+      "question": "Why does the Print Spooler keep stopping by itself?",
+      "answer": "Often it's a damaged print job file or a faulty driver. Clear out the PRINTERS folder first, remove printers you no longer use, then reinstall the driver for the one you do use."
+    },
+    {
+      "question": "Wouldn't it be quicker to reinstall the driver straight away?",
+      "answer": "Usually not. If a job is stuck, a cable is loose or the job is going to the wrong printer, you'll be exactly where you were after reinstalling. Check those first."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-in-an-duong",
+    "label": "Printer repair in An Duong"
+  },
+  "lienQuan": [
+    "loi-may-in-chia-se-windows-11",
+    "may-in-bao-het-giay",
+    "may-in-bi-ket-giay-an-duong"
+  ],
+  "nguon": [
+    {
+      "ten": "Microsoft: Set a default printer in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/set-a-default-printer-in-windows-e10cf8b8-e596-b102-bf84-c41022b5036f"
+    },
+    {
+      "ten": "Microsoft: Fix printer connection and printing problems in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/fix-printer-connection-and-printing-problems-in-windows-fb830bff-7702-6349-33cd-9443fe987f73"
+    },
+    {
+      "ten": "Microsoft: Fix print jobs stuck in the queue in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/printer/fix-print-job-stuck-in-queue-errors-in-windows"
+    },
+    {
+      "ten": "Microsoft: Windows protected print mode",
+      "url": "https://learn.microsoft.com/en-us/windows/modern-print/windows-protected-print-mode/windows-protected-print-mode"
+    },
+    {
+      "ten": "Brother HL-L2321D: Print a list of printer settings",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hll2300d/asoce/manual/html/GUID-279FB690-7888-4265-BAE0-1B477706E2F4_88.html"
+    },
+    {
+      "ten": "Brother DCP-L2520D: Test Print",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-8A493B7B-4CE6-4530-92F1-DCC7CDD3CEB2_109.html"
+    },
+    {
+      "ten": "HP Laser 107 user guide (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c06287229.pdf"
+    },
+    {
+      "ten": "HP LaserJet P1102, P1102w user guide (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c04697535.pdf"
+    },
+    {
+      "ten": "HP LaserJet Pro M404 user guide (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c06177490.pdf"
+    },
+    {
+      "ten": "Canon LBP2900 User's Guide (PDF)",
+      "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF"
+    }
+  ],
+  "imageCaption": "A print queue window in the Windows 10 style. Redrawn screen."
+}

@@ -1,0 +1,296 @@
+{
+  "slug": "chatbot-zalo-ai-cho-cua-hang",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Zalo",
+  "title": "Chatbot Zalo AI cho cửa hàng: trả lời được gì, lúc nào phải gọi người",
+  "excerpt": "Việc nào giao được cho máy, gặp chuyện gì thì nó phải dừng, nối vào loại tài khoản Zalo nào và vì sao phải báo cho khách biết.",
+  "metaTitle": "Chatbot Zalo AI cho cửa hàng: làm được gì, cần chuẩn bị gì",
+  "metaDescription": "Chatbot Zalo AI đọc cả cụm tin, hỏi thêm chỗ thiếu rồi ghi thành việc. Chốt giá, giảm giá, hẹn giờ, khách đang bực thì nó phải dừng lại gọi người.",
+  "date": "2026-12-27",
+  "image": "/anh/tu-dong-hoa-tro-ly-zalo.webp",
+  "imageAlt": "Trợ lý AI trên Zalo hỏi khách bề ngang chỗ treo bạt và ngày khai trương, bên cạnh là việc vừa ghi và câu cần chủ trả lời, màn hình dựng lại với tên giả",
+  "imageCaption": "Màn hình dựng lại, tên và số liệu là giả.",
+  "readingTime": "7 phút đọc",
+  "intro": [
+    "Chatbot Zalo AI đọc tin khách nhắn, hỏi thêm chỗ còn thiếu rồi ghi lại thành một việc. Nó làm được phần nhận tin và ghi chép. Chốt giá, giảm giá, hẹn giờ, nói chuyện với khách đang bực thì vẫn phải là người.",
+    "Ở tiệm có một trợ lý như vậy nhận tin mỗi ngày. Bài này ghi lại cách chia việc giữa máy với người, và những chỗ nên chặn từ đầu."
+  ],
+  "tomTat": [
+    "Nhiều tin không cần đáp. Khách chào, cảm ơn, nói chuyện riêng thì máy nên im.",
+    "Viết trước một bảng “gặp cái này thì dừng lại hỏi”. Chưa có bảng đó thì chưa cho máy tự gửi.",
+    "Mục “Zalo Chatbot” trong Zalo OA chạy theo kịch bản mình dựng. AI ChatBot của Zalo là gói khác, tính phí riêng.",
+    "Luật Trí tuệ nhân tạo đòi phải để khách biết họ đang nói chuyện với máy."
+  ],
+  "sections": [
+    {
+      "heading": "Khác câu trả lời soạn sẵn ở chỗ nào",
+      "paragraphs": [
+        "Câu soạn sẵn không đọc tin. Khách nhắn đúng khung giờ đã cài, hoặc gõ đúng cú pháp, thì nhận lại đúng một câu. AI đọc cả đoạn, nên khách viết tắt, thiếu dấu hay cắt một ý thành bốn tin thì nó thường vẫn ghép lại được.",
+        "Bảng dưới đặt hai kiểu trả lời cạnh nhau. Hội thoại là giả định."
+      ],
+      "image": {
+        "src": "/anh/man-tra-loi-tu-dong-zalo.webp",
+        "alt": "Mục Tin nhắn nhanh có ba câu soạn sẵn: giờ mở cửa, địa chỉ và câu nhận tin ngoài giờ",
+        "caption": "Ba câu soạn sẵn trên Zalo máy tính. Khách hỏi khác ba câu này là phải có người. Màn hình dựng lại."
+      },
+      "table": {
+        "head": [
+          "Khách nhắn",
+          "Câu soạn sẵn",
+          "Trợ lý AI"
+        ],
+        "rows": [
+          [
+            "“Chị cần cái bạt khai trương”, “Treo trước cửa nhà chị nhé”, kèm một ảnh",
+            "“Dạ em nhận được tin rồi ạ.”",
+            "“Chị cho em xin bề ngang chỗ treo và ngày khai trương ạ?”"
+          ],
+          [
+            "“Cái hôm trước xong chưa em?”",
+            "Lại “nhận được tin rồi”",
+            "Tìm đúng việc của khách đó rồi trả lời"
+          ],
+          [
+            "“Ok em”",
+            "Lại thêm một câu máy",
+            "Im"
+          ]
+        ]
+      },
+      "after": [
+        "Mỗi ngày chỉ vài tin, hỏi quanh giờ mở cửa với địa chỉ, thì [công cụ trả lời tự động có sẵn của Zalo](/tra-loi-tin-nhan-zalo-tu-dong) là đủ, chưa cần tới AI."
+      ]
+    },
+    {
+      "heading": "Chatbot Zalo AI làm được những việc gì",
+      "paragraphs": [
+        "Kể theo đường đi của một tin, như đang chạy ở tiệm."
+      ],
+      "steps": [
+        {
+          "title": "Đợi khách nhắn xong",
+          "text": "Khách hay gửi “em ơi”, rồi một ảnh, rồi mới tới việc. Máy đợi họ ngừng rồi đọc cả cụm như một ý."
+        },
+        {
+          "title": "Xem người nhắn là ai",
+          "text": "Tra tên, đơn vị, cách xưng hô, việc nào của họ đang làm dở."
+        },
+        {
+          "title": "Chọn im hay trả lời",
+          "text": "Chào, cảm ơn, “ok”, chuyện riêng thì im. Có việc thì nhận và hỏi phần còn thiếu."
+        },
+        {
+          "title": "Ghi thành việc",
+          "text": "Mỗi việc có mã, tên khách, nội dung, ngày cần. Việc mã 214 trong ảnh đầu bài còn thiếu nội dung chữ và bề cao."
+        },
+        {
+          "title": "Theo tới lúc xong",
+          "text": "Việc cần thợ thì đưa vào nhóm, quá hẹn mà chưa ai báo thì nhắc. Cách ghi tin cho thợ có ở bài [giao việc trên nhóm Zalo](/giao-viec-tren-nhom-zalo)."
+        }
+      ],
+      "after": [
+        "Ngoài giờ trợ lý vẫn nhận tin và ghi lại. Việc phải có người đi thì để tới lúc mở cửa, chủ mới hẹn giờ."
+      ]
+    },
+    {
+      "heading": "Lúc nào máy phải dừng và gọi người",
+      "paragraphs": [
+        "Ở tiệm có một danh sách những chuyện máy không được tự quyết. Gặp là nó nhận tin, nói sẽ hỏi lại, rồi đưa câu đó cho chủ."
+      ],
+      "table": {
+        "head": [
+          "Khách nhắn",
+          "Vì sao phải dừng",
+          "Máy nói"
+        ],
+        "rows": [
+          [
+            "“Bao nhiêu tiền em?”",
+            "Giá tùy khổ, tùy cách làm. Nói mức khoảng thì được, chốt số phải là chủ",
+            "“Giá thì em hỏi chủ tiệm rồi báo lại chị ạ.”"
+          ],
+          [
+            "“Bớt cho anh một ít nhé”",
+            "Bớt hay không là quyền của chủ",
+            "“Em ghi lại để thưa với chủ tiệm ạ.”"
+          ],
+          [
+            "“Mai xong được không?”",
+            "Máy không biết mai thợ vướng gì",
+            "“Em hỏi thợ rồi nhắn lại anh ạ.”"
+          ],
+          [
+            "“Gửi chị bảng nợ của cơ quan”",
+            "Gửi nhầm người là lộ chuyện tiền của nơi khác",
+            "“Em kiểm tra lại rồi gửi chị sau ạ.”"
+          ],
+          [
+            "“Làm ăn kiểu gì thế?”",
+            "Khách đang bực thì cần người nghe",
+            "“Em xin lỗi anh ạ. Em báo chủ tiệm gọi lại cho anh.”"
+          ]
+        ]
+      },
+      "after": [
+        "Mỗi lần hỏi chủ, máy chỉ hỏi một câu và đưa sẵn cách làm, như ô “Cần chủ trả lời” trong ảnh đầu bài. Dồn cả loạt câu thì chủ dễ bỏ qua luôn câu cần thật."
+      ]
+    },
+    {
+      "heading": "Những chỗ dễ làm khách khó chịu",
+      "bullets": [
+        "Đáp từng tin một, hỏi lại đúng điều khách vừa nói. Bắt máy đọc lại đoạn trò chuyện gần nhất, kể cả câu chủ tự gõ, rồi mới được hỏi.",
+        "Khách nhờ một việc nhỏ, máy tiện miệng mời thêm dịch vụ khác. Ở tiệm bỏ hẳn phần mời chào.",
+        "Web một con bot, trang Facebook một con khác, mỗi nơi trả lời một kiểu. Để các kênh dùng chung một trợ lý và chung một sổ việc."
+      ],
+      "after": [
+        "Máy im mà không ai biết, gửi nhầm tệp hôm khác thì cách chặn có ở bài [trợ lý AI làm việc nào, người giữ việc nào](/tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong)."
+      ]
+    },
+    {
+      "heading": "Nối AI vào loại tài khoản Zalo nào",
+      "paragraphs": [
+        "Ghi theo trang của Zalo, xem ngày 27/12/2026. OA là Zalo Official Account, tài khoản dành cho cửa hàng, công ty. Zalo hay đổi gói, anh chị mở lại trang gốc trước khi chọn."
+      ],
+      "table": {
+        "head": [
+          "Đường nối",
+          "Có gì",
+          "Để ý"
+        ],
+        "rows": [
+          [
+            "OA, mục “Zalo Chatbot”",
+            "Trả lời theo “Kịch bản” và “Quy tắc tự động” mình dựng sẵn",
+            "Chỉ có ở gói Tăng trưởng và Toàn diện. [Xem giá các gói](https://zalo.solutions/oa/pricing)"
+          ],
+          [
+            "OA, thêm AI ChatBot của Zalo AI",
+            "Nạp tệp Excel, PDF, Word, máy dựa vào đó trả lời khách",
+            "Tính phí riêng. [Trang giới thiệu](https://ai.zalo.solutions/products/ai-chatbot) không nhắc tới phần ghi việc, giao việc cho thợ"
+          ],
+          [
+            "OA, nối trợ lý ngoài qua “Open API”",
+            "Làm theo ý mình: hỏi thêm, ghi việc, nhắc thợ",
+            "“Open API” cũng chỉ có ở hai gói trên"
+          ],
+          [
+            "Zalo Bot",
+            "Nền tảng của Zalo để tự dựng bot, nối được với AI",
+            "Gói miễn phí tối đa 3 bot, mỗi bot 50 người, 3.000 tin mỗi tháng, hợp để thử hoặc dùng nội bộ"
+          ],
+          [
+            "Zalo cá nhân đang bán hàng",
+            "Khách quen vẫn nhắn vào chỗ cũ",
+            "Zalo cấm phần mềm họ chưa chấp thuận (điều khoản, mục 4.7), vi phạm có thể bị khóa tài khoản"
+          ]
+        ]
+      },
+      "after": [
+        "Trước khi dựng nên chốt nối theo dòng nào trong bảng. Số Zalo bán hàng mà bị khóa là mất luôn chỗ khách quen vẫn nhắn."
+      ]
+    },
+    {
+      "heading": "Chuẩn bị gì trước khi dựng",
+      "bullets": [
+        "Những câu khách hỏi nhiều nhất, kèm câu trả lời đúng.",
+        "Mỗi loại việc cần hỏi khách những gì. Bạt thì hỏi khổ, nội dung chữ, ngày treo. Máy in thì xin ảnh tem máy và tờ in lỗi.",
+        "Danh sách người hay nhắn: là ai, ở đơn vị nào, xưng hô ra sao, ai được biết chuyện tiền.",
+        "Zalo bán hàng tách khỏi Zalo riêng, và danh sách nhóm nào máy được đọc, nhóm nào bỏ qua.",
+        "Bảng “gặp cái này thì dừng lại hỏi”, chủ tự viết theo hàng mình bán.",
+        "Vài đoạn trả lời cũ, đã bỏ tên khách, để máy học cách nói của cửa hàng."
+      ]
+    },
+    {
+      "heading": "Phải cho khách biết họ đang nói chuyện với AI",
+      "paragraphs": [
+        "Luật Trí tuệ nhân tạo số 134/2025/QH15 có hiệu lực từ 01/3/2026. Khoản 1 Điều 11 đòi hệ thống AI nói chuyện trực tiếp với người phải làm sao cho họ nhận biết mình đang tương tác với hệ thống.",
+        "Ai đưa hệ thống ra dùng dưới tên của mình thì người đó phải lo, dù phần mềm do nơi khác viết (khoản 4 Điều 3). Cửa hàng chỉ thuê về dùng cũng phải giữ câu báo đó suốt thời gian dùng (khoản 5 Điều 11).",
+        "Máy dễ làm khách tưởng là người thì luật xếp vào nhóm rủi ro trung bình (khoản 1 Điều 9). Với nhóm này, bên đứng tên hệ thống phải gửi kết quả phân loại cho Bộ Khoa học và Công nghệ trước khi đưa vào dùng (khoản 3 Điều 10). Gửi qua Cổng thông tin điện tử một cửa về trí tuệ nhân tạo.",
+        "Hệ thống chạy từ trước ngày 01/3/2026 có thêm 12 tháng, tức tới đầu tháng 3/2027. Riêng y tế, giáo dục, tài chính là 18 tháng. Dựng mới bây giờ thì phải làm đủ mấy việc trên ngay từ đầu.",
+        "Khung đầu gửi trong tin đầu tiên với mỗi khách, như ảnh đầu bài. Khung sau dùng khi khách hỏi đang nói với người hay máy."
+      ],
+      "mau": [
+        "Dạ em là trợ lý AI của [tên cửa hàng], em nhận tin và ghi việc giúp. Cần gặp người thì anh chị nhắn “gặp chủ” ạ.",
+        "Dạ em là trợ lý AI ạ. Em chuyển tin này cho chủ cửa hàng nhé."
+      ],
+      "note": "Tiệm ghi lại cho dễ hiểu theo bản đăng Công báo, xem ngày 27/12/2026. Chưa rõ trường hợp của mình thì hỏi Sở Khoa học và Công nghệ."
+    },
+    {
+      "heading": "Cho chạy thử trước khi để máy tự gửi",
+      "steps": [
+        {
+          "title": "Máy soạn, người gửi",
+          "text": "Lúc đầu máy chỉ viết sẵn, chủ đọc, sửa rồi bấm gửi. Câu nào phải sửa thì ghi lại thành một quy tắc."
+        },
+        {
+          "title": "Nhắn thử từ điện thoại khác",
+          "text": "Đóng vai khách mới: nhắn mấy tin rời, gửi một cái ảnh, hỏi giá. Xem tin có tới máy không, ghi thành việc ra sao."
+        },
+        {
+          "title": "Mở dần từng loại",
+          "text": "Cho tự gửi câu hỏi địa chỉ, giờ mở cửa trước. Loại nào chạy êm rồi mới mở loại khác."
+        },
+        {
+          "title": "Để sẵn cách tắt",
+          "text": "Chủ đã tự trả lời khách nào thì máy lùi lại ở cuộc trò chuyện đó. Cần cả một chỗ tắt hẳn, ai trong cửa hàng cũng biết."
+        }
+      ],
+      "after": [
+        "Phần nhận tin chạy êm rồi hãy giao tiếp việc khác. Việc nào giao được thì xem trang [tự động hóa công việc văn phòng, cửa hàng](/tu-dong-hoa-doanh-nghiep-hai-phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Làm chatbot Zalo AI tốn những khoản nào?",
+      "answer": "Phí gói của Zalo nếu đi đường OA, phí dùng AI, công dựng và công chăm về sau. Công chăm hay bị quên: đổi giá, thêm mặt hàng, sửa câu trả lời lệch. Nhắn Zalo 0966.228.133 kể việc của cửa hàng, tiệm xem rồi mới báo được."
+    },
+    {
+      "question": "AI báo sai giá cho khách thì sao?",
+      "answer": "Đừng để nó tự nghĩ ra giá. Món giá cố định thì cho đọc đúng con số trong bảng. Món phải đo, phải xem tận nơi thì chuyển cho người."
+    },
+    {
+      "question": "Có bỏ được người trực tin không?",
+      "answer": "Không. Vẫn phải có người trả lời những câu máy đưa lên, và mở Zalo xem lại sau mỗi lần mất mạng."
+    },
+    {
+      "question": "Thuê làm chatbot thì nên hỏi thêm những gì?",
+      "answer": "Hỏi xem dữ liệu khách nằm ở đâu, ai sửa khi máy trả lời sai, và ngừng thuê thì mình lấy lại được những gì."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Trang tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng"
+  },
+  "lienQuan": [
+    "tra-loi-tin-nhan-zalo-tu-dong",
+    "giao-viec-tren-nhom-zalo",
+    "tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong"
+  ],
+  "nguon": [
+    {
+      "ten": "Luật Trí tuệ nhân tạo số 134/2025/QH15, Điều 3, 9, 10, 11, 34, 35 (Công báo số 40 ngày 22/01/2026)",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-134-2025-qh15-468694.htm"
+    },
+    {
+      "ten": "Hướng dẫn sử dụng Zalo Chatbot (Zalo Official Account)",
+      "url": "https://oa.zalo.me/home/documents/guides/huong-dan-su-dung-zalo-chatbot"
+    },
+    {
+      "ten": "Bảng giá và so sánh các gói Zalo OA (Zalo Business Solutions)",
+      "url": "https://zalo.solutions/oa/pricing"
+    },
+    {
+      "ten": "AI ChatBot cho Zalo OA (Zalo AI)",
+      "url": "https://ai.zalo.solutions/products/ai-chatbot"
+    },
+    {
+      "ten": "Zalo Bot Platform, các gói và giới hạn",
+      "url": "https://bot.zaloplatforms.com"
+    },
+    {
+      "ten": "Điều khoản sử dụng Zalo, mục 4.7 và 14.2, hiệu lực 05/9/2026",
+      "url": "https://zalo.vn/dieukhoan/"
+    }
+  ]
+}

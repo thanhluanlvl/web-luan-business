@@ -1,0 +1,53 @@
+/* Bản tiếng Anh của src/data/thuVien.js: cùng khóa, cùng `to` (địa chỉ tiếng Việt), chỉ khác chữ. */
+export const THU_VIEN = {
+  'tat-ca': {
+    to: '/kien-thuc',
+    label: 'All',
+    title: 'What we have learned from our daily work',
+    lead: 'How to check a printer or photocopier yourself when it goes wrong, how to prepare the text for a banner, where to start with automation. Written from the jobs our shop does every day.',
+    metaTitle: 'Printers, banners and office automation: articles',
+    metaDescription: 'Articles from our daily work: fixing printers and photocopiers, preparing files, choosing banner material, company profiles, handing repeat jobs to software.',
+  },
+  'sua-may-in': {
+    to: '/kien-thuc-may-in-an-duong',
+    label: 'Printers and computers',
+    title: 'Common printer problems: what to check before you call',
+    lead: 'Paper jams, faint prints, streaks, a computer that cannot find the printer. Each article says which part you can safely do yourself and when to stop.',
+    metaTitle: 'Common printer problems and what to check yourself',
+    metaDescription: 'Common printer problems: paper jams, faint prints, black streaks, a printer the computer cannot find. What to do yourself and when to call a technician.',
+  },
+  'sua-photocopy': {
+    to: '/kien-thuc-may-photocopy-an-duong',
+    label: 'Photocopiers',
+    title: 'Common photocopier problems: what you can do, what to leave to a technician',
+    lead: 'Lines on copies, faint copies, paper jam messages, toner messages: each article starts with the safe checks and says clearly when to stop. There are everyday tips too, such as copying both sides of an ID card, reducing A3 to A4 and reading the counter. If you need someone to come out, see [photocopier repair in An Duong](/sua-may-photocopy-an-duong).',
+    metaTitle: 'Common photocopier problems and everyday office tips',
+    metaDescription: 'Office photocopier articles: lines, faint or dark copies, paper jams, toner messages, SC codes, network printing, ID card copies. What is safe to do yourself.',
+  },
+  'in-bat': {
+    to: '/kien-thuc-in-an-quang-cao-an-duong',
+    label: 'Banners, decals, signs',
+    tab: 'Banners, signs',
+    title: 'Before you order a banner, a decal or a shop sign',
+    lead: 'Choosing the material, working out the size, writing text people can read from a distance, and keeping a banner in good shape outdoors.',
+    metaTitle: 'Ordering banners, decals and shop signs: what to know',
+    metaDescription: 'Before you order a banner, decal or sign: which material to choose, how to measure for a banner or backdrop, how to prepare a sharp file, how to lay out text.',
+  },
+  'tu-dong-hoa': {
+    to: '/kien-thuc-tu-dong-hoa-hai-phong',
+    label: 'Zalo, Excel, bookkeeping',
+    tab: 'Zalo, Excel',
+    title: 'Zalo, Excel and bookkeeping: let software do the repeat work',
+    lead: 'Writing down orders, sending reminders, entering purchase slips and matching incoming payments come round every day, and software can take a good part of it. Some articles describe how our own shop does it, others are tips for Zalo (the messaging app everyone uses in Vietnam), Excel and household business records that you can follow yourself.',
+    metaTitle: 'Zalo, Excel, household business records and AI assistants',
+    metaDescription: 'Articles on Zalo, Excel, household business records and AI assistants: orders from chat messages, reminders, matching bank transfers, daily reports.',
+  },
+  'ho-so-nang-luc': {
+    to: '/kien-thuc-ho-so-nang-luc-hai-phong',
+    label: 'Company profiles',
+    title: 'How to make a company profile: contents, layout, printing',
+    lead: 'Which sections it needs, how to write so that a busy reader gets the point, how many pages are enough. With sample profiles we designed ourselves.',
+    metaTitle: 'How to make a company profile: contents, samples, printing',
+    metaDescription: 'How to make a company profile in Vietnam: which sections it needs, how to write so partners read it quickly, how to photograph projects, how many pages.',
+  },
+};

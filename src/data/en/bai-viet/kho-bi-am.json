@@ -1,0 +1,290 @@
+{
+  "slug": "kho-bi-am",
+  "duongDan": "negative-stock",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Stock",
+  "title": "Negative stock: find the missing purchase slip before changing the figure",
+  "excerpt": "How to go through one item day by day to find the missing slip, a table for turning cartons into single units, and how to photograph slips so they go in right.",
+  "metaTitle": "Negative stock: missing slips, wrong codes, wrong units",
+  "metaDescription": "Negative stock means the book shows more sold than bought. Go through one item day by day to find the missing slip, the wrong code or the wrong unit.",
+  "date": "2026-12-28",
+  "image": "/anh/tu-dong-hoa-nhap-phieu-en.webp",
+  "imageAlt": "Delivery note No. 0457 next to a list of the lines software read from its photo. Four items match a code, one new code is waiting for a person, and both totals are equal",
+  "readingTime": "6 min read",
+  "intro": [
+    "Negative stock means the stock book shows more goods sold than received. Goods on a shelf can't go below zero, so the mistake is in the book. Often a purchase slip, the paper that comes with a supplier's goods, hasn't been entered yet.",
+    "The slip in the picture, delivery note No. 0457, is used again in the example below."
+  ],
+  "tomTat": [
+    "Count the real goods on the shelf first. Only then do you know how far out the book is.",
+    "Find the first day the stock went below 0, then go through the purchase slips from that day backwards.",
+    "Getting back above zero doesn't prove the book is right. The stock in the book has to equal the count on the shelf.",
+    "Don't just set the stock to 0. The mistake would still be in the book."
+  ],
+  "sections": [
+    {
+      "heading": "What the negative figure tells you",
+      "table": {
+        "head": [
+          "What you see",
+          "Usual cause",
+          "What to check"
+        ],
+        "rows": [
+          [
+            "Negative for a day or two, then back to normal",
+            "Sold first, purchase slip entered later",
+            "The day the goods arrived and the day they were typed in"
+          ],
+          [
+            "Further below zero with every sale",
+            "A whole purchase slip is missing",
+            "The folder of paper slips, photos on Zalo (the messaging app), your inbox"
+          ],
+          [
+            "New goods just in, negative after a few sales",
+            "Wrong unit: 2 cartons typed in as 2 reams",
+            "The unit column on the slip, headed “Đơn vị tính” or “ĐVT”"
+          ],
+          [
+            "One item is negative, a similar one shows too much",
+            "Bought or sold under the wrong code",
+            "The two codes with similar names"
+          ],
+          [
+            "Negative from the very first sale",
+            "The opening stock was never entered",
+            "The count from the day the book was started"
+          ],
+          [
+            "Negative around a day when a customer exchanged or returned goods",
+            "The goods went back on the shelf without being recorded, or one sale was entered twice",
+            "The sales slips from those days"
+          ]
+        ]
+      },
+      "after": [
+        "One item sometimes has two mistakes at once, so don't stop when you have found the first."
+      ]
+    },
+    {
+      "heading": "Fix negative stock: trace one item day by day",
+      "paragraphs": [
+        "Work on one item at a time, and start with the best sellers."
+      ],
+      "steps": [
+        {
+          "title": "Count the shelf",
+          "text": "Count that item today, in the storeroom, at the counter and on the delivery vehicle. Write the number down in the unit you sell it by."
+        },
+        {
+          "title": "Put the book in date order",
+          "text": "Filter for that item, sort its purchases and sales by date, and work out the stock after each line. If your software keeps a detailed ledger for each item, open that and it is already done."
+        },
+        {
+          "title": "Find the first negative line",
+          "text": "The mistake is on that line or before it. The negative lines after it only follow from it."
+        },
+        {
+          "title": "Go back through the slips from that day",
+          "text": "If a slip isn't in the book, enter it. If it is there, compare the date, the item code and the unit."
+        },
+        {
+          "title": "Compare with your count",
+          "text": "After the correction, the stock in the book has to equal the number on the shelf. If it doesn't, there is another mistake somewhere."
+        }
+      ],
+      "table": {
+        "head": [
+          "Date",
+          "What happened",
+          "Stock in the book"
+        ],
+        "rows": [
+          [
+            "1st",
+            "Stock at the start of the month",
+            "6"
+          ],
+          [
+            "5th",
+            "4 reams sold",
+            "2"
+          ],
+          [
+            "7th",
+            "Goods in. The slip says 2 cartons, the book says 2",
+            "4"
+          ],
+          [
+            "9th",
+            "5 reams sold",
+            "minus 1"
+          ],
+          [
+            "12th",
+            "10 reams in, slip No. 0457",
+            "9"
+          ]
+        ]
+      },
+      "after": [
+        "These are example figures for A4 paper, counted in reams. The first negative line is the 9th, so go through the slips from the 9th backwards. The slip from the 7th says 2 cartons of 5 reams each. That is 10 reams, but only 2 were typed into the book.",
+        "On the 12th the book goes up to 9. The minus is gone, and at a glance all seems well. But there are 17 reams on the shelf, exactly 8 more. Change the line for the 7th to 10 reams, and the book agrees with the shelf."
+      ]
+    },
+    {
+      "heading": "Write down how many pieces each box holds",
+      "paragraphs": [
+        "Choose one counting unit for each item, usually the smallest one you sell. When a purchase slip gives cartons or boxes, convert to that unit before you type it in. The figures in the table are examples. To find out how many a brand really packs, read the carton."
+      ],
+      "table": {
+        "head": [
+          "Item",
+          "Count in",
+          "Slips often say",
+          "Convert to"
+        ],
+        "rows": [
+          [
+            "A4 paper",
+            "reams",
+            "1 carton (thùng)",
+            "5 reams"
+          ],
+          [
+            "Ballpoint pens",
+            "pieces",
+            "1 box (hộp)",
+            "20 pieces"
+          ],
+          [
+            "Sticky tape",
+            "rolls",
+            "1 sleeve (cây)",
+            "6 rolls"
+          ],
+          [
+            "Network cable",
+            "metres",
+            "1 roll (cuộn)",
+            "100 m"
+          ]
+        ]
+      },
+      "after": [
+        "If the supplier changes the packing, update this table and note the date. Old slips keep the old numbers."
+      ]
+    },
+    {
+      "heading": "One item, one code, whatever people call it",
+      "paragraphs": [
+        "In the picture at the top of this page, the slip says “Laser toner cartridge”, while in stock the same item is called “Toner, 2,000 pages”. Miss that and it is easy to create a second code. You enter purchases under one and sell under the other, so one shows too much and the other goes negative.",
+        "The opposite is wrong too. The toner cartridge and the drum unit in the photo below go into one printer together, but you buy and replace them separately, so they have to be two codes."
+      ],
+      "image": {
+        "src": "/anh/hop-muc-va-cum-trong-may-in.webp",
+        "alt": "Grey toner cartridge sitting in the black drum unit of a Brother printer, with a green lever",
+        "caption": "The grey block is the toner cartridge, and the black frame with the green lever is the drum unit: two items, two codes."
+      },
+      "after": [
+        "Give each item a full name: type, brand and specification. One difference in the specification makes it a different item, like 70 gsm and 80 gsm A4 paper. Write any other names for the same item in the next column, so that a search finds it."
+      ]
+    },
+    {
+      "heading": "Enter slips from photos so none get lost",
+      "paragraphs": [
+        "Paper slips are easily lost. Photograph each one as soon as you have taken delivery, send it to the one place the whole shop has agreed on, and enter it the same day."
+      ],
+      "steps": [
+        {
+          "title": "Get all four corners in",
+          "text": "The supplier's name, the date, the slip number and the total line have to be visible. If the photo is blurred, take it again while the slip is still in your hand."
+        },
+        {
+          "title": "Check what kind of paper it is",
+          "text": "A quotation (báo giá) looks very much like a purchase slip. Enter one by mistake and the book gains goods that never arrived."
+        },
+        {
+          "title": "Type in each line",
+          "text": "Use the right code, the converted unit and the right quantity. For a new item, create a code with a full description there and then."
+        },
+        {
+          "title": "Add it up",
+          "text": "The lines have to add up to the total printed on the slip. If they don't, a line is wrong or missing."
+        },
+        {
+          "title": "Record the slip number",
+          "text": "If the slip has no number, use the supplier's name plus the date. For two slips on the same day, add 1 and 2 at the end. If someone sends the same photo again later, you'll know it has already been entered."
+        }
+      ],
+      "after": [
+        "If goods arrive with only a message confirming the order and no paper slip, count them and enter them from that message the same day. When the slip comes later, add its number and nothing else. Don't enter the goods again."
+      ]
+    },
+    {
+      "heading": "What software can and can't do with slips",
+      "paragraphs": [
+        "At our shop, when a photo of a slip comes in, the software reads each line, finds the item code and adds everything up. The slip can be entered only if that total agrees with the one printed on it. Before anything is saved, the software shows the stock before and after for each item.",
+        "An unfamiliar item waits for a person, like the network cable in the picture at the top of this page. If the photo is blurred, the software asks for another. Payment still needs the owner's approval, after the slip has been matched with the invoice so that nothing is paid twice.",
+        "If the names in your stock list are a muddle, tidy the list first, with one code for each item, and think about software afterwards. For other jobs that can be handed over, see our [office and shop automation](/tu-dong-hoa-doanh-nghiep-hai-phong) page."
+      ]
+    },
+    {
+      "heading": "When you may adjust the stock figure",
+      "paragraphs": [
+        "If you have been through every slip and the shelf still has more than the book, a purchase slip is missing or a sale was entered twice, so keep looking. If the shelf has less than the book, goods may have been damaged, lost, or taken for use without being recorded. Small parts often go this way. Someone takes one to fit for a customer and forgets to write it down afterwards."
+      ],
+      "image": {
+        "src": "/anh/cam-bien-giay-may-photocopy.webp",
+        "alt": "A hand holding a small paper sensor just taken out of a photocopier",
+        "caption": "A paper sensor from a photocopier, a small part that is easy to forget to record when you take it from stock."
+      },
+      "after": [
+        "Only in that case do you write an adjustment slip, with the date, the item, the old figure, the new figure, the reason and who counted. Don't overwrite the old line. If the stock book is used for tax returns, ask your accountant before you adjust it."
+      ]
+    },
+    {
+      "heading": "Keep the stock from going negative again",
+      "bullets": [
+        "Enter goods on the day they arrive, even if you have already sold a few.",
+        "A customer's return is goods coming in as well. Record it as you put it back on the shelf.",
+        "Count a few best sellers every week. You don't need to wait for a full stocktake.",
+        "If the book says an item is nearly out and the shelf is still full, trace it that same day.",
+        "Put negative items in the [end-of-day report](/bao-cao-cuoi-ngay-cua-hang) so that the owner sees them the same evening."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is negative stock?",
+      "answer": "It is a stock figure in the book that is below 0, for example minus 1 ream of paper. That is a sign that something was left out or entered wrongly, and not yet a sign that goods are missing. When stock is negative for a few days in the middle of the month and back to normal by the end, accountants here often call it “âm kho thời điểm” (temporary negative stock)."
+    },
+    {
+      "question": "Is negative stock a software fault?",
+      "answer": "Usually not. The software only adds and subtracts what has been typed in. Some programs have a setting that lets more go out than there is in stock. When it is on, you get no warning when you oversell, so have a look at that setting."
+    },
+    {
+      "question": "Can I just set the stock to 0?",
+      "answer": "Not before you have finished tracing it. If the missing slip turns up the next day and you enter it, the stock will then be too high."
+    },
+    {
+      "question": "Which date do I use if I enter goods after selling them?",
+      "answer": "The day the goods actually arrived, as shown on the delivery note. If you move the date to get rid of the minus, you won't be able to trace it later."
+    },
+    {
+      "question": "What if I've lost the purchase slip?",
+      "answer": "Message the supplier and ask for a photo of the slip or a statement for that month. Don't enter it from memory, because it is easy to get quantities and units wrong."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Office and shop automation in Hai Phong"
+  },
+  "lienQuan": [
+    "bao-cao-cuoi-ngay-cua-hang",
+    "doi-chieu-chuyen-khoan-cong-no",
+    "tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong"
+  ],
+  "imageCaption": "The delivery note is on the left, and the lines the software read are on the right. “Code found” means the code matches, and “New, ask a person” is a new code waiting for a person. Redrawn and translated screen, the figures are made up."
+}

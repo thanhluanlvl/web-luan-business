@@ -1,0 +1,254 @@
+{
+  "slug": "cai-may-photocopy-in-qua-mang",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Cài máy photocopy Ricoh in qua mạng LAN, Wi-Fi cho cả phòng",
+  "excerpt": "Xem địa chỉ IP trên màn hình máy photo, chạy bộ cài đúng đời máy trên từng máy tính, để người dùng bấm in thử. Kèm chỗ dò khi cài xong vẫn không ra giấy.",
+  "metaTitle": "Cách cài máy photocopy Ricoh in qua mạng LAN và Wi-Fi",
+  "metaDescription": "Xem địa chỉ IP trên màn hình máy photocopy, tải driver PCL 6 đúng đời máy, chọn Network để bộ cài tự tìm. Tìm không ra thì gõ địa chỉ IP, rồi in thử một tờ.",
+  "date": "2026-12-27",
+  "image": "/anh/so-do-may-photocopy-in-qua-mang.webp",
+  "imageAlt": "Hình vẽ máy photocopy nối dây mạng vào bộ phát, ba máy tính cùng nối vào bộ phát đó, bốn chỗ cần đúng đánh số từ 1 tới 4",
+  "imageCaption": "Bốn chỗ đánh số trong hình được nói lần lượt ở mục đầu tiên. Hình vẽ minh họa.",
+  "readingTime": "7 phút đọc",
+  "intro": [
+    "Muốn cài máy photocopy in qua mạng, anh chị xem địa chỉ IP trên màn hình máy photo trước. Rồi chạy bộ cài driver đúng đời máy trên từng máy tính, tới chỗ hỏi kiểu kết nối thì chọn \"Network\" (mạng). Bộ cài không tìm ra máy thì gõ thẳng địa chỉ IP vừa xem.",
+    "Máy tính phải đăng nhập bằng tài khoản có quyền quản trị thì mới cài được. Muốn quét từ máy photo về máy tính thì xem bài [scan từ máy Ricoh](/scan-ricoh-ve-may-tinh)."
+  ],
+  "tomTat": [
+    "Hôm qua in được, hôm nay không: so địa chỉ trên màn hình máy photo với địa chỉ đang khai trong máy tính.",
+    "Cài xong, để chính người dùng bấm in một tờ. Ở tiệm hay gặp cảnh chọn nhầm máy trong ô tên máy in.",
+    "Máy photo không cần có Wi-Fi. Máy cắm dây vào bộ phát nào thì laptop bắt Wi-Fi của chính bộ phát đó."
+  ],
+  "sections": [
+    {
+      "heading": "Bốn chỗ phải đúng trước khi cài",
+      "paragraphs": [
+        "Xem đủ bốn chỗ này rồi hãy mở bộ cài, số thứ tự khớp với hình đầu bài."
+      ],
+      "image": {
+        "src": "/anh/cam-day-mang-vao-may-photocopy.webp",
+        "alt": "Dây mạng trắng cắm vào cổng mạng sau lưng máy photocopy, đèn cam trong cổng đang sáng, phía trên là cổng USB B",
+        "caption": "Cắm vào cổng có chữ \"Ethernet\", đừng nhầm với cổng vuông \"USB B\" ở trên. Đèn cổng sáng, cam hay xanh lá, là dây đã thông. Máy đang ngủ thì đèn có thể tắt."
+      },
+      "steps": [
+        {
+          "title": "Địa chỉ IP đặt cố định",
+          "text": "Địa chỉ IP là số nhà của máy photo trong mạng, kiểu 192.168.1.x. Số này đổi là cả phòng mất in, cách giữ nguyên số ở mục thứ ba."
+        },
+        {
+          "title": "Dây mạng, đèn cổng sáng",
+          "text": "Tắt máy rồi mới cắm dây, theo [cách tắt máy cho đúng](/may-photocopy-khong-len-nguon). Bật lên mà đèn cổng không sáng thì cắm lại cả hai đầu, hoặc đổi cổng khác trên bộ phát Wi-Fi."
+        },
+        {
+          "title": "Máy tính cùng một mạng",
+          "text": "Cắm dây hay bắt Wi-Fi đều được, miễn là chung một mạng với máy photo. Có mấy tên Wi-Fi gần giống nhau thì xem kỹ đang bắt tên nào."
+        },
+        {
+          "title": "Driver đúng đời máy",
+          "text": "Driver là phần mềm để máy tính ra lệnh cho máy photo. Đọc tên dán ở mặt trước máy, ví dụ MP 6055, rồi lấy đúng bản của tên đó."
+        }
+      ]
+    },
+    {
+      "heading": "Cách xem địa chỉ IP của máy photocopy Ricoh",
+      "paragraphs": [
+        "\"Check Status\" là nút xem tình trạng máy, nằm ở góc dưới bên trái. Dòng IM và MP 2555 tới 6055 thì chạm trên màn hình. MP 6054, 6002, 7502 là phím cứng, có máy trên phím chỉ in hình. MP 6001 không có nút này, thay bằng \"System Status\" ở mép dưới màn hình."
+      ],
+      "table": {
+        "head": [
+          "Dòng máy",
+          "Bấm lần lượt"
+        ],
+        "rows": [
+          [
+            "IM 2500 tới 6000 (màn mới)",
+            "\"Check Status\" > \"Machine Information\""
+          ],
+          [
+            "MP 2554 tới 6055",
+            "\"Check Status\" > thẻ \"Maintnc./Inquiry/Mach. Info\""
+          ],
+          [
+            "MP 6002, 7502, 9002 (màn cũ)",
+            "\"Check Status\" > thẻ \"Maintnc./Enquiry/Mach. Info\""
+          ],
+          [
+            "MP 6001, 7001, 8001, 9001 (màn cũ)",
+            "\"System Status\" > thẻ \"Machine Address Info\""
+          ]
+        ]
+      },
+      "after": [
+        "Trên trang vừa mở, tìm \"Machine Address Info\" (địa chỉ của máy), chép dãy số ở dòng \"Machine IPv4 Address\". Không thấy mục này thì có khi máy đang ẩn đi vì bảo mật, hỏi người trông máy.",
+        "Tên nút và chỗ của nút có thể khác theo đời máy và ngôn ngữ đang chọn."
+      ]
+    },
+    {
+      "heading": "Vì sao hôm nay in được, mai lại không",
+      "paragraphs": [
+        "Máy Ricoh để nguyên như lúc mới thì nhận địa chỉ do bộ phát tự cấp, màn hình ghi \"Auto-Obtain (DHCP)\". Bộ phát khởi động lại hoặc thay mới thì máy photo có thể nhận số khác, còn máy tính vẫn gửi lệnh về số cũ.",
+        "Muốn số đứng yên thì nhờ người trông mạng giữ riêng một địa chỉ cho máy photo trên bộ phát. Cách khác là đặt tay trên máy photo, cũng nên để người rành mạng làm. Số tự đặt phải nằm ngoài khoảng bộ phát đang cấp và không trùng máy nào, trùng là cả hai cùng trục trặc. Vào chỗ dưới đây, chọn \"Specify\" (tự đặt), gõ số, chép \"Subnet Mask\" y như máy tính trong phòng, rồi bấm \"OK\"."
+      ],
+      "bullets": [
+        "Dòng IM: \"Settings\" > \"System Settings\" > \"Network/Interface\" > \"IP Address (IPv4)\" > \"IPv4 Address Configuration\".",
+        "MP 2555 tới 6055: \"User Tools\" (không thấy thì vuốt màn hình chính sang trái) > \"Machine Features\" > \"System Settings\" > \"Interface Settings\" > \"Machine IPv4 Address\".",
+        "MP 6002, 7502: phím \"User Tools/Counter\" > \"System Settings\" > \"Interface Settings\" > \"Machine IPv4 Address\"."
+      ],
+      "after": [
+        "Số không đổi mà vẫn mất in thì nhìn xuống dây. Laptop hôm trước còn cắm dây mạng, nay rút ra chỉ còn bắt Wi-Fi, thì cắm dây lại rồi in thử."
+      ]
+    },
+    {
+      "heading": "Cài máy photo Ricoh qua mạng LAN bằng bộ cài của hãng",
+      "paragraphs": [
+        "Mở trang tải của Ricoh theo tên máy: [IM 2500 tới 6000](https://support.ricoh.com/bb/html/dr_ut_e/re2/model/im2500/im2500en.htm), [MP 2555 tới 6055](https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp2595/mp2595en.htm), [MP 2554 tới 6054](https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp2554/mp2554en.htm), [MP 6002, 7502, 9002](https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp6002_7502_9002/mp6002_7502_9002en.htm), [MP 6001 tới 9001](https://support.ricoh.com/bb/html/dr_ut_e/apc/model/mp6001/mp6001en.htm). Chọn bản Windows đang dùng, lấy tệp \"PCL 6 Driver\". Đừng dùng driver chép từ USB cũ hay tải từ trang lạ."
+      ],
+      "steps": [
+        {
+          "title": "Bấm đúp tệp vừa tải",
+          "text": "Windows chặn tệp thì dừng lại, xem có đúng tải từ trang Ricoh không. Đúng mà vẫn bị chặn thì chụp màn hình gửi tiệm. Mở được thì đọc trang điều khoản, bấm \"Agree and Go to Next\" (đồng ý, đi tiếp)."
+        },
+        {
+          "title": "Chọn \"Network\", bấm \"Next\"",
+          "text": "Bộ cài tự dò các máy đang nối trong mạng, hiện thành danh sách."
+        },
+        {
+          "title": "Chọn đúng máy, bấm \"Next\"",
+          "text": "Phòng có hai máy thì nhìn cột \"IP Address\" mà chọn. Hiện trang \"Printer Preference\" thì đặt tên ở ô \"Printer Name\", muốn giữ máy in cũ làm mặc định thì bỏ dấu ở \"Set as default printer\". Cài xong bấm \"Finish\"."
+        },
+        {
+          "title": "Dò không ra thì gõ địa chỉ IP",
+          "text": "Hiện bảng \"Network Connection Error\" (không thấy máy) thì bấm \"OK\", rồi bấm \"Click if you cannot find the device\". Chọn \"Specify device IP address\", bấm \"Next\". Gõ địa chỉ của máy photo, bấm \"Search\", thấy máy hiện ra thì bấm \"Next\" rồi làm tiếp như bước 3."
+        }
+      ],
+      "after": [
+        "Muốn ít bước hơn thì dùng Ricoh Scan Setup, công cụ của tiệm ở [trang tải phần mềm](/download), cho Windows 10, 11 bản 64-bit. Nhập địa chỉ IP, bấm \"CÀI ĐẶT MÁY IN\", nó tự lấy driver từ trang Ricoh rồi in thử một tờ. Xong, máy photo thành máy in mặc định, khổ A4, một mặt. Windows chặn công cụ này thì cũng dừng, chụp gửi tiệm."
+      ]
+    },
+    {
+      "heading": "Thêm máy in bằng tay theo địa chỉ IP",
+      "paragraphs": [
+        "Bộ cài không chạy, hoặc gõ địa chỉ rồi vẫn không nhận máy, thì thêm bằng tay. Bấm đúp tệp driver cho nó bung ra thư mục DISK1, bấm \"Cancel\" để thoát bộ cài, rồi làm tiếp trên Windows 11:"
+      ],
+      "steps": [
+        {
+          "title": "Mở chỗ thêm máy in",
+          "text": "Vào \"Settings\" > \"Bluetooth & devices\" > \"Printers & scanners\", bấm \"Add device\". Đợi hiện dòng \"The printer that I want isn't listed\", bấm \"Add a new device manually\" ở cạnh, có máy ghi \"Add manually\"."
+        },
+        {
+          "title": "Tạo cổng theo địa chỉ IP",
+          "text": "Chọn \"Add a local printer or network printer with manual settings\", bấm \"Next\". Ở \"Create a new port:\" chọn \"Standard TCP/IP Port\", bấm \"Next\". Gõ địa chỉ vào ô \"Hostname or IP address:\", bỏ dấu ở dòng bắt đầu bằng \"Query the printer\", bấm \"Next\". Hỏi thêm loại máy thì chọn \"RICOH Network Printer C model\"."
+        },
+        {
+          "title": "Chỉ chỗ lấy driver",
+          "text": "Bấm \"Have Disk...\" > \"Browse...\", mở thư mục DISK1, chọn tệp đuôi .inf. Chọn đúng đời máy trong danh sách, bấm \"Next\"."
+        },
+        {
+          "title": "Đặt tên, in trang thử",
+          "text": "Gõ tên máy in, bấm \"Next\" tới trang cuối, bấm \"Print a test page\" rồi \"Finish\"."
+        }
+      ]
+    },
+    {
+      "heading": "Đặt tên dễ nhớ, để người dùng tự bấm in một tờ",
+      "paragraphs": [
+        "Đừng để nguyên tên hãng đặt, phòng có hai máy là lẫn. Đặt theo chỗ để máy, ví dụ \"May photo tang 2\".",
+        "Trang thử ra giấy rồi vẫn chưa xong. Tiệm từng nối máy photo cho một văn phòng ở An Dương, trang thử ra bình thường mà khách vẫn báo không in được. Vài phút sau khách nhắn lại là in được rồi, lúc nãy chọn nhầm máy in. Nên để chính người ngồi máy đó mở tệp của họ mà in."
+      ],
+      "after": [
+        "Dòng IM cài xong để sẵn in hai mặt. Muốn một mặt thì mở \"Printing preferences\" của máy in, thẻ \"Basic\", mục \"2 sided:\" chọn \"Off\"."
+      ]
+    },
+    {
+      "heading": "Cài xong vẫn không in được",
+      "paragraphs": [
+        "Xem ô tên máy in trước rồi mới động tới dây."
+      ],
+      "table": {
+        "head": [
+          "Thấy gì",
+          "Nghĩa là",
+          "Làm gì"
+        ],
+        "rows": [
+          [
+            "Giấy ra ở máy khác, hoặc hiện ô hỏi lưu tệp",
+            "Chọn nhầm máy in",
+            "Chọn lại tên máy trong hộp in. Trình duyệt web hay nhớ máy cũ"
+          ],
+          [
+            "Đèn \"Data In\" không sáng, không nháy",
+            "Lệnh chưa tới máy photo",
+            "Xem dây, xem mạng, so địa chỉ IP"
+          ],
+          [
+            "Đèn \"Data In\" nháy mà giấy không ra",
+            "Máy đã nhận lệnh",
+            "Đọc màn hình máy photo: hết giấy, sai khổ hay đòi đăng nhập. Xử lý xong thì chờ, đừng gửi lại lệnh"
+          ]
+        ]
+      },
+      "after": [
+        "\"Data In\" là đèn báo máy đã nhận lệnh, nằm ở góc dưới bên trái bảng điều khiển. MP 6001, 6054 có ghi chữ cạnh đèn. Dòng IM, MP 6055, 7502 chỉ có hình thoi nhỏ.",
+        "So địa chỉ thì vào \"Printers & scanners\", bấm tên máy in, mở \"Printer properties\", thẻ \"Ports\". Dòng có dấu chọn phải là \"Standard TCP/IP Port\" mang đúng số trên màn hình máy photo.",
+        "Khác số thì bấm \"Add Port\", chọn \"Standard TCP/IP Port\", bấm \"New Port\" rồi \"Next\". Gõ số đúng, bấm tiếp tới hết, bấm \"Close\". Thấy dấu chọn đã sang cổng mới thì bấm \"Apply\".",
+        "Số đúng mà máy vẫn im thì có khi lệnh cũ đang nằm chặn, xóa theo bài [máy in không nhận lệnh in](/may-in-khong-nhan-lenh-in)."
+      ]
+    },
+    {
+      "heading": "Cài máy photocopy qua Wi-Fi, hoặc chỉ có một máy tính",
+      "paragraphs": [
+        "Máy photo vẫn cắm dây vào bộ phát, laptop bắt Wi-Fi của chính bộ phát đó rồi cài y như trên. Muốn bỏ hẳn sợi dây thì máy photo phải có bo Wi-Fi, với dòng IM đây là đồ lắp thêm.",
+        "Phòng dùng bộ phát riêng thì laptop có khi nằm ở mạng khác, dò không thấy máy photo. Lúc đó nhờ [thợ mạng, Wi-Fi](/lap-camera-mang-wifi-an-duong) kéo thêm dây hoặc chỉnh lại bộ phát.",
+        "Chỉ có một máy tính, không có bộ phát, thì nối thẳng dây mạng từ máy tính sang máy photo cũng in được. Kiểu này phải đặt địa chỉ tay ở cả hai đầu, nên để thợ làm.",
+        "Kẹt ở bước nào thì chụp màn hình máy photo lẫn máy tính lúc đó, gửi Zalo 0966.228.133. Tiệm nhận sửa máy trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Có phải bật một máy tính làm máy chủ thì phòng mới in được không?",
+      "answer": "Không. Máy photo nối mạng thì từng máy tính gửi lệnh thẳng tới nó. Chỉ máy in cắm USB vào một máy tính rồi chia sẻ ra thì máy tính đó mới phải bật."
+    },
+    {
+      "question": "Phòng năm máy tính thì phải cài cả năm máy à?",
+      "answer": "Máy nào cần in thì cài trên máy đó. Địa chỉ IP của máy photo dùng chung, chép một lần là đủ."
+    },
+    {
+      "question": "Trang Ricoh có \"PCL 6 Driver\" và \"PCL6 Driver for Universal Print\", tải cái nào?",
+      "answer": "Lấy \"PCL 6 Driver\", bản riêng cho đời máy. Bản Universal Print dùng chung cho nhiều đời máy Ricoh, hợp với nơi có nhiều máy khác nhau."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Trang sửa máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "scan-ricoh-ve-may-tinh",
+    "may-in-khong-nhan-lenh-in",
+    "loi-may-in-chia-se-windows-11"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Installing the Printer Driver for Network Connection (cài driver qua mạng)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/driver/int/install_windows_standard.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Checking the Machine Status from the Control Panel (xem địa chỉ IP)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/intro/int/checkstatus.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: Checking Machine Status and Settings (xem địa chỉ IP)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/intro/int/0210.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: When Printing Does Not Start (gửi lệnh mà máy không in)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/printer_02.htm"
+    },
+    {
+      "ten": "Microsoft: Add or install a printer in Windows (thêm máy in trên Windows 11)",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/printer/add-or-install-a-printer-in-windows"
+    }
+  ]
+}

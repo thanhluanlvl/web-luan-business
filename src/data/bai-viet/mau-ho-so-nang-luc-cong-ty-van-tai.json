@@ -1,103 +1,202 @@
 {
   "slug": "mau-ho-so-nang-luc-cong-ty-van-tai",
-  "title": "Thiết kế hồ sơ năng lực công ty vận tải tại Hải Phòng: đội xe, tải trọng, quy trình",
+  "linhVuc": "ho-so-nang-luc",
   "category": "Hồ sơ năng lực",
-  "readingTime": "4 phút đọc",
-  "metaTitle": "Thiết kế hồ sơ năng lực công ty vận tải tại Hải Phòng | 0966 228 133",
-  "metaDescription": "Mẫu hồ sơ năng lực công ty vận tải tại Hải Phòng: trang đội xe, quy trình giao hàng, số liệu. Thiết kế riêng 50.000đ/trang, in 4.000đ/trang. HSNL Hải Phòng: 0966.228.133.",
-  "excerpt": "Chủ hàng cần biết ba điều: có bao nhiêu xe, chở được gì, hàng đi tới đâu ai báo. Mẫu này trả lời cả ba ngay ở mấy trang đầu.",
+  "title": "Mẫu hồ sơ năng lực công ty vận tải: đội xe, tải trọng, quy trình",
+  "excerpt": "Xem cách gom cả đội xe vào bốn dòng và viết quy trình một chuyến hàng. Kèm các cột nên có trong phụ lục xe và cách chụp xe cho dùng được.",
+  "metaTitle": "Mẫu hồ sơ năng lực công ty vận tải: đội xe, tải trọng",
+  "metaDescription": "Mẫu hồ sơ năng lực công ty vận tải do tiệm tự thiết kế: bảng đội xe, tải trọng, quy trình một chuyến hàng. Xem để biết cần chuẩn bị số liệu, ảnh xe nào trước.",
+  "date": "2026-12-23",
+  "updated": "2026-12-27",
+  "image": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/1.webp",
+  "imageAlt": "Bộ hồ sơ mẫu ngành vận tải do tiệm thiết kế, bốn trang bày cạnh nhau: bìa xe container, trang giới thiệu, trang đội xe, trang quy trình",
+  "imageCaption": "Mẫu tiệm tự thiết kế. Công ty và số liệu là giả định, ảnh là ảnh minh họa.",
+  "readingTime": "5 phút đọc",
   "intro": [
-    "Công ty vận tải thường có đủ xe, đủ giấy tờ, nhưng gửi khách lại là một tệp danh sách dài. Chủ hàng phải tự dò xem mình có xe nào hợp với hàng của họ.",
-    "Tiệm nhận thiết kế hồ sơ năng lực tại Hải Phòng và dựng riêng bộ mẫu bốn trang này cho ngành vận tải để anh chị xem cách trình bày. Công ty và số liệu trong mẫu là giả định, ảnh là ảnh minh họa. Hồ sơ thật sẽ dùng ảnh xe và số liệu của chính công ty anh chị."
+    "Mẫu hồ sơ năng lực công ty vận tải dưới đây trả lời những câu chủ hàng hay hỏi: chạy tuyến nào, có bao nhiêu xe, chở tới mấy tấn, giao nhận ra sao. Bốn trang gồm bìa, giới thiệu, đội xe và quy trình một chuyến hàng.",
+    "Tiệm tự thiết kế bộ này để anh chị xem trước. Công ty và số liệu là giả định, ảnh là ảnh minh họa. Cuốn thật dùng ảnh xe, con số và màu logo của chính công ty anh chị."
+  ],
+  "tomTat": [
+    "Xe gom theo nhóm tải trọng, mỗi nhóm một dòng, biển số để ở phụ lục.",
+    "Số xe các dòng cộng lại phải đúng bằng số ghi ở trang giới thiệu.",
+    "Xe thuê, xe liên kết vẫn đưa vào được, miễn là ghi rõ.",
+    "Quy trình viết theo từng chặng, chặng nào cũng có người phụ trách."
   ],
   "sections": [
     {
-      "heading": "Ý tưởng: mỗi trang là một cột cây số",
+      "heading": "Mẫu hồ sơ năng lực công ty vận tải đánh số trang bằng cột cây số",
       "paragraphs": [
-        "Bìa là km 0, lật mỗi trang đi thêm một km. Dải đường có vạch đứt chạy chéo qua các trang, nối ảnh với phần chữ. Màu xanh đậm và cam trong mẫu sẽ đổi theo logo của từng công ty."
-      ]
-    },
-    {
-      "heading": "Trang đội xe là trang được xem kỹ nhất",
-      "paragraphs": [
-        "Gom xe theo nhóm tải trọng, mỗi nhóm một dòng: loại xe, số lượng, tải trọng. Danh sách chi tiết từng biển số để ở phụ lục phía sau."
+        "Góc dưới bên phải trang nào cũng có một cột cây số thay cho số trang. Bìa là km 0, trang giới thiệu là km 1, cứ thế đi tiếp. Dải đường có vạch đứt chạy chéo qua cả bốn trang, ngăn ảnh với phần chữ.",
+        "Ảnh bìa lấy trọn đầu xe, phía sau là thùng container. Nhìn là biết công ty chở gì, chưa cần đọc dòng ngành nghề ở dưới. Xanh đậm và cam là màu của mẫu, làm thật thì lấy theo logo."
       ],
-      "bullets": [
-        "Loại xe, số lượng, tải trọng, kích thước thùng.",
-        "Xe của công ty và xe thuê, xe liên kết nên ghi tách riêng.",
-        "Hạn đăng kiểm, bảo hiểm, thiết bị định vị.",
-        "Ảnh đội xe chụp ban ngày, xe rửa sạch, đỗ thẳng hàng."
-      ]
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/2.webp",
+        "alt": "Bìa hồ sơ mẫu ngành vận tải: xe đầu kéo trắng chở container xanh, mặt trời sát rặng núi, dải đường chạy chéo, cột cây số km 0",
+        "caption": "Bìa mẫu do tiệm thiết kế. Chỗ tên công ty để chờ tên của anh chị."
+      }
     },
     {
-      "heading": "Kể quy trình một chuyến hàng",
+      "heading": "Trang giới thiệu: chở từ đâu về đâu",
       "paragraphs": [
-        "Nhận lệnh, xếp xe, bốc hàng, theo hành trình, giao hàng. Năm chặng ngắn gọn giúp chủ hàng biết ở mỗi khâu họ sẽ được báo gì và ai chịu trách nhiệm."
+        "Phần chữ chỉ có hai câu: chở hàng từ cảng Hải Phòng về các khu công nghiệp phía Bắc, và mỗi chuyến có một điều hành phụ trách. Chủ hàng cần biết sớm xe chạy tuyến nào và gọi cho ai, nên hai điều này nói trước.",
+        "Dải dưới có bốn con số: 12 năm, 45 đầu xe, 60 tài xế và phụ xe, 3 bãi xe (số ví dụ). Số 45 phải khớp với bảng đội xe ở trang sau. Hai trang ghi lệch nhau một chiếc là người xem bắt đầu ngờ."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/3.webp",
+        "alt": "Trang giới thiệu của hồ sơ mẫu ngành vận tải: ảnh bãi container dưới cẩu giàn, hai câu giới thiệu và dải bốn con số",
+        "caption": "Trang giới thiệu, km 1. Số liệu trong trang là ví dụ."
+      }
+    },
+    {
+      "heading": "Trang đội xe: bốn dòng, cộng lại đúng 45 xe",
+      "paragraphs": [
+        "Xe gom theo nhóm tải trọng, mỗi nhóm một dòng gồm loại xe, số lượng, số tấn. Trong mẫu là 20 đầu kéo với rơ moóc 40 feet, 12 xe thùng 8 tấn, 8 xe thùng 5 tấn và 5 xe tải nhẹ. Chủ hàng dò một lượt là biết hàng của mình đi xe nào.",
+        "Danh sách từng xe để ở phụ lục phía sau. Bảng phụ lục nên có các cột dưới đây, chép thẳng từ giấy tờ xe cho khỏi sai."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/4.webp",
+        "alt": "Trang năng lực đội xe của hồ sơ mẫu: dãy xe tải đỗ thẳng hàng, bên dưới là bốn dòng loại xe, số lượng và tải trọng",
+        "caption": "Trang đội xe, km 2. Số xe và tải trọng là ví dụ."
+      },
+      "table": {
+        "head": [
+          "Cột trong phụ lục",
+          "Ghi gì",
+          "Lấy ở đâu"
+        ],
+        "rows": [
+          [
+            "Biển số, loại xe",
+            "Đầu kéo, thùng kín, thùng bạt, xe lạnh. Rơ moóc ghi dòng riêng",
+            "Đăng ký xe"
+          ],
+          [
+            "Số tấn được chở",
+            "Khối lượng hàng cho phép chở, đừng ghi theo quen miệng",
+            "Giấy đăng kiểm. Xe đầu kéo thì xem giấy của rơ moóc"
+          ],
+          [
+            "Lòng thùng",
+            "Dài × rộng × cao",
+            "Giấy đăng kiểm, giấy không ghi thì đo tại xe"
+          ],
+          [
+            "Đăng kiểm, bảo hiểm",
+            "Ngày hết hạn của từng xe",
+            "Giấy đăng kiểm, giấy bảo hiểm"
+          ],
+          [
+            "Bảo dưỡng",
+            "Lần gần nhất, lần tới",
+            "Sổ theo dõi của công ty"
+          ],
+          [
+            "Xe của ai",
+            "Của công ty, đi thuê hay liên kết",
+            "Đăng ký xe, hợp đồng thuê"
+          ]
+        ]
+      },
+      "after": [
+        "Giấy đăng kiểm ghi bằng kg và mm, đưa vào hồ sơ thì đổi ra tấn và mét cho dễ đọc. Tiệm đối chiếu với mẫu giấy của Thông tư số 30/2026/TT-BXD, xem lại ngày 27/12/2026."
       ]
     },
     {
-      "heading": "Tài liệu cần chuẩn bị",
+      "heading": "Trang quy trình: năm chặng của một chuyến hàng",
+      "paragraphs": [
+        "Mỗi chặng trong mẫu chỉ có tên và một dòng ngắn. Cuốn thật nên viết đúng cách công ty mình đang chạy, ghi luôn ai lo chặng đó, ví dụ như sau."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/5.webp",
+        "alt": "Trang quy trình của hồ sơ mẫu ngành vận tải: ảnh xe nâng đưa kiện hàng lên xe thùng, bên dưới là năm chặng đánh số",
+        "caption": "Trang quy trình, km 3. Các chặng ghi trong trang là ví dụ."
+      },
+      "steps": [
+        {
+          "title": "Nhận lệnh",
+          "text": "Điều hành chốt loại hàng, giờ lấy, điểm giao, người ký nhận."
+        },
+        {
+          "title": "Xếp xe",
+          "text": "Điều hành chọn xe đúng tải, đúng loại thùng, báo khách tên và số điện thoại tài xế."
+        },
+        {
+          "title": "Bốc hàng",
+          "text": "Tài xế, phụ xe đếm hàng, chụp ảnh, ký biên bản tại chỗ."
+        },
+        {
+          "title": "Theo hành trình",
+          "text": "Giờ tới có thay đổi thì điều hành gọi cho khách."
+        },
+        {
+          "title": "Giao hàng",
+          "text": "Tài xế đối chiếu số lượng, lấy chữ ký, mang chứng từ về trả."
+        }
+      ],
+      "after": [
+        "Mẫu chưa có phần sự cố. Công ty nào có xe thay thế thì nên thêm một dòng: xe hỏng dọc đường thì ai gọi cho khách, lấy xe nào chạy tiếp."
+      ]
+    },
+    {
+      "heading": "Chụp đội xe thế nào cho dùng được",
       "bullets": [
-        "Đăng ký kinh doanh, giấy phép kinh doanh vận tải.",
-        "Danh sách xe kèm đăng ký, đăng kiểm, bảo hiểm.",
+        "Rửa xe, đỗ thẳng hàng ở chỗ rộng, đầu xe quay cùng một phía.",
+        "Chụp buổi sáng hoặc cuối chiều, đứng sao cho nắng rọi vào đầu xe.",
+        "Cả dãy xe thì để máy nằm ngang. Ảnh làm bìa thì chụp thêm kiểu máy đứng, lùi xa cho trọn đầu xe.",
+        "Chụp thêm bãi xe, kho, lúc đang bốc hàng, tài xế đứng cạnh xe.",
+        "Gửi ảnh gốc dạng tệp qua Zalo, gửi kiểu thường thì ảnh bị nén."
+      ]
+    },
+    {
+      "heading": "Công ty vận tải cần gửi những gì",
+      "bullets": [
+        "Giấy phép kinh doanh vận tải.",
+        "Danh sách xe kèm đăng ký, đăng kiểm, phù hiệu, bảo hiểm.",
         "Số tài xế, hạng bằng lái.",
-        "Tuyến hay chạy, loại hàng hay chở, hợp đồng tiêu biểu được phép nêu tên.",
-        "Logo và ảnh xe, bãi xe, kho."
+        "Tuyến hay chạy, loại hàng hay chở.",
+        "Hợp đồng tiêu biểu, kèm tên khách nào được phép nêu."
       ],
-      "paragraphs": [
-        "Có gì gửi trước nấy qua Zalo, thiếu mục nào bên em hỏi thêm."
-      ]
-    },
-    {
-      "heading": "Giá thiết kế và in HSNL tại Hải Phòng",
-      "bullets": [
-        "Thiết kế riêng: 50.000đ/trang.",
-        "In: 4.000đ/trang.",
-        "Bìa giấy C300 cán mờ: 15.000đ."
-      ],
-      "paragraphs": [
-        "Anh chị nhận bản xem trước, đọc lại số liệu rồi mới in."
+      "after": [
+        "Giấy tờ chung, logo và các mục khác của cuốn thì theo bài [hồ sơ năng lực gồm những gì](/ho-so-nang-luc-gom-nhung-gi). Có sẵn danh sách xe thì gửi trước qua Zalo 0966.228.133, tiệm nhận làm cho công ty khắp Hải Phòng.",
+        "Muốn đọc rõ chữ trong trang mẫu nào thì bấm vào hình trang đó để xem lớn. Giá thiết kế, giá in có ở trang [thiết kế hồ sơ năng lực tại Hải Phòng](/thiet-ke-ho-so-nang-luc)."
       ]
     }
   ],
   "faqs": [
     {
       "question": "Công ty mới có vài xe thì hồ sơ có mỏng quá không?",
-      "answer": "Không sao. Ít xe thì đi sâu vào từng xe, tuyến chạy quen và cách giao nhận. Hồ sơ ngắn mà đúng vẫn dùng tốt."
+      "answer": "Không sao. Ít xe thì viết kỹ từng xe, tuyến chạy quen và cách giao nhận. Bốn trang như mẫu này cũng dùng được."
     },
     {
-      "question": "Xe thuê hoặc xe liên kết có đưa vào được không?",
-      "answer": "Được, nhưng nên ghi rõ là xe thuê hay liên kết. Khi đối chiếu giấy đăng ký xe sẽ không bị hỏi lại."
+      "question": "Xe thuê, xe liên kết có đưa vào được không?",
+      "answer": "Được, nhưng ghi rõ là xe thuê hay liên kết. Lúc đối chiếu giấy đăng ký xe sẽ không bị hỏi lại."
     },
     {
-      "question": "Chưa có ảnh đội xe đẹp thì sao?",
-      "answer": "Chụp bằng điện thoại vào sáng sớm hoặc chiều mát, để máy nằm ngang, lấy trọn đầu xe. Gửi ảnh gốc qua Zalo để giữ độ nét."
+      "question": "Có cần ghi biển số từng xe không?",
+      "answer": "Trang chính thì không. Để biển số trong phụ lục, chỉ gửi khi khách hỏi."
+    },
+    {
+      "question": "Có nên in giá cước vào hồ sơ không?",
+      "answer": "Không nên. Giá cước đổi theo giá dầu và theo tuyến, mà cuốn in ra thì dùng nhiều tháng. Làm bảng giá thành tờ rời, đổi lúc nào in lại lúc đó."
+    },
+    {
+      "question": "Công ty có thêm kho bãi thì đưa vào chỗ nào?",
+      "answer": "Thêm một trang ngay sau trang đội xe: diện tích kho, chiều cao, số cửa nhập hàng, xe nâng, giờ mở cửa."
     }
   ],
   "serviceLink": {
     "to": "/thiet-ke-ho-so-nang-luc",
-    "label": "Xem dịch vụ thiết kế hồ sơ năng lực tại Hải Phòng"
+    "label": "Trang thiết kế hồ sơ năng lực tại Hải Phòng"
   },
-  "galleryTitle": "Bốn trang trong bộ mẫu",
-  "image": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/1.webp",
-  "imageAlt": "Bộ mẫu hồ sơ năng lực công ty vận tải do tiệm thiết kế",
-  "gallery": [
-    {
-      "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/2.webp",
-      "alt": "Bìa, km 0"
-    },
-    {
-      "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/3.webp",
-      "alt": "Trang giới thiệu và số liệu"
-    },
-    {
-      "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/4.webp",
-      "alt": "Trang năng lực đội xe"
-    },
-    {
-      "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/5.webp",
-      "alt": "Trang quy trình một chuyến hàng"
-    }
+  "lienQuan": [
+    "ho-so-nang-luc-gom-nhung-gi",
+    "mau-ho-so-nang-luc-cong-ty-hai-phong",
+    "ho-so-nang-luc-du-thau"
   ],
-  "date": "2026-12-23"
+  "nguon": [
+    {
+      "ten": "Thông tư số 30/2026/TT-BXD ngày 15/6/2026, Phụ lục XX có mẫu chứng nhận kiểm định xe và rơ moóc (Bộ Xây dựng)",
+      "url": "https://moc.gov.vn/Images/FileVanBan/BXD_30-2026-TT-BXD_15062026.pdf"
+    }
+  ]
 }

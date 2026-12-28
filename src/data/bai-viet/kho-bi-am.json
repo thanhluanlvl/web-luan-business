@@ -1,0 +1,289 @@
+{
+  "slug": "kho-bi-am",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Kho hàng",
+  "title": "Kho bị âm: tìm tờ phiếu còn sót trước đã, đừng vội sửa số",
+  "excerpt": "Cách dò một mặt hàng theo ngày để ra tờ phiếu còn sót, bảng đổi thùng ra cái, và cách chụp phiếu để nhập cho đúng.",
+  "metaTitle": "Xử lý âm kho: tìm phiếu còn sót, sai mã, sai đơn vị tính",
+  "metaDescription": "Kho bị âm là sổ ghi bán nhiều hơn nhập, hàng thật thì không âm được. Cách dò một mặt hàng theo ngày để ra phiếu sót, nhầm mã, nhầm thùng với cái.",
+  "date": "2026-12-27",
+  "image": "/anh/tu-dong-hoa-nhap-phieu.webp",
+  "imageAlt": "Phiếu giao hàng số 0457 đặt cạnh bảng các dòng máy đọc được từ ảnh, bốn món đúng mã, một món mã mới chờ người xem, tổng hai bên bằng nhau",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Kho bị âm nghĩa là sổ ghi bán ra nhiều hơn nhập vào. Hàng trên kệ thì không âm được, nên chỗ sai nằm ở sổ. Hay gặp là còn một tờ phiếu mua chưa nhập.",
+    "Tờ phiếu số 0457 trong hình được dùng lại ở ví dụ bên dưới."
+  ],
+  "tomTat": [
+    "Đếm hàng thật trên kệ trước. Có số đó mới biết sổ lệch bao nhiêu.",
+    "Tìm ngày đầu tiên tồn xuống dưới 0, rồi lật phiếu mua từ ngày đó trở về trước.",
+    "Hết âm chưa chắc đã đúng, tồn trong sổ phải bằng số đếm trên kệ.",
+    "Đừng sửa thẳng tồn về 0, chỗ sai vẫn còn nguyên trong sổ."
+  ],
+  "sections": [
+    {
+      "heading": "Nhìn số âm, đoán chỗ sai",
+      "table": {
+        "head": [
+          "Thấy thế nào",
+          "Hay do",
+          "Xem lại"
+        ],
+        "rows": [
+          [
+            "Âm một hai hôm rồi tự hết",
+            "Bán trước, phiếu mua nhập sau",
+            "Ngày hàng về và ngày gõ vào sổ"
+          ],
+          [
+            "Càng bán càng âm",
+            "Sót hẳn một tờ phiếu mua",
+            "Tập phiếu giấy, ảnh trong Zalo, hộp thư"
+          ],
+          [
+            "Mới nhập về, bán vài lần đã âm",
+            "Nhầm đơn vị, 2 thùng gõ thành 2 ram",
+            "Cột đơn vị tính trên phiếu"
+          ],
+          [
+            "Món này âm, món gần giống lại thừa",
+            "Nhập hoặc bán nhầm mã",
+            "Hai mã có tên gần giống nhau"
+          ],
+          [
+            "Âm ngay từ lần bán đầu tiên",
+            "Chưa ghi số tồn lúc bắt đầu dùng sổ",
+            "Số đếm hôm mở sổ"
+          ],
+          [
+            "Âm quanh ngày khách đổi, trả hàng",
+            "Hàng về lại kệ mà không ghi, hoặc một lần bán ghi hai lần",
+            "Phiếu bán mấy hôm đó"
+          ]
+        ]
+      },
+      "after": [
+        "Một món có khi dính hai chỗ sai cùng lúc, tìm ra một chỗ rồi thì khoan dừng."
+      ]
+    },
+    {
+      "heading": "Xử lý âm kho: dò một mặt hàng theo ngày",
+      "paragraphs": [
+        "Làm từng món một, món bán chạy làm trước."
+      ],
+      "steps": [
+        {
+          "title": "Đếm trên kệ",
+          "text": "Đếm món đó ngay hôm nay, cả trong kho, ngoài quầy, trên xe giao hàng. Ghi theo đơn vị bán lẻ."
+        },
+        {
+          "title": "Xếp sổ theo ngày",
+          "text": "Lọc riêng món đó, xếp các lần nhập và bán theo ngày, tính tồn sau từng dòng. Phần mềm nào có sổ chi tiết từng món thì mở ra là có sẵn."
+        },
+        {
+          "title": "Tìm dòng âm đầu tiên",
+          "text": "Chỗ sai nằm ở dòng đó hoặc trước nó. Các dòng âm phía sau chỉ là kéo theo."
+        },
+        {
+          "title": "Lật phiếu từ ngày đó trở về trước",
+          "text": "Phiếu nào chưa có trong sổ thì nhập. Phiếu nào có rồi thì so lại ngày, mã hàng và đơn vị."
+        },
+        {
+          "title": "So lại với số đếm",
+          "text": "Sửa xong, tồn trong sổ phải bằng số trên kệ. Chưa bằng thì còn chỗ sai khác."
+        }
+      ],
+      "table": {
+        "head": [
+          "Ngày",
+          "Việc",
+          "Tồn trong sổ"
+        ],
+        "rows": [
+          [
+            "Ngày 1",
+            "Tồn đầu tháng",
+            "6"
+          ],
+          [
+            "Ngày 5",
+            "Bán 4 ram",
+            "2"
+          ],
+          [
+            "Ngày 7",
+            "Nhập hàng, phiếu ghi 2 thùng, sổ gõ 2",
+            "4"
+          ],
+          [
+            "Ngày 9",
+            "Bán 5 ram",
+            "âm 1"
+          ],
+          [
+            "Ngày 12",
+            "Nhập 10 ram theo phiếu 0457",
+            "9"
+          ]
+        ]
+      },
+      "after": [
+        "Đây là số ví dụ, giấy A4, đếm theo ram. Dòng âm đầu tiên là ngày 9, nên lật phiếu từ ngày 9 trở về trước. Phiếu ngày 7 ghi 2 thùng, mỗi thùng 5 ram, tức là 10 ram mà sổ chỉ gõ 2.",
+        "Sang ngày 12 sổ lên 9, hết âm, nhìn qua tưởng đã ổn. Đếm trên kệ lại có 17 ram, lệch đúng 8. Sửa dòng ngày 7 thành 10 ram thì sổ mới bằng kệ."
+      ]
+    },
+    {
+      "heading": "Viết sẵn một thùng mấy hộp, một hộp mấy cái",
+      "paragraphs": [
+        "Mỗi món chọn một đơn vị để đếm, thường là đơn vị nhỏ nhất mình bán lẻ. Phiếu mua ghi thùng, ghi hộp thì đổi ra đơn vị đó rồi mới gõ. Bảng dưới là số ví dụ, còn hãng nào đóng mấy cái thì đọc trên vỏ thùng."
+      ],
+      "table": {
+        "head": [
+          "Món",
+          "Đếm theo",
+          "Phiếu hay ghi",
+          "Đổi ra"
+        ],
+        "rows": [
+          [
+            "Giấy A4",
+            "ram",
+            "1 thùng",
+            "5 ram"
+          ],
+          [
+            "Bút bi",
+            "cái",
+            "1 hộp",
+            "20 cái"
+          ],
+          [
+            "Băng dính",
+            "cuộn",
+            "1 cây",
+            "6 cuộn"
+          ],
+          [
+            "Dây mạng",
+            "mét",
+            "1 cuộn",
+            "100 m"
+          ]
+        ]
+      },
+      "after": [
+        "Nơi bán đổi cách đóng gói thì sửa bảng này và ghi ngày đổi. Phiếu cũ vẫn giữ theo số cũ."
+      ]
+    },
+    {
+      "heading": "Một món một mã, dù gọi mấy tên",
+      "paragraphs": [
+        "Trong hình đầu bài, phiếu ghi “Hộp mực máy laser” còn trong kho món đó tên là “Mực laser, loại 2.000 trang”. Không để ý thì dễ tạo thêm mã thứ hai. Nhập vào mã này, bán ở mã kia, thế là một bên thừa, một bên âm.",
+        "Chiều ngược lại cũng sai. Hộp mực và cụm trống trong ảnh dưới lắp chung vào một máy nhưng mua riêng, thay riêng, nên phải là hai mã."
+      ],
+      "image": {
+        "src": "/anh/hop-muc-va-cum-trong-may-in.webp",
+        "alt": "Hộp mực màu xám nằm trong khung cụm trống màu đen có lẫy xanh của máy in Brother",
+        "caption": "Khối xám là hộp mực, khung đen có lẫy xanh là cụm trống: hai món, hai mã."
+      },
+      "after": [
+        "Tên hàng ghi đủ loại, hãng, thông số. Khác một thông số là hàng khác, như giấy A4 70 gsm và 80 gsm. Các tên gọi khác của cùng một món thì ghi ở cột bên cạnh để tìm cho ra."
+      ]
+    },
+    {
+      "heading": "Nhập phiếu từ ảnh chụp cho khỏi sót",
+      "paragraphs": [
+        "Phiếu giấy dễ lạc. Nhận hàng xong chụp ngay, gửi vào đúng một chỗ cả cửa hàng đã thống nhất, rồi nhập trong ngày."
+      ],
+      "steps": [
+        {
+          "title": "Chụp đủ bốn góc",
+          "text": "Phải thấy tên nơi bán, ngày, số phiếu và dòng tổng. Mờ thì chụp lại luôn khi tờ phiếu còn trên tay."
+        },
+        {
+          "title": "Xem là giấy gì",
+          "text": "Báo giá trông rất giống phiếu mua. Nhập nhầm báo giá thì sổ thừa ra món hàng chưa hề về."
+        },
+        {
+          "title": "Gõ từng dòng",
+          "text": "Đúng mã, đúng đơn vị đã đổi, đúng số lượng. Món mới thì tạo mã đủ mô tả ngay lúc đó."
+        },
+        {
+          "title": "Cộng lại",
+          "text": "Tổng các dòng phải bằng tổng in trên phiếu. Lệch là có dòng gõ sai hoặc sót."
+        },
+        {
+          "title": "Ghi số phiếu",
+          "text": "Phiếu không có số thì lấy tên nơi bán cộng ngày làm số. Một ngày có hai tờ thì thêm 1, 2 ở cuối. Lần sau có người gửi lại ảnh đó thì biết là đã nhập."
+        }
+      ],
+      "after": [
+        "Hàng về mà chỉ có tin nhắn chốt đơn, không có phiếu giấy, thì đếm hàng rồi nhập theo tin nhắn đó ngay trong ngày. Phiếu tới sau thì chỉ ghi thêm số phiếu, đừng nhập lại."
+      ]
+    },
+    {
+      "heading": "Để máy đọc phiếu thì được tới đâu",
+      "paragraphs": [
+        "Ở tiệm, ảnh phiếu tới thì máy đọc từng dòng, tìm mã hàng rồi cộng lại. Tổng khớp với tổng in trên phiếu mới được nhập. Trước khi ghi thật, máy cho xem tồn trước và tồn sau của từng món.",
+        "Món lạ thì chờ người xem, như dòng dây mạng trong hình đầu bài. Ảnh mờ thì máy xin chụp lại. Trả tiền vẫn là chủ duyệt, sau khi ghép phiếu với hóa đơn để khỏi trả hai lần.",
+        "Kho còn gọi tên lộn xộn thì dọn danh mục đã, mỗi món một mã, rồi hãy nghĩ tới máy. Còn việc nào khác giao được thì xem trang [tự động hóa công việc văn phòng, cửa hàng](/tu-dong-hoa-doanh-nghiep-hai-phong)."
+      ]
+    },
+    {
+      "heading": "Khi nào được chỉnh số tồn",
+      "paragraphs": [
+        "Lật hết phiếu mà kệ vẫn nhiều hơn sổ thì còn sót phiếu mua hoặc ghi trùng phiếu bán, tìm tiếp đã. Kệ ít hơn sổ thì có thể hàng hỏng, hàng mất, hoặc lấy ra dùng mà không ghi. Linh kiện nhỏ hay dính kiểu này: cầm đi lắp cho khách, xong việc quên ghi."
+      ],
+      "image": {
+        "src": "/anh/cam-bien-giay-may-photocopy.webp",
+        "alt": "Bàn tay cầm một cảm biến giấy nhỏ vừa tháo khỏi máy photocopy",
+        "caption": "Cảm biến giấy của máy photocopy, món nhỏ dễ quên ghi khi lấy khỏi kho."
+      },
+      "after": [
+        "Lúc đó mới ghi một phiếu điều chỉnh, có ngày, món, số cũ, số mới, lý do và người đếm. Đừng xóa đè lên dòng cũ. Sổ kho dùng để khai thuế thì hỏi kế toán trước khi chỉnh."
+      ]
+    },
+    {
+      "heading": "Giữ cho kho khỏi âm lại",
+      "bullets": [
+        "Hàng về ngày nào nhập ngày đó, kể cả khi đã bán trước vài cái.",
+        "Khách trả hàng cũng là một lần nhập, ghi ngay khi cất lên kệ.",
+        "Mỗi tuần đếm vài món bán chạy, không cần đợi kiểm kê cả kho.",
+        "Món nào sổ báo sắp hết mà kệ còn đầy thì dò luôn hôm đó.",
+        "Đưa món đang âm vào tin [báo cáo cuối ngày](/bao-cao-cuoi-ngay-cua-hang) để chủ thấy trong tối."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Âm kho là gì?",
+      "answer": "Là số tồn trong sổ nhỏ hơn 0, ví dụ sổ báo âm 1 ram giấy. Đó là dấu hiệu sổ ghi thiếu hoặc ghi nhầm, chưa phải mất hàng. Âm vài ngày giữa tháng rồi cuối tháng lại hết thì kế toán hay gọi là âm kho thời điểm."
+    },
+    {
+      "question": "Âm kho có phải lỗi phần mềm không?",
+      "answer": "Thường là không, phần mềm chỉ cộng trừ những gì đã gõ vào. Có phần mềm để sẵn mục cho phép xuất quá số tồn, đang bật thì bán vượt nó cũng không nhắc. Nên vào xem mục đó."
+    },
+    {
+      "question": "Sửa thẳng số tồn về 0 được không?",
+      "answer": "Chưa dò xong thì đừng sửa. Hôm sau tìm ra tờ phiếu sót rồi nhập vào, kho lại thành thừa."
+    },
+    {
+      "question": "Bán rồi mới nhập sổ thì ghi ngày nào?",
+      "answer": "Ghi đúng ngày hàng về, lấy theo phiếu giao. Dời ngày cho hết âm thì sau này không lần lại được."
+    },
+    {
+      "question": "Mất tờ phiếu mua thì nhập thế nào?",
+      "answer": "Nhắn nơi bán xin lại ảnh phiếu hoặc bảng kê tháng đó. Đừng nhập theo trí nhớ, dễ sai số lượng và đơn vị."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Trang tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng"
+  },
+  "lienQuan": [
+    "bao-cao-cuoi-ngay-cua-hang",
+    "doi-chieu-chuyen-khoan-cong-no",
+    "tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong"
+  ],
+  "imageCaption": "Bên trái là phiếu giao hàng, bên phải là các dòng máy đọc được. Màn hình dựng lại, số liệu là giả."
+}

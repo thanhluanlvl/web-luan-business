@@ -1,0 +1,243 @@
+{
+  "slug": "bao-cao-cuoi-ngay-cua-hang",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Cửa hàng",
+  "title": "Mẫu báo cáo cuối ngày cho cửa hàng: sáu dòng đủ biết tiền đang ở đâu",
+  "excerpt": "Có tin mẫu gửi Zalo, hai phép cộng để biết sổ có sót không, và bảng Excel tự cộng theo ngày.",
+  "metaTitle": "Mẫu báo cáo cuối ngày cho cửa hàng: 6 dòng thu, chi, nợ",
+  "metaDescription": "Sáu dòng cần có mỗi tối: bán được, tiền mặt, chuyển khoản, khách nợ thêm, đã chi, việc dở. Có tin mẫu gửi Zalo và công thức Excel tự cộng theo ngày.",
+  "date": "2026-12-27",
+  "image": "/anh/tu-dong-hoa-bao-cao-ngay.webp",
+  "imageAlt": "Tin báo cáo cuối ngày thứ Hai lúc 20 giờ trên điện thoại: 6 khoản tiền về, 2 khách nợ quá hẹn, 9 việc xong, 2 việc dở, một việc cần chủ quyết",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Mẫu báo cáo cuối ngày cho cửa hàng nhỏ chỉ cần sáu dòng: bán được, tiền mặt, chuyển khoản, khách nợ thêm, đã chi, việc còn dở. Viết thành một tin Zalo, chủ đọc vừa một màn hình điện thoại.",
+    "Cửa hàng bán lẻ dùng luôn mẫu sáu dòng bên dưới. Nơi nhận việc hẹn trả, như tin ở đầu bài, thì thêm phần việc."
+  ],
+  "tomTat": [
+    "Khách trả nợ cũ thì ghi riêng, đừng cộng vào tiền bán hôm nay.",
+    "Trừ khoản đó ra, tiền mặt, chuyển khoản và khách nợ thêm cộng lại phải bằng số bán được.",
+    "Két lệch bao nhiêu thì ghi đúng bấy nhiêu, đừng bù cho đủ.",
+    "Dòng đầu luôn là thứ và ngày, để khỏi đọc nhầm báo cáo hôm khác."
+  ],
+  "sections": [
+    {
+      "heading": "Sáu dòng của báo cáo thu chi cuối ngày",
+      "table": {
+        "head": [
+          "Dòng",
+          "Ghi gì",
+          "Lấy từ đâu"
+        ],
+        "rows": [
+          [
+            "Bán được",
+            "Tổng tiền hàng bán hôm nay, tính cả phần bán chịu",
+            "Sổ bán hoặc máy tính tiền"
+          ],
+          [
+            "Tiền mặt",
+            "Số thu vào, và số đếm được trong két",
+            "Đếm tay lúc đóng cửa"
+          ],
+          [
+            "Chuyển khoản",
+            "Số khách chuyển vào, tách riêng phần trả nợ cũ",
+            "Lịch sử giao dịch ngân hàng"
+          ],
+          [
+            "Khách nợ thêm",
+            "Tên từng người và số tiền",
+            "Sổ nợ"
+          ],
+          [
+            "Đã chi",
+            "Từng khoản lấy tiền ra, cả khoản vặt",
+            "Hóa đơn, giấy ghi để trong két"
+          ],
+          [
+            "Việc dở",
+            "Việc chưa xong, ai làm, hẹn hôm nào",
+            "Nhóm việc, sổ hẹn"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Tin mẫu báo cáo cuối ngày, chép về thay số",
+      "paragraphs": [
+        "Số ví dụ của một cửa hàng giả định. Chép cả tin vào Zalo rồi thay số của mình."
+      ],
+      "after": [
+        "Việc nào cần chủ quyết thì viết luôn vào dòng cuối, kèm tên người đang chờ. Chủ đọc xong trả lời được ngay, khỏi gọi lại hỏi."
+      ],
+      "mau": [
+        "Thứ Hai 14/12\nBán được: 8.450.000đ\nTiền mặt: thu 2.900.000đ. Két đếm được 3.540.000đ, thiếu 20.000đ\nChuyển khoản: 5.100.000đ, trong đó cô Nga trả nợ cũ 1.200.000đ\nKhách nợ thêm: 1.650.000đ (chị Hạnh 950.000đ, anh Toàn 700.000đ)\nĐã chi: 340.000đ tiền mặt (chở hàng 200.000đ, xăng 90.000đ, băng dính 50.000đ)\nViệc dở: giao tủ cho anh Nam, hẹn thứ Tư. Cần chủ quyết: chị Hạnh xin trả chậm tới cuối tháng"
+      ]
+    },
+    {
+      "heading": "Hai phép cộng để biết sổ có sót không",
+      "paragraphs": [
+        "Phép thứ nhất là tiền bán. Lấy số trong tin mẫu: chuyển khoản 5.100.000đ, bớt 1.200.000đ trả nợ cũ còn 3.900.000đ. Cộng 2.900.000đ tiền mặt và 1.650.000đ khách nợ thêm thì ra 8.450.000đ, đúng bằng số bán được.",
+        "Phép thứ hai là két. Đầu ngày để sẵn 1.000.000đ tiền lẻ, thu 2.900.000đ, chi 340.000đ, vậy trong két phải có 3.560.000đ. Đếm được 3.540.000đ nên ghi thiếu 20.000đ. Khoản nào chi bằng chuyển khoản thì không trừ vào két.",
+        "Đếm két trước rồi mới tính số phải có. Biết trước con số thì dễ đếm theo cho khớp."
+      ]
+    },
+    {
+      "heading": "Cộng không khớp thì tìm ở đâu",
+      "table": {
+        "head": [
+          "Thấy thế nào",
+          "Hay do",
+          "Tìm ở đâu"
+        ],
+        "rows": [
+          [
+            "Tiền thu cộng nợ ít hơn số bán",
+            "Bán chịu quên ghi tên, hoặc khách chuyển vào tài khoản của người nhà",
+            "Hỏi người đứng quầy, xem tài khoản kia"
+          ],
+          [
+            "Tiền thu cộng nợ nhiều hơn số bán",
+            "Khoản khách trả nợ cũ chưa tách riêng, hoặc bán mà quên ghi",
+            "Xem lại từng khoản chuyển vào"
+          ],
+          [
+            "Két thiếu",
+            "Lấy tiền mua đồ vặt không ghi, trả lại tiền thừa nhầm",
+            "Hỏi ngay trong tối, sang hôm sau là quên"
+          ],
+          [
+            "Két thừa",
+            "Bán mà quên ghi, hoặc có người bỏ thêm tiền lẻ vào",
+            "Xem lại hàng vừa bán, hỏi người giữ két"
+          ]
+        ]
+      },
+      "after": [
+        "Tìm không ra thì cứ ghi số lệch. Bỏ tiền túi vào cho đủ thì cuối tháng không biết sai từ hôm nào.",
+        "Khoản chuyển vào mà chưa biết của ai thì dò theo bài [đối chiếu tiền chuyển khoản với sổ nợ](/doi-chieu-chuyen-khoan-cong-no)."
+      ]
+    },
+    {
+      "heading": "Bảng Excel tự cộng theo ngày",
+      "paragraphs": [
+        "Đặt tên trang đầu là GHI, mỗi khoản một dòng. Hàng 1 là tiêu đề: A ngày, B nội dung, C loại, D cách trả, E số tiền, F khách. Cột C chỉ dùng ba chữ: Bán, Thu nợ cũ, Chi. Cột D cũng ba chữ: Tiền mặt, Chuyển khoản, Nợ. Hàng mua chịu thì chưa chi, trả tiền hôm nào mới ghi hôm đó.",
+        "Sang trang thứ hai, ô B1 gõ ngày muốn xem. Các ô bên dưới dán công thức:"
+      ],
+      "table": {
+        "head": [
+          "Ô",
+          "Ra số gì",
+          "Công thức"
+        ],
+        "rows": [
+          [
+            "B2",
+            "Bán được",
+            "`=SUMIFS(GHI!E:E;GHI!A:A;B1;GHI!C:C;\"Bán\")`"
+          ],
+          [
+            "B3",
+            "Tiền mặt thu vào",
+            "`=SUMIFS(GHI!E:E;GHI!A:A;B1;GHI!D:D;\"Tiền mặt\";GHI!C:C;\"<>Chi\")`"
+          ],
+          [
+            "B4",
+            "Chuyển khoản vào",
+            "`=SUMIFS(GHI!E:E;GHI!A:A;B1;GHI!D:D;\"Chuyển khoản\";GHI!C:C;\"<>Chi\")`"
+          ],
+          [
+            "B5",
+            "Khách trả nợ cũ",
+            "`=SUMIFS(GHI!E:E;GHI!A:A;B1;GHI!C:C;\"Thu nợ cũ\")`"
+          ],
+          [
+            "B6",
+            "Khách nợ thêm",
+            "`=SUMIFS(GHI!E:E;GHI!A:A;B1;GHI!D:D;\"Nợ\";GHI!C:C;\"<>Chi\")`"
+          ],
+          [
+            "B7",
+            "Đã chi",
+            "`=SUMIFS(GHI!E:E;GHI!A:A;B1;GHI!C:C;\"Chi\")`"
+          ],
+          [
+            "B8",
+            "Ô kiểm, phải bằng 0",
+            "`=B3+B4+B6-B5-B2`"
+          ]
+        ]
+      },
+      "after": [
+        "Tiệm đã thử bảng này trên Excel với đúng số trong tin mẫu, ô B8 ra 0. Gõ sai chữ ở cột C hoặc D mà làm lệch số, kể cả thừa một dấu cách, thì B8 khác 0 ngay. Quên ghi hẳn một khoản thì B8 không biết, phải nhờ số đếm két và lịch sử giao dịch. Ghi khoản trả nợ cũ thành Bán thì B8 cũng vẫn ra 0, nên dòng nào có tên khách nợ thì nhìn lại cột C.",
+        "Excel báo lỗi công thức thì đổi hết dấu chấm phẩy thành dấu phẩy. Google Trang tính cũng có hàm SUMIFS, dán sang thì nhìn ô B8 trước khi tin số."
+      ]
+    },
+    {
+      "heading": "Nơi nhận việc hẹn trả thì thêm phần việc",
+      "paragraphs": [
+        "Nơi sửa máy, in ấn, làm cửa thì phần tiền chỉ là một nửa báo cáo. Nửa kia là việc nào xong, việc nào chưa ai nhận, việc nào chờ hàng. Mỗi việc nên có một mã số để gọi cho ngắn, như số 28 và 29 trong hình đầu bài."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-danh-sach-viec.webp",
+        "alt": "Danh sách sáu việc trong ngày thứ Hai xếp theo khu vực, việc 28 quá hẹn một ngày chưa ai nhận, việc 29 đang chờ hàng về",
+        "caption": "Việc 28 chưa ai nhận, việc 29 chờ hàng: tối đến hai dòng này nằm trong báo cáo. Màn hình dựng lại, tên và số liệu là giả."
+      },
+      "after": [
+        "Muốn tối gom được thì ban ngày phải có chỗ ghi nhận việc, báo xong. Cách làm có ở bài [giao việc trên nhóm Zalo](/giao-viec-tren-nhom-zalo)."
+      ]
+    },
+    {
+      "heading": "Để máy gom rồi gửi thay mình",
+      "paragraphs": [
+        "Ở tiệm, việc gom này chạy khoảng 8 giờ tối. Máy so việc đã giao với việc đã xong, xem phiếu mua và tiền thu, rồi gửi chủ một tin. Chủ đọc và trả lời mấy câu máy không được tự quyết, như giá, hoãn nợ, đổi ngày hẹn.",
+        "Máy cũng có hôm lỡ lượt, nên quy ước trước: tới giờ không thấy báo cáo thì hỏi ngay. Dòng đầu phải có ngày, đọc thấy đúng ngày mới gửi, kẻo chủ đọc nhầm số của hôm khác.",
+        "Máy chỉ cộng được thứ đã ghi. Sổ bán, sổ nợ chưa ghi trong ngày thì báo cáo thiếu, dù gửi đúng giờ. Nên làm tay vài tuần cho quen nếp, rồi hãy nghĩ tới chuyện giao việc này cho máy. Việc nào giao được có ở trang [tự động hóa công việc văn phòng, cửa hàng](/tu-dong-hoa-doanh-nghiep-hai-phong)."
+      ],
+      "note": "Chốt trước ai được nhận. Nhân viên chỉ cần phần việc của mình, người giữ két thêm phần két của ca đó. Tổng bán và tên khách nợ thì gửi riêng cho chủ."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Cửa hàng một người có cần báo cáo cuối ngày không?",
+      "answer": "Nên có, vì mình vừa bán vừa mua đồ lặt vặt thì dễ quên khoản chi. Rút còn ba dòng cũng được: thu, chi, ai nợ."
+    },
+    {
+      "question": "Có thay được phần mềm bán hàng không?",
+      "answer": "Không. Phần mềm giữ từng đơn và số tồn kho, còn tin này chỉ tóm tắt một ngày. Đang có phần mềm thì lấy số từ đó, khỏi gõ lại."
+    },
+    {
+      "question": "Nên gửi qua Zalo hay email?",
+      "answer": "Zalo tiện đọc ngay trong tối. Nhưng số gốc phải nằm trong bảng tính, đừng lấy tin nhắn làm sổ, cuối tháng tìm lại rất khổ."
+    },
+    {
+      "question": "Két lệch vài chục nghìn có cần tìm không?",
+      "answer": "Ghi lại là được, đừng mất cả tối. Ngày nào cũng lệch về một phía thì phải tìm."
+    },
+    {
+      "question": "Lấy báo cáo này để khai thuế được không?",
+      "answer": "Đây là bản cho chủ xem, sổ khai thuế có mẫu riêng. Cách ghi có ở bài [sổ S1a, S2a hộ kinh doanh](/so-s1a-s2a-ho-kinh-doanh)."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Trang tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng"
+  },
+  "lienQuan": [
+    "giao-viec-tren-nhom-zalo",
+    "doi-chieu-chuyen-khoan-cong-no",
+    "so-s1a-s2a-ho-kinh-doanh"
+  ],
+  "nguon": [
+    {
+      "ten": "Hàm SUMIFS (Microsoft)",
+      "url": "https://support.microsoft.com/vi-vn/excel/functions/sumifs-function"
+    },
+    {
+      "ten": "Hàm SUMIFS trong Google Trang tính (Google)",
+      "url": "https://support.google.com/docs/answer/3238496?hl=vi"
+    }
+  ],
+  "imageCaption": "Tin báo cáo của một nơi nhận việc hẹn trả. Màn hình dựng lại, tên và số liệu là giả."
+}

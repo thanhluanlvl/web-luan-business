@@ -1,0 +1,189 @@
+{
+  "slug": "file-zalo-het-han",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Zalo",
+  "title": "File Zalo hết hạn: tìm lại ở đâu trước, lúc nào phải xin gửi lại",
+  "excerpt": "Máy chủ Zalo hết giữ thì bấm tải bao nhiêu lần cũng vậy. Còn tìm được hay không là nhờ những máy từng tải tệp đó về.",
+  "metaTitle": "File Zalo hết hạn: tìm lại ở máy nào, giữ sao cho khỏi mất",
+  "metaDescription": "File Zalo hết hạn thì máy chủ Zalo không còn bản để tải. Tìm ở máy tính, điện thoại từng mở tệp, không có thì nhờ gửi lại. Kèm cách bật tự tải về máy.",
+  "date": "2026-12-27",
+  "image": "/anh/man-tep-zalo-het-han.webp",
+  "imageAlt": "Khung trò chuyện dựng lại: tệp Ho so nang luc.pdf ghi “File không tồn tại”, một ảnh ghi “Ảnh không tồn tại”, câu trả lời xin gửi lại tệp",
+  "imageCaption": "Màn hình dựng lại, tên là giả. Hai dòng báo mất tệp lấy theo Zalo máy tính bản tháng 12/2026.",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "File Zalo hết hạn nghĩa là máy chủ của Zalo không còn giữ bản đó, nên bấm tải lại thường không được nữa. Chỉ còn trông vào hai chỗ: một máy nào đó từng tải tệp về, hoặc người gửi còn bản gốc.",
+    "Tìm theo thứ tự ở dưới rồi hãy nhắn xin lại. Không cách nào chắc chắn lấy lại được, và công cụ nào hứa khôi phục được thì nên tránh."
+  ],
+  "tomTat": [
+    "Tìm trên máy tính trước, trong thư mục `Zalo Received Files` thuộc Documents.",
+    "Rồi tới điện thoại và các máy khác từng đăng nhập Zalo đó.",
+    "Tệp cần dùng lâu thì tải về ngay hôm nhận, đừng để trong khung chat.",
+    "Mua zCloud cũng không kéo lại được tệp đã mất từ trước khi mua."
+  ],
+  "sections": [
+    {
+      "heading": "Nhìn chữ trong ô tệp là biết còn hay hết",
+      "paragraphs": [
+        "Trên Zalo máy tính bản tháng 12/2026, tài khoản không trả tiền, mỗi ô tệp có một dòng chữ nhỏ báo tình trạng."
+      ],
+      "table": {
+        "head": [
+          "Zalo ghi",
+          "Nghĩa là",
+          "Nên làm"
+        ],
+        "rows": [
+          [
+            "“Tải về để xem lâu dài”",
+            "Máy chủ còn giữ, máy này chưa có",
+            "Tải ngay"
+          ],
+          [
+            "“Đã có trên máy”",
+            "Tệp đang nằm trên máy này",
+            "Cần giữ lâu thì chép sang kho riêng"
+          ],
+          [
+            "“Chưa có trên Cloud”",
+            "Gửi vào “Cloud của tôi” nhưng không được lưu, vì trên 100 MB hoặc đã hết chỗ",
+            "Tải ngay, khoảng một tuần là hết hạn"
+          ],
+          [
+            "“File không tồn tại”",
+            "Máy này không có, máy chủ cũng hết",
+            "Tìm theo thứ tự ở mục dưới"
+          ]
+        ]
+      },
+      "after": [
+        "Đưa chuột vào ô tệp đã hết hạn thì hiện câu “File không có trên máy này và không còn trên máy chủ Zalo để tải về”. Câu này chỉ nói về máy đang ngồi, nên những máy khác vẫn đáng đi tìm. Ảnh và video thì ghi “Ảnh không tồn tại”, “Video không tồn tại”.",
+        "Bản Zalo cũ hơn và bản trên điện thoại có thể viết khác."
+      ]
+    },
+    {
+      "heading": "Tìm lại file Zalo hết hạn theo thứ tự này",
+      "steps": [
+        {
+          "title": "Thư mục Zalo trên máy tính",
+          "text": "Mở Documents, vào `Zalo Received Files`. Không thấy thì mở Zalo, vào “Cài đặt”, “Tin nhắn”, bấm vào đường dẫn ở dòng “File được lưu tại thư mục:”."
+        },
+        {
+          "title": "Tìm theo tên và đuôi tệp",
+          "text": "Gõ vài chữ trong tên tệp vào ô tìm kiếm của thư mục đó, rồi tìm cả trong Downloads. Quên tên thì gõ `*.pdf` hay `*.xlsx` rồi xếp theo ngày."
+        },
+        {
+          "title": "Điện thoại",
+          "text": "Mở đúng cuộc trò chuyện đó trên điện thoại rồi bấm vào tệp. Chính Zalo cũng khuyên người gửi thử tìm trên điện thoại hoặc máy tính khác."
+        },
+        {
+          "title": "Máy tính khác từng đăng nhập",
+          "text": "Máy ở cơ quan, máy ở nhà, máy cũ cất trong tủ. Tệp đã tải nằm trong thư mục của từng máy, không đi theo tài khoản."
+        },
+        {
+          "title": "Người trong nhóm, hộp thư",
+          "text": "Tệp gửi trong nhóm thì hỏi xem ai đã tải về. Tệp công việc nhiều khi còn gửi thêm qua email, tìm thử ở đó."
+        },
+        {
+          "title": "Nhờ gửi lại",
+          "text": "Nhắn rõ tên tệp và ngày gửi: “Anh ơi, tệp hồ sơ năng lực anh gửi hôm 3/9 em mở không được nữa. Anh gửi lại giúp em, em tải về luôn ạ.”"
+        }
+      ],
+      "note": "Đừng tải công cụ lạ hứa khôi phục tệp Zalo. Ai hỏi mã đăng nhập Zalo để “lấy lại dữ liệu” giúp thì cũng đừng đưa."
+    },
+    {
+      "heading": "Vì sao Zalo không giữ tệp mãi",
+      "paragraphs": [
+        "Ngay trong ứng dụng, Zalo ghi rằng tệp “chỉ ở trên máy chủ Zalo một thời gian”, vì lý do an toàn thông tin. Tiệm không thấy chỗ nào ghi là bao nhiêu ngày. Riêng tệp trên 300 MB thì ghi thẳng là “chỉ được lưu ngắn hạn”.",
+        "“Cloud của tôi” giữ được lâu hơn nhưng có hạn mức: tệp dưới 100 MB mới được lưu, và hết chỗ thì thôi. Theo VnExpress ngày 21/8/2024, phần không trả tiền đã giảm từ 1 GB xuống 500 MB.",
+        "Đổi điện thoại cũng hay mất tệp. Theo VTC News ngày 18/11/2026, sao lưu không trả tiền chỉ chuyển được tin chữ, ảnh thì phải qua Google Drive, còn video, tệp đính kèm và tin nhắn thoại thì bỏ lại."
+      ]
+    },
+    {
+      "heading": "Cho máy tính tự tải tệp về",
+      "steps": [
+        {
+          "title": "Bật tự tải",
+          "text": "Mở Zalo trên máy tính, vào “Cài đặt”, “Tin nhắn”. Ở phần “Cài đặt khác”, bật “Tự động tải trước Ảnh/File/Video/Tin nhắn thoại dưới 30MB”."
+        },
+        {
+          "title": "Đổi chỗ lưu",
+          "text": "Cũng trong “Tin nhắn”, ở dòng “File được lưu tại thư mục:”, bấm “Thay đổi” rồi chọn thư mục ở ổ D nếu máy có. Để ở Documents thì tệp nằm trên ổ C, [cài lại Windows là dễ mất](/cai-lai-win-co-mat-du-lieu-khong). Đổi xong thì tệp tải từ trước vẫn nằm ở thư mục cũ, cần thì tự chép sang."
+        },
+        {
+          "title": "Tệp lớn thì bấm tay",
+          "text": "Tệp trên 30 MB máy không tự tải, nhận được là bấm tải luôn."
+        }
+      ],
+      "after": [
+        "Máy tính phải đang mở Zalo thì mới tự tải. Đi vắng mấy hôm thì lúc về xem lại những tệp tới trong thời gian đó."
+      ],
+      "note": "Cẩn thận khi dọn máy ở “Cài đặt”, “Quản lý dữ liệu”, “Tin nhắn media”. Dọn ở đó là xóa ảnh, video, tệp của cuộc trò chuyện trên máy, chỉ chừa tin nhắn chữ. Chép tệp cần giữ ra thư mục riêng rồi hãy dọn."
+    },
+    {
+      "heading": "Nhận nhiều tệp mỗi ngày thì xếp theo khách, theo việc",
+      "paragraphs": [
+        "Thư mục của Zalo đổ mọi thứ vào một chỗ, vài tháng là không tìm nổi. Tệp nào dùng cho công việc thì chép sang kho riêng ngay trong ngày."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-kho-tep.webp",
+        "alt": "Kho tệp có cây thư mục theo tên khách, trong mỗi khách là từng việc, ô tìm gõ bạt khai trương ngang 4 mét ra bốn tệp",
+        "caption": "Kho tệp xếp theo khách rồi theo việc, gõ tên việc là ra. Màn hình dựng lại, tên và số liệu là giả."
+      },
+      "bullets": [
+        "Mỗi khách một thư mục, mỗi việc một thư mục con, tên có tháng ở đầu: `2027-01 Bat khai truong`.",
+        "Tệp gốc khách gửi để riêng, không sửa đè. Bản mình sửa thì thêm `sua 1`, `sua 2` vào tên.",
+        "Khách hay gửi hai tệp cùng tên. Thêm ngày vào tên trước khi chép, kẻo tệp sau đè tệp trước.",
+        "Giữ ở ít nhất hai nơi: máy tính, và một ổ ngoài hoặc kho trên mạng của công ty."
+      ],
+      "after": [
+        "Ảnh để in thì xin khách gửi dạng tệp, vì ảnh gửi thường trong khung chat hay bị nén. Cách gửi có ở bài [gửi file in bạt không vỡ hình](/gui-file-in-bat-khong-vo-hinh)."
+      ]
+    },
+    {
+      "heading": "Ở tiệm, máy chép tệp, người đặt tên việc",
+      "paragraphs": [
+        "Ảnh mẫu, tệp in khách gửi tới là máy chép sang kho riêng của tiệm, để sau này khỏi phải xin lại. Người đặt tên việc cho dễ tìm và quyết giữ bao lâu.",
+        "Chỗ dễ hỏng nhất là máy chép lỗi mà không kêu. Vì vậy chép xong phải kiểm xem tệp đã nằm trong kho chưa, lỗi thì báo người ngay.",
+        "Muốn có kho tệp như vậy cho văn phòng mình thì xem trang [tự động hóa công việc văn phòng, cửa hàng](/tu-dong-hoa-doanh-nghiep-hai-phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "File Zalo bao lâu thì hết hạn?",
+      "answer": "Zalo không ghi số ngày cho tệp thường. Tiệm hay gặp tệp để vài tuần mới mở lại thì không tải được nữa, nên cứ tải ngay hôm nhận."
+    },
+    {
+      "question": "Mua zCloud có lấy lại được tệp cũ không?",
+      "answer": "Tệp đã mất trước khi mua thì không. Zalo có câu báo riêng cho trường hợp này, ghi là tệp không tồn tại từ trước khi dùng zCloud."
+    },
+    {
+      "question": "Tệp gửi trong nhóm có giữ lâu hơn không?",
+      "answer": "Tiệm chưa thấy Zalo ghi hạn riêng cho nhóm. Được cái nhóm đông người, dễ có người đã tải về máy."
+    },
+    {
+      "question": "Gửi qua Google Drive có hơn không?",
+      "answer": "Hợp với hồ sơ dùng nhiều tháng, vì tệp còn đó tới khi chủ tệp xóa. Nhớ mở quyền xem cho người nhận trước khi gửi đường dẫn."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Trang tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng"
+  },
+  "lienQuan": [
+    "giao-viec-tren-nhom-zalo",
+    "gui-file-in-bat-khong-vo-hinh",
+    "cai-lai-win-co-mat-du-lieu-khong"
+  ],
+  "nguon": [
+    {
+      "ten": "VnExpress: Zalo giảm một nửa dung lượng lưu trữ miễn phí, 21/8/2024",
+      "url": "https://vnexpress.net/zalo-giam-mot-nua-dung-luong-luu-tru-mien-phi-4783727.html"
+    },
+    {
+      "ten": "VTC News: Zalo thu hẹp quyền lợi sao lưu miễn phí, 18/11/2026",
+      "url": "https://vtcnews.vn/zalo-thu-hep-quyen-loi-sao-luu-mien-phi-ar1052110.html"
+    }
+  ]
+}

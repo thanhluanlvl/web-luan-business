@@ -1,0 +1,22 @@
+.visit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(2rem, 5vw, 5rem); }
+.visit dl > div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0.25rem 1.5rem; padding-block: 1.05rem; border-top: 1px solid var(--line-strong); }
+.visit dl > div:last-child { border-bottom: 1px solid var(--line-strong); }
+.visit dt { color: var(--ink-2); }
+.visit dd { font-weight: 600; }
+.visit dd small { display: block; color: var(--ink-2); font-size: var(--step--1); font-weight: 400; }
+.visit dd a:hover { color: var(--son); text-decoration: underline; text-underline-offset: 4px; }
+.visit .actions { margin-top: 2rem; }
+.visit-note { margin-top: 1rem; color: var(--ink-2); }
+.visit iframe { width: 100%; height: 100%; min-height: 30rem; border: 0; }
+
+@media (max-width: 860px) {
+  .visit { grid-template-columns: 1fr; }
+  .visit iframe { min-height: 22rem; }
+  .visit dd a { padding-block: 0.65rem; }
+}
+
+@media (max-width: 480px) {
+  .visit dl > div { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) { .visit .actions a { flex: 1 1 100%; } }

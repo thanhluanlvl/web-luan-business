@@ -1,0 +1,310 @@
+{
+  "slug": "thong-bao-doanh-thu-ho-kinh-doanh-2026",
+  "duongDan": "household-business-revenue-notice-2026",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Household business",
+  "title": "Household business revenue notice in Vietnam: adding up your 2026 total",
+  "excerpt": "File tax form 01/TKN-CNKD by 31 January 2027. What counts, what to leave out, and a three-month table showing where one sale often gets counted twice.",
+  "metaTitle": "Household business revenue notice: deadline and what counts",
+  "metaDescription": "With revenue of 1 billion VND or less, file form 01/TKN-CNKD by 31 January 2027. Add cash, transfers and unpaid sales, then take out what was counted twice.",
+  "date": "2026-12-28",
+  "image": "/anh/man-han-thong-bao-doanh-thu-en.webp",
+  "imageAlt": "Timeline with three dates: close the books on 31 December 2026, check them against bank statements in January 2027, and file form 01/TKN-CNKD by 31 January 2027",
+  "readingTime": "7 min read",
+  "intro": [
+    "If your household business had revenue of 1 billion VND or less in 2026, you still have to report it to the tax authority by 31 January 2027, on form 01/TKN-CNKD. A household business (hộ kinh doanh) is a shop or trade registered to one person or a family rather than as a company. The form asks mainly for your revenue. You don't have to declare or pay value added tax (VAT) or personal income tax.",
+    "The part that is easy to get wrong is the adding up. A sale on credit is very often counted twice: once when you write it in the book, and again when the customer transfers the money. We checked this article against the original legal texts on 27 December 2026. For anything particular to your own business, you need to ask your local tax office (thuế cơ sở)."
+  ],
+  "tomTat": [
+    "Revenue counts on the day you deliver the goods or finish the job. It still counts if the customer hasn't paid.",
+    "Loans, money sent by family and transfers between your own accounts don't count.",
+    "Two things often get counted twice: customers paying off old debts, and cash you pay into the bank.",
+    "If you opened before 2026 and already filed once in July, ask your local tax office before you choose a period."
+  ],
+  "sections": [
+    {
+      "heading": "Who has to file, by when and on which form",
+      "paragraphs": [
+        "This requirement comes from Decree 68/2026/ND-CP. Decree 141/2026/ND-CP then raised the threshold from 500 million VND to 1 billion VND a year. The version of form 01/TKN-CNKD now in use is the one issued with Circular 89/2026/TT-BTC."
+      ],
+      "table": {
+        "head": [
+          "Your household business",
+          "What to report, and by when"
+        ],
+        "rows": [
+          [
+            "Opened before 2026, 1 billion VND or less for the whole year",
+            "Actual revenue for 2026, by 31 January 2027"
+          ],
+          [
+            "Opened in the first six months of 2026",
+            "Twice: revenue up to 30 June by 31 July 2026, then the last six months by 31 January 2027"
+          ],
+          [
+            "Opened in the last six months of 2026",
+            "Once, from the day you opened to 31 December, by 31 January 2027"
+          ],
+          [
+            "Closed for good during the year",
+            "From the start of the year to the day you closed, filed together with the papers for closing the business"
+          ],
+          [
+            "Went over 1 billion VND during the year",
+            "Declare and pay tax from the quarter you went over. There is a separate section on this further down"
+          ]
+        ]
+      },
+      "after": [
+        "31 January 2027 is a Sunday. Under Decree 252/2026/ND-CP, a tax return that falls due on a day off can wait until the next working day. We haven't found any document that clearly says the same for the revenue notice, so file it early in January to be safe.",
+        "If you take payment for sales through a bank account or an e-wallet, you also have to report the account number to the tax authority, on form 01/BK-STK. A new household business sends this with its first revenue notice. For older ones with revenue of 1 billion VND or less, the last day was 31 July 2026. If you missed it, ask your local tax office.",
+        "Renting out a house or land has its own form (01/BĐS), which this article doesn't cover."
+      ]
+    },
+    {
+      "heading": "Already filed in July: ask before picking a period",
+      "paragraphs": [
+        "The form offers three periods: “Năm” (Year), “6 tháng đầu năm” (First 6 months) and “6 tháng cuối năm” (Last 6 months). If you opened before 2026 and sent in a figure for the first six months in July, it isn't clear which period you should choose now.",
+        "Under Articles 8 and 17 of Decree 68, a household business that opened before 2026 reports its revenue for the whole of 2026, by 31 January of the following year. Article 9 asks for two reports only from those that opened in the first six months. The tax office of Quang Tri Province and Local Tax Office No. 3 in Hue also tell older businesses to report the full year.",
+        "But a Hai Phong leaflet from March, when the threshold was still 500 million VND, says that for 2026 alone you report twice. We haven't found any document that gives a direct answer to people who have already filed once.",
+        "Call the local tax office responsible for your business. Tell them what day you filed and what figure you gave, then choose the period they tell you to. Note the date you asked and the name of the person who answered. While you wait, add up all twelve months so that the total is ready."
+      ]
+    },
+    {
+      "heading": "What counts as revenue and what to leave out",
+      "paragraphs": [
+        "Goods count on the day you deliver them and services on the day you finish the job, whether the money comes early or late. Sales in the shop, on online marketplaces and on livestreams all go into one total. You don't get a separate 1 billion VND threshold for each."
+      ],
+      "table": {
+        "head": [
+          "Item",
+          "Counts as revenue",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Cash from sales and services",
+            "Yes",
+            "It comes from sales, even when the customer doesn't take an invoice"
+          ],
+          [
+            "Money customers still owe you",
+            "Yes",
+            "Decree 68 makes no distinction between money you have collected and money you haven't"
+          ],
+          [
+            "Sales bonuses and support payments from a manufacturer",
+            "Yes",
+            "Article 5 of the decree names these as well"
+          ],
+          [
+            "Goods customers returned, discounts you gave them",
+            "No",
+            "Article 5 lets you take them out"
+          ],
+          [
+            "Loans, money from family, transfers between your own accounts",
+            "No",
+            "It doesn't come from sales. Write a note right beside it"
+          ],
+          [
+            "A customer's transfer for a debt already in the book",
+            "Don't add it again",
+            "It was counted on the day of delivery"
+          ],
+          [
+            "Sales as an agent, at exactly the price the manufacturer sets",
+            "Only the commission",
+            "Article 5, Clause 2"
+          ]
+        ]
+      },
+      "after": [
+        "If you sell goods and also provide services, add up each kind separately. The form has one line for each group of business activities."
+      ]
+    },
+    {
+      "heading": "Add up three sources, then remove double counting",
+      "paragraphs": [
+        "The three sources are your cash sales book, your bank statement and your record of what customers owe. For marketplace sales, add up the selling prices in the order list, because the money the marketplace transfers to you usually has its fees taken off already. When you do it this way, take the marketplace's transfers on the bank statement out of the count.",
+        "Write one line for each month. These are example figures, in millions of VND."
+      ],
+      "table": {
+        "head": [
+          "Month",
+          "Raw total",
+          "Take out",
+          "Revenue"
+        ],
+        "rows": [
+          [
+            "March",
+            "38 cash + 42 transfers + 6 on credit = 86",
+            "0",
+            "86"
+          ],
+          [
+            "April",
+            "35 cash + 47 transfers = 82",
+            "10, cash paid into the bank account",
+            "72"
+          ],
+          [
+            "May",
+            "40 cash + 51 transfers = 91",
+            "6, a customer paying a debt from March",
+            "85"
+          ],
+          [
+            "All three months",
+            "259",
+            "16",
+            "243"
+          ]
+        ]
+      },
+      "after": [
+        "In April, 10 million VND of cash was already in the sales book. When it was paid into the bank, it showed up again on the statement. In May, a customer transferred 6 million VND for goods already counted in March. Add everything up as it stands and the three months come out 16 million VND too high.",
+        "When you have finished checking, keep the statement file with your marks in it. To work out which payment belongs to which customer, see [how to match bank transfers to customers](/doi-chieu-chuyen-khoan-cong-no). At our shop, software goes through the payments first and a person settles the final figure. That is described on our [office automation](/tu-dong-hoa-doanh-nghiep-hai-phong) page."
+      ]
+    },
+    {
+      "heading": "How to file the revenue notice on eTax Mobile",
+      "paragraphs": [
+        "eTax Mobile is the tax authority's phone app. These steps follow a guide from the tax office of Quang Tri Province, published in the press on 24 December 2026. The wording in the app changes often, so the labels on your phone may be slightly different.",
+        "Install eTax Mobile only from the App Store or Google Play, never from a link somebody sends you. Enter the OTP (one-time code) only in the app or on the tax authority's own website. If someone phones, says they are a tax officer and asks for this code, hang up."
+      ],
+      "steps": [
+        {
+          "title": "Log in",
+          "text": "Open eTax Mobile and log in with your electronic tax account or with VNeID, the national digital ID app."
+        },
+        {
+          "title": "Find the right form",
+          "text": "Choose “Tất cả chức năng” (All functions), then “Khai thuế” (Tax declaration). Next, choose the item that begins “Tờ khai doanh thu năm đối với hộ, cá nhân kinh doanh có doanh thu dưới 1 tỷ” (Annual revenue return for household and individual businesses with revenue under 1 billion VND). Tick the line with the code 1.011022 and tap “Đồng ý” (Agree)."
+        },
+        {
+          "title": "Choose the period",
+          "text": "If you opened in 2025 or earlier, choose “Kỳ năm” (Full year). If you opened in 2026, this time choose “Kỳ 6 tháng cuối năm” (Last 6 months), under Article 9 of Decree 68. If you opened in the first six months and didn't file in July, send “Kỳ 6 tháng đầu năm” (First 6 months) as well. If you opened before 2026 and also filed in July, ask first and choose afterwards."
+        },
+        {
+          "title": "Choose the type of business and its activities",
+          "text": "Tick the first box, which reads “Hộ kinh doanh, cá nhân kinh doanh có doanh thu năm từ 01 tỷ đồng trở xuống” (household and individual businesses with annual revenue of 1 billion VND or less). Tap “Tiếp tục” (Continue), tick your business activities and tap “Đồng ý”. If you opened during the year, look out for a separate box on the form marked “mới ra kinh doanh” (newly started in business)."
+        },
+        {
+          "title": "Enter the revenue",
+          "text": "Open “Kê khai doanh thu” (Declare revenue), type in your total and tap “Thêm” (Add). Check it, then tap “Tiếp tục”. Fill in the parts on special consumption tax, natural resource tax and environmental protection tax only if you have any to declare."
+        },
+        {
+          "title": "Submit",
+          "text": "Read the whole form through again, tap “Nộp tờ khai” (Submit return) and enter the OTP sent to your phone. Take a screenshot of the message that says it has been filed, and keep it."
+        }
+      ],
+      "after": [
+        "If you are more at home on a computer, type the address dichvucong.gdt.gov.vn, log in and choose “Hộ, cá nhân kinh doanh” (Household and individual businesses). Under “Chính thức” (Official), click “Tiếp tục”, then choose “Khai thuế” and “Thông báo doanh thu” (Revenue notice)."
+      ]
+    },
+    {
+      "heading": "If the total comes to more than 1 billion VND",
+      "paragraphs": [
+        "Once you are over the threshold, you have to declare and pay tax from the quarter in which your revenue went over. For e-invoices, Decree 141 gives you 30 days to register, counted from the last day of the tax period in which the running total passed 1 billion VND. If you can see yourself getting close, ask your local tax office straight away and don't wait until January.",
+        "The opposite also happens. Some household businesses paid tax early in the year under the 500 million VND threshold, and some had tax taken off every order by a marketplace. If yours then finished the year at 1 billion VND or less, Article 12 of Decree 68 lets you offset the overpaid tax or have it refunded."
+      ]
+    },
+    {
+      "heading": "In 2027, record sales daily to avoid a backlog",
+      "paragraphs": [
+        "Each evening, write down cash, transfers and credit sales as separate lines. The following January, all you have to do is add them up. A separate bank account for sales helps keep family money off the statement. Once you have opened one, remember to report its number to the tax authority."
+      ],
+      "image": {
+        "src": "/anh/man-so-s1a-en.webp",
+        "alt": "Page from revenue book S1a-HKD for January 2027, with five lines for sales, a sale on credit and labour, and a total of 6,920,000 VND",
+        "caption": "Part of a page from book S1a-HKD, translated into English and filled in with example figures."
+      },
+      "after": [
+        "How to fill in each line is explained in [books S1a and S2a for household businesses](/so-s1a-s2a-ho-kinh-doanh)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is there any tax to pay on revenue of 1 billion VND or less?",
+      "answer": "No VAT and no personal income tax. If you owe special consumption tax, natural resource tax or environmental protection tax, you still have to declare that part on the same form."
+    },
+    {
+      "question": "Is there a fine for filing the revenue notice late?",
+      "answer": "The Department of Taxation, the national tax authority, has answered this for household businesses that opened early in the year (Official Letter 7404/CT-PC, 6 October 2026). If the revenue notice is all you have to file and it is late, there is currently no rule that sets a fine, but you still have to file it. If you also have special consumption, natural resource or environmental protection tax to declare and you are late, the fine is the same as for a late tax return. On 23 December 2026, however, the Ha Tinh provincial newspaper published a table of fines for filing late, so file on time to be safe."
+    },
+    {
+      "question": "How do I correct a wrong figure after filing?",
+      "answer": "Send the same form again with the right figure, and tick “Bổ sung lần thứ” (Amendment No.) instead of “Lần đầu” (First filing). Do it soon, while the books and bank statements are still easy to find."
+    },
+    {
+      "question": "Where do I file if I can't use a smartphone?",
+      "answer": "Elderly people, people with disabilities and a few others who have difficulty can file on paper if they can't do it online. Hand the form in at the public administration service centre (Trung tâm Phục vụ hành chính công) of your ward or commune, or post it there. Everyone else files electronically."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Office and shop automation in Hai Phong"
+  },
+  "lienQuan": [
+    "so-s1a-s2a-ho-kinh-doanh",
+    "doi-chieu-chuyen-khoan-cong-no",
+    "bao-cao-cuoi-ngay-cua-hang"
+  ],
+  "nguon": [
+    {
+      "ten": "Decree 68/2026/ND-CP on taxes for household businesses, Official Gazette No. 152, 19 March 2026 (in Vietnamese)",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/3/18/469047-1773796836_v1_1773803477_signed.pdf"
+    },
+    {
+      "ten": "Decree 141/2026/ND-CP raising the revenue threshold to 1 billion VND, Government Portal (in Vietnamese)",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-so-141-2026-nd-cp-nang-nguong-doanh-thu-khong-phai-chiu-thue-len-1-ty-dong-119260504154326455.htm"
+    },
+    {
+      "ten": "Consolidated text 24/2026/VBHN-TT-BTC on tax forms and procedures for household businesses (in Vietnamese)",
+      "url": "https://xaydungchinhsach.chinhphu.vn/van-ban-hop-nhat-24-2026-vbhn-tt-btc-ve-ho-so-thu-tuc-quan-ly-thue-119260814155824299.htm"
+    },
+    {
+      "ten": "Decree 252/2026/ND-CP, tax filing deadlines that fall on a day off, Official Gazette No. 401, 16 July 2026 (in Vietnamese)",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/16/469958-1784169386_v1_1784170386_signed.pdf"
+    },
+    {
+      "ten": "The Department of Taxation on late revenue notices, Government Portal, 15 October 2026 (in Vietnamese)",
+      "url": "https://xaydungchinhsach.chinhphu.vn/nhan-dien-hanh-vi-cham-nop-khong-nop-thong-bao-doanh-thu-thuc-te-phat-sinh-voi-ho-kinh-doanh-co-doanh-thu-1-ty-dong-tro-xuong-119261014100626873.htm"
+    },
+    {
+      "ten": "Ha Tinh provincial newspaper, fines listed for late tax returns, 23 December 2026 (in Vietnamese)",
+      "url": "https://baohatinh.vn/infographic-huong-dan-ho-kinh-doanh-thong-bao-doanh-thu-nam-2026-online-post323206.html"
+    },
+    {
+      "ten": "Step-by-step guide from the tax office of Quang Tri Province, republished by CafeF on 24 December 2026 (in Vietnamese)",
+      "url": "https://cafef.vn/ho-kinh-doanh-ca-nhan-kinh-doanh-co-doanh-thu-duoi-1-ty-dong-nam-chu-y-thong-bao-tu-co-quan-thue-188261224145140293.chn"
+    },
+    {
+      "ten": "Guide from Local Tax Office No. 3 in Hue, republished by Soha on 15 December 2026 (in Vietnamese)",
+      "url": "https://soha.vn/ca-nhan-ho-kinh-doanh-co-doanh-thu-duoi-1-ty-dong-nam-chu-y-thong-bao-quan-trong-tu-co-quan-thue-198261214164702172.htm"
+    },
+    {
+      "ten": "Hai Phong leaflet on taxes for household businesses, March 2026 (in Vietnamese)",
+      "url": "https://cdn.haiphong.gov.vn/gov-hpg/6793/tintuc/2026/3/tuyen-truyen-thue639096010650491096.pdf"
+    },
+    {
+      "ten": "VOV quoting the Department of Taxation's Official Letter 7404/CT-PC of 6 October 2026 on late revenue notices, 18 October 2026 (in Vietnamese)",
+      "url": "https://vov.vn/kinh-te/cham-thong-bao-doanh-thu-ho-kinh-doanh-nao-chua-bi-phat-post1342399.vov"
+    },
+    {
+      "ten": "Local Tax Office No. 17 in Ho Chi Minh City on reporting account numbers, citing Circular 50/2026/TT-BTC, Government online newspaper, 28 July 2026 (in Vietnamese)",
+      "url": "https://baochinhphu.vn/doanh-thu-duoi-1-ty-ho-kinh-doanh-co-phai-thong-bao-so-tai-khoan-10226072716500486.htm"
+    },
+    {
+      "ten": "Large Taxpayers Department on where to download the official eTax Mobile app, Thoi bao Tai chinh Viet Nam, 25 October 2024 (in Vietnamese)",
+      "url": "https://thoibaotaichinhvietnam.vn/nguoi-nop-thue-nen-cai-dat-etax-mobile-de-thuc-hien-thu-tuc-thue-tranh-bi-lua-dao-162504.html"
+    },
+    {
+      "ten": "Form 01/TKN-CNKD issued with Circular 89/2026/TT-BTC of 30 June 2026, published by LuatVietnam on 18 July 2026 (in Vietnamese)",
+      "url": "https://luatvietnam.vn/bieu-mau/mau-so-01-tkn-cnkdthong-bao-doanh-thu-to-khai-thue-nam-doi-voi-ho-ca-nhan-kinh-doanh-571-107502-article.html"
+    }
+  ]
+}

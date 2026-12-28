@@ -1,5 +1,5 @@
-import { createReadStream, readFileSync, unlinkSync, createWriteStream } from 'fs';
-import { join } from 'path';
+/* global process, Buffer */
+import { readFileSync, unlinkSync } from 'fs';
 import https from 'https';
 import { IncomingForm } from 'formidable';
 
@@ -24,15 +24,16 @@ function httpsReq(options, postData, isBinary) {
 }
 
 export default async function handler(req, res) {
-    res.setHeader('Access-Control-Allow-Origin', '*');
-    res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
-    res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
-    if (req.method === 'OPTIONS') return res.status(200).end();
+    // Khóa Adobe để trong biến môi trường của Vercel, không viết vào mã.
+    const CID = process.env.ADOBE_CLIENT_ID;
+    const CSE = process.env.ADOBE_CLIENT_SECRET;
+    if (req.method === 'GET') return res.status(200).json({ sanSang: Boolean(CID && CSE) });
+    if (!CID || !CSE) return res.status(503).json({ error: true, message: 'Mục chuyển sang Word đang tạm nghỉ.' });
     if (req.method !== 'POST') return res.status(405).json({ error: true, message: 'Method not allowed' });
 
     let filePath = null;
     try {
-        const form = new IncomingForm({ uploadDir: '/tmp', keepExtensions: true, maxFileSize: 50 * 1024 * 1024 });
+        const form = new IncomingForm({ uploadDir: '/tmp', keepExtensions: true, maxFileSize: 5 * 1024 * 1024 });
         const { files } = await new Promise((resolve, reject) => {
             form.parse(req, (err, fields, files) => {
                 if (err) reject(err);
@@ -42,9 +43,6 @@ export default async function handler(req, res) {
         const uploadedFile = Array.isArray(files.pdf) ? files.pdf[0] : files.pdf;
         if (!uploadedFile) return res.status(400).json({ error: true, message: 'Không tìm thấy file PDF.' });
         filePath = uploadedFile.filepath || uploadedFile.path;
-
-        const CID = '733e7b1fd2194ec2bf028d375978f04d';
-        const CSE = 'p8e-Wx1rvvQXA94KFmOtHr_-CdeqUbpBWm_-';
 
         // Lấy Access Token
         const tokenRes = await httpsReq({ hostname: 'pdf-services-ue1.adobe.io', path: '/token', method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' } }, `client_id=${CID}&client_secret=${CSE}`);
@@ -94,6 +92,6 @@ export default async function handler(req, res) {
         console.error('Adobe Error:', e);
         return res.status(500).json({ error: true, message: e.message || 'Lỗi chuyển đổi.' });
     } finally {
-        try { if (filePath) unlinkSync(filePath); } catch(e) {}
+        try { if (filePath) unlinkSync(filePath); } catch { /* tệp tạm đã tự mất thì thôi */ }
     }
 }

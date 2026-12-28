@@ -1,0 +1,38 @@
+.collection-tabs { display: flex; gap: 0.25rem 1.75rem; margin-bottom: 1.5rem; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--line-strong); }
+
+.collection-tabs button {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  min-height: 52px;
+  padding-top: 0.8rem;
+  border-bottom: 3px solid transparent;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.collection-tabs button span { color: var(--ink-2); font-size: 0.875rem; font-weight: 400; }
+.collection-tabs button:hover { color: var(--son); }
+.collection-tabs button[aria-pressed='true'] { border-bottom-color: var(--son); }
+
+.collection-note { max-width: 42rem; margin-bottom: 1.5rem; color: var(--ink-2); }
+.collection-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: clamp(8px, 1.2vw, 16px); }
+/* Bốn mẫu thì chia đúng bốn cột cho trang hiện to, không hở một ô */
+.collection-grid.is-four { grid-template-columns: repeat(4, 1fr); }
+.collection-grid button { display: block; width: 100%; overflow: hidden; aspect-ratio: var(--ti-le); background: #fff; border: 1px solid var(--line); cursor: zoom-in; }
+.collection-grid button:hover { border-color: var(--gold); }
+.collection-grid img { width: 100%; height: 100%; object-fit: contain; }
+
+/* Mười một mẫu áo: sáu cái cùng dòng một hàng, năm cái một hàng */
+@media (min-width: 1090px) {
+  .collection-grid.is-sau { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+
+@media (max-width: 700px) {
+  .collection-grid.is-four { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 520px) {
+  .collection-tabs { flex-wrap: wrap; column-gap: 1.25rem; } /* đủ ba nhóm trước mắt, khỏi phải đoán là kéo sang được */
+  .collection-grid { grid-template-columns: 1fr 1fr; }
+}

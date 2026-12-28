@@ -1,0 +1,276 @@
+{
+  "slug": "may-in-bao-het-giay",
+  "duongDan": "printer-says-out-of-paper",
+  "linhVuc": "sua-may-in",
+  "category": "Printers",
+  "title": "Printer says out of paper when there is paper in the tray",
+  "excerpt": "Listen for the printer trying to pull paper, read the exact message on the screen, then correct the tray and paper size. With a table for Brother, Canon and HP.",
+  "metaTitle": "Printer says out of paper but has paper: what to check",
+  "metaDescription": "Listen for the printer trying to pull paper. If it says out of paper without trying, the print job is asking for another tray or a paper size other than A4.",
+  "date": "2026-12-28",
+  "image": "/anh/chon-kho-giay-tren-may-in.webp",
+  "imageAlt": "Printer screen showing Paper Settings with tray 1 set to A4 Plain, and the OK button and four arrow buttons below it",
+  "imagePosition": "center 35%",
+  "readingTime": "6 min read",
+  "intro": [
+    "When your printer says it's out of paper but the tray isn't empty, stand beside it and listen first. If it tries to pull the paper and none goes in, the feed roller is slipping. If the message appears straight away without a single try, the print job is usually asking for another tray or another paper size.",
+    "If you're in a hurry, cancel the waiting job and open the print window again. Choose A4 and the tray that actually has paper in it, then print one page as a test."
+  ],
+  "tomTat": [
+    "Brother shows \"Manual Feed\": the job is set to use the manual feed slot. Change the paper source to \"Tray1\".",
+    "LTR on a Canon means Letter, the American paper size. Change the paper size to A4 in both the file and the driver.",
+    "HP shows \"Load Tray 1\" with a paper size: tray 1 is empty, or it's set to a different size from the one the job needs.",
+    "On a Canon LBP2900, load paper, then press the flashing paper button. It won't carry on printing until you do."
+  ],
+  "sections": [
+    {
+      "heading": "Listen for the printer trying to pull paper",
+      "paragraphs": [
+        "Print one page and stand beside the printer. If the roller turns, the paper twitches without feeding and the message appears only after a few tries, the feed roller is dirty or worn. How to clean it, and when it has to be replaced, is covered in [printer pulling several sheets, or none](/may-in-keo-nhieu-giay).",
+        "If the message comes up straight away and you don't hear the printer trying to pull paper, it's too early to think about a new roller. The printer is waiting for paper in another tray, waiting for another size, or can't tell that there's paper in the tray. The rest of this page deals with those cases."
+      ]
+    },
+    {
+      "heading": "What the exact message means",
+      "paragraphs": [
+        "All of these messages ask for paper, but each one means something different. Read the rest of the message as well, especially the paper size and the tray number."
+      ],
+      "table": {
+        "head": [
+          "What it shows",
+          "What it means",
+          "What to do first"
+        ],
+        "rows": [
+          [
+            "Brother: \"Manual Feed\"",
+            "The job takes paper from the manual feed slot, and the slot is empty",
+            "Change the paper source to \"Tray1\""
+          ],
+          [
+            "Brother: \"No Paper\"",
+            "The tray is empty, or the paper isn't sitting properly",
+            "Take all the paper out, load it again and adjust the guides"
+          ],
+          [
+            "Brother: \"Size Mismatch\". Canon: \"Size/Settings Mismatch\"",
+            "The paper in the tray isn't the size the tray is set to",
+            "Load the right size, then set the tray to that size"
+          ],
+          [
+            "Canon: \"No Paper\" or \"Load paper\" with the letters LTR",
+            "The job is asking for Letter size",
+            "Change the paper size to A4 in the file and the driver"
+          ],
+          [
+            "Canon LBP2900, LBP6030: the paper light flashes",
+            "No paper, or the paper isn't feeding. On the LBP6030 it can also be the wrong size",
+            "Load the paper again and press the flashing button"
+          ],
+          [
+            "HP P1102: the warning light flashes and the other light is off",
+            "No paper, a paper jam, an open cover or no toner cartridge",
+            "Load paper, then open the cartridge door and close it again so it carries on printing"
+          ],
+          [
+            "HP: \"Load Tray 1\" with a paper type and size",
+            "Tray 1 is empty, or set to a different size from the one the job needs",
+            "Set the size for the tray again and load the right paper"
+          ],
+          [
+            "HP: \"Unexpected size\", code 41.3 or 41.03",
+            "The sheet is longer or shorter than the size that was set",
+            "Check the size setting and the guide at the end of the paper"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Brother says Manual Feed but the tray is full",
+      "paragraphs": [
+        "Sometimes the last job was card or envelopes through the manual feed slot, and nobody changed the setting back. Adding paper to the tray makes no difference, because the job isn't taking paper from there. If you need one page right now, put a sheet in the manual feed slot and it prints straight away."
+      ],
+      "steps": [
+        {
+          "title": "Cancel the waiting job",
+          "text": "If the printer has a \"Go\" button, hold it down for about two seconds. On a model with a text display, such as the DCP-L2520D, press \"Stop/Exit\". If the job is still on the computer, delete it there as well."
+        },
+        {
+          "title": "Open the print settings",
+          "text": "Go to \"Printers & scanners\", click the name of the printer and choose \"Printing preferences\" (in Windows 10, click \"Manage\" first)."
+        },
+        {
+          "title": "Change the paper source",
+          "text": "Under \"Paper Source\", set both \"First Page\" and \"Other Pages\" to \"Tray1\". If you miss the second box, page one comes out and the printer asks for paper again from page two."
+        },
+        {
+          "title": "Print two pages as a test",
+          "text": "If both come out, it's fixed."
+        }
+      ],
+      "after": [
+        "\"Auto Select\" works properly only when the paper size and type set on the printer match the print job. If you aren't sure they match, leave it on \"Tray1\"."
+      ]
+    },
+    {
+      "heading": "File set to Letter, but the tray holds A4",
+      "paragraphs": [
+        "Letter is the American office paper size, 215.9 × 279.4 mm. A4 is 210 × 297 mm, a little narrower and nearly 2 cm longer. The difference is hard to spot on the screen, but the printer treats them as two different sizes. Files downloaded from the internet and forms from overseas are often set to Letter."
+      ],
+      "table": {
+        "head": [
+          "Printing from",
+          "Where to change it to A4"
+        ],
+        "rows": [
+          [
+            "Word",
+            "Press Ctrl + A, then go to \"Layout\" > \"Size\" > \"A4\""
+          ],
+          [
+            "Excel",
+            "\"Page Layout\" > \"Size\" > \"A4\", on each worksheet"
+          ],
+          [
+            "Acrobat Reader",
+            "In the print window choose \"Fit\" and untick \"Choose paper source by PDF page size\""
+          ],
+          [
+            "Chrome, Edge",
+            "In the print window open \"More settings\" and set \"Paper size\" to \"A4\""
+          ],
+          [
+            "Any program",
+            "Open the printer's \"Printing preferences\" and set the paper size to A4"
+          ]
+        ]
+      },
+      "after": [
+        "The driver for Canon's LBP24x series has two boxes next to each other. \"Page Size\" is the size of the file, and \"Output Size\" is the size of the paper actually in the tray. Set \"Output Size\" to A4 and a Letter file shrinks by itself to fit the A4 sheet."
+      ]
+    },
+    {
+      "heading": "The tray's size setting doesn't match the paper",
+      "paragraphs": [
+        "Many printers don't measure the paper. They trust the size you've set for each tray. If you change the paper and forget to change the setting, the next job comes in and the printer can't find a tray of the right size.",
+        "The photo at the top of this page shows a printer asking about exactly that: tray 1 is set to A4, plain paper. If this matches the paper in the tray, press \"OK\". If it doesn't, press the right arrow to change it."
+      ],
+      "bullets": [
+        "HP shows 41.3 or 41.03: check whether the job was set to A5 by mistake. Cancel the stuck job, set the tray size again and reprint. On an HP M404, press \"OK\", go to \"Setup\" > \"Paper setup\", choose the tray, then choose \"Paper Size\".",
+        "Ricoh photocopiers: set the size for each tray in \"Tray Paper Settings\", including the bypass tray. We once found a bypass tray still set to A3 with A4 paper in it, and the paper went in crooked and jammed.",
+        "After printing A3 or A5: when you put A4 back in the tray, change the size setting on the machine back as well."
+      ]
+    },
+    {
+      "heading": "All sizes correct: check the paper and the tray",
+      "paragraphs": [
+        "Take the stack out, load it again from scratch and check one thing at a time."
+      ],
+      "bullets": [
+        "Push the stack in until it stops against the inside of the tray. If it slips back even a little, the feed roller can't reach it.",
+        "Slide the end guide up to the edge of the paper, but not so tight that the paper bows.",
+        "If yours is a removable tray, take it out and push it back in as far as it will go."
+      ],
+      "image": {
+        "src": "/anh/may-in-hp-p1102.webp",
+        "alt": "HP LaserJet P1102 printer with its front tray open and a stack of white paper between the two guides",
+        "caption": "On an open front tray like the one on this HP, the paper easily slips back out. Push it in until it stops."
+      },
+      "sub": [
+        {
+          "heading": "The sensor doesn't see the paper",
+          "paragraphs": [
+            "A small sensor tells the printer whether there's paper in the tray, and many models also have a plastic lever that the paper presses down. If the lever is broken, or if scraps of paper or dust get in the way, the printer sees an empty tray even when it's full.",
+            "Switch the printer off, unplug it and shine a torch into the place where the paper goes in. Pick out any scraps with your fingers, not with tweezers or anything sharp. If the lever is broken, have a technician replace it. Don't tape it down: when the paper really does run out, the printer will think there's still some left."
+          ],
+          "image": {
+            "src": "/anh/cam-bien-giay-may-photocopy.webp",
+            "alt": "A technician's hand holding a small paper sensor just taken out of a photocopier",
+            "caption": "A paper sensor from a photocopier. When it's dirty or broken, the machine can't tell properly whether there's paper in the tray."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Still says out of paper: time for a technician",
+      "paragraphs": [
+        "Send these to 0966.228.133 on Zalo, Vietnam's most used messaging app, so the technician knows which part to bring:"
+      ],
+      "bullets": [
+        "A photo of the message on the screen. If the printer only has lights, take a short video while they're flashing.",
+        "The model name on the label.",
+        "Which tray has the problem, and whether the other tray prints.",
+        "Whether it happens with every file or just one, and whether you can hear it trying to pull paper."
+      ],
+      "after": [
+        "If it's only the wrong paper source or the wrong size in the driver, a technician can put it right remotely. If a sensor or a feed roller has to be replaced, we do [printer repair in An Duong](/sua-may-in-an-duong), An Hai, An Phong and Hong An, four wards of Hai Phong.",
+        "If the printer gives no message about paper but still won't print, see [printer not responding to print jobs](/may-in-khong-nhan-lenh-in)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What does No Paper LTR mean on a Canon?",
+      "answer": "LTR is Canon's abbreviation for Letter size. The printer is waiting for Letter paper while the tray holds A4. Cancel the job, change the paper size to A4 and print again."
+    },
+    {
+      "question": "The feed roller is new, so why does the printer still say it's out of paper?",
+      "answer": "If the new roller turns but the paper still slips, check that it's the right part for your model. If it never turns at all, the fault is in the tray, the paper size or the sensor. Vietnamese technicians often call this roller \"quả đào\" (peach)."
+    },
+    {
+      "question": "Which tray should A5 paper go in?",
+      "answer": "It depends on the printer. Some take A5 in the main tray and others only in the manual feed slot, so check the manual. Slide the guides right up to the A5 sheets and choose A5 in both the file and the driver."
+    },
+    {
+      "question": "I cancelled the job and it still asks for paper. What now?",
+      "answer": "The job is still in the printer's memory. Switch the printer off for half a minute, then on again. If it asks for paper again, the old job is waiting on the computer too. Delete it from the print queue."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-in-an-duong",
+    "label": "Printer repair in An Duong"
+  },
+  "lienQuan": [
+    "may-in-keo-nhieu-giay",
+    "may-in-khong-nhan-lenh-in",
+    "may-in-bi-ket-giay-an-duong"
+  ],
+  "nguon": [
+    {
+      "ten": "Brother, messages shown on HL-L2300 series printers",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hll2300d/asoce/manual/html/GUID-D508418E-CC5B-42EE-8001-EFFA0AFD6A51_201.html"
+    },
+    {
+      "ten": "Brother, changing the paper source in the driver",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hll2300d/asoce/manual/html/GUID-6F465D0E-2C99-4B04-B2E1-AD3CC986FC5A_40.html"
+    },
+    {
+      "ten": "Canon, messages on the printer display",
+      "url": "https://oip.manual.canon/USRMA-8778-zz-SSS-240-enUS/contents/devu-trb-msg_dis.html"
+    },
+    {
+      "ten": "Canon LBP6030, the lights and the paper button on the front",
+      "url": "https://oip.manual.canon/USRMA-0282-zz-SS-enGB/contents/03010010.html"
+    },
+    {
+      "ten": "Canon, the Page Size and Output Size boxes in the driver",
+      "url": "https://oip.manual.canon/USRMA-0403-zz-DR-enGB/contents/dwu-pg_set-set.html"
+    },
+    {
+      "ten": "Canon LBP2900, user's guide (PDF)",
+      "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF"
+    },
+    {
+      "ten": "HP LaserJet P1102, table of light patterns in the user guide (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c04697535.pdf"
+    },
+    {
+      "ten": "HP LaserJet Pro M404, user guide (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c06177490.pdf"
+    },
+    {
+      "ten": "HP LaserJet M5039xs, table of messages on the display (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c01952820.pdf"
+    }
+  ]
+}

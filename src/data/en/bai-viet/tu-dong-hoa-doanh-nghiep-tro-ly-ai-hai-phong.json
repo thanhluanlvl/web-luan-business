@@ -1,0 +1,240 @@
+{
+  "slug": "tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong",
+  "duongDan": "ai-assistant-for-small-business",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Automation",
+  "title": "AI assistant for small business: which jobs to hand over, which to keep",
+  "excerpt": "A table of who does what, seven questions to ask before you hand a job over, and the usual ways an assistant goes wrong, each with a safeguard.",
+  "metaTitle": "AI assistant for small business: jobs it can take over",
+  "metaDescription": "An AI assistant suits repeat work with clear rules and fixable mistakes: messages, job logs, incoming payments. People set prices, sign invoices and send money.",
+  "date": "2026-12-28",
+  "image": "/anh/tu-dong-hoa-hoa-don-nhap-en.webp",
+  "imageAlt": "Sales invoice drafted by software, marked as a draft and not signed by the seller, next to a list of four steps where step three is waiting for a person. Redrawn and translated screen with made-up names",
+  "imageCaption": "The assistant has drafted the invoice and stopped until a person signs it. The four steps: the assistant drafts it from the books, the customer confirms the draft, the owner checks and signs, and only then does the assistant enter it in the books and tell the customer. This one is at step three. Redrawn and translated screen, the names and figures are made up.",
+  "readingTime": "6 min read",
+  "intro": [
+    "In a small business, start an AI assistant on work that repeats, follows clear rules and can be put right when it goes wrong. That covers taking messages, logging jobs, sending reminders, matching incoming payments and putting reports together. Leave setting the final price, signing invoices, sending money and talking to upset customers to a person.",
+    "We do this in our own shop, and the table below lists what is already running here."
+  ],
+  "tomTat": [
+    "Hand over messages, note-taking and reminders first. Matching payments and drafting invoices can wait until those run well.",
+    "When something can't be undone, the assistant only prepares a draft and a person presses the final button.",
+    "The software often fails silently, so you need a way to tell when it isn't running.",
+    "Run it alongside your old method, and put the notebook away only when the two agree."
+  ],
+  "sections": [
+    {
+      "heading": "What the assistant does and what people keep",
+      "paragraphs": [
+        "Everything under “Assistant” is done by software in our shop today. Zalo, in the first row, is Vietnam's most used messaging app. Click on a job to read the article about it."
+      ],
+      "table": {
+        "head": [
+          "Job",
+          "Assistant",
+          "Person"
+        ],
+        "rows": [
+          [
+            "[Customer messages on Zalo](/chatbot-zalo-ai-cho-cua-hang)",
+            "Reads the whole run of messages, asks for what is missing, logs it as a job",
+            "Agrees prices and discounts, deals with upset customers"
+          ],
+          [
+            "[Jobs for technicians](/giao-viec-tren-nhom-zalo)",
+            "Numbers them, sorts them by area, sends a reminder when nobody has taken one",
+            "Decides who goes, changes the schedule"
+          ],
+          [
+            "[Bank transfers](/doi-chieu-chuyen-khoan-cong-no)",
+            "Checks each payment against the list of unpaid bills, records the ones that match",
+            "Sorts out unclear payments, allows extra time to pay, checks each statement before it goes out"
+          ],
+          [
+            "[Purchase slips](/kho-bi-am)",
+            "Reads a photo of the slip, matches the item codes, adds up the total again",
+            "Looks at new codes and at slips that don't add up, approves the payment"
+          ],
+          [
+            "Invoices and [the books](/so-s1a-s2a-ho-kinh-doanh)",
+            "Collects the items from the books, prepares a draft",
+            "Decides who the invoice is made out to, signs and issues it"
+          ],
+          [
+            "[End-of-day report](/bao-cao-cuoi-ngay-cua-hang)",
+            "Puts payments received, money owed and unfinished jobs into one message",
+            "Answers the lines that need the owner's decision"
+          ],
+          [
+            "[Customers' photos and files](/file-zalo-het-han)",
+            "Copies them to our own storage as soon as they arrive",
+            "Chooses which version goes to print"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Seven questions to ask before handing a job over",
+      "paragraphs": [
+        "Go through the questions for one job at a time, not for the shop as a whole."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-bay-cau-hoi-en.webp",
+        "alt": "Checklist of seven questions. The first four are ticked. Three are still empty: who approves it, how you will know it has failed, and whether you can go back to doing it by hand",
+        "caption": "The job on this sheet has passed four questions and can't start until the other three are answered. The sheet shows the seven questions in this section, in the same order. Redrawn and translated screen, the names and figures are made up."
+      },
+      "steps": [
+        {
+          "title": "Does it come round every day or every week?",
+          "text": "If you only do it a few times a year, setting it up takes more work than doing it by hand."
+        },
+        {
+          "title": "Can you write the rules in a few lines?",
+          "text": "Try it on paper. If every line needs an “it depends”, the job isn't ready to hand over."
+        },
+        {
+          "title": "If it gets something wrong, can you put it right?",
+          "text": "A wrong line in the books can be corrected. A mistaken transfer or a wrongly signed invoice is hard to undo, so leave that button to a person."
+        },
+        {
+          "title": "Where is the information now, and who keeps it?",
+          "text": "If a customer has one name in Zalo and another in Excel, tidy everything into one list first."
+        },
+        {
+          "title": "Who approves it?",
+          "text": "Write down one name, and who takes over when that person is away. If the assistant passes a question up and nobody answers, the job just sits there."
+        },
+        {
+          "title": "How will you know when it has stopped working?",
+          "text": "Something has to alert you when the assistant goes quiet. Skip this question and you end up with exactly what the chart in the next section shows."
+        },
+        {
+          "title": "If you switch it off, can you go back to doing it by hand?",
+          "text": "Keep the old forms, and keep at least one person who remembers how it was done."
+        }
+      ],
+      "after": [
+        "If you get stuck on question one, two or four, don't hand the job over yet. If it is question three, let the assistant go no further than a draft. The last three need an answer before anything runs. And if you only get a few messages and a few slips a day, and can keep up by hand, you don't need an assistant yet."
+      ]
+    },
+    {
+      "heading": "What usually goes wrong, and how to prevent it",
+      "paragraphs": [
+        "The hardest failure to spot is when customers' messages stop reaching the assistant. It is still switched on and still sending, so everything looks normal. In the case shown in the chart, it was 13 days before anyone noticed.",
+        "When you set it up, don't test only the sending side. Send a real message and follow it from start to finish. Every day after that, compare the number of messages customers sent with the number the assistant received."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-bieu-do-mat-tin-en.webp",
+        "alt": "Chart with two lines. Messages sent by customers stay steady, while messages received by the assistant drop to zero for 13 days before coming back",
+        "caption": "The beige line is messages customers sent, the red line is messages the assistant received. The point where they part is where messages stopped getting through. Redrawn and translated screen, the names and figures are made up."
+      },
+      "table": {
+        "head": [
+          "What goes wrong",
+          "Why",
+          "Safeguard"
+        ],
+        "rows": [
+          [
+            "The internet drops and messages that arrive in the meantime are missed",
+            "The assistant doesn't receive them, and sometimes they can't be fetched afterwards",
+            "Log when the connection went down and when it came back, and have a person go through Zalo for that period"
+          ],
+          [
+            "The computer restarts and the assistant stays silent all morning",
+            "Nothing tells you that it hasn't started again",
+            "An alert when it has been quiet too long, and a catch-up on missed messages once it is running"
+          ],
+          [
+            "A sample photo from a customer is taken for a photocopier counter reading",
+            "No rule said where the assistant may take readings from",
+            "Take readings from one chat group only"
+          ],
+          [
+            "A report from another day is sent by mistake",
+            "Every day's file has the same name",
+            "Put the date in the file name, and read the first line before sending"
+          ],
+          [
+            "A quotation is recorded as a purchase slip",
+            "The assistant read the numbers without looking at what kind of paper it was",
+            "Check the type of document first, and record it only when the total adds up"
+          ]
+        ]
+      },
+      "after": [
+        "With most of these failures the software says nothing at all. So build the alarms at the same time as the assistant, and don't leave them for later."
+      ]
+    },
+    {
+      "heading": "A person signs off anything that can't be undone",
+      "paragraphs": [
+        "In our shop the assistant doesn't sign invoices or transfer money, and it doesn't print anything by itself. The invoice in the first picture goes through four steps. When it reaches the one where the owner checks and signs, it stops there and waits, however long that takes."
+      ],
+      "bullets": [
+        "A heart on the draft means the customer has seen it. Agreement has to be in words, such as “đúng rồi” (that's right).",
+        "Where the assistant would have to guess, it leaves a blank and asks. You see a blank straight away. A made-up number stays hidden until the end of the month.",
+        "The assistant may say “recorded” only after it has read the books again and found the line it just wrote."
+      ]
+    },
+    {
+      "heading": "How to set up the first job",
+      "steps": [
+        {
+          "title": "Take notes for a week",
+          "text": "Write down which jobs come up every day, who does them and where things get missed. Paper is enough."
+        },
+        {
+          "title": "Pick one note-taking or reminder job",
+          "text": "If this kind goes wrong, you correct one line and that's it. That makes it a good one to learn on."
+        },
+        {
+          "title": "Write the rules, including the exceptions",
+          "text": "For example, which customers may take goods now and pay later, and what to call a slip that has no number."
+        },
+        {
+          "title": "Run the old way and the new way side by side",
+          "text": "The assistant does the job, people carry on as before, and you compare the two in the evening. Where they differ, correct that rule."
+        },
+        {
+          "title": "Get through one month end before you drop the old way",
+          "text": "Only then have you seen it all: customers who pay for several purchases at once, pay short, exchange goods or ask for an invoice."
+        }
+      ],
+      "after": [
+        "Finish the first job before you move on to the next, and reuse the customer list and product list you have already tidied up. Don't build a separate bot for each job. With two bots answering the same customer, sooner or later they will contradict each other."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can it replace my staff?",
+      "answer": "No. Every job in the first table has a part that stays with a person, and someone has to read through what the assistant records."
+    },
+    {
+      "question": "Do I have to give up Excel and Zalo?",
+      "answer": "In our shop we didn't. The technicians use their Zalo group as before, and the assistant only reads it and adds its own records. For another business we would need to see what software is in use before we could say."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "That depends on the job and on the software you already use, so we don't give one figure for everyone. Message us on Zalo at 0966.228.133 and tell us which job takes up the most time. We'll look at it and tell you the cost for that job."
+    },
+    {
+      "question": "Can everything run on one computer in the shop?",
+      "answer": "For something only one person uses, yes. Anything the whole shop uses every day is better on a rented server, because when a desktop computer loses power everything stops."
+    },
+    {
+      "question": "Do you do factory automation, PLCs or robots?",
+      "answer": "No. We do [office and shop automation](/tu-dong-hoa-doanh-nghiep-hai-phong) anywhere in Hai Phong: messages, paperwork and record-keeping."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Office and shop automation in Hai Phong"
+  },
+  "lienQuan": [
+    "chatbot-zalo-ai-cho-cua-hang",
+    "giao-viec-tren-nhom-zalo",
+    "doi-chieu-chuyen-khoan-cong-no"
+  ]
+}

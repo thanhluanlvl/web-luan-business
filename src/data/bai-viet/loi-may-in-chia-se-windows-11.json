@@ -1,0 +1,275 @@
+{
+  "slug": "loi-may-in-chia-se-windows-11",
+  "linhVuc": "sua-may-in",
+  "category": "Máy in",
+  "title": "Lỗi máy in chia sẻ Windows 11: 0x0000011b, 0x00000709",
+  "excerpt": "Máy in dùng chung báo 0x0000011b, 0x00000709 sau khi Windows cập nhật. Xem năm chỗ trước, rồi cho máy in vào mạng hoặc cài driver tại chỗ.",
+  "metaTitle": "Lỗi máy in chia sẻ Windows 11 0x0000011b: xem gì trước",
+  "metaDescription": "Lỗi máy in chia sẻ Windows 11 thì đừng gỡ bản cập nhật. Xem máy cắm máy in có bật không, hai máy có thấy nhau không, rồi cài driver ngay tại máy cần in.",
+  "date": "2026-12-27",
+  "image": "/anh/so-do-loi-0x0000011b.webp",
+  "imageAlt": "Hộp thoại Connect to Printer của Windows báo Windows cannot connect to the printer, mã lỗi 0x0000011b",
+  "readingTime": "7 phút đọc",
+  "intro": [
+    "Lỗi máy in chia sẻ trên Windows 11 phần nhiều không nằm ở máy in: máy tính đang cắm dây vẫn in được, chỉ các máy khác báo lỗi. Đừng gỡ bản cập nhật, cũng đừng sửa registry theo mẹo trên mạng. Xem máy cắm máy in có đang bật không, hai máy có thấy nhau theo tên không, máy kia đang vào bằng tài khoản nào.",
+    "Trong bài, máy A là máy tính đang cắm dây máy in, máy B là máy tính in nhờ qua mạng."
+  ],
+  "tomTat": [
+    "In thử ngay trên máy tính đang cắm máy in. Máy đó cũng không in được thì chưa phải lỗi chia sẻ.",
+    "Cập nhật Windows ở cả hai máy rồi khởi động lại, trước khi chỉnh gì khác.",
+    "Bền nhất là cho máy in vào thẳng mạng. Máy in chỉ có USB thì cài driver ngay trên máy tính cần in.",
+    "Gỡ bản vá, sửa registry là hạ bảo vệ của Windows. Cần in gấp thì chép tệp sang máy đang cắm máy in."
+  ],
+  "sections": [
+    {
+      "heading": "Lỗi máy in chia sẻ: mã nào xem chỗ nào",
+      "paragraphs": [
+        "Phần \"Windows ghi\" là câu báo có sẵn của từng mã, dịch sang tiếng Việt."
+      ],
+      "table": {
+        "head": [
+          "Mã",
+          "Windows ghi",
+          "Xem chỗ nào trước"
+        ],
+        "rows": [
+          [
+            "0x0000011b",
+            "Không có câu giải thích",
+            "Cập nhật Windows ở cả hai máy"
+          ],
+          [
+            "0x00000709",
+            "Tên máy in không hợp lệ",
+            "Gõ đúng tên thật của máy A, đúng tên chia sẻ"
+          ],
+          [
+            "0x00000bc4",
+            "Không tìm thấy máy in nào",
+            "Máy A còn chia sẻ không, tường lửa trên máy A"
+          ],
+          [
+            "0x00000bcb",
+            "Không thấy driver, phải tải về",
+            "Cài driver trên máy B trước"
+          ],
+          [
+            "0x00000040",
+            "Tên mạng không còn",
+            "Máy A tắt, ngủ, hoặc hai máy khác mạng"
+          ],
+          [
+            "0x0000052e",
+            "Sai tên hoặc mật khẩu",
+            "Tài khoản máy B dùng để vào máy A"
+          ]
+        ]
+      },
+      "after": [
+        "Người dùng hay gắn mã 0x0000011b với lớp xác thực mà Windows bắt buộc cho máy in chia sẻ từ bản vá ngày 14/9/2021. Tài liệu của Microsoft có nói về lớp xác thực đó nhưng không nêu đích danh mã này."
+      ]
+    },
+    {
+      "heading": "Xem năm chỗ này trước khi sửa gì",
+      "steps": [
+        {
+          "title": "In thử tại máy A",
+          "text": "In một trang ngay trên máy A. Không ra thì sang bài [máy in không nhận lệnh in](/may-in-khong-nhan-lenh-in)."
+        },
+        {
+          "title": "Giữ máy A luôn thức",
+          "text": "Máy A tắt hoặc ngủ là máy B hết in. Chỉnh cho máy A không tự ngủ trong giờ làm."
+        },
+        {
+          "title": "Hai máy chung một mạng",
+          "text": "Cắm thêm bộ phát Wi-Fi mới là dễ tách thành hai mạng, máy này không thấy máy kia. Cho cả hai vào cùng một bộ phát rồi thử."
+        },
+        {
+          "title": "Cập nhật cả hai bên",
+          "text": "Vào \"Settings\" > \"Windows Update\" ở cả A và B, cài cho hết rồi khởi động lại hai máy. Microsoft ghi rõ máy B thiếu các bản vá từ tháng 1/2021 trở đi thì in qua máy A sẽ lỗi."
+        },
+        {
+          "title": "Mở máy A từ máy B",
+          "text": "Trên máy B bấm Windows + R, gõ `\\\\MAY-A` (thay bằng tên thật của máy A), Enter. Thấy máy in hiện ra là đường mạng và tài khoản đều ổn. Không mở được thì xem mục \"Máy B không mở được máy A\" ở dưới."
+        }
+      ],
+      "after": [
+        "Máy A vừa cài lại Windows hoặc đổi tên thì trên máy B phải gỡ máy in cũ bằng \"Remove\" rồi nối lại từ đầu."
+      ]
+    },
+    {
+      "heading": "Bền nhất: cho máy in vào thẳng mạng",
+      "paragraphs": [
+        "Máy in có cổng mạng hoặc Wi-Fi thì nối thẳng vào bộ phát. Mỗi máy tính cài driver một lần rồi in thẳng, không phải nhờ máy nào nên không vướng các mã lỗi chia sẻ ở trên."
+      ],
+      "image": {
+        "src": "/anh/so-do-in-qua-may-khac.webp",
+        "alt": "Sơ đồ hai cách dùng chung máy in: cắm USB vào máy A rồi chia sẻ cho máy B và C, và nối thẳng máy in vào bộ phát mạng",
+        "caption": "Trên: máy in cắm vào một máy tính rồi chia sẻ, máy đó tắt là cả phòng hết in. Dưới: máy in vào thẳng mạng, không phụ thuộc máy nào."
+      },
+      "after": [
+        "Kéo dây và đặt địa chỉ cố định cho máy in thuộc phần [mạng, Wi-Fi](/lap-camera-mang-wifi-an-duong). Canon LBP2900 và nhiều máy nhỏ chỉ có cổng USB thì làm theo mục dưới."
+      ]
+    },
+    {
+      "heading": "Máy in chỉ có USB: cài driver ngay trên máy B",
+      "paragraphs": [
+        "Máy B dùng driver cài trên chính nó, rồi gửi bản in tới tên chia sẻ của máy A. Làm vậy không phải gỡ bản vá hay sửa registry. Cách này hợp nhất với mã 0x00000bcb, gặp 0x0000011b hay 0x00000709 cũng nên thử. Tiệm đã nối được một máy Windows 11 in qua Canon LBP2900 của máy bên cạnh, cũng nhờ cài driver ngay trên máy đó."
+      ],
+      "steps": [
+        {
+          "title": "Đặt tên chia sẻ cho gọn",
+          "text": "Trên máy A mở \"Printer properties\" của máy in, thẻ \"Sharing\", tích \"Share this printer\". Ô \"Share name\" đặt ngắn, không dấu, không khoảng trắng, ví dụ `LBP2900`."
+        },
+        {
+          "title": "Tải driver về máy B",
+          "text": "Lấy ở trang hỗ trợ của hãng, đúng tên máy in, giải nén ra một thư mục."
+        },
+        {
+          "title": "Thêm máy in bằng tay",
+          "text": "Trên máy B vào \"Printers & scanners\", bấm \"Add device\", chờ hiện \"Add manually\" thì bấm, có máy ghi \"Add a new device manually\". Chọn dòng \"Add a local printer or network printer with manual settings\"."
+        },
+        {
+          "title": "Tạo cổng trỏ sang máy A",
+          "text": "Chọn \"Create a new port\", loại \"Local Port\", bấm \"Next\", gõ `\\\\MAY-A\\LBP2900`. Thay MAY-A bằng tên thật của máy A, thay LBP2900 bằng tên chia sẻ vừa đặt."
+        },
+        {
+          "title": "Chọn driver rồi in thử",
+          "text": "Chọn đúng hãng, đúng tên máy, hoặc bấm \"Have Disk\" trỏ tới thư mục vừa giải nén. Trang cuối bấm \"Print a test page\"."
+        }
+      ],
+      "after": [
+        "Máy B phải mở được `\\\\MAY-A` như ở phần trên thì cổng này mới chạy. Cài driver cần quyền quản trị trên máy B."
+      ]
+    },
+    {
+      "heading": "Máy B không mở được máy A",
+      "sub": [
+        {
+          "heading": "Windows hỏi tài khoản, hoặc không cho vào",
+          "paragraphs": [
+            "Windows 11 Pro từ bản 24H2 không nhận lối vào không cần tài khoản như trước. Câu báo có đoạn \"block unauthenticated guest access\" là đúng chỗ này.",
+            "Cách tiệm đã làm: trên máy A tạo một tài khoản thường chỉ để in, mật khẩu riêng và khó đoán, không có quyền quản trị. Trên máy B mở \"Credential Manager\" > \"Windows Credentials\" > \"Add a Windows credential\", điền tên máy A cùng tên và mật khẩu của tài khoản đó. Nối bằng tên máy, đừng nối bằng dãy số địa chỉ."
+          ]
+        },
+        {
+          "heading": "Hai máy trùng tên, hoặc chép từ cùng một máy",
+          "paragraphs": [
+            "Văn phòng cài nhiều máy từ một bản sao Windows hay có hai máy trùng tên. Vào \"Settings\" > \"System\" > \"About\", bấm \"Rename this PC\" ở một máy, khởi động lại rồi nối lại máy in.",
+            "Máy chép nguyên từ máy khác còn có thể trùng mã nhận dạng bên trong (SID). Từ bản cập nhật cuối tháng 8/2025, Windows 11 24H2 và 25H2 không cho hai máy như vậy đăng nhập vào nhau, gõ đúng mật khẩu vẫn báo sai. Ca này phải cài lại một máy cho đúng cách mới dứt, nên để thợ xem."
+          ]
+        },
+        {
+          "heading": "Tường lửa chặn",
+          "paragraphs": [
+            "Với máy in chia sẻ trên Windows 11, Microsoft ghi lỗi hay gặp nhất là tường lửa chặn đường giữa hai máy: cổng 135 và dải 49152 đến 65535. Trên máy A, đặt mạng của cơ quan là \"Private network\", rồi vào \"Advanced sharing settings\" bật \"File and printer sharing\" ở phần \"Private networks\". Windows tự mở các cổng máy in cần. Chỉ đặt vậy với mạng của cơ quan mình, Wi-Fi nơi công cộng thì để \"Public network\".",
+            "Thử từ máy B: mở PowerShell, chạy `Test-NetConnection MAY-A -Port 135` (thay MAY-A bằng tên thật của máy A), thấy \"TcpTestSucceeded : True\" là đã thông. Phần mềm diệt virus có tường lửa riêng thì xem cả nó. Đừng tắt hẳn tường lửa của Windows."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Mấy cách trên mạng hay chỉ mà nên tránh",
+      "paragraphs": [
+        "Có máy làm theo mấy cách này là in được ngay, nhưng cách nào cũng bỏ bớt một lớp bảo vệ của Windows. Tiệm không khuyên làm."
+      ],
+      "table": {
+        "head": [
+          "Cách",
+          "Mất gì"
+        ],
+        "rows": [
+          [
+            "Gỡ bản cập nhật Windows",
+            "Mất luôn các bản vá bảo mật cùng đợt, Windows tự cài lại là lỗi quay về"
+          ],
+          [
+            "Sửa registry để bỏ lớp xác thực của máy in chia sẻ",
+            "Mở lại lỗ hổng trong dịch vụ in mà bản vá 2021 đã bịt"
+          ],
+          [
+            "Cho người dùng thường tự cài driver máy in",
+            "Driver xấu cũng cài vào được mà không bị hỏi quyền quản trị"
+          ],
+          [
+            "Cho vào máy A không cần tài khoản",
+            "Máy lạ giả làm máy A được, dễ bị nghe lén, dính mã độc"
+          ]
+        ]
+      },
+      "after": [
+        "Máy nào từng bị sửa kiểu này thì nhờ thợ trả lại như cũ. Cần in gấp thì chép tệp sang máy A mà in."
+      ],
+      "note": "Đừng chạy \"tool fix chia sẻ máy in\", đừng tải tệp .reg từ trang lạ. Chúng đổi nhiều chỗ một lúc mà không nói đã đổi gì, sau này rất khó lần."
+    },
+    {
+      "heading": "Gửi gì để thợ sửa từ xa được",
+      "paragraphs": [
+        "Lỗi này phần nhiều xử lý từ xa được, miễn là máy A và máy B cùng đang bật. Nhắn Zalo 0966.228.133 kèm mấy thứ sau:"
+      ],
+      "bullets": [
+        "Ảnh chụp cả hộp báo lỗi, thấy rõ mã.",
+        "Hai máy chạy Windows nào: bấm Windows + R, gõ `winver`, chụp lại.",
+        "Tên máy in, cắm USB hay dây mạng.",
+        "Lần cuối còn in được là khi nào, sau đó có cập nhật, cài lại hay đổi bộ phát không."
+      ],
+      "after": [
+        "Lỗi nằm ở dây hay bộ phát thì phải có người tới. Tiệm nhận [sửa máy in tại An Dương](/sua-may-in-an-duong), An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Hôm qua in được, hôm nay báo lỗi là do đâu?",
+      "answer": "Hay gặp là một máy vừa tự cập nhật trong đêm mà máy kia thì chưa, hoặc máy tính cắm máy in đang ngủ. Cập nhật nốt máy còn lại, khởi động lại cả hai rồi thử."
+    },
+    {
+      "question": "Windows 10 chia sẻ máy in cho Windows 11 được không?",
+      "answer": "Được, khi hai máy cập nhật đủ và máy Windows 11 cài sẵn driver. Chọn được thì cắm máy in vào máy chạy Windows 11, vì Windows 10 đã hết hỗ trợ từ ngày 14/10/2025."
+    },
+    {
+      "question": "Canon LBP2900 chia sẻ cho máy Windows 11 được không?",
+      "answer": "Tiệm đã làm được trên một máy, cài driver ngay trên máy Windows 11 đó. Gói driver 64 bit của Canon mới ghi tới Windows 10, nên cài xong phải in thử rồi mới chắc."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-in-an-duong",
+    "label": "Trang sửa máy in tại An Dương"
+  },
+  "lienQuan": [
+    "may-in-khong-nhan-lenh-in",
+    "scan-ricoh-ve-may-tinh",
+    "may-in-bao-het-giay"
+  ],
+  "nguon": [
+    {
+      "ten": "Microsoft KB4599464, lớp xác thực của máy in chia sẻ",
+      "url": "https://support.microsoft.com/en-us/topic/managing-deployment-of-printer-rpc-binding-changes-for-cve-2021-1678-kb4599464-12a69652-30b9-3d61-d9f7-7201623a8b25"
+    },
+    {
+      "ten": "Microsoft, sửa lỗi kết nối máy in chia sẻ",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/printer/fix-shared-printer-connection-problems-in-windows"
+    },
+    {
+      "ten": "Microsoft, đường liên lạc khi in qua máy khác từ Windows 11 22H2",
+      "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/printing/windows-11-rpc-connection-updates-for-print"
+    },
+    {
+      "ten": "Microsoft KB5005652, quyền cài driver máy in",
+      "url": "https://support.microsoft.com/en-us/topic/kb5005652-manage-new-point-and-print-default-driver-installation-behavior-cve-2021-34481-873642bf-2634-49c5-a23b-6d8e9a302872"
+    },
+    {
+      "ten": "Microsoft, ký SMB và lối vào khách trên Windows 11 24H2",
+      "url": "https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing"
+    },
+    {
+      "ten": "Microsoft, lỗi đăng nhập giữa hai máy trùng SID",
+      "url": "https://support.microsoft.com/en-us/topic/kerberos-and-ntlm-authentication-failures-due-to-duplicate-sids-76f7394d-c460-4882-9ed1-d27e0960f949"
+    },
+    {
+      "ten": "Canon châu Á, driver 64 bit của LBP2900",
+      "url": "https://asia.canon/en/support/0100278201"
+    }
+  ],
+  "imageCaption": "Hộp báo lỗi khi nối tới máy in chia sẻ. Màn hình dựng lại."
+}

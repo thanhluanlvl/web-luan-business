@@ -1,0 +1,215 @@
+{
+  "slug": "doi-chieu-chuyen-khoan-cong-no",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Công nợ",
+  "title": "Theo dõi công nợ khách hàng: tiền chuyển khoản về là của ai",
+  "excerpt": "Khách không ghi nội dung, nhờ người nhà chuyển hộ, trả gộp mấy lần mua. Thứ tự dò và bảng sáu khoản mẫu để gạch nợ đúng người.",
+  "metaTitle": "Theo dõi công nợ khách hàng, đối chiếu tiền chuyển khoản",
+  "metaDescription": "Sổ ghi từng lần mua. Tiền về thì dò số tiền trước, tên người chuyển sau, rồi tới ngày. Có bảng mẫu cho khoản trả gộp, trả một phần, người khác chuyển hộ.",
+  "date": "2026-12-27",
+  "image": "/anh/tu-dong-hoa-cong-no.webp",
+  "imageAlt": "Bảng công nợ cuối tháng của năm khách, có khoản tiền về khớp, khoản trả một phần và một khoản chưa rõ, màn hình dựng lại với tên giả",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Theo dõi công nợ khách hàng cho khỏi sót thì sổ phải ghi từng lần mua, đừng ghi một con số tổng. Tiền chuyển khoản về thì dò số tiền trước, tên người chuyển sau, rồi tới ngày. Trùng cả số tiền lẫn người mới gạch nợ. Mỗi ngày vài khoản thì một tệp Excel là đủ."
+  ],
+  "tomTat": [
+    "Không khoản nợ nào đúng số thì cộng thử mấy khoản của cùng một người, vì có khách trả gộp.",
+    "Hỏi khách ngày và số tiền họ đã chuyển. Đừng đọc số của mình ra trước.",
+    "Chưa rõ của ai thì để riêng, giữ nguyên nợ của mọi người cho tới khi hỏi ra.",
+    "Thấy tiền trong tài khoản mới gạch nợ. Ảnh biên lai chỉ giúp tìm cho mau."
+  ],
+  "sections": [
+    {
+      "heading": "Sổ theo dõi công nợ khách hàng cần mấy cột",
+      "paragraphs": [
+        "Bảy cột là đủ: ngày, khách, mua gì, số tiền, đã trả, còn lại, hẹn trả. Mỗi lần mua một dòng, vì có người trả từng lần, có người trả gộp. Sổ chỉ ghi tổng nợ thì tiền về không biết gạch vào đâu.",
+        "Xếp đúng thứ tự đó từ cột A tới cột G thì “còn lại” nằm ở cột F. Ô F2 gõ `=D2-E2` rồi kéo xuống. Muốn biết cô Nga đang nợ bao nhiêu, gõ vào một ô trống bên phải bảng `=SUMIFS(F:F;B:B;\"Cô Nga\")`. Excel báo lỗi thì đổi dấu chấm phẩy thành dấu phẩy.",
+        "Nợ cũ chép từ sổ giấy sang thì nhắn khách xác nhận con số trước rồi mới ghi."
+      ]
+    },
+    {
+      "heading": "Lấy sao kê ra Excel, thêm hai cột",
+      "paragraphs": [
+        "Vào trang ngân hàng trên máy tính, gõ thẳng địa chỉ chứ đừng bấm liên kết người khác gửi. Mở lịch sử giao dịch, chọn khoảng ngày rồi tìm nút xuất Excel, mỗi ngân hàng đặt tên một kiểu. Nơi nào chỉ cho tải PDF thì chép tay các dòng tiền vào.",
+        "Thêm hai cột trống: “Của ai” và “Trả khoản nào”. Dò tới đâu điền tới đó, hôm sau làm tiếp từ dòng còn trống."
+      ],
+      "note": "Nhờ người khác dò thì gửi họ tệp này cùng sổ nợ là đủ việc, không cần đưa mật khẩu ngân hàng. Tháng 6/2026 đã có ngân hàng cảnh báo chuyện người lạ lấy cớ cài, nâng cấp loa báo tiền để dụ cài ứng dụng lạ, xin mật khẩu và mã OTP."
+    },
+    {
+      "heading": "Đối chiếu sao kê với sổ nợ theo thứ tự này",
+      "steps": [
+        {
+          "title": "Tìm số tiền",
+          "text": "Mở sổ nợ, bấm Ctrl + F, gõ đúng số vừa về. Trong Excel thì gõ số liền, không dấu chấm: 1850000. Lệnh tìm này bỏ qua cột “còn lại” vì đó là công thức, nên khách đã trả một phần thì nhìn thẳng cột đó."
+        },
+        {
+          "title": "So người chuyển",
+          "text": "So tên trên sao kê với tên khách, rồi với người hay chuyển hộ: vợ chồng, kế toán, nhân viên. Trùng cả số tiền lẫn người thì gạch nợ: điền số vừa về vào cột “đã trả”, giữ nguyên dòng đó."
+        },
+        {
+          "title": "So ngày",
+          "text": "Tiền trả nợ phải về sau ngày mua. Một khách có hai khoản bằng nhau thì gạch khoản cũ trước."
+        },
+        {
+          "title": "Cộng thử",
+          "text": "Không khoản nào đúng số thì cộng hai, ba khoản đang nợ của cùng một khách. Vẫn không ra thì xem có phải trả một phần."
+        },
+        {
+          "title": "Để riêng khoản chưa rõ",
+          "text": "Ghi “chưa rõ” vào cột “Của ai” rồi hỏi khách. Gán nhầm thì người đã trả bị nhắc, người chưa trả lại được xóa nợ."
+        }
+      ],
+      "after": [
+        "Lúc hỏi, nhắn: “Anh cho em xin ngày và số tiền anh đã chuyển, em tìm trong sao kê ạ.” Để khách nói số trước. Mình đọc số ra trước thì người đang bận dễ gật cho xong."
+      ]
+    },
+    {
+      "heading": "Sáu khoản tiền về và cách ghi từng khoản",
+      "paragraphs": [
+        "Tất cả là số ví dụ, phần lớn dùng lại tên trong bảng ở đầu bài."
+      ],
+      "table": {
+        "head": [
+          "Tiền về",
+          "Kiểu",
+          "Dò ra thế nào",
+          "Ghi sổ"
+        ],
+        "rows": [
+          [
+            "4.200.000đ",
+            "Không ghi nội dung",
+            "Người chuyển là chị Lan, sổ có đúng một khoản 4.200.000đ của chị",
+            "Gạch nợ"
+          ],
+          [
+            "950.000đ",
+            "Người nhà chuyển hộ",
+            "Tên này không phải khách, nhưng sổ có ghi là chồng chị Hạnh. Chị đang nợ đúng số đó",
+            "Gạch nợ cho chị Hạnh"
+          ],
+          [
+            "3.000.000đ",
+            "Trả một phần",
+            "Cô Nga chuyển, sổ đang nợ 6.400.000đ",
+            "Đã trả 3.000.000đ, còn 3.400.000đ"
+          ],
+          [
+            "1.760.000đ",
+            "Gộp hai lần mua",
+            "Thầy Hải chuyển. Thầy còn hai khoản 640.000đ và 1.120.000đ, cộng lại vừa đủ",
+            "Gạch cả hai khoản"
+          ],
+          [
+            "2.000.000đ",
+            "Hai khách cùng số tiền",
+            "Trong 2.700.000đ anh Nam nợ có một khoản 2.000.000đ, một khách khác cũng nợ đúng số đó. Nội dung để trống",
+            "“Chưa rõ”, hỏi cả hai"
+          ],
+          [
+            "500.000đ",
+            "Không phải tiền hàng",
+            "Người nhà gửi, hoặc mình tự chuyển giữa hai tài khoản",
+            "Để riêng, không vào sổ nợ"
+          ]
+        ]
+      },
+      "after": [
+        "Năm khoản đã rõ, một khoản chờ hỏi. Trong lúc chờ thì khoan gửi bảng nợ cho anh Nam, vì có thể chính anh vừa trả. Bảng ở đầu bài ghi “Tạm giữ” là vì vậy.",
+        "Một kế toán trả tiền cho hai đơn vị thì tên người chuyển y hệt nhau. Lúc đó nhìn số tiền và nội dung, trừ đúng nợ của từng nơi.",
+        "Dòng không phải tiền hàng cứ giữ lại trong tệp. Tới lúc [cộng doanh thu cả năm để thông báo với cơ quan thuế](/thong-bao-doanh-thu-ho-kinh-doanh-2026) sẽ đỡ cộng nhầm."
+      ]
+    },
+    {
+      "heading": "Gửi mã QR có sẵn số tiền để lần sau khỏi đoán",
+      "paragraphs": [
+        "Dặn khách ghi nội dung thì ít người nhớ. Gửi bảng nợ kèm một mã QR đã điền sẵn số tiền và nội dung thì khách quét là xong. Nhiều ứng dụng ngân hàng cho tạo mã này trong phần nhận tiền."
+      ],
+      "bullets": [
+        "Nội dung viết ngắn, không dấu, có tên khách và tháng, ví dụ `HANH T12`.",
+        "Mỗi bảng nợ một mã mới. Mã tháng trước còn mang số tiền tháng trước.",
+        "Gặp người chuyển hộ lần đầu thì ghi tên họ vào một cột riêng. Ghi chung vào ô tên khách thì công thức cộng nợ ở trên không nhận ra khách nữa.",
+        "Công ty, cơ quan thì hỏi trước tên tài khoản sẽ chuyển, vì thường không phải tên người vẫn nhắn tin với mình."
+      ]
+    },
+    {
+      "heading": "Ảnh biên lai chưa phải tiền đã về",
+      "paragraphs": [
+        "Ảnh “chuyển khoản thành công” làm giả được, nhìn rất khó phân biệt. Mở ứng dụng ngân hàng của chính mình, thấy đúng khoản đó trong lịch sử giao dịch thì mới gạch nợ, mới giao hàng.",
+        "Nhưng đừng vội bảo khách là chưa trả. Tiền có khi nằm trong một khoản gộp hoặc đứng tên người khác. Nói “em kiểm tra lại rồi báo anh” là đủ."
+      ],
+      "note": "Người lạ báo chuyển nhầm rồi xin hoàn vào một tài khoản khác thì đừng chuyển. Gọi tổng đài ngân hàng nhờ tra soát."
+    },
+    {
+      "heading": "Ở tiệm, máy dò trước, người gỡ khoản khó",
+      "paragraphs": [
+        "Có tiền vào tài khoản thì máy lấy số tiền và nội dung, rồi tìm khách hoặc tờ hóa đơn khớp. Khớp thì ghi khoản thu, báo một dòng vào nhóm nội bộ, và việc nhắc nợ của khách đó đóng luôn.",
+        "Không khớp thì máy để riêng rồi gọi người. Khách trả gộp mấy tờ hóa đơn thì dò từng tờ không ra, nên máy không được trả lời khách là tiền chưa về."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-bao-cao-ngay.webp",
+        "alt": "Tin báo cáo cuối ngày trên điện thoại, dòng đầu ghi 6 khoản tiền về, khớp 5, chờ xem 1",
+        "caption": "Dòng đầu: 6 khoản về, khớp 5, một khoản chờ người xem. Màn hình dựng lại, tên và số liệu là giả."
+      },
+      "after": [
+        "Khoản còn chờ nằm trong [báo cáo cuối ngày](/bao-cao-cuoi-ngay-cua-hang) để chủ gỡ. Cuối tháng máy gom bảng nợ từng khách, chủ xem, gạch người chưa nên gửi rồi mới gửi. Câu chữ để nhắn thì xem bài [mẫu tin nhắn nhắc nợ](/mau-tin-nhan-nhac-no).",
+        "Muốn giao việc này cho máy thì phải có sẵn danh sách khách, mỗi khách một mã. Số nợ đầu kỳ cũng phải được hai bên thống nhất trước. Những việc khác giao được có ở trang [tự động hóa công việc văn phòng, cửa hàng](/tu-dong-hoa-doanh-nghiep-hai-phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Có loa báo chuyển khoản rồi thì cần đối chiếu nữa không?",
+      "answer": "Vẫn cần nếu có bán chịu. Loa đọc số tiền vừa vào, không nói tiền đó trả cho khoản nợ nào."
+    },
+    {
+      "question": "Người khác chuyển hộ thì ghi tên ai?",
+      "answer": "Gạch nợ cho người mua. Tên người chuyển ghi vào cột riêng trong sổ, lần sau gặp lại là biết của ai."
+    },
+    {
+      "question": "Khách chuyển thừa thì xử lý sao?",
+      "answer": "Ghi phần thừa là tiền khách gửi trước và nhắn cho khách biết. Khách muốn trừ vào lần sau hay nhận lại đều được. Nhận lại thì chuyển về đúng tài khoản đã gửi tiền tới."
+    },
+    {
+      "question": "Mấy ngày nên dò một lần?",
+      "answer": "Có bán chịu thì nên dò mỗi tối, lúc khách và mình còn nhớ. Dồn tới cuối tháng thì hỏi lại khách cũng khó nhớ khoản nào của lần nào."
+    },
+    {
+      "question": "Khách nói đã chuyển mà tìm trong sao kê không thấy?",
+      "answer": "Xin ngày và số tiền, tìm quanh ngày đó, xem cả những khoản lớn hơn. Vẫn không thấy thì nhờ khách gửi biên lai có mã giao dịch rồi hỏi ngân hàng."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Trang tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng"
+  },
+  "lienQuan": [
+    "mau-tin-nhan-nhac-no",
+    "bao-cao-cuoi-ngay-cua-hang",
+    "thong-bao-doanh-thu-ho-kinh-doanh-2026"
+  ],
+  "nguon": [
+    {
+      "ten": "Cảnh báo 5 hình thức lừa đảo trực tuyến, có mục biên lai chuyển tiền giả (Hiệp hội Ngân hàng Việt Nam)",
+      "url": "https://vnba.org.vn/vi/canh-bao-5-hinh-thuc-lua-dao-truc-tuyen-tai-viet-nam-12435.htm"
+    },
+    {
+      "ten": "Ngân hàng cảnh báo lừa đảo qua loa thông báo chuyển tiền và cách phòng tránh (VietnamPlus, 30/6/2026)",
+      "url": "https://www.vietnamplus.vn/ngan-hang-canh-bao-thu-doan-lua-dao-qua-loa-thong-bao-chuyen-tien-post1121387.vnp"
+    },
+    {
+      "ten": "Công an Hà Nội cảnh báo chiêu lừa chuyển tiền nhầm rồi yêu cầu hoàn vào tài khoản khác (Báo Pháp luật Việt Nam, 30/11/2026)",
+      "url": "https://doanhnhan.baophapluat.vn/cong-an-ha-noi-canh-bao-chieu-lua-chuyen-tien-nham-roi-yeu-cau-hoan-vao-tai-khoan-khac.html"
+    },
+    {
+      "ten": "Cách tạo mã QR tài khoản ngân hàng, có loại điền sẵn số tiền và nội dung (VPBank)",
+      "url": "https://www.vpbank.com.vn/bi-kip-va-chia-se/retail-story-and-tips/account/tao-ma-qr-tai-khoan-ngan-hang"
+    },
+    {
+      "ten": "Hàm SUMIFS (Microsoft)",
+      "url": "https://support.microsoft.com/vi-vn/excel/functions/sumifs-function"
+    }
+  ],
+  "imageCaption": "Màn hình dựng lại, tên và số liệu là giả."
+}

@@ -1,10 +1,12 @@
 import { useState, useEffect } from 'react';
-import DownloadManager from '../components/DownloadManager';
+import { useSeo } from '../lib/seo';
 import './Admin.css';
 
 const API_BASE = import.meta.env.DEV ? 'http://localhost:3001' : '';
 
 const Admin = () => {
+  useSeo({ title: 'Quản lý nội dung | Nguyễn Thành Luân', description: 'Trang quản lý dành cho tiệm.', path: '/admin', noindex: true });
+
   const [isLoggedIn, setIsLoggedIn] = useState(() => Boolean(localStorage.getItem('admin_token')));
   const [password, setPassword] = useState('');
   const [projects, setProjects] = useState([]);
@@ -140,7 +142,7 @@ const Admin = () => {
       <div className="admin-wrapper section bg-light" style={{minHeight: '80vh', display: 'flex', alignItems: 'center'}}>
         <div className="container" style={{maxWidth: '400px'}}>
           <div className="admin-card animate-fade-in">
-            <h2 className="admin-title">Đăng Nhập Quản Trị</h2>
+            <h2 className="admin-title">Đăng nhập quản lý</h2>
             {error && <div className="alert-error" style={{color: 'red', marginBottom: '1rem'}}>{error}</div>}
             <form onSubmit={handleLogin} className="admin-form">
               <div className="form-group">
@@ -165,14 +167,13 @@ const Admin = () => {
     <div className="admin-wrapper section bg-light">
       <div className="container">
         <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '2rem'}}>
-          <h2 className="admin-title" style={{margin: 0}}>Quản lý Nội Dung</h2>
+          <h2 className="admin-title" style={{margin: 0}}>Quản lý nội dung</h2>
           <button onClick={handleLogout} className="btn-outline" style={{padding: '0.5rem 1rem'}}>Đăng xuất</button>
         </div>
 
-        <DownloadManager
-          token={localStorage.getItem('admin_token')}
-          onUnauthorized={handleLogout}
-        />
+        <p className="admin-card" style={{ marginBottom: '2rem' }}>
+          Danh sách phần mềm ở trang Download nằm trong tệp src/pages/DownloadsPage.jsx, mục PHAN_MEM. Thêm bộ cài thì thêm một mục ở đó rồi đưa web lên.
+        </p>
 
         <div className="admin-card animate-fade-in" style={{marginBottom: '2rem'}}>
           <h3 style={{marginBottom: '1rem'}}>{isEditing ? 'Sửa dự án' : 'Thêm dự án mới'}</h3>

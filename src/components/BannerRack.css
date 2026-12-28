@@ -1,0 +1,154 @@
+/* Thanh ray vàng chạy hết mép phải màn hình, bốn tấm phướn treo bên dưới */
+.rack {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(8px, 1.25vw, 18px);
+  padding-top: 26px;
+}
+
+.rack::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: calc(var(--gutter) * -0.5);
+  width: 100vw;
+  height: 4px;
+  background: var(--rail);
+}
+
+.rack-slot { position: relative; }
+
+/* Hai dây treo từ thanh ray xuống khoen */
+.rack-slot::before {
+  content: '';
+  position: absolute;
+  top: -24px;
+  left: 14%;
+  right: 14%;
+  height: 30px;
+  border-inline: 1px solid rgba(236, 214, 162, 0.7);
+}
+
+.phuon {
+  position: relative;
+  display: block;
+  height: clamp(420px, 66vh, 610px);
+  overflow: hidden;
+  background: var(--lacquer-800);
+  box-shadow: 0 34px 50px -30px rgba(0, 0, 0, 0.9);
+  animation: buong-phuon 0.95s cubic-bezier(0.22, 0.75, 0.2, 1) both;
+  animation-delay: calc(var(--i) * 120ms);
+}
+
+/* Bốn tấm dài ngắn khác nhau như hàng phướn treo thật */
+.rack-slot:nth-child(1) .phuon { height: clamp(388px, 60.5vh, 556px); }
+.rack-slot:nth-child(2) .phuon { height: clamp(364px, 56vh, 516px); }
+.rack-slot:nth-child(4) .phuon { height: clamp(376px, 58vh, 536px); }
+
+.phuon picture { display: contents; }
+
+.phuon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 0.75, 0.2, 1);
+}
+
+/* Khoen ở hai góc trên */
+.phuon::before {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  top: 5px;
+  left: calc(14% - 6px);
+  right: calc(14% - 6px);
+  height: 12px;
+  background:
+    radial-gradient(circle at center, var(--lacquer-950) 0 2.4px, #d9b567 2.9px 5px, transparent 5.6px) left center / 12px 12px no-repeat,
+    radial-gradient(circle at center, var(--lacquer-950) 0 2.4px, #d9b567 2.9px 5px, transparent 5.6px) right center / 12px 12px no-repeat;
+}
+
+/* Thanh nẹp đáy */
+.phuon::after {
+  content: '';
+  position: absolute;
+  z-index: 3;
+  inset: auto 0 0;
+  height: 7px;
+  background: var(--rail);
+}
+
+.phuon-label {
+  position: absolute;
+  z-index: 2;
+  inset: auto 0 7px;
+  display: grid;
+  gap: 0.35rem;
+  padding: 5.5rem clamp(10px, 1.15vw, 16px) clamp(14px, 1.6vw, 22px);
+  background: linear-gradient(to top, rgba(20, 10, 4, 0.94) 22%, rgba(20, 10, 4, 0.62) 58%, transparent);
+  color: #fff;
+}
+
+.phuon-name {
+  font-family: var(--font-display);
+  font-size: clamp(1.08rem, 0.72rem + 0.5vw, 1.16rem);
+  line-height: 1.18;
+  text-wrap: balance;
+}
+
+.phuon-place {
+  color: var(--gold-soft);
+  font-size: clamp(0.9rem, 0.72rem + 0.28vw, 0.95rem);
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+/* Trình duyệt mới: cao theo chính bề rộng tấm, để tên mảng không đè lên khung chat vẽ trong ảnh thứ tư */
+@supports (width: 1cqi) {
+  .rack-slot { container-type: inline-size; }
+  .rack-slot:nth-child(4) .phuon { height: max(clamp(376px, 58vh, 536px), calc(200cqi + 92px)); }
+}
+
+@media (hover: hover) {
+  .phuon:hover img { transform: scale(1.045); }
+  .phuon:hover .phuon-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; text-decoration-color: var(--gold); }
+}
+
+@keyframes buong-phuon {
+  from { clip-path: inset(0 0 100% 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+/* Máy tính bảng: hàng phướn nằm dưới phần chữ, thanh ray chạy hết bề ngang màn hình */
+@media (max-width: 1180px) {
+  .rack::before { left: calc(var(--gutter) * -1); }
+  .phuon { height: calc(48vw + 104px); }
+  .rack-slot:nth-child(1) .phuon { height: calc(45vw + 98px); }
+  .rack-slot:nth-child(2) .phuon { height: calc(41.5vw + 90px); }
+  .rack-slot:nth-child(4) .phuon { height: calc(43.3vw + 94px); }
+}
+
+/* Điện thoại: hai hàng, mỗi hàng hai tấm trên một thanh ray riêng */
+@media (max-width: 640px) {
+  .rack { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 50px 14px; }
+  .rack::before { display: none; }
+  .rack-slot:nth-child(odd)::after {
+    content: '';
+    position: absolute;
+    top: -26px;
+    left: calc(var(--gutter) * -1);
+    width: 100vw;
+    height: 4px;
+    background: var(--rail);
+  }
+  .phuon, .rack-slot:nth-child(n) .phuon { height: 60vw; }
+  .rack-slot:nth-child(2) .phuon, .rack-slot:nth-child(3) .phuon { height: 55vw; }
+  .phuon-label { padding-top: 3.5rem; }
+  .phuon-name { font-size: 1.22rem; }
+  .phuon-place { font-size: 0.875rem; }
+}
+
+@media (max-width: 360px) {
+  .phuon-name { font-size: 1.08rem; }
+}

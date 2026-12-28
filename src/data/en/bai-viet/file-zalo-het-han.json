@@ -1,0 +1,190 @@
+{
+  "slug": "file-zalo-het-han",
+  "duongDan": "expired-zalo-files",
+  "linhVuc": "tu-dong-hoa",
+  "category": "Zalo",
+  "title": "Expired Zalo files: where to look first, when to ask for them again",
+  "excerpt": "Once Zalo's server has dropped a file, clicking download again changes nothing. Whether you can still find it depends on the computers and phones that downloaded it.",
+  "metaTitle": "Expired Zalo files: where to find them and how to keep them",
+  "metaDescription": "An expired Zalo file is gone from Zalo's server. Look on each computer and phone that opened it. If it isn't there, ask the sender. With auto-download steps.",
+  "date": "2026-12-28",
+  "image": "/anh/man-tep-zalo-het-han-en.webp",
+  "imageAlt": "Redrawn chat: the file Ho so nang luc.pdf is marked “File không tồn tại”, a photo is marked “Ảnh không tồn tại”, and the reply asks for the file to be sent again",
+  "imageCaption": "“File không tồn tại” means the file does not exist, and “Ảnh không tồn tại” says the same of a photo. Both lines are worded as in the December 2026 version of Zalo for computers. Redrawn screen, the name is made up.",
+  "readingTime": "6 min read",
+  "intro": [
+    "When a file on Zalo, Vietnam's most used messaging app, has expired, Zalo's server no longer holds a copy. Clicking download again usually gets you nowhere. That leaves two hopes: a computer or phone that downloaded the file at some point, or a sender who still has the original.",
+    "Search in the order given below before you ask for it again. No method is certain to bring it back, and any tool that promises to recover it is best avoided."
+  ],
+  "tomTat": [
+    "Start with the computer, in the `Zalo Received Files` folder inside Documents.",
+    "Then try your phone, and any other computer where you have logged in to that Zalo account.",
+    "If you'll need a file for a long time, download it the day you get it. Don't leave it in the chat.",
+    "Buying zCloud, Zalo's paid storage, won't bring back a file that was lost before you bought it."
+  ],
+  "sections": [
+    {
+      "heading": "How to tell whether a Zalo file has expired",
+      "paragraphs": [
+        "In the December 2026 version of Zalo for computers, on a free account, every file in a chat has a small line of text that shows its status."
+      ],
+      "table": {
+        "head": [
+          "Zalo says",
+          "What it means",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "“Tải về để xem lâu dài” (Download for long-term viewing)",
+            "The server still has it, but this computer doesn't",
+            "Download it now"
+          ],
+          [
+            "“Đã có trên máy” (Already on this computer)",
+            "The file is on this computer",
+            "If you'll need it for a long time, copy it to your own storage"
+          ],
+          [
+            "“Chưa có trên Cloud” (Not yet in the Cloud)",
+            "It was sent to “Cloud của tôi” (My Cloud, a chat with yourself for storing things) but not saved, because it is over 100 MB or the space is full",
+            "Download it now. It expires in about a week"
+          ],
+          [
+            "“File không tồn tại” (File does not exist)",
+            "This computer doesn't have it, and the server doesn't either",
+            "Search in the order given in the next section"
+          ]
+        ]
+      },
+      "after": [
+        "Point the mouse at an expired file and this line appears: “File không có trên máy này và không còn trên máy chủ Zalo để tải về” (The file is not on this computer and is no longer on Zalo's server to download). It speaks only for the computer you are sitting at, so the others are still worth searching. Photos and videos say “Ảnh không tồn tại” (Photo does not exist) and “Video không tồn tại” (Video does not exist).",
+        "Older versions of Zalo and the phone app may word it differently."
+      ]
+    },
+    {
+      "heading": "Where to look for an expired Zalo file, in order",
+      "steps": [
+        {
+          "title": "The Zalo folder on your computer",
+          "text": "Open Documents and go into `Zalo Received Files`. If it isn't there, open Zalo and go to “Cài đặt” (Settings), “Tin nhắn” (Messages). Click the path on the line “File được lưu tại thư mục:” (Files are saved in the folder)."
+        },
+        {
+          "title": "Search by name and file type",
+          "text": "Type part of the file name into that folder's search box, then do the same in Downloads. If you've forgotten the name, type `*.pdf` or `*.xlsx` and sort by date."
+        },
+        {
+          "title": "Your phone",
+          "text": "Open the same chat on your phone and tap the file. Zalo itself advises the sender to try looking on a phone or another computer."
+        },
+        {
+          "title": "Other computers you have logged in on",
+          "text": "Think of the one at work, the one at home and the old one in the cupboard. A downloaded file stays in the folder on that one computer and doesn't follow your account."
+        },
+        {
+          "title": "People in the group, and your inbox",
+          "text": "If the file was sent in a group, ask who has downloaded it. Work files are often sent by email as well, so try there too."
+        },
+        {
+          "title": "Ask for it again",
+          "text": "Give the name of the file and the date it was sent. In Vietnamese: “Anh ơi, tệp hồ sơ năng lực anh gửi hôm 3/9 em mở không được nữa. Anh gửi lại giúp em, em tải về luôn ạ.” (I can't open the company profile you sent on 3 September any more. Could you send it again? I'll download it straight away.) “Anh” is for a man. To a woman, write “chị”."
+        }
+      ],
+      "note": "Don't download unknown tools that promise to recover Zalo files. If anyone asks for your Zalo login code so that they can “get your data back”, don't give it to them either."
+    },
+    {
+      "heading": "Why Zalo doesn't keep files for ever",
+      "paragraphs": [
+        "The app itself says that a file is “on Zalo's server only for a while” (chỉ ở trên máy chủ Zalo một thời gian), for information security reasons. We haven't found anywhere that says how many days. Only for files over 300 MB does it state plainly that they are “stored for a short time only” (chỉ được lưu ngắn hạn).",
+        "“Cloud của tôi” keeps files longer, but it has limits. Only files under 100 MB are saved, and once the space is full nothing more goes in. The news site VnExpress reported on 21 August 2024 that the free space had been cut from 1 GB to 500 MB.",
+        "Files also tend to go missing when you change phones. VTC News reported on 18 November 2026 that the free backup carries over only text messages. Photos have to go through Google Drive, and videos, attached files and voice messages are left behind."
+      ]
+    },
+    {
+      "heading": "Make the computer download Zalo files automatically",
+      "steps": [
+        {
+          "title": "Turn on automatic download",
+          "text": "Open Zalo on the computer and go to “Cài đặt”, “Tin nhắn”. Under “Cài đặt khác” (Other settings), turn on “Tự động tải trước Ảnh/File/Video/Tin nhắn thoại dưới 30MB” (Automatically download photos, files, videos and voice messages under 30 MB in advance)."
+        },
+        {
+          "title": "Change where files are saved",
+          "text": "Still under “Tin nhắn”, on the line “File được lưu tại thư mục:”, click “Thay đổi” (Change) and choose a folder on drive D if the computer has one. In Documents the files sit on drive C, where [reinstalling Windows can easily wipe them](/cai-lai-win-co-mat-du-lieu-khong). Files you downloaded before the change stay in the old folder, so copy them across yourself if you need them."
+        },
+        {
+          "title": "Download large files by hand",
+          "text": "Files over 30 MB don't download by themselves. Click download as soon as you get one."
+        }
+      ],
+      "after": [
+        "Automatic download works only while Zalo is open on the computer. When you get back after a few days away, go through the files that came in while you were gone."
+      ],
+      "note": "Take care when you clear space under “Cài đặt”, “Quản lý dữ liệu” (Manage data), “Tin nhắn media” (Media messages). Clearing there deletes the conversation's photos, videos and files from the computer and leaves only the text messages. Copy anything you need to a separate folder first."
+    },
+    {
+      "heading": "Sort incoming files by customer, then by job",
+      "paragraphs": [
+        "Zalo's folder has everything in one heap, and after a few months you can't find a thing. Copy any file you need for work to your own storage the same day."
+      ],
+      "image": {
+        "src": "/anh/tu-dong-hoa-kho-tep-en.webp",
+        "alt": "File store with a folder tree by customer name and a folder for each job inside. A search for a shop-opening banner 4 metres wide has found four files",
+        "caption": "Files sorted by customer, then by job. Type the name of the job, here “opening banner”, and they come up. Redrawn and translated screen, the names and figures are made up."
+      },
+      "bullets": [
+        "Give each customer a folder and each job a subfolder, with the month at the start of the name: `2027-01 Bat khai truong` (a shop-opening banner, January 2027).",
+        "Keep the customer's original file apart and never save over it. For your own edited versions, add `sua 1`, `sua 2` to the name (“sửa” means edited).",
+        "Customers often send two files with the same name. Add the date to the name before you copy, or the later file overwrites the earlier one.",
+        "Keep everything in at least two places: the computer, and an external drive or your company's online storage."
+      ],
+      "after": [
+        "If a photo is for printing, ask the customer to send it as a file, because photos sent the normal way in a chat are often compressed. [Our guide to banner artwork files](/gui-file-in-bat-khong-vo-hinh) shows how."
+      ]
+    },
+    {
+      "heading": "In our shop, software copies files and people name jobs",
+      "paragraphs": [
+        "When a customer sends a sample photo or a print file, the software copies it to our own storage, so that we don't have to ask again later. A person gives the job a name that is easy to search for and decides how long the files are kept.",
+        "The likeliest thing to go wrong is a copy that fails without any warning. So after each copy the software has to check that the file really is in our storage, and tell a person at once if it isn't.",
+        "If you would like a file store like this for your office, see our page on [office and shop automation](/tu-dong-hoa-doanh-nghiep-hai-phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long before a Zalo file expires?",
+      "answer": "Zalo gives no number of days for ordinary files. We often see files that can't be downloaded any more after a few weeks, so download them the day you get them."
+    },
+    {
+      "question": "Will buying zCloud bring back my old files?",
+      "answer": "Not the ones that were lost before you bought it. Zalo has a separate message for this case, saying that the file was already gone before you started using zCloud."
+    },
+    {
+      "question": "Are files sent in a group kept longer?",
+      "answer": "We haven't seen Zalo give a separate limit for groups. What helps is that a group has many people, and one of them may well have downloaded it."
+    },
+    {
+      "question": "Is it better to send files through Google Drive?",
+      "answer": "It suits documents that are used for months, because the file stays there until its owner deletes it. Remember to give the recipient permission to view it before you send the link."
+    }
+  ],
+  "serviceLink": {
+    "to": "/tu-dong-hoa-doanh-nghiep-hai-phong",
+    "label": "Office and shop automation in Hai Phong"
+  },
+  "lienQuan": [
+    "giao-viec-tren-nhom-zalo",
+    "gui-file-in-bat-khong-vo-hinh",
+    "cai-lai-win-co-mat-du-lieu-khong"
+  ],
+  "nguon": [
+    {
+      "ten": "VnExpress: Zalo halves its free storage, 21 August 2024 (in Vietnamese)",
+      "url": "https://vnexpress.net/zalo-giam-mot-nua-dung-luong-luu-tru-mien-phi-4783727.html"
+    },
+    {
+      "ten": "VTC News: Zalo cuts back its free backup, 18 November 2026 (in Vietnamese)",
+      "url": "https://vtcnews.vn/zalo-thu-hep-quyen-loi-sao-luu-mien-phi-ar1052110.html"
+    }
+  ]
+}

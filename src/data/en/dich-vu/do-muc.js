@@ -1,0 +1,106 @@
+import { ANH_HOP_MUC } from '../anhViec.js';
+import { VUNG_AN_DUONG } from './chung.js';
+
+/* Bản tiếng Anh của trang đổ mực máy in tại An Dương (src/data/dich-vu/do-muc.js). Đổi nội dung bản tiếng Việt thì đổi cả ở đây. */
+export default {
+  slug: 'do-muc-may-in-an-duong',
+  updated: '2026-12-28',
+  crumb: 'Toner refills',
+  linhVuc: 'sua-may-in',
+  vung: 'an-duong',
+  tenDichVu: 'Printer toner refills in An Duong, Hai Phong',
+  tomTat: 'We clean the cartridge, check the drum and wiper blade, fill it with the right toner and print a test page before we hand it back.',
+  metaTitle: 'Toner refill in An Duong, Hai Phong, at your home or office',
+  metaDescription: 'We refill toner at your home or office in An Duong, Hai Phong: cartridge cleaned, drum and blade checked, the right toner, then a test print. Zalo 0966.228.133.',
+  title: 'Printer toner refills in An\u00a0Duong, Hai\u00a0Phong',
+  lead: 'We refill printer toner at your place in the four wards of An Duong, An Hai, An Phong and Hong An. You can also bring the cartridge to our shop at 296 Dang Cuong. If prints are fading, one side is faint or the printer says it is out of toner, we check the cartridge first and tell you what is worn. Only then do we refill it.',
+  image: '/anh/cum-trong-hop-muc-ricoh-sp-230.webp',
+  imageAlt: 'Drum unit with its toner cartridge from a Ricoh SP 230 printer, taken out of the machine',
+  baiViet: ['may-in-brother-bao-replace-toner', 'do-muc-xong-in-van-mo', 'thay-trong-gat-hay-thay-hop-muc', 'may-in-bi-mo-soc-lem-muc'],
+  blocks: [
+    {
+      kind: 'viec',
+      title: 'What a toner refill includes',
+      intro: "Toner isn't the cause of paper jams, print jobs that go nowhere or several sheets feeding at once. For those, see [printer repair in An Duong](/sua-may-in-an-duong). If a full-size photocopier has run out of toner, see [photocopier repair in An Duong](/sua-may-photocopy-an-duong).",
+      items: [
+        { ten: 'A test print before we open the cartridge', moTa: "The test page shows whether the toner has really run out or something else has failed. If the drum (the round tube that takes the image) is damaged, more toner won't make the prints any better." },
+        { ten: 'Clearing out the waste toner', moTa: 'Leftover toner collects in the waste compartment. When that fills up, it spills out and leaves black streaks. The old toner has to come out before new toner goes in.' },
+        { ten: 'Checking the drum, wiper blade and magnetic roller', moTa: 'The magnetic roller carries toner to the drum, and the wiper blade scrapes off what is left over. All three wear down as you print. We keep whatever is still good and tell you first if anything has to be replaced.', to: '/thay-trong-gat-hay-thay-hop-muc' },
+        { ten: 'Filling with the right toner', moTa: 'Each printer series takes its own type of toner powder. The wrong type gives a grey background and smudged text, and over time it leaves deposits on the fuser roller.' },
+        { ten: 'Resetting the counter, sorting out the chip', moTa: 'Many printers count pages and say they are out of toner even when the cartridge has just been filled. If yours needs a reset or a new chip, we do that at the same time.', to: '/may-in-brother-bao-replace-toner' },
+        { ten: 'Another test print before we hand it back', moTa: "We print a few pages and check how dark the print is, then the background and the edges. If we aren't happy with the result, we keep looking and don't hand it back yet." },
+      ],
+    },
+    {
+      kind: 'bang',
+      title: 'Refill, new drum or whole new cartridge',
+      table: {
+        head: ['What you see', 'What to do'],
+        rows: [
+          ['Evenly faint across the whole page, but fine until now', 'Refill the toner'],
+          ['Streaks or dots repeating at even intervals', 'Print 10 to 15 blank pages and see if the marks clear. If they are still there, have the drum checked'],
+          ['Thin black lines down the page', 'Have the wiper blade checked'],
+          ['Cracked cartridge, leaking toner, several parts worn at once', 'A whole new cartridge makes more sense than fixing each part'],
+          ['Still faint straight after a refill', "Don't add more toner. Read [faded prints after a toner refill](/do-muc-xong-in-van-mo)"],
+        ],
+      },
+    },
+    {
+      kind: 'bang',
+      title: 'Which toner cartridge your printer takes',
+      intro: "Look for the name printed on the label of your printer. If it isn't in the table, send us a photo of the label and we'll tell you.",
+      table: {
+        head: ['Printer', 'Toner cartridge', 'Good to know'],
+        rows: [
+          ['Canon LBP2900', '303, interchangeable with the 12A', "The printer doesn't warn you when toner is low, so watch the prints"],
+          ['Canon LBP6030', '325', 'The cartridge that comes with a new printer holds less toner than one bought separately'],
+          ['Canon LBP243dw', '070', "The cartridge has a chip. Send a photo and we'll say whether to refill or replace it"],
+          ['HP LaserJet 1010, 1020, M1005', '12A', 'Same type of cartridge as the Canon LBP2900'],
+          ['HP P2035, P2055', '05A', 'The drum is inside the cartridge, so changing the cartridge changes the drum too'],
+          ['HP M402', '26A', 'The drum is inside this cartridge as well'],
+          ['HP M404, M406', '76A', 'The cartridge has a chip, and the printer may still say it is empty after a refill'],
+          ['HP Laser MFP 136w', '110A', "Don't confuse it with the 136A cartridge for the M211 and M236"],
+          ['Brother HL-L2321D, DCP-L2520D', 'TN-2385', 'Separate drum unit, code DR-2385'],
+          ['Brother DCP-B7535DW', 'TN-B022', 'Separate drum unit. The counter has to be reset after a refill'],
+          ['Ricoh SP 230DNw', 'SP 230H', 'Separate drum unit. The cartridge that comes with a new printer holds less toner'],
+        ],
+      },
+      ghiChu: "Two printers that look alike don't always take the same toner. Read the exact name on the label before you buy.",
+    },
+    { kind: 'anh', title: 'Which type of printer you have', intro: "There are three types of printer and three ways to fill them. Send a photo of the label and we'll know straight away which one you have.", photos: ANH_HOP_MUC },
+    {
+      kind: 'chu',
+      title: 'How long a refill lasts',
+      paragraphs: [
+        'It depends on how much you print and how full each page is. Plain black text uses far less toner than pages with dark tables or pictures. That is why we don\'t give a figure like "so many pages per refill".',
+        "To use less toner on drafts, turn on toner save and set the print density back to normal if it has been turned up. Keep paper in its sealed pack and the printer somewhere dry, and you'll have fewer smudges and fewer pages to reprint. Call us as soon as prints start to fade. Don't keep shaking the cartridge and printing on until the pages come out blank.",
+        "If your office or school has several printers, message us a list of the models and we'll bring enough toner to do them in one visit.",
+      ],
+      image: { src: '/anh/may-in-bao-replace-toner.webp', alt: 'Control panel of a Ricoh printer showing "Replace Toner"', caption: 'This Ricoh SP 230 shows "Replace Toner" and has stopped printing.' },
+    },
+    {
+      kind: 'buoc',
+      title: 'How to order a toner refill',
+      steps: [
+        { title: 'Tell us the model', text: "Take a photo of the label, or of the front of the printer if the name is there. Then send it to 0966.228.133 on Zalo, Vietnam's most used messaging app." },
+        { title: 'Send a photo of a printed page', text: 'It should show how faint or streaky the prints are. Then we know whether to bring toner, a drum or a wiper blade.' },
+        { title: 'We come to you, or you drop off the cartridge', text: 'In the four wards, a technician comes to you. If you are passing our shop, you can just bring in the cartridge.' },
+        { title: 'Test print and handover', text: 'We tell you on the spot what we replaced and why.' },
+      ],
+    },
+    { kind: 'vung', title: 'Where our technicians come to you', items: VUNG_AN_DUONG },
+  ],
+  faqs: [
+    { question: 'How much does a toner refill cost?', answer: 'It depends on the printer and on whether the drum, wiper blade or chip has to be replaced. Send a photo of the label on Zalo 0966.228.133 and we will tell you the cost for your own printer before we start.' },
+    { question: 'Does a faint print always mean the toner has run out?', answer: 'Not always. When toner is running out, the whole page is evenly faint and gets fainter. It is different when one side is faint, the print is patchy, or it is still faint straight after a refill. Then the drum, the magnetic roller and the fit of the cartridge need checking.' },
+    { question: 'Why does the printer still say it is out of toner after a refill?', answer: "The printer counts pages. It doesn't measure the toner in the cartridge. On some printers a few button presses reset the counter, and on others the chip on the cartridge has to be replaced." },
+    { question: 'Should I refill the cartridge or buy a new one?', answer: 'Refill it if the cartridge is still in good condition. If the case is cracked, toner is leaking, or the drum and wiper blade have worn out together, a new cartridge makes more sense.' },
+    { question: 'How should I wrap a cartridge to bring it in?', answer: "Wrap it completely in paper or a dark bag, keep it level, and don't touch the shiny surface of the drum. Message us first to check that a technician will be in the shop." },
+    { question: 'My new printer went faint after a few hundred pages. Is it faulty?', answer: 'Usually not. The cartridge that comes with a new printer holds less toner than one sold separately. Canon rates the cartridge supplied with the LBP6030 at about 700 pages and the one sold separately at about 1,600 pages. Both figures are for a sample page with little text on it.' },
+    { question: 'Can you refill colour printers?', answer: "Inkjets with tanks are topped up with liquid ink, the right colour in each tank. Don't let any tank drop below the lower line. Colour lasers have four separate cartridges, and only the colour that has run out needs doing. Send a photo of the label so that we can check the type of ink or toner before we agree a time." },
+    { question: 'Can you refill the toner at my home?', answer: "Yes, in the four wards of An Duong, An Hai, An Phong and Hong An. Send us the printer model, a photo of a printed page and your address, and we'll agree a time to come." },
+    { question: 'Can our office get an invoice for a refill?', answer: "Yes. Give us your organisation's name and tax code (mã số thuế) beforehand, so that we can prepare the quotation, the invoice and the paperwork that goes with them." },
+    { question: 'Is toner powder toxic?', answer: "Canon's and Brother's safety data sheets don't class toner as hazardous, but they do say to avoid breathing in the dust. Don't blow on it, and don't shake a cartridge that is open. If it gets on your hands, wash them with soap and cold water, because hot water makes it stick harder. If a lot falls on the floor, wipe it up with a damp cloth. Don't use a household vacuum cleaner." },
+  ],
+  band: { title: 'If your prints are getting fainter', text: 'Send a photo of the label on the machine and of a printed page on Zalo 0966.228.133.' },
+};

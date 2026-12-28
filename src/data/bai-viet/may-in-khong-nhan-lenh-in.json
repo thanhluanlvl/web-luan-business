@@ -1,0 +1,259 @@
+{
+  "slug": "may-in-khong-nhan-lenh-in",
+  "linhVuc": "sua-may-in",
+  "category": "Máy in",
+  "title": "Máy in không nhận lệnh in: khoanh lỗi theo thứ tự",
+  "excerpt": "In một trang thử ngay trên máy in để biết lỗi ở máy in hay ở máy tính, rồi xem máy in mặc định, lệnh kẹt và trạng thái Offline.",
+  "metaTitle": "Máy in không nhận lệnh in: xem máy in hay máy tính lỗi",
+  "metaDescription": "Máy in không nhận lệnh in thì in thử bằng nút trên máy in trước. Ra giấy là máy vẫn tốt, lỗi ở dây, ở lệnh kẹt hoặc Windows đang gửi nhầm sang máy khác.",
+  "date": "2026-12-27",
+  "image": "/anh/so-do-hang-doi-lenh-in.webp",
+  "imageAlt": "Cửa sổ hàng đợi in của Windows: lệnh đầu báo Error - Printing, ba lệnh sau xếp chờ, máy Canon LBP2900 đang bị đặt Use Printer Offline",
+  "readingTime": "7 phút đọc",
+  "intro": [
+    "Máy in không nhận lệnh in thì in một trang thử bằng nút trên chính máy in trước, chưa cần tới máy tính. Trang đó ra được là phần máy vẫn tốt, lỗi nằm ở dây, ở Windows hoặc lệnh đang chạy sang máy khác. Không ra thì xem giấy, nắp máy, hộp mực và kẹt giấy.",
+    "Các mục dưới đây xếp từ việc nhanh tới việc lâu, không bước nào phải tháo máy. Máy có mùi khét, có khói hoặc dây điện nóng thì rút điện ngay, đừng thử bước nào."
+  ],
+  "tomTat": [
+    "Trang thử bấm trên máy in ra giấy thì lỗi ở phía máy tính, đừng tháo máy in.",
+    "Windows có thể tự đổi máy in mặc định, kể cả sang Microsoft Print to PDF.",
+    "Lệnh đứng đầu hàng bị lỗi thì mọi lệnh sau phải chờ. Xóa nó rồi hãy bấm in lại.",
+    "Chỉ một tệp không in được thì lỗi ở tệp đó, máy in không hỏng."
+  ],
+  "sections": [
+    {
+      "heading": "In một trang thử ngay trên máy in",
+      "paragraphs": [
+        "Mỗi đời máy bấm một kiểu. Máy của anh chị không có trong bảng thì mở sách của hãng, tìm chữ \"test page\" hoặc \"configuration page\"."
+      ],
+      "table": {
+        "head": [
+          "Máy",
+          "Cách in thử, không cần máy tính"
+        ],
+        "rows": [
+          [
+            "Máy đa năng có mặt kính",
+            "Đặt tờ giấy lên kính, bấm nút copy"
+          ],
+          [
+            "Brother HL-L2321D, HL-L2320D",
+            "Đóng nắp, chờ chỉ còn đèn \"Ready\" sáng, bấm \"Go\" ba lần"
+          ],
+          [
+            "Brother DCP-L2520D",
+            "\"Menu\" > \"Printer\" > \"Test Print\", bấm \"OK\" rồi \"Start\""
+          ],
+          [
+            "HP Laser 107a, 107w",
+            "Giữ nút Resume/Cancel chừng 10 giây, đèn nguồn nháy chậm thì thả ra"
+          ],
+          [
+            "HP P1102w",
+            "Giữ nút hủy lệnh chừng 5 giây. Bản P1102 không có Wi-Fi thì không có nút này"
+          ],
+          [
+            "HP M404",
+            "Bấm \"OK\", vào \"Setup\" > \"Reports\" > \"Printer Configuration Report\""
+          ],
+          [
+            "Canon LBP2900",
+            "Sách hướng dẫn không có cách in thử bằng nút. Cắm sang máy tính khác đã cài driver rồi in"
+          ]
+        ]
+      },
+      "sub": [
+        {
+          "heading": "Trang thử cũng không ra",
+          "paragraphs": [
+            "Nhìn đèn và dòng chữ trên máy in. Hết giấy, nắp hở, hộp mực lắp chưa khớp đều làm máy đứng im. Máy báo \"Jam\" thì xem bài [máy in bị kẹt giấy](/may-in-bi-ket-giay-an-duong).",
+            "Brother hiện \"Print Unable\" hoặc \"Cannot Print\" kèm một mã là máy tự thấy trục trặc cơ khí. Tắt máy vài phút rồi bật lại một lần. Vẫn báo thì chụp dòng đó gửi thợ, đừng bật tắt mãi."
+          ],
+          "image": {
+            "src": "/anh/may-in-brother-cannot-print.webp",
+            "alt": "Màn hình máy in Brother DCP-B7640DW hiện dòng Cannot Print 3A",
+            "caption": "Máy báo kiểu này thì chép đúng mã đứng sau chữ \"Cannot Print\"."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Lệnh in đang chạy sang máy khác",
+      "paragraphs": [
+        "Bấm in mà máy tính lại hỏi chỗ lưu tệp là lệnh đã đi vào Microsoft Print to PDF. Windows có chế độ tự lấy máy in dùng gần nhất làm mặc định, nên hôm trước xuất một tệp PDF là hôm sau lệnh in có thể đi theo đường đó."
+      ],
+      "steps": [
+        {
+          "title": "Mở danh sách máy in",
+          "text": "Vào \"Settings\" > \"Bluetooth & devices\" > \"Printers & scanners\". Windows 10 thì vào \"Settings\" > \"Devices\"."
+        },
+        {
+          "title": "Tắt chế độ tự đổi",
+          "text": "Gạt tắt dòng \"Let Windows manage my default printer\" (để Windows tự chọn máy in mặc định)."
+        },
+        {
+          "title": "Tìm đúng máy đang cắm",
+          "text": "Bấm vào từng tên máy in, bấm \"Print test page\" (Windows 10 phải bấm \"Manage\" trước). Tên nào ra giấy mới là máy thật. Thấy hai tên giống nhau, một tên kèm \"(Copy 1)\", thì thử cả hai."
+        },
+        {
+          "title": "Đặt làm mặc định",
+          "text": "Ở tên vừa ra giấy, bấm \"Set as default\". Tên thừa thì gỡ bằng \"Remove\". Windows 10 thì quay lại danh sách, bấm vào tên thừa rồi chọn \"Remove device\"."
+        }
+      ],
+      "after": [
+        "Chrome và Edge không theo máy mặc định của Windows. Hộp in của chúng mở sẵn máy in dùng lần trước, nên nhìn lại ô chọn máy in rồi hãy bấm \"Print\". Phần mềm hóa đơn chạy trên trình duyệt cũng in qua hộp này.",
+        "Máy in mặc định mà là chiếc đã rút dây thì Word, Excel mở lên cũng chậm theo."
+      ]
+    },
+    {
+      "heading": "Lệnh cũ kẹt lại, xóa không được",
+      "paragraphs": [
+        "Các lệnh in xếp thành hàng như hình đầu bài. Lệnh đầu lỗi là mọi lệnh sau đứng chờ. Bấm in thêm chỉ làm hàng dài ra, tới lúc hết kẹt máy in ra từng ấy bản.",
+        "Tắt máy in mười giây rồi bật lại trước đã. Tiệm từng gặp một máy Brother kẹt một lệnh, tắt bật xong là ba lệnh đang chờ tự chạy ra hết. Chưa được thì vào \"Printers & scanners\", bấm tên máy in, bấm \"Open print queue\" (Windows 10 ghi \"Open queue\"), bấm chuột phải vào lệnh đang báo \"Error\" rồi chọn \"Cancel\".",
+        "Lệnh đứng mãi ở chữ \"Deleting\" (đang xóa) thì lưu bài đang làm rồi khởi động lại máy tính bằng \"Restart\". Vẫn còn mới dọn tay theo bốn bước dưới đây. Dọn tay là xóa mọi lệnh đang chờ trên máy tính đó, cả lệnh của người in nhờ qua mạng, nên hỏi một câu trước khi làm."
+      ],
+      "steps": [
+        {
+          "title": "Dừng dịch vụ in",
+          "text": "Bấm Windows + R, gõ `services.msc`, Enter. Bấm chuột phải vào \"Print Spooler\", chọn \"Stop\"."
+        },
+        {
+          "title": "Xóa tệp lệnh in",
+          "text": "Mở thư mục `C:\\Windows\\System32\\spool\\PRINTERS`, Windows hỏi quyền thì bấm \"Continue\". Chỉ xóa tệp nằm trong thư mục này, giữ lại thư mục và đừng đụng chỗ nào khác của System32."
+        },
+        {
+          "title": "Bật lại dịch vụ",
+          "text": "Quay về \"Print Spooler\", bấm chuột phải, chọn \"Start\"."
+        },
+        {
+          "title": "Gửi đúng một lệnh",
+          "text": "In một trang. Ra giấy rồi mới gửi tiếp các lệnh khác."
+        }
+      ]
+    },
+    {
+      "heading": "Máy in báo Offline",
+      "paragraphs": [
+        "Offline nghĩa là máy tính không liên lạc được với máy in, chưa phải máy in hỏng. Tắt máy in, rút điện nửa phút, cắm lại rồi bật lên, chờ máy sẵn sàng mới in thử. Chưa được thì xem theo cách máy đang nối."
+      ],
+      "bullets": [
+        "Cắm USB: ấn chặt cáp ở cả hai đầu, cắm thẳng vào máy tính, bỏ bộ chia USB. Tiệm từng gặp máy bị rút dây để cắm thẻ nhớ rồi quên, cắm lại là các lệnh chờ tự chạy ra.",
+        "Wi-Fi: máy tính và máy in phải chung một Wi-Fi, nhà có hai tên gần giống nhau thì dễ bắt nhầm. Vừa thay bộ phát hoặc đổi mật khẩu thì phải cho máy in vào mạng lại từ đầu.",
+        "Dây mạng: bộ phát khởi động lại có khi cấp cho máy in địa chỉ khác, máy tính vẫn gọi địa chỉ cũ. Đặt địa chỉ cố định cho máy in thì khỏi bị lại.",
+        "Windows 10: trong cửa sổ hàng đợi, trình đơn \"Printer\" có dòng \"Use Printer Offline\", đang có dấu tích thì bỏ đi. Cửa sổ hàng đợi mới của Windows 11 không có dòng này."
+      ],
+      "after": [
+        "Cả phòng cùng mất mạng thì xem bộ phát và dây trước. Phần đó nằm ở trang [sửa mạng, Wi-Fi](/lap-camera-mang-wifi-an-duong)."
+      ]
+    },
+    {
+      "heading": "Chỉ một tệp không in được",
+      "paragraphs": [
+        "Mở một tệp khác, in thử một trang. Ra giấy thì máy in và đường dây đều tốt, lỗi nằm ở tệp kia."
+      ],
+      "bullets": [
+        "PDF: trong hộp in của Acrobat Reader bấm \"Advanced\", tích \"Print as image\" (in như ảnh), bấm \"OK\" rồi in lại.",
+        "Word: chép tệp ra một bản sao, in từng khoảng trang để tìm chỗ làm máy đứng. Tiệm từng gặp một tệp hơn hai chục trang đứng vì một hàng hỏng trong bảng, sửa hàng đó trên bản sao là in đủ.",
+        "Tệp nằm trên USB hoặc ổ mạng: chép về máy rồi in."
+      ]
+    },
+    {
+      "heading": "Lệnh đã đi mà máy vẫn đứng",
+      "paragraphs": [
+        "Máy in nháy đèn giấy hoặc hiện \"Manual Feed\", \"Load paper\" là lệnh đã tới nơi, máy đang đòi khay khác hoặc khổ giấy khác. Cách chỉnh nằm ở bài [máy in báo hết giấy khi khay vẫn còn giấy](/may-in-bao-het-giay).",
+        "Máy in cắm nhờ ở máy tính khác thì máy tính đó phải đang bật. Windows báo mã 0x0000011b hay 0x00000709 thì sang bài [lỗi máy in chia sẻ trên Windows 11](/loi-may-in-chia-se-windows-11)."
+      ]
+    },
+    {
+      "heading": "Máy tính không thấy máy in nào",
+      "paragraphs": [
+        "Đổi cáp, đổi cổng mà danh sách vẫn trống thì cài lại driver. Vào trang hỗ trợ của hãng, tìm đúng tên trên tem máy, chọn đúng bản Windows. Đừng tải ở các trang gom driver.",
+        "Trên Windows 11, máy in đang dùng có khi tự nhiên mất khỏi danh sách. Vào trang \"Printers & scanners\" tìm mục \"Printer preferences\", xem \"Windows protected print mode\" có đang bật không. Bật chế độ này là Windows gỡ các máy in dùng driver riêng của hãng.",
+        "Microsoft khuyên bật vì an toàn hơn. Chỉ tắt khi phải dùng máy đời cũ cần driver của hãng, như Canon LBP2900, tắt xong thì cài lại máy in. Máy cơ quan thì hỏi người quản trị trước."
+      ]
+    },
+    {
+      "heading": "Máy in vẫn không nhận lệnh in thì gửi gì cho thợ",
+      "paragraphs": [
+        "Chép mẫu này, điền rồi gửi kèm ảnh qua Zalo 0966.228.133. Đủ mấy dòng này là thợ đoán được nên xử lý từ xa hay phải tới."
+      ],
+      "image": {
+        "src": "/anh/may-in-hp-laserjet.webp",
+        "alt": "Mặt trước máy in HP LaserJet P2035 với tem tên máy",
+        "caption": "Chụp rõ tên máy như thế này."
+      },
+      "after": [
+        "Lệnh kẹt, driver, máy mặc định phần nhiều xử lý từ xa được. Phải tới nơi thì tiệm nhận [sửa máy in tại An Dương](/sua-may-in-an-duong), An Hải, An Phong, Hồng An (Hải Phòng)."
+      ],
+      "mau": [
+        "Máy in (hãng, tên trên tem): …\nNối bằng: USB / dây mạng / Wi-Fi / in nhờ máy khác\nTrang thử bấm trên máy in: ra / không ra\nMáy in đang hiện: … (chữ gì, đèn nào nháy)\nBị từ hôm: …\nTrước đó có: thay mực / đổi Wi-Fi / cài lại Windows / cập nhật"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Tại sao máy in chỉ in được 1 trang rồi dừng?",
+      "answer": "Thử in hai trang của một tệp khác. Ra đủ thì lỗi ở tệp cũ, in nó như ảnh hoặc chia ra từng khoảng trang. Vẫn dừng ở trang đầu thì xem tờ thứ hai có được kéo lên không và máy in đang báo gì."
+    },
+    {
+      "question": "Print Spooler cứ tự tắt là bị gì?",
+      "answer": "Hay gặp là một tệp lệnh in hỏng hoặc driver lỗi. Dọn thư mục PRINTERS trước, gỡ những máy in không còn dùng, rồi cài lại driver của máy đang dùng."
+    },
+    {
+      "question": "Cài lại driver ngay từ đầu có nhanh hơn không?",
+      "answer": "Thường là không. Lệnh kẹt, dây lỏng hay lệnh gửi nhầm máy thì cài lại driver xong vẫn y như cũ. Xem mấy chỗ đó trước."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-in-an-duong",
+    "label": "Trang sửa máy in tại An Dương"
+  },
+  "lienQuan": [
+    "loi-may-in-chia-se-windows-11",
+    "may-in-bao-het-giay",
+    "may-in-bi-ket-giay-an-duong"
+  ],
+  "nguon": [
+    {
+      "ten": "Microsoft, đặt máy in mặc định trong Windows",
+      "url": "https://support.microsoft.com/en-us/windows/set-a-default-printer-in-windows-e10cf8b8-e596-b102-bf84-c41022b5036f"
+    },
+    {
+      "ten": "Microsoft, sửa lỗi kết nối máy in và lỗi in trong Windows",
+      "url": "https://support.microsoft.com/en-us/windows/fix-printer-connection-and-printing-problems-in-windows-fb830bff-7702-6349-33cd-9443fe987f73"
+    },
+    {
+      "ten": "Microsoft, lệnh in kẹt trong hàng đợi",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/printer/fix-print-job-stuck-in-queue-errors-in-windows"
+    },
+    {
+      "ten": "Microsoft, Windows protected print mode",
+      "url": "https://learn.microsoft.com/en-us/windows/modern-print/windows-protected-print-mode/windows-protected-print-mode"
+    },
+    {
+      "ten": "Brother HL-L2321D, in danh sách cài đặt máy in",
+      "url": "https://support.brother.com/g/s/id/htmldoc/printer/cv_hll2300d/asoce/manual/html/GUID-279FB690-7888-4265-BAE0-1B477706E2F4_88.html"
+    },
+    {
+      "ten": "Brother DCP-L2520D, in trang thử Test Print",
+      "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcpl2520d/asoce/manual/html/GUID-8A493B7B-4CE6-4530-92F1-DCC7CDD3CEB2_109.html"
+    },
+    {
+      "ten": "HP Laser 107, sách hướng dẫn (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c06287229.pdf"
+    },
+    {
+      "ten": "HP LaserJet P1102, P1102w, sách hướng dẫn (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c04697535.pdf"
+    },
+    {
+      "ten": "HP LaserJet Pro M404, sách hướng dẫn (PDF)",
+      "url": "https://h10032.www1.hp.com/ctg/Manual/c06177490.pdf"
+    },
+    {
+      "ten": "Canon LBP2900, sách hướng dẫn (PDF)",
+      "url": "https://files.canon-europe.com/files/soft26391/Manual/LBP2900_UG_EN.PDF"
+    }
+  ],
+  "imageCaption": "Cửa sổ hàng đợi in kiểu Windows 10. Màn hình dựng lại."
+}

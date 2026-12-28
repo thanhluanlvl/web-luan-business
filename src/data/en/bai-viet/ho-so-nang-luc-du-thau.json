@@ -1,0 +1,239 @@
+{
+  "slug": "ho-so-nang-luc-du-thau",
+  "duongDan": "company-profile-for-tenders",
+  "linhVuc": "ho-so-nang-luc",
+  "category": "Company profiles",
+  "title": "Company profile for tenders: how it differs from the printed booklet",
+  "excerpt": "Two things that often go by one name, compared in a table. Also the papers to collect before a tender comes up, and the rules in force as of 27 December 2026.",
+  "metaTitle": "Company profile for tenders in Vietnam: forms and papers",
+  "metaDescription": "A company profile for tenders is filled in on the package's own forms, with proof. Online bids use the national system. A colour booklet is for sales meetings.",
+  "date": "2026-12-28",
+  "image": "/bai-viet/mau-ho-so-nang-luc-cong-ty-van-tai/4.webp",
+  "imageAlt": "Fleet page from our sample booklet: a row of trucks parked in line and a headline about 45 vehicles, for a made-up company with made-up figures",
+  "imagePosition": "center 4%",
+  "readingTime": "7 min read",
+  "intro": [
+    "In a tender, your company profile (hồ sơ năng lực) means the capability and experience section of the bid. You fill it in on the forms set for each tender package, and you need papers to prove what you declare. For packages run online, you do this on the National E-Procurement System (Hệ thống mạng đấu thầu quốc gia). From here on we call it “the System”. The colour booklet that introduces your company is something else and can't take its place.",
+    "If you only need a printed booklet for approaching customers and meeting partners, see [what goes in a company profile](/ho-so-nang-luc-gom-nhung-gi). If you are about to bid, start by collecting the papers listed in the table further down. The booklet can wait."
+  ],
+  "tomTat": [
+    "Take the forms from the tender documents for that exact package. Don't reuse files from an old one.",
+    "Once an online package has closed, you can send more papers only when the project owner (chủ đầu tư) asks for them.",
+    "Deliberately misstating staff or equipment gets a bid rejected and counts as fraud.",
+    "A new Law on Bidding takes effect on 1 March 2027. As of 27 December 2026, its implementing decree was still a draft."
+  ],
+  "sections": [
+    {
+      "heading": "How the capability section differs from a company profile booklet",
+      "table": {
+        "head": [
+          "Point of comparison",
+          "Capability section of a bid",
+          "Company booklet"
+        ],
+        "rows": [
+          [
+            "What it is for",
+            "Proving that you qualify for that package",
+            "Showing readers what work the company can do"
+          ],
+          [
+            "Who decides what goes in",
+            "The tender documents for each package",
+            "The company itself"
+          ],
+          [
+            "Where it is prepared",
+            "On the forms in the System, or on paper if the package isn't run online",
+            "As a PDF or a printed booklet"
+          ],
+          [
+            "Figures",
+            "For the exact years and in the exact units the form asks for",
+            "A few big ones that are easy to remember"
+          ],
+          [
+            "Papers attached",
+            "Contracts, acceptance reports (biên bản nghiệm thu, signed when the client accepts the work), financial statements, degrees and certificates",
+            "Copies of a few main ones"
+          ],
+          [
+            "Who reads it",
+            "The evaluation team and the project owner",
+            "Customers and partners"
+          ]
+        ]
+      },
+      "after": [
+        "Each contractor on the System also has its own set of company information there, and that is called “hồ sơ năng lực” too. Contractors have to update it themselves, and from the second year on they pay 330,000 VND a year to maintain it (Decree 214/2025, Article 14). That isn't the printed booklet either."
+      ]
+    },
+    {
+      "heading": "Where to find the right tender forms",
+      "paragraphs": [
+        "They are in the tender documents for the package you are bidding for. By law, a bid is the full set of documents a contractor prepares and submits as required by the tender documents. That makes using the right forms the first job. On the System, the tender documents (hồ sơ mời thầu) are abbreviated to E-HSMT and the bid (hồ sơ dự thầu) to E-HSDT.",
+        "Domestic open bidding, limited bidding and competitive quotation (chào hàng cạnh tranh) are now done online, apart from some cases that Decree 214 sets out separately. When a package for goods, construction or non-consulting services calls for capability and experience, those requirements are already in the online forms. The project owner is not allowed to attach another file with extra requirements for this part.",
+        "Competitive quotation is for common, simple packages of no more than 10 billion VND. With these, the assessment of capability may be left out (Article 81 of the same decree). In that case, a bidder for goods or construction still has to confirm that it has enough capability and experience. Packages for non-consulting services don't ask for that.",
+        "If there is something in the documents you don't understand, ask on the System. In domestic bidding, questions must be sent at least three working days before the closing date."
+      ]
+    },
+    {
+      "heading": "Papers to collect before a tender comes up",
+      "paragraphs": [
+        "Where capability and experience are assessed for a goods or construction package, each item is marked pass or fail. You have to pass all of them. The groups in this table come from the items named in Decree 214. Some packages don't ask for all of them and some ask for more, so you still have to read the tender documents."
+      ],
+      "table": {
+        "head": [
+          "Group",
+          "What to collect",
+          "What to check"
+        ],
+        "rows": [
+          [
+            "Legal papers",
+            "Business registration certificate, licences and certificates for your trade",
+            "Expiry dates, and that the company name is the same on every paper"
+          ],
+          [
+            "Similar past contracts (hợp đồng tương tự)",
+            "Contracts, appendices, acceptance reports, invoices, and contract settlements (thanh lý hợp đồng), the papers that close a contract",
+            "A full set for each job, with dates and values that agree"
+          ],
+          [
+            "Finance and tax",
+            "Financial statements, papers on your tax obligations",
+            "How many years you have to submit, which varies from package to package"
+          ],
+          [
+            "Key staff (nhân sự chủ chốt)",
+            "Degrees, certificates, employment contracts, statements of experience",
+            "Whether that person is busy on another job at the same time"
+          ],
+          [
+            "Equipment and vehicles",
+            "Registration papers, inspection certificates (đăng kiểm), purchase invoices or rental contracts",
+            "Whether each one is owned or rented, and whether the rental contract is still valid"
+          ],
+          [
+            "Production capacity, when you offer goods you make yourself",
+            "List of machines, output, photos of the factory",
+            "Whether you have records to back up the output you state"
+          ]
+        ]
+      },
+      "after": [
+        "Give each contract its own folder, named by year and job. Scan the pages straight, with none missing and the stamps easy to see, and save them as a PDF."
+      ]
+    },
+    {
+      "heading": "What you declare is checked against your papers",
+      "paragraphs": [
+        "The contractor is responsible for what it declares on the System. After an online package has been assessed, the project owner still checks the documents with the contractor. If key staff or main equipment were deliberately misstated to distort the result, the bid is rejected and it is treated as fraud.",
+        "If papers that prove your capability are missing, you aren't rejected straight away. The project owner will ask you to supply them. For domestic construction packages, they ask only the top-ranked bidder for papers on key staff and main equipment. With an online package, anything you send in after closing without being asked is not considered, so you have to wait for their request. The bid price can't be changed at this clarification stage either.",
+        "Before you submit, check these against each other."
+      ],
+      "bullets": [
+        "Company name, tax code and address, on the forms and on the papers.",
+        "The completion date you declared, and the date on the acceptance report.",
+        "Values and quantities in the contract, the appendices and the acceptance report.",
+        "Your role: main contractor, member of a joint venture (liên danh) or subcontractor.",
+        "The number of people and machines in your booklet, because a reader may put it side by side with the bid."
+      ]
+    },
+    {
+      "heading": "When to use the colour booklet",
+      "paragraphs": [
+        "Use it when you meet a private project owner, send a quotation, or ask a main contractor for subcontract work. Send the PDF before the meeting and hand over the printed copy when you get there. Even if you submit it along with a bid, it doesn't replace the forms and papers."
+      ],
+      "image": {
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-hai-phong/5.webp",
+        "alt": "Projects page from our sample booklet: one large photo and two small ones, each with a project name, quantities and year under it",
+        "caption": "In the booklet, a project needs only a photo, quantities and the year it was finished. In a bid, the same job has to come with papers such as the contract and the acceptance report. This is our sample page and the projects are made up."
+      },
+      "after": [
+        "The pictures here come from two sample sets we designed ourselves, one for a [foundation contractor](/mau-ho-so-nang-luc-cong-ty-hai-phong) and one for a [transport company](/mau-ho-so-nang-luc-cong-ty-van-tai)."
+      ]
+    },
+    {
+      "heading": "Tender rules to know, checked on 27 December 2026",
+      "bullets": [
+        "Law on Bidding 22/2023/QH15, amended by laws passed in 2024 and 2025. Read the consolidated text so that you don't miss a change: 74/VBHN-VPQH of 25 March 2026.",
+        "Decree 214/2025/ND-CP on the selection of contractors, most recently amended by Decree 349/2026/ND-CP of 9 September 2026. The consolidated text is 36/2026/VBHN-ND-BTC of 23 September 2026.",
+        "Circular 79/2025/TT-BTC on posting information and on the tender document forms used on the System. Circulars 134/2026/TT-BTC and 168/2026/TT-BTC amended it, mostly in the bond forms (bảo lãnh).",
+        "Law on Bidding 60/2026/QH16, which takes effect on 1 March 2027 and no longer includes competitive quotation. Its implementing decree on the selection of contractors is still a draft, posted on 22 December 2026."
+      ],
+      "after": [
+        "If the tender documents are issued before the new law takes effect, the contractor is still chosen under the old one. If you are unsure about anything, ask the party inviting bids or someone who specialises in tenders. Don't rely on this page alone."
+      ]
+    },
+    {
+      "heading": "Which part we can help with",
+      "paragraphs": [
+        "Your company has to fill in the forms on the System and set the bid price itself. Only people inside the company know those figures and can answer for them.",
+        "We make the booklet: we put the content in order, lay out the pages, print them in colour and bind them, for companies anywhere in the city. See [company profile design in Hai Phong](/thiet-ke-ho-so-nang-luc). If a package needs a paper bid and you already have the finished file, we print it and bind it in the file's exact page order. Send it on Zalo to 0966.228.133 (Zalo is Vietnam's most used messaging app), or bring it to 296 Đặng Cương, An Dương, Hải Phòng."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a company bid without similar past contracts?",
+      "answer": "It depends on the package. Read the capability and experience criteria in the tender documents before you put any work in. If you don't meet them yet, consider a joint venture with another company, or take on subcontract work first."
+    },
+    {
+      "question": "Can a household business bid for tenders?",
+      "answer": "Yes, if it has a household business registration certificate, is listed on the System and meets the other conditions in the law. For goods packages, it doesn't have to submit financial statements or meet a net worth requirement. A household business (hộ kinh doanh) is one registered to a person or a family, not set up as a company."
+    },
+    {
+      "question": "Can I reuse the documents from an earlier bid?",
+      "answer": "Scans of contracts, degrees and vehicle registrations can be used again, but check the expiry dates. The forms have to be filled in again, using the ones for the new package."
+    },
+    {
+      "question": "How should a paper bid be bound?",
+      "answer": "The way the tender documents say: how many copies, in what order and how to seal them. If they don't make it clear, ask the party inviting bids before you print. If the binding is wrong, it all has to be printed again."
+    }
+  ],
+  "serviceLink": {
+    "to": "/thiet-ke-ho-so-nang-luc",
+    "label": "Company profile design in Hai Phong"
+  },
+  "lienQuan": [
+    "ho-so-nang-luc-gom-nhung-gi",
+    "mau-ho-so-nang-luc-cong-ty-hai-phong",
+    "mau-ho-so-nang-luc-cong-ty-van-tai"
+  ],
+  "nguon": [
+    {
+      "ten": "Law on Bidding 22/2023/QH15, consolidated text 74/VBHN-VPQH of 25 March 2026, Office of the National Assembly (in Vietnamese)",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf"
+    },
+    {
+      "ten": "Decree 214/2025/ND-CP on the selection of contractors, consolidated text 36/2026/VBHN-ND-BTC of 23 September 2026, Articles 14, 26, 28, 29, 30, 81, 98 and 141, Ministry of Finance (in Vietnamese)",
+      "url": "https://chinhphu.vn/?docid=219604&pageid=27160"
+    },
+    {
+      "ten": "Circular 79/2025/TT-BTC of 4 August 2025 on providing and posting tender information and on tender document forms on the National E-Procurement System, Ministry of Finance (in Vietnamese)",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214844"
+    },
+    {
+      "ten": "Circular 134/2026/TT-BTC of 9 September 2026, Article 6, amending some forms in Circular 79, including the bid bond form, Ministry of Finance (in Vietnamese)",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219443"
+    },
+    {
+      "ten": "Circular 168/2026/TT-BTC of 14 November 2026, Article 7, amending the bid bond and performance bond forms in Circular 79, Ministry of Finance (in Vietnamese)",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220312"
+    },
+    {
+      "ten": "Law on Bidding 60/2026/QH16, full text, Government Portal (in Vietnamese)",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+    },
+    {
+      "ten": "Draft decree implementing the Law on Bidding, on the selection of contractors, posted on 22 December 2026, Government Portal (in Vietnamese)",
+      "url": "https://xaydungchinhsach.chinhphu.vn/du-thao-nghi-dinh-quy-dinh-chi-tiet-mot-so-dieu-cua-luat-dau-thau-ve-lua-chon-nha-thau-119261222171102428.htm"
+    },
+    {
+      "ten": "National E-Procurement System (Hệ thống mạng đấu thầu quốc gia), Ministry of Finance",
+      "url": "https://muasamcong.mof.gov.vn"
+    }
+  ],
+  "imageCaption": "A sample page we designed ourselves. The company and the figures are made up."
+}

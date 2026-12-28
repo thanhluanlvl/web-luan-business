@@ -1,0 +1,299 @@
+{
+  "slug": "may-photocopy-bi-soc-den",
+  "duongDan": "photocopier-black-lines",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "Black lines on photocopies: where to clean and when to call a technician",
+  "excerpt": "Make one copy on the glass, one through the feeder and one print from a computer. Side by side, the three show you where to clean or whether to call a technician.",
+  "metaTitle": "Photocopier black lines: three test sheets find the cause",
+  "metaDescription": "If only feeder copies have lines, clean the narrow strip of glass left of the main glass, let it dry and try again. If prints have lines too, call a technician.",
+  "date": "2026-12-28",
+  "image": "/anh/to-photo-hai-dai-den.webp",
+  "imageAlt": "Photocopied sheet with two broad black bands running from the top edge to the bottom edge, across lines of text that have been blurred",
+  "imageCaption": "Photo of a faulty copy. We have blurred the text. You can't tell from these two bands where the fault is. That takes the three test sheets.",
+  "readingTime": "6 min read",
+  "intro": [
+    "If your photocopier is leaving black lines, print a page from a computer first. If the printout has the same lines, the mark is inside the printing section. Cleaning the glass won't help, so leave it to a technician.",
+    "If the printout is clean, make one copy with the page face down on the glass and another through the document feeder on top of the lid. When only the feeder copy has lines, switch the machine off, wait until the power light has gone out completely, and only then pull the plug. Now clean the narrow strip of glass just to the left of the main glass. Use a soft dry cloth, then plug the machine back in and test it again."
+  ],
+  "tomTat": [
+    "A clean main glass is not enough. Pages that go through the feeder are read at the narrow strip of glass beside it, which is easy to overlook.",
+    "The test is the same whether the lines run down the page or across it.",
+    "Read the label on the machine before you clean. Some makers allow a damp cloth, others only a dry one.",
+    "If pages printed from a computer have lines too, don't add toner. Keep the faulty sheets to show the technician."
+  ],
+  "sections": [
+    {
+      "heading": "Three test sheets show where the lines come from",
+      "paragraphs": [
+        "Pick an original with clear text, nothing private on it and plenty of white space, so that a line is easy to see. Write a number in the corner of each sheet as it comes out, so you don't mix them up."
+      ],
+      "image": {
+        "src": "/anh/so-do-thu-ba-duong-may-photocopy-en.webp",
+        "alt": "Drawing of three ways to test a photocopier: face down on the glass, through the feeder and printed from a computer, with three sets of results and where each fault lies",
+        "caption": "Drawing. One original goes by three routes: on the glass, through the feeder and from a computer. In the top row only the feeder sheet has a line, so the narrow strip of glass is dirty. The two lower rows are read the same way. Grey copies with a clean print point to the scanning section, and three faint sheets point to the printing section."
+      },
+      "steps": [
+        {
+          "title": "Face down on the glass",
+          "text": "Open the lid, lay the page with the text against the glass, close the lid fully and make one copy. Write 1 on it."
+        },
+        {
+          "title": "Through the document feeder",
+          "text": "The document feeder (ADF) is the tray on top of the lid where you stack your originals. Run the same page through it and write 2 on the copy."
+        },
+        {
+          "title": "Printed from a computer",
+          "text": "Print any text document, and check that you have picked the machine you are testing. Write 3 on this sheet. If the photocopier isn't connected to a computer, print its [counter page](/xem-so-dem-may-photocopy) from the panel instead. That page doesn't go over the glass either."
+        }
+      ],
+      "table": {
+        "head": [
+          "What the three sheets show",
+          "Where the mark is",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Only sheet 2 has lines",
+            "The narrow strip of glass, or the paper guide under the feeder",
+            "Clean both, let them dry, then run the original through the feeder again"
+          ],
+          [
+            "Sheet 1 has specks or marks",
+            "The main glass, or the white panel under the lid",
+            "Clean both and copy again"
+          ],
+          [
+            "Sheets 1 and 2 have lines, sheet 3 is clean",
+            "The scanning section",
+            "Clean both pieces of glass, the paper guide and the white panel. If the lines are still there, have a technician open the scanning section"
+          ],
+          [
+            "All three sheets have lines",
+            "The printing section, inside the machine",
+            "Stop cleaning and call a technician"
+          ],
+          [
+            "Two-sided original through the feeder: lines only on the copy of the back",
+            "A second strip of glass hidden inside the feeder, if your machine has one",
+            "Try cleaning that strip. The section on feeders that scan both sides at once tells you how to open it"
+          ]
+        ]
+      },
+      "after": [
+        "If your copies come out faint, go to [faint copies](/may-photocopy-bi-mo). If they are black all over or have a grey background, see [black or grey copies](/may-photocopy-bi-den)."
+      ]
+    },
+    {
+      "heading": "Where to find the narrow strip of glass",
+      "paragraphs": [
+        "Stand in front of the machine and open the lid. The narrow strip is usually right beside the main glass, on its left, and runs from the front edge to the back.",
+        "A page in the feeder never lies on the main glass. It slides across this strip and is read as it moves. One speck of dried ink or a smear of correction fluid stuck there is drawn out into a line the full length of the sheet."
+      ],
+      "image": {
+        "src": "/anh/so-do-dai-kinh-quet-may-photocopy-en.webp",
+        "alt": "Drawing of a photocopier with the lid open, seen from above: narrow strip of glass on the left, main glass on the right. Dust on the strip makes a line across the page, dust on the main glass makes one spot",
+        "caption": "Drawing, looking straight down. The same speck of dust makes a line when it sits on the narrow strip and only a spot when it sits on the main glass."
+      }
+    },
+    {
+      "heading": "How to clean the narrow strip of glass",
+      "image": {
+        "src": "/anh/tem-nhac-lau-kinh-khay-nap-ricoh.webp",
+        "alt": "Label on the feeder lid of a Ricoh photocopier. The part headed \"When Streaks Appear on Copies/Scanned Images\" has two pictures: opening the lid and wiping the strip of glass",
+        "caption": "The maker's label on a Ricoh. When copies or scans have streaks, it says, wipe the strip of glass with a cloth dampened with water or neutral detergent. Wait until it is completely dry before you use the feeder."
+      },
+      "steps": [
+        {
+          "title": "Read the label on the feeder lid",
+          "text": "Some machines have a label that shows where to wipe and says what you may use. Do what it says."
+        },
+        {
+          "title": "Switch off and unplug",
+          "text": "The Ricoh and Canon manuals both say to unplug the machine before cleaning. Let it shut down completely before you pull the plug. The article on [photocopiers that won't turn on](/may-photocopy-khong-len-nguon) explains how to switch off each model."
+        },
+        {
+          "title": "Find the mark",
+          "text": "It is easy to miss from straight above. Bend down and look along the glass at a low angle, and specks of ink or correction fluid show up."
+        },
+        {
+          "title": "Wipe the strip",
+          "text": "Use a soft dry cloth and wipe along the whole length. If something is still stuck, change to whatever the maker allows (see the table in the next section) and dry the glass at once. Don't scrape it with a blade or a fingernail."
+        },
+        {
+          "title": "Wipe the underside of the feeder",
+          "text": "The part that closes over the strip is a narrow paper guide, with the large white panel right next to it. Wipe both, gently. On the Ricoh MP 6002 and 7502 the narrow part is a white belt. On the Fuji S2110 it is a thin piece of film that is easily damaged if you press hard."
+        },
+        {
+          "title": "Let it dry, then lower the lid slowly",
+          "text": "Before you close it, pick any paper clips or other hard objects off the strip, because the lid pressing on them can damage the machine. Mind your fingers as the lid comes down. Plug in, switch on and run the same page through the feeder again."
+        }
+      ],
+      "after": [
+        "If you have cleaned all of that and the line is still in exactly the same place, stop there and call a technician."
+      ]
+    },
+    {
+      "heading": "What each maker allows for cleaning the glass",
+      "table": {
+        "head": [
+          "Make and model",
+          "What to wipe the narrow strip with"
+        ],
+        "rows": [
+          [
+            "Ricoh IM 2500 to 6000",
+            "The cleaning cloth that came with the machine"
+          ],
+          [
+            "Ricoh MP 2555 to 6055, MP 6001, 6002, 7502",
+            "A soft dry cloth. If that doesn't do it, a damp cloth wrung out well, and mild detergent only as a last resort. Then wipe dry"
+          ],
+          [
+            "Canon iR 2545, Fuji DocuCentre S2110",
+            "A cloth dampened with water and wrung out, then a soft dry cloth"
+          ],
+          [
+            "Konica bizhub C258, C308, C368",
+            "A clean dry cloth, nothing else"
+          ],
+          [
+            "Toshiba e-STUDIO 855",
+            "The cloth supplied, or a soft dry cloth. If marks remain, a cloth dampened with water and wrung out well"
+          ],
+          [
+            "Any other machine without a label",
+            "A soft dry cloth. Only if dirt still sticks, a damp cloth wrung out very well, then dry the glass at once"
+          ]
+        ]
+      },
+      "after": [
+        "None of the makers listed here allows alcohol on the glass. Toshiba bans even neutral detergent, and Konica says not to touch the strip with your fingers."
+      ]
+    },
+    {
+      "heading": "Feeders that scan both sides at once: a second strip",
+      "paragraphs": [
+        "Some feeders read both sides of a page in a single pass. They have another strip of glass hidden inside the feeder to read the back, and you can't reach it by wiping the outer one.",
+        "These machines usually have a lever or a catch at one corner of the white panel under the lid. Switch off, wait until the power light has gone out completely, unplug, then open the panel as described here for your model:"
+      ],
+      "bullets": [
+        "Ricoh IM, MP 2555 to 6055: open the lid. The small lever is at the top left corner of the white panel. Slide it to the left to open the panel, wipe the strip of glass inside, then close the panel as it was.",
+        "Ricoh MP 6001, 6002, 7502: do exactly the same. On these models the lever is blue.",
+        "Konica bizhub C258, C308, C368 with the DF-704 feeder: release the green catch in the same corner, open the guide and wipe with a dry cloth. To close it, press on the hand symbol in the middle until the catch locks."
+      ],
+      "after": [
+        "The lever or catch may be somewhere else on your model. If you can't see one, don't prise anything open."
+      ]
+    },
+    {
+      "heading": "Lines down the page or across it: same test",
+      "paragraphs": [
+        "Large photocopiers usually feed A4 long edge first. A line follows the direction the paper travels, so on the finished sheet it lies parallel to the text, and some people call it a horizontal line. If the sheet goes in short edge first, the line cuts across the text.",
+        "Vertical or horizontal, call it what you like. Make the three test sheets and clean what the table tells you."
+      ],
+      "image": {
+        "src": "/anh/to-photo-vach-den-manh.webp",
+        "alt": "Photocopied sheet with one thin black line running from the left edge to the right edge, between lines of text that have been blurred",
+        "caption": "A thin line across the whole sheet, parallel to the text. We have blurred the text."
+      },
+      "after": [
+        "A mark that repeats at even intervals on the same sheet is a different matter. It usually comes from the printing section. Measure the distance between two of the marks, write it on the sheet and send it to the technician."
+      ]
+    },
+    {
+      "heading": "Originals to keep out of the feeder",
+      "paragraphs": [
+        "Wet ink or correction fluid that comes off an original and sticks to the strip of glass causes lines. The label on Ricoh machines bans these from the feeder:"
+      ],
+      "bullets": [
+        "Pages with correction fluid or ink that hasn't dried. Wait until they are completely dry before you put them on the machine at all, even face down on the glass.",
+        "Pages pasted together. If you need a copy, lay them on the glass.",
+        "Pages with staples or paper clips in them. Take them all out first."
+      ],
+      "after": [
+        "For how often to clean and what else needs wiping, see [how to clean a photocopier](/ve-sinh-may-photocopy)."
+      ]
+    },
+    {
+      "heading": "Black lines on computer prints too: call a technician",
+      "paragraphs": [
+        "A page printed from a computer doesn't pass over any glass. If it has lines, the mark is inside the machine, often on the drum or the wiper blade. The drum is the cylinder that takes the image and passes the toner to the paper. The blade is the rubber strip that scrapes leftover toner off the drum. Don't take these parts out to clean them yourself. Adding toner won't get rid of the lines either.",
+        "If it is a desktop printer that leaves lines, match your page against the pictures in [faded, streaky or smudged prints](/may-in-bi-mo-soc-lem-muc).",
+        "Photograph the three numbered sheets together in one picture and send it with this message:"
+      ],
+      "mau": [
+        "Photocopier model: [name on the front of the machine]\nSheet 1, copied on the glass: clean / has lines\nSheet 2, through the feeder: clean / has lines\nSheet 3, printed from a computer: clean / has lines\nAlready cleaned: main glass / narrow strip of glass / nothing yet\nLines started: [date], just after [a toner change, a paper jam, a repair]\nCounter reading: [the Total line under Counter]"
+      ],
+      "after": [
+        "Our Zalo number is 0966.228.133. Zalo is Vietnam's most used messaging app. We repair machines in the four wards of An Duong, An Hai, An Phong and Hong An, in Hai Phong."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My scans have black lines. What should I clean?",
+      "answer": "If you scan on the photocopier, clean it just as you would for copies, because both jobs use the same scanning section. For a stack scanned through the feeder, that means the narrow strip of glass. For single pages laid on the glass, it means the main glass and the white panel under the lid."
+    },
+    {
+      "question": "What causes white lines on copies?",
+      "answer": "Ricoh's manuals for the IM series and the MP 2555 to 6055 give two causes: dirty glass and low toner. Clean the main glass and the narrow strip first. If the display says the toner is nearly out, get a new toner cartridge ready."
+    },
+    {
+      "question": "What does \"Clean the scanning glass.\" on the display mean?",
+      "answer": "On the Ricoh MP 2555 to 6055 it means the narrow strip of glass, or the feeder's paper guide, is dirty. Clean both and carry on. Konica says \"slit scan glass\", which is the same strip. The wording may differ with the model and the language selected."
+    },
+    {
+      "question": "I need copies now but the feeder keeps leaving lines. What can I do?",
+      "answer": "Copy the pages one at a time on the glass, or print them straight from the file on your computer. Try one page and check that it is clean before you run the whole set."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "ve-sinh-may-photocopy",
+    "may-photocopy-bi-mo",
+    "may-photocopy-bi-den"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 to 6000: Cleaning the Machine (main glass, narrow strip of glass, feeder)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/cleaning.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: When You Cannot Make Clear Copies (black lines and white lines on copies)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0044.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: Cleaning the One-pass Duplex Scanning ADF (the second strip of glass inside the feeder)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/intro/int/0260.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001, 7001, 8001, 9001: Cleaning the Auto Document Feeder (the lever inside the feeder)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037577/view/intro/int/0122.htm"
+    },
+    {
+      "ten": "Ricoh MP 6002, 7502, 9002: Cleaning the Auto Document Feeder (the lever, the white belt)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001044/0001044959/view/maintain/int/0016.htm"
+    },
+    {
+      "ten": "Canon iR 2545: Routine Cleaning (glass and feeder)",
+      "url": "https://oip.manual.canon/USRMA-0620-zz-CS-enUS/contents/CS2545_mainte_0708_routinecleaning.html"
+    },
+    {
+      "ten": "Konica Minolta bizhub C258, C308, C368: Cleaning This Machine (narrow strip of glass, including the one inside the feeder)",
+      "url": "https://manuals.konicaminolta.eu/bizhub-C368-C308-C258/EN/contents/id11-_101676777.html"
+    },
+    {
+      "ten": "Fuji Xerox DocuCentre S2110: User Guide, pages 161 and 162 (glass, the film in the feeder, PDF)",
+      "url": "https://support-fb.fujifilm.com/driver_downloads/DCS2110_UG_EN.pdf"
+    },
+    {
+      "ten": "Toshiba e-STUDIO 855: Troubleshooting Guide, pages 51 and 96 (horizontal black lines, weekly cleaning, PDF)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/8349/es855-TroubleshootingGuide-v02.pdf"
+    }
+  ]
+}

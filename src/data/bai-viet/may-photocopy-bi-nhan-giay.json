@@ -1,0 +1,292 @@
+{
+  "slug": "may-photocopy-bi-nhan-giay",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Máy photocopy bị nhăn giấy, giấy ra cong: thử giấy và khay trước",
+  "excerpt": "Nhăn thì đổi giấy vừa bóc, chỉnh thanh chặn vừa chạm giấy, thử khay khác. Cong thì lật mặt xấp giấy trước. Có bảng mặt giấy úp hay ngửa, bảng khai độ dày giấy.",
+  "metaTitle": "Máy photo bị nhăn giấy, giấy ra cong: do giấy hay do máy",
+  "metaDescription": "Máy photo bị nhăn giấy thì nạp giấy vừa bóc, chỉnh thanh chặn vừa chạm giấy, thử khay khác. Giấy ra cong thì lật mặt xấp giấy. Khay nào cũng bị thì gọi thợ.",
+  "date": "2026-12-27",
+  "image": "/anh/giay-ra-cuon-ong-may-photocopy.webp",
+  "imageAlt": "Máy photocopy Ricoh MP 6055, giấy vừa ra cuộn thành ống, dồn lại ở khay ra trong lòng máy",
+  "imageCaption": "Giấy ra cuộn thành ống, tờ nọ chèn tờ kia ở khay ra.",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy photocopy bị nhăn giấy thì lấy hết giấy trong khay ra, nạp giấy vừa bóc rồi photo thử năm tờ. Vẫn nhăn thì chuyển đúng xấp giấy đó sang khay khác, photo năm tờ nữa.",
+    "Giấy ra không có nếp mà chỉ cong, cuộn lại thì lật mặt xấp giấy trong khay trước. Giấy nào, khay nào cũng bị thì nghi tới máy. Lúc gọi thợ nhớ kể bị từ hôm nào."
+  ],
+  "tomTat": [
+    "Đổi giấy vừa bóc mà hết nhăn thì lỗi ở xấp giấy cũ. Giấy nào, khay nào cũng nhăn mới nghi lô sấy, chỗ ép nóng trong máy.",
+    "Mỗi lần chỉ đổi một thứ. Đổi hai thứ cùng lúc thì hết nhăn cũng không biết tại đâu.",
+    "Thanh chặn giấy đẩy vừa chạm mép là đủ. Ép chặt hay để hở đều dễ làm nhăn giấy mỏng.",
+    "Giấy đã in một mặt ở máy khác thì đừng nạp vào máy photo."
+  ],
+  "sections": [
+    {
+      "heading": "Nhăn và cong là hai bệnh, nhìn tờ giấy là biết",
+      "paragraphs": [
+        "Đặt tờ giấy vừa ra xuống bàn. Mặt giấy có nếp gãy là nhăn, nhiều người gọi là nhàu. Cả tờ uốn đều như vừa gỡ khỏi cuộn mà mặt vẫn trơn là cong."
+      ],
+      "table": {
+        "head": [
+          "Tờ giấy ra thế này",
+          "Xem chỗ này trước"
+        ],
+        "rows": [
+          [
+            "Có nếp gãy dọc hoặc chéo",
+            "Giấy vừa bóc, thanh chặn, khay khác"
+          ],
+          [
+            "Chỉ gập một mép",
+            "Thanh chặn có ép chặt quá không, giấy có ẩm hay quăn mép sẵn không"
+          ],
+          [
+            "Uốn đều, có tờ cuộn thành ống",
+            "Lật mặt xấp giấy, rồi tới giấy vừa bóc"
+          ],
+          [
+            "Nhăn rúm rồi mắc lại trong máy",
+            "Lấy giấy kẹt ra đã, làm theo bài [máy photocopy báo kẹt giấy](/may-photocopy-bao-ket-giay)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Máy photocopy bị nhăn giấy, thử theo thứ tự này",
+      "image": {
+        "src": "/anh/khay-giay-ricoh-keo-ra.webp",
+        "alt": "Khay giấy máy photocopy Ricoh kéo ra, xấp giấy trắng nằm trong khay, hai lẫy màu xanh lá có mũi tên",
+        "caption": "Ấn giữ lẫy xanh theo chiều mũi tên in trên lẫy rồi mới kéo thanh chặn. Đặt giấy xong thì đẩy thanh chặn về cho vừa chạm mép giấy."
+      },
+      "steps": [
+        {
+          "title": "Nạp giấy vừa bóc",
+          "text": "Lấy hết giấy cũ ra để riêng, đừng xếp giấy mới chồng lên. Xòe tơi xấp mới rồi nạp, đừng xếp quá vạch trong khay. Theo sách Ricoh, giấy ẩm và giấy mỏng quá đều hay bị nhăn."
+        },
+        {
+          "title": "Chỉnh lại thanh chặn giấy",
+          "text": "Đó là mấy thanh giữ mép giấy trong khay, đẩy về vừa chạm vào giấy là đủ. Ép chặt quá thì mép gập, để hở thì giấy đi lệch, kiểu nào giấy mỏng cũng dễ nhăn. Khay có khóa thanh chặn (khay 2, 3 của MP 6002, 7502) thì mở khóa rồi mới kéo, xong khóa lại. Đóng khay nhẹ tay, đẩy mạnh là thanh chặn xô đi."
+        },
+        {
+          "title": "Chuyển đúng xấp giấy đó sang khay khác",
+          "text": "Chọn khay đang để cùng khổ giấy. Khay kia ra phẳng thì nhớ số của khay bị nhăn để nói với thợ, trong lúc chờ cứ in tạm bằng khay còn tốt."
+        },
+        {
+          "title": "Xem máy đang khai giấy gì",
+          "text": "Khay để giấy thường mà máy khai giấy dày cũng có thể làm giấy nhăn. Chỗ khai có ở mục loại giấy bên dưới."
+        }
+      ],
+      "after": [
+        "Giấy đi từ khay tay, tức khay gập bên hông máy (Bypass), mà nhăn thì bớt số tờ đặt vào mỗi lần. Cách này có trong sách dòng MP 6503 tới 9003."
+      ]
+    },
+    {
+      "heading": "Giấy photo ra bị cong, cuộn tròn thì lật mặt giấy trước",
+      "paragraphs": [
+        "Làm lần lượt bốn bước này, xong mỗi bước photo vài tờ, hết cong thì dừng ở đó. Hai bước đầu có trong sách hãng, hai bước sau là cách thử của tiệm."
+      ],
+      "image": {
+        "src": "/anh/giay-cuon-khay-ra-may-photocopy.webp",
+        "alt": "Nhìn thẳng vào khay ra của máy photocopy, khoảng tám tờ giấy có chữ cuộn tròn thành ống nằm chồng lên nhau",
+        "caption": "Nhìn ảnh thế này chưa biết do giấy hay do máy, phải thử mới rõ."
+      },
+      "steps": [
+        {
+          "title": "Lật mặt xấp giấy trong khay",
+          "text": "Lấy cả xấp ra, lật úp lại rồi nạp vào. Vẫn cong thì xoay ngược đầu xấp giấy, thử lần nữa. Giấy in sẵn tiêu đề, giấy chỉ in được một mặt thì đừng lật, đừng xoay."
+        },
+        {
+          "title": "Đổi sang giấy vừa bóc",
+          "text": "Giấy ẩm quá hay khô quá đều có thể cong. Xấp giấy đã cong sẵn thì vuốt cho phẳng rồi hãy nạp."
+        },
+        {
+          "title": "Bớt giấy trong khay, rồi thử giấy dày hơn",
+          "text": "Để một xấp mỏng thôi. Vẫn cong thì mượn vài chục tờ loại dày hơn một chút chạy thử."
+        },
+        {
+          "title": "Đem đúng xấp giấy đó sang máy khác",
+          "text": "Máy khác ra phẳng thì bớt nghi giấy, quay sang nghi máy đang dùng."
+        }
+      ]
+    },
+    {
+      "heading": "Đổi giấy mãi vẫn cong, xem máy bị từ hôm nào",
+      "paragraphs": [
+        "Máy Ricoh MP 6055 của một văn phòng ở An Dương ra giấy cong suốt mấy tháng, cả photo lẫn in từ máy tính. Có hôm giấy cuộn thành ống, đầy khay. Ai cũng nghĩ giấy ẩm, nhưng đổi ram mới rồi lật mặt giấy đều không ăn thua.",
+        "Người dùng máy thì bảo cong từ đúng hôm bộ đỡ ở chỗ giấy ra bị tháo. Gắn lại bộ đó, thợ in thử hai ba chục tờ thì giấy ra thẳng, lâu lâu mới có tờ bị gập. Phải mấy hôm nữa việc mới xong.",
+        "Máy photo cỡ to thường có bộ phận làm thẳng giấy và bộ đỡ ở chỗ giấy ra, thiếu một món là giấy dễ cuộn. Máy vừa chuyển chỗ, vừa sửa hay vừa tháo món gì ra thì kể ngay cho thợ."
+      ]
+    },
+    {
+      "heading": "Khai đúng loại giấy và độ dày trên máy",
+      "paragraphs": [
+        "Trên màn hình, khay nào cũng có mục khai đang để giấy gì, máy sấy mạnh hay nhẹ theo mục đó. Theo sách Toshiba, giấy thường mà khai giấy dày thì dễ nhăn, dễ kẹt. Giấy dày mà khai giấy thường thì lấy tay quệt có khi mất chữ.",
+        "Xem số g/m² in trên bao giấy, hay gọi tắt là giấy 70, giấy 80. Rồi vào chỗ khai của dòng máy mình:"
+      ],
+      "bullets": [
+        "IM 2500 tới 6000: \"Settings\" > \"Tray/Paper Settings\" > \"Paper Size/Paper Type\", chọn khay, bấm \"Paper Type/Thickness\" (loại giấy, độ dày).",
+        "MP 2555 tới 6055: màn hình chính vuốt sang trái, bấm \"User Tools\" > \"Tray Paper Settings\", chọn dòng \"Paper Type\" của đúng khay đó, rồi chọn ở ô \"Paper Thickness\".",
+        "MP 6002, 7502: phím \"User Tools/Counter\" > \"Tray Paper Settings\", cũng tìm dòng \"Paper Type\" của khay đó."
+      ],
+      "table": {
+        "head": [
+          "Số g/m² trên bao giấy",
+          "IM 2500 tới 6000, MP 2555 tới 6055",
+          "MP 6002, 7502"
+        ],
+        "rows": [
+          [
+            "60 tới 74",
+            "\"Plain Paper 1\"",
+            "\"Plain Paper\""
+          ],
+          [
+            "75 tới 81",
+            "\"Plain Paper 2\"",
+            "\"Plain Paper\""
+          ],
+          [
+            "82 tới 105",
+            "\"Middle Thick\"",
+            "\"Middle Thick\", từ 104 trở lên là \"Thick Paper 1\""
+          ],
+          [
+            "106 tới 169",
+            "\"Thick Paper 1\"",
+            "\"Thick Paper 1\""
+          ]
+        ]
+      },
+      "after": [
+        "Chọn xong bấm \"OK\". Dòng IM ghi kèm cả số, ví dụ \"75-81 gsm (Plain Paper 2)\". IM 2500 tới 6000 và MP 2555 tới 6055 xuất xưởng đều để sẵn mức này. Phòng dùng giấy 70 thì đổi thử sang \"Plain Paper 1\", photo năm tờ, không thấy khác thì trả về như cũ.",
+        "In từ máy tính thì loại giấy chọn trong lệnh in cũng phải khớp với máy. Tên nút và chỗ của nút có thể khác theo đời máy và ngôn ngữ đang chọn."
+      ]
+    },
+    {
+      "heading": "Nạp mặt giấy úp hay ngửa, mỗi đời một kiểu",
+      "paragraphs": [
+        "Giấy trắng thường thì nạp mặt nào cũng ra chữ. Giấy in sẵn tiêu đề, giấy chỉ in được một mặt thì phải đặt đúng, ngược là chữ ra mặt sau."
+      ],
+      "table": {
+        "head": [
+          "Đời máy",
+          "Khay kéo trong máy",
+          "Khay tay gập bên hông (Bypass)"
+        ],
+        "rows": [
+          [
+            "Ricoh IM 2500 tới 6000, MP 2555 tới 6055",
+            "Mặt sẽ in ngửa lên",
+            "Mặt sẽ in úp xuống"
+          ],
+          [
+            "Ricoh MP 6001, 6002, 7502, 6503 tới 9003",
+            "Mặt sẽ in úp xuống",
+            "Mặt sẽ in ngửa lên"
+          ],
+          [
+            "Toshiba e-STUDIO 907",
+            "Mặt sẽ in úp xuống",
+            "Mặt sẽ in ngửa lên"
+          ]
+        ]
+      },
+      "after": [
+        "Bảng này cho in một mặt. In hai mặt lên giấy có sẵn tiêu đề thì dòng IM, MP 2555 tới 6055 phải đặt ngược lại, chạy thử một tờ trước.",
+        "Đời khác thì nhìn hình trên khay. Chưa chắc thì chấm bút chì một góc ở mặt trên của tờ trên cùng, photo một tờ là biết chữ ra mặt nào."
+      ]
+    },
+    {
+      "heading": "Giấy nào đừng nạp, ram bóc dở cất ra sao",
+      "bullets": [
+        "Giấy còn ghim, giấy bạc, giấy than: đừng bao giờ nạp, sách Ricoh cảnh báo có thể gây cháy.",
+        "Giấy tận dụng đã in một mặt ở máy khác, dù mặt kia còn trắng. Ricoh và Toshiba đều dặn đừng nạp. Bột chống dính trên mặt đã in bám sang con lăn kéo giấy, về sau máy kéo giấy kém.",
+        "Giấy dành riêng cho máy in phun, giấy cảm nhiệt.",
+        "Giấy ẩm, gợn sóng, gập sẵn, rách mép."
+      ],
+      "after": [
+        "Ram bóc dở thì gập kín bao, cho vào túi nilon, đặt nằm trên mặt phẳng ở chỗ khô, tránh nắng. Đừng dựng đứng. Khay lâu không dùng tới thì lấy giấy ra cất luôn.",
+        "Hôm nồm giấy dính nhau, máy kéo mấy tờ một lượt thì xem bài [máy in kéo nhiều tờ giấy](/may-in-keo-nhieu-giay)."
+      ]
+    },
+    {
+      "heading": "Khi nào thì để thợ xem",
+      "paragraphs": [
+        "Giấy nào, khay nào ra cũng nhăn thì nghi cụm sấy, nhiều người gọi là lô sấy. Đó là chỗ ép nóng cho mực bám vào giấy, vừa chạy xong rất nóng, đừng mở ra xem. Có đúng chỗ đó hay không thì thợ kiểm mới chắc.",
+        "Chép mẫu này vào Zalo, điền rồi gửi kèm ảnh một tờ vừa ra."
+      ],
+      "mau": [
+        "Máy photo đời: [tên dán ở mặt trước máy]\nGiấy ra: nhăn / cong / gập mép. Có vệt mực lem kèm theo: có / không\nBị từ: [hôm nào]. Hôm đó máy vừa: chuyển chỗ / sửa / tháo món gì [ghi ra]\nKhay bị: [số khay] / khay nào cũng bị\nĐã thử: giấy vừa bóc / lật mặt giấy / khay khác / máy khác\nIn từ máy tính: cũng bị / không bị"
+      ],
+      "after": [
+        "Zalo của tiệm là 0966.228.133. Tiệm nhận sửa máy trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Giấy ra bị cong có phải do giấy ẩm không?",
+      "answer": "Có khi phải, có khi không, thử ram vừa bóc mới biết. Đổi giấy rồi vẫn cong thì nhớ lại xem máy có bị chuyển chỗ hay tháo món gì không."
+    },
+    {
+      "question": "Photo giấy bìa, giấy dày ra bị cong có phải máy hỏng không?",
+      "answer": "Chưa hẳn. Sách Ricoh ghi giấy dày vẫn có thể cong hoặc hằn nếp dọc dù nạp đúng, cứ vuốt phẳng lại. Nhớ khai đúng bậc \"Thick Paper\" cho khay đó."
+    },
+    {
+      "question": "Giấy 70 hay bị nhăn thì đổi sang giấy 80 có khỏi không?",
+      "answer": "Chưa chắc. Máy Ricoh trong bài này đều nhận giấy 70, nên xem giấy ẩm, thanh chặn và mục khai giấy trước. Vẫn nhăn thì mượn một xấp giấy 80 chạy thử, ra phẳng rồi hãy mua cả thùng."
+    },
+    {
+      "question": "Máy in để bàn ra giấy cong, cuộn lại thì thử thế nào?",
+      "answer": "Cũng lật mặt xấp giấy, xoay ngược đầu, rồi thử giấy vừa bóc. Máy in laser Brother như HL-L2321D, DCP-L2520D thì bật thêm \"Reduce Paper Curl\" (giảm cong giấy) trong phần cài đặt máy in trên máy tính. Vẫn cong thì cho giấy ra phía sau máy. Bên trong nắp sau rất nóng, đừng thò tay vào, chỉ mở nắp rồi in. In xong đóng nắp cho khớp, vì để hở thì máy không in hai mặt được."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Trang sửa máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "may-photocopy-bao-ket-giay",
+    "may-in-keo-nhieu-giay",
+    "may-photocopy-bi-mo"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh MP 6002, 7502, 9002: When You Cannot Make Copies As Wanted (giấy nhăn, gập mép, cong)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001044/0001044959/view/trouble/int/0015.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: Loading Paper into Paper Trays (thanh chặn, mặt giấy)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/intro/int/0164.htm"
+    },
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Recommended Paper Sizes and Types (giấy không nên nạp, cách cất giấy)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/spec/int/paper.htm"
+    },
+    {
+      "ten": "Toshiba e-STUDIO 907, 1057, 1207: General Problems (khai sai loại giấy, giấy ra cong)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/13073/contents/09-009.htm"
+    },
+    {
+      "ten": "Brother HL-L2321D, DCP-L2520D: Curled or wavy (giấy in ra cong, gợn sóng)",
+      "url": "https://support.brother.com/g/b/faqend.aspx?c=in&lang=en&prod=hll2321d_as&faqid=faq00000233_031"
+    },
+    {
+      "ten": "Ricoh MP 6002, 7502, 9002: Changing the Paper Size in Trays 2 and 3 (khóa thanh chặn, để hở cũng nhăn)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001044/0001044959/view/paper/int/0026.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001 đến 9001: When You Have Problems Operating the Machine (mặt giấy của khay và khay tay)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037577/view/trouble/int/0014.htm"
+    },
+    {
+      "ten": "Ricoh MP 6503 đến 9003: Loading Paper into the Bypass Tray (mặt giấy ở khay tay, giấy nhăn thì bớt tờ)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001062/0001062886/view/intro/int/bypass.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: Thick paper (giấy dày dễ có nếp nhăn dọc, tờ in cong thì vuốt phẳng)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/intro/int/0180.htm"
+    }
+  ]
+}

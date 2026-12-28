@@ -1,0 +1,253 @@
+{
+  "slug": "may-photocopy-bi-soc-den",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "Máy photocopy bị sọc đen, vạch đen: lau chỗ nào, lúc nào gọi thợ",
+  "excerpt": "Photo một tờ trên mặt kính, một tờ qua khay nạp, in thêm một tờ từ máy tính. Đặt ba tờ cạnh nhau là biết nên lau chỗ nào hay phải gọi thợ.",
+  "metaTitle": "Máy photo bị sọc đen: thử ba đường để biết hỏng ở đâu",
+  "metaDescription": "Chỉ tờ photo qua khay nạp có sọc thì lau dải kính hẹp sát bên trái mặt kính lớn, chờ khô rồi thử lại. In từ máy tính cũng sọc thì lỗi ở phần in, gọi thợ.",
+  "date": "2026-12-27",
+  "image": "/anh/to-photo-hai-dai-den.webp",
+  "imageAlt": "Tờ giấy photo có hai dải đen to chạy suốt từ mép trên xuống mép dưới, cắt ngang các dòng chữ đã làm mờ",
+  "imageCaption": "Ảnh một tờ photo lỗi, chữ trên tờ đã làm mờ. Nhìn hai dải đen này chưa đoán được hỏng ở đâu, phải thử ba đường.",
+  "readingTime": "6 phút đọc",
+  "intro": [
+    "Máy photocopy bị sọc đen thì xem tờ in từ máy tính có sọc không. Tờ in cũng sọc là vết nằm ở phần in, lau kính không ăn thua, để thợ xem.",
+    "Tờ in sạch thì photo một bản úp trên mặt kính, một bản cho chạy qua khay nạp trên nắp máy. Chỉ bản qua khay nạp có sọc thì tắt máy, đợi đèn nguồn tắt hẳn mới rút phích, rồi lau dải kính hẹp nằm sát bên trái mặt kính lớn. Lau bằng khăn mềm khô, xong cắm điện thử lại."
+  ],
+  "tomTat": [
+    "Mặt kính lớn sạch chưa đủ. Tờ gốc qua khay nạp được đọc ở dải kính hẹp bên cạnh, chỗ này dễ bỏ sót.",
+    "Sọc dọc hay sọc ngang đều thử như nhau.",
+    "Đọc tem trên máy trước khi lau. Có hãng cho khăn thấm nước, có hãng chỉ cho khăn khô.",
+    "Tờ in từ máy tính cũng có sọc thì đừng đổ thêm mực, giữ tờ lỗi lại cho thợ xem."
+  ],
+  "sections": [
+    {
+      "heading": "Thử ba đường để biết sọc từ đâu ra",
+      "paragraphs": [
+        "Chọn một tờ chữ rõ, không có thông tin riêng, còn nhiều chỗ trắng cho dễ thấy vạch. Mỗi bản ra ghi một số lên góc để khỏi lẫn."
+      ],
+      "image": {
+        "src": "/anh/so-do-thu-ba-duong-may-photocopy.webp",
+        "alt": "Hình vẽ ba đường thử trên máy photocopy: úp lên mặt kính, chạy qua khay nạp, in từ máy tính, kèm ba kiểu kết quả và chỗ hỏng",
+        "caption": "Hàng trên: chỉ tờ qua khay nạp có vạch, bẩn ở dải kính hẹp. Hai hàng dưới vẽ tờ xám đen và tờ mờ, cũng đọc theo cách này. Hình vẽ."
+      },
+      "steps": [
+        {
+          "title": "Úp lên mặt kính",
+          "text": "Mở nắp, úp mặt chữ xuống kính, đậy kín nắp rồi photo một bản. Bản này ghi 1."
+        },
+        {
+          "title": "Cho qua khay nạp",
+          "text": "Khay nạp bản gốc (ADF) là chỗ xếp tập giấy ở trên nắp máy. Cho đúng tờ đó chạy qua, bản ra ghi 2."
+        },
+        {
+          "title": "In từ máy tính",
+          "text": "In một tệp chữ bất kỳ, nhớ chọn đúng tên máy đang thử. Tờ này ghi 3. Máy chưa nối máy tính thì in [tờ số đếm](/xem-so-dem-may-photocopy) ngay trên máy, tờ đó cũng không qua mặt kính."
+        }
+      ],
+      "table": {
+        "head": ["Ba tờ ra thế nào", "Vết nằm ở đâu", "Làm gì"],
+        "rows": [
+          ["Chỉ tờ 2 có sọc", "Dải kính hẹp, hoặc tấm dẫn giấy dưới khay nạp", "Lau hai chỗ đó, chờ khô, cho tờ gốc qua khay nạp lần nữa"],
+          ["Tờ 1 có chấm, có vết", "Mặt kính lớn, hoặc tấm trắng dưới nắp", "Lau cả hai rồi photo lại"],
+          ["Tờ 1 và tờ 2 có sọc, tờ 3 sạch", "Phần quét", "Lau hai mặt kính, tấm dẫn giấy và tấm trắng. Vẫn còn thì để thợ mở phần quét"],
+          ["Cả ba tờ có sọc", "Phần in, nằm bên trong máy", "Đừng lau nữa, gọi thợ"],
+          ["Tờ gốc hai mặt qua khay nạp, chỉ mặt sau có sọc", "Dải kính thứ hai giấu trong khay nạp, nếu máy có", "Thử lau dải đó, cách mở ở mục khay nạp quét hai mặt"]
+        ]
+      },
+      "after": [
+        "Tờ ra mờ, nhạt thì sang bài [máy photocopy bị mờ](/may-photocopy-bi-mo). Đen cả tờ hoặc nền xám thì xem bài [máy photocopy bị đen](/may-photocopy-bi-den)."
+      ]
+    },
+    {
+      "heading": "Dải kính hẹp nằm ở đâu",
+      "paragraphs": [
+        "Đứng trước máy, mở nắp lên. Dải kính hẹp thường nằm sát bên trái mặt kính lớn, chạy dài từ mép trước vào mép sau.",
+        "Tờ gốc qua khay nạp không nằm lên mặt kính lớn. Nó trượt ngang dải hẹp này và được đọc ngay lúc đang chạy. Một chấm mực khô hay vệt bút xóa dính ở đó sẽ kéo thành vạch suốt tờ."
+      ],
+      "image": {
+        "src": "/anh/so-do-dai-kinh-quet-may-photocopy.webp",
+        "alt": "Hình vẽ máy photocopy mở nắp nhìn từ trên: dải kính hẹp bên trái, mặt kính lớn bên phải, bụi ở dải hẹp ra vạch suốt trang, bụi ở kính lớn ra một chấm",
+        "caption": "Cùng một hạt bụi, nằm ở dải hẹp thì thành vạch, nằm ở kính lớn chỉ ra một chấm. Hình vẽ nhìn từ trên xuống."
+      }
+    },
+    {
+      "heading": "Cách lau dải kính hẹp",
+      "image": {
+        "src": "/anh/tem-nhac-lau-kinh-khay-nap-ricoh.webp",
+        "alt": "Tem dán trên nắp khay nạp máy Ricoh, mục When Streaks Appear on Copies/Scanned Images có hai hình: mở nắp máy và lau dải kính",
+        "caption": "Tem hãng dán trên một máy Ricoh, dặn khi bản photo, bản scan có sọc thì lau dải kính bằng khăn thấm nước hoặc chất tẩy trung tính. Chờ khô hẳn rồi mới dùng khay nạp."
+      },
+      "steps": [
+        {
+          "title": "Đọc tem trên nắp khay nạp",
+          "text": "Có máy dán sẵn tem chỉ chỗ lau và ghi rõ được lau bằng gì. Tem ghi sao thì làm vậy."
+        },
+        {
+          "title": "Tắt máy, rút phích",
+          "text": "Sách Ricoh và Canon đều dặn rút điện trước khi lau. Chờ máy tắt hẳn rồi mới rút, cách tắt từng đời có ở bài [máy photocopy không lên nguồn](/may-photocopy-khong-len-nguon)."
+        },
+        {
+          "title": "Tìm vết",
+          "text": "Nhìn thẳng từ trên xuống rất dễ bỏ sót. Cúi thấp, nhìn xiên theo mặt kính thì chấm mực, vệt bút xóa mới lộ ra."
+        },
+        {
+          "title": "Lau dải kính",
+          "text": "Dùng khăn mềm khô, lau dọc hết chiều dài. Còn bám thì đổi sang thứ hãng cho phép ở bảng dưới, rồi lau khô ngay. Đừng cạo bằng dao hay móng tay."
+        },
+        {
+          "title": "Lau mặt dưới khay nạp",
+          "text": "Chỗ úp xuống dải kính có một tấm dẫn giấy hẹp, ngay cạnh là tấm trắng to. Lau cả hai, nhẹ tay. Tấm hẹp này ở Ricoh MP 6002, 7502 là dây đai trắng, ở Fuji S2110 là miếng phim mỏng, tì mạnh dễ hỏng."
+        },
+        {
+          "title": "Chờ khô, hạ nắp từ từ kẻo kẹp tay",
+          "text": "Nhặt hết kẹp ghim, vật cứng trên dải kính, vì nắp đè lên có thể làm hỏng máy. Cắm phích, bật máy, cho đúng tờ lúc nãy qua khay nạp lần nữa."
+        }
+      ],
+      "after": [
+        "Lau đủ rồi mà sọc vẫn nằm đúng chỗ cũ thì dừng ở đây, gọi thợ."
+      ]
+    },
+    {
+      "heading": "Mỗi hãng cho lau kính bằng một thứ",
+      "table": {
+        "head": ["Hãng, đời máy", "Lau dải kính hẹp bằng gì"],
+        "rows": [
+          ["Ricoh IM 2500 tới 6000", "Khăn lau đi kèm máy"],
+          ["Ricoh MP 2555 tới 6055, MP 6001, 6002, 7502", "Khăn mềm khô. Chưa sạch thì khăn ẩm vắt kiệt, sau cùng mới tới chất tẩy nhẹ, rồi lau khô"],
+          ["Canon iR 2545, Fuji DocuCentre S2110", "Khăn thấm nước vắt ráo, rồi khăn mềm khô"],
+          ["Konica bizhub C258, C308, C368", "Chỉ khăn khô, sạch"],
+          ["Toshiba e-STUDIO 855", "Khăn đi kèm hoặc khăn mềm khô. Còn vết thì khăn thấm nước vắt kiệt"],
+          ["Máy khác, không thấy tem", "Khăn mềm khô. Còn bám mới dùng khăn ẩm vắt thật kiệt, lau khô ngay"]
+        ]
+      },
+      "after": [
+        "Không hãng nào ở đây cho lau kính bằng cồn. Toshiba cấm luôn cả chất tẩy trung tính, Konica dặn đừng chạm tay vào dải kính."
+      ]
+    },
+    {
+      "heading": "Khay nạp quét hai mặt một lượt còn một dải kính nữa",
+      "paragraphs": [
+        "Có loại khay nạp đọc cả hai mặt trong một lượt giấy chạy. Loại này giấu thêm một dải kính ngay trong khay nạp để đọc mặt sau, lau dải bên ngoài không tới được.",
+        "Máy loại này thường có cần gạt hoặc chốt ở góc tấm trắng dưới nắp. Tắt máy, đợi đèn nguồn tắt hẳn mới rút phích, rồi mở theo đời máy:"
+      ],
+      "bullets": [
+        "Ricoh IM, MP 2555 tới 6055: mở nắp lên, cần nhỏ nằm ở góc trên bên trái tấm trắng. Gạt sang trái cho tấm trắng mở ra, lau dải kính phía trong, rồi đóng tấm trắng lại như cũ.",
+        "Ricoh MP 6001, 6002, 7502: làm y như trên, cần ở mấy đời này màu xanh dương.",
+        "Konica bizhub C258, C308, C368 lắp khay nạp DF-704: nhả chốt xanh lá, cũng ở góc đó, mở tấm dẫn rồi lau bằng khăn khô. Đóng lại thì ấn vào hình bàn tay ở giữa cho chốt ăn."
+      ],
+      "after": [
+        "Chỗ của cần, của chốt có thể khác theo đời máy. Không thấy cần nào thì đừng cạy."
+      ]
+    },
+    {
+      "heading": "Máy photo bị sọc dọc hay sọc ngang, thử như nhau",
+      "paragraphs": [
+        "Máy photo cỡ lớn thường kéo tờ A4 vào theo cạnh dài. Vạch chạy theo chiều giấy đi, nên nhìn trên tờ thì nó nằm song song với dòng chữ, có người gọi là sọc ngang. Tờ nào đi vào theo cạnh ngắn thì vạch cắt ngang qua các dòng chữ.",
+        "Gọi dọc hay ngang đều được, cứ thử ba đường ở trên rồi lau theo bảng."
+      ],
+      "image": {
+        "src": "/anh/to-photo-vach-den-manh.webp",
+        "alt": "Tờ giấy photo có một vạch đen mảnh chạy từ mép trái sang mép phải, nằm giữa các dòng chữ đã làm mờ",
+        "caption": "Vạch mảnh chạy hết tờ, song song với dòng chữ. Chữ trên tờ đã làm mờ."
+      },
+      "after": [
+        "Riêng vết lặp lại cách đều nhau trên cùng một tờ thì thường ở phần in. Đo khoảng cách hai vết, ghi luôn lên tờ giấy rồi gửi thợ."
+      ]
+    },
+    {
+      "heading": "Tờ gốc nào đừng cho qua khay nạp",
+      "paragraphs": [
+        "Mực ướt, bút xóa từ tờ gốc dính vào dải kính là sinh ra vạch. Tem trên máy Ricoh cấm cho qua khay nạp mấy loại tờ này:"
+      ],
+      "bullets": [
+        "Tờ có bút xóa hoặc mực chưa khô. Chờ khô hẳn rồi mới đặt lên máy, kể cả úp trên mặt kính.",
+        "Tờ dán ghép vào nhau. Cần photo thì úp lên mặt kính.",
+        "Tờ còn ghim dập hoặc kẹp giấy. Gỡ hết rồi hãy nạp."
+      ],
+      "after": [
+        "Nhịp lau và những chỗ khác cần lau có ở bài [cách vệ sinh máy photocopy](/ve-sinh-may-photocopy)."
+      ]
+    },
+    {
+      "heading": "In từ máy tính cũng bị sọc đen thì để thợ",
+      "paragraphs": [
+        "Tờ in từ máy tính không đi qua mặt kính nào. Nó có sọc thì vết nằm trong máy, hay gặp ở trống (ống tròn nhận hình rồi chuyển mực sang giấy) và gạt (lưỡi cao su vét mực thừa trên trống). Hai món này đừng tự tháo ra lau. Đổ thêm mực cũng không làm mất vạch.",
+        "Máy in để bàn bị sọc thì tra hình ở bài [máy in bị mờ, sọc đen, lem mực](/may-in-bi-mo-soc-lem-muc).",
+        "Chụp ba tờ đã ghi số vào chung một tấm ảnh, gửi kèm tin này:"
+      ],
+      "mau": [
+        "Máy photo đời: [tên dán ở mặt trước máy]\nTờ 1 đặt mặt kính: sạch / có sọc\nTờ 2 qua khay nạp: sạch / có sọc\nTờ 3 in từ máy tính: sạch / có sọc\nĐã lau: mặt kính lớn / dải kính hẹp / chưa lau\nSọc có từ: [hôm nào], trước đó vừa [thay mực, kẹt giấy, sửa máy]\nSố đếm: [dòng Total trong mục Counter]"
+      ],
+      "after": [
+        "Zalo của tiệm là 0966.228.133. Tiệm nhận sửa máy trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Máy scan bị sọc đen thì lau ở đâu?",
+      "answer": "Scan bằng máy photo thì lau như photo, vì hai việc dùng chung phần quét. Scan cả tập qua khay nạp thì lau dải kính hẹp. Scan từng tờ úp trên kính thì lau mặt kính lớn với tấm trắng dưới nắp."
+    },
+    {
+      "question": "Máy photo bị sọc trắng là do đâu?",
+      "answer": "Sách Ricoh dòng IM và MP 2555 tới 6055 kể hai chỗ: kính bẩn và mực cạn. Lau mặt kính lớn, dải kính hẹp trước. Màn hình đang báo mực gần hết thì lo hộp mực."
+    },
+    {
+      "question": "Màn hình hiện \"Clean the scanning glass.\" là gì?",
+      "answer": "Ricoh MP 2555 tới 6055 nhắc dải kính hẹp, hoặc tấm dẫn giấy của khay nạp đang bẩn, lau hai chỗ đó rồi dùng tiếp. Konica thì ghi \"slit scan glass\", cũng là dải này. Câu chữ có thể khác theo đời máy và ngôn ngữ đang chọn."
+    },
+    {
+      "question": "Đang cần gấp mà cứ qua khay nạp là sọc thì photo tạm thế nào?",
+      "answer": "Úp từng tờ lên mặt kính mà photo, hoặc in thẳng từ tệp trên máy tính. Thử một tờ thấy sạch rồi hãy chạy cả tập."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Trang sửa máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "ve-sinh-may-photocopy",
+    "may-photocopy-bi-mo",
+    "may-photocopy-bi-den"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 đến 6000: Cleaning the Machine (lau mặt kính, dải kính hẹp, khay nạp)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/maintain/int/cleaning.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: When You Cannot Make Clear Copies (vạch đen, vạch trắng trên bản photo)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0044.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: Cleaning the One-pass Duplex Scanning ADF (dải kính thứ hai trong khay nạp)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/intro/int/0260.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001, 7001, 8001, 9001: Cleaning the Auto Document Feeder (cần gạt trong khay nạp)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037577/view/intro/int/0122.htm"
+    },
+    {
+      "ten": "Ricoh MP 6002, 7502, 9002: Cleaning the Auto Document Feeder (cần gạt, dây đai trắng)",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001044/0001044959/view/maintain/int/0016.htm"
+    },
+    {
+      "ten": "Canon iR 2545: Routine Cleaning (lau kính và khay nạp)",
+      "url": "https://oip.manual.canon/USRMA-0620-zz-CS-enUS/contents/CS2545_mainte_0708_routinecleaning.html"
+    },
+    {
+      "ten": "Konica Minolta bizhub C258, C308, C368: Cleaning This Machine (lau dải kính hẹp, cả mặt trong khay nạp)",
+      "url": "https://manuals.konicaminolta.eu/bizhub-C368-C308-C258/EN/contents/id11-_101676777.html"
+    },
+    {
+      "ten": "Fuji Xerox DocuCentre S2110: User Guide, trang 161, 162 (lau kính, miếng phim ở khay nạp, tệp PDF)",
+      "url": "https://support-fb.fujifilm.com/driver_downloads/DCS2110_UG_EN.pdf"
+    },
+    {
+      "ten": "Toshiba e-STUDIO 855: Troubleshooting Guide, trang 51 và 96 (vạch đen nằm ngang, lau hằng tuần, tệp PDF)",
+      "url": "https://business.toshiba.com/downloads/KB/f1Ulds/8349/es855-TroubleshootingGuide-v02.pdf"
+    }
+  ]
+}

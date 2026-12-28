@@ -1,0 +1,60 @@
+.library { padding-top: clamp(2rem, 4vw, 3.5rem); }
+
+.library-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.library-bar ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.4rem; }
+
+.library-bar li a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  padding-block: 0.7rem;
+  border-bottom: 3px solid transparent;
+  font-weight: 600;
+}
+
+.library-bar li a span { color: var(--ink-2); font-size: 0.875rem; font-weight: 400; }
+.library-bar li a:hover { color: var(--son); }
+.library-bar li a[aria-current] { border-bottom-color: var(--son); }
+
+.library-search {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex: 1 1 15.5rem;
+  max-width: 26rem;
+  min-height: 50px;
+  padding-inline: 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+}
+
+.library-search:focus-within { outline: 2px solid var(--son); outline-offset: 1px; border-color: var(--son); }
+.library-search svg { flex-shrink: 0; color: var(--ink-2); }
+.library-search input { width: 100%; min-width: 0; border: 0; outline: 0; background: none; color: inherit; font: inherit; font-size: 1rem; }
+.library-search input::placeholder { color: #7a675a; }
+/* Thư viện chung: mỗi mảng một cụm */
+.library-group + .library-group { margin-top: clamp(2.5rem, 5vw, 4.25rem); }
+.library-group-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.35rem 2rem; margin-bottom: 1.1rem; }
+.library-group-head h2 { font-size: var(--step-2, 1.7rem); }
+
+.library-note { margin-bottom: 1.25rem; color: var(--ink-2); }
+.library-service { display: flex; flex-wrap: wrap; gap: 0.1rem 1.1rem; }
+.library-empty { padding-block: 2rem; border-block: 1px solid var(--line); color: var(--ink-2); }
+
+@media (max-width: 860px) {
+  .library-search { flex: 1 1 100%; max-width: none; }
+  .library-group-head a { padding-block: 0.65rem; }
+
+  /* Dải tab kéo ngang bằng tay trên điện thoại */
+  .library-bar nav { position: relative; width: calc(100% + var(--gutter) * 2); margin-inline: calc(var(--gutter) * -1); overflow-x: auto; scrollbar-width: none; }
+  .library-bar ul { flex-wrap: nowrap; width: max-content; padding-inline: var(--gutter); }
+  .library-bar li a { white-space: nowrap; }
+}
