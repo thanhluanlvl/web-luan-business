@@ -1,0 +1,286 @@
+{
+  "slug": "in-2-mat-bi-nguoc",
+  "duongDan": "double-sided-printing-upside-down",
+  "linhVuc": "sua-photocopy",
+  "category": "Photocopiers",
+  "title": "Double-sided printing upside down: long edge or short edge",
+  "excerpt": "An upside-down back means the wrong flip edge was chosen. A quick table by binding side, and where to click in Word, Excel, Adobe Reader, Chrome, Ricoh, HP and Canon.",
+  "metaTitle": "Double-sided printing upside down: long or short edge",
+  "metaDescription": "If the back prints upside down, the wrong flip edge is selected. Portrait pages turned like a book need the long edge, landscape pages need the short edge.",
+  "imageCaption": "The same landscape table, bound on the left. With the long edge the back is upside down, with the short edge it's right. 3D rendering, the figures in the table are made up.",
+  "intro": [
+    "When double-sided printing comes out upside down on the back, the wrong flip edge has been selected. The print window offers only two choices: flip on long edge and flip on short edge. Switch to the other one, print a single sheet again and it comes out right.",
+    "To get it right on the first sheet, look at where the pages are bound or stapled. Whichever edge of the sheet carries the binding is the edge to choose. A single staple in the top left corner counts as binding on the left."
+  ],
+  "tomTat": [
+    "Portrait pages turned like a book: long edge. Landscape pages turned like a book: short edge.",
+    "Two pages next to each other on one side, a sheet folded in half, or a booklet stapled in the middle: short edge.",
+    "If the print window asks whether you turn the page like a book or like a calendar, the answer is the same for portrait and landscape.",
+    "Excel remembers the print settings of each sheet, so one sheet can be right and the next one upside down."
+  ],
+  "sections": [
+    {
+      "heading": "Long edge or short edge: look at the binding",
+      "paragraphs": [
+        "An A4 sheet has a long edge of 29.7 cm and a short edge of 21 cm. The edge you choose tells the machine how to place the back, so that it reads the right way up when you turn the sheet along that edge. You always turn a page along the side that's bound or stapled, so let the binding decide."
+      ],
+      "image": {
+        "alt": "Four spiral-bound sets lying open, portrait and landscape, bound on the left or at the top, each labelled long edge or short edge",
+        "caption": "The yellow arrows show which way the page turns. A3 and A5 follow the same rule, only the measurements differ. 3D rendering, the figures in the tables are made up.",
+        "src": "/bai-viet/in-2-mat-bi-nguoc/so-do-2-en.webp"
+      },
+      "table": {
+        "head": [
+          "Page",
+          "Turned like a book, bound on the left",
+          "Flipped up like a calendar, bound at the top"
+        ],
+        "rows": [
+          [
+            "Portrait",
+            "Long edge",
+            "Short edge"
+          ],
+          [
+            "Landscape",
+            "Short edge",
+            "Long edge"
+          ]
+        ]
+      },
+      "after": [
+        "The only difference between the two choices is that the back is turned halfway round. So if it's upside down now, changing the edge puts it right, and there's nothing to alter in the file.",
+        "On many Ricoh machines, such as the MP 5054, the driver (the software that controls the printer) is set to print on both sides with the long edge once it's installed. Letters come out fine, then a landscape table turns up with its back upside down. The machine isn't faulty. A landscape page turned like a book needs the short edge."
+      ]
+    },
+    {
+      "heading": "Where to click in Word, Excel, PDF and Chrome",
+      "paragraphs": [
+        "Open the print window, select the right printer, then look for the two-sided setting. Button names and positions can vary with the model and the language selected."
+      ],
+      "image": {
+        "alt": "Redrawn Word print window with a landscape table and the two-sided box set to Flip pages on short edge. In the open list below it, the long edge line is tinted red and the short edge line blue",
+        "caption": "Word's print window with the two-sided list open. The table is landscape, so the box is set to \"short edge\". Redrawn screen, the figures in the table are made up.",
+        "src": "/bai-viet/in-2-mat-bi-nguoc/so-do-3-en.webp"
+      },
+      "table": {
+        "head": [
+          "Program",
+          "Where to look",
+          "Long edge",
+          "Short edge"
+        ],
+        "rows": [
+          [
+            "Word, Excel",
+            "\"File\" > \"Print\", under \"Settings\", click the box that says \"Print One Sided\" or \"Print on Both Sides\"",
+            "\"Flip pages on long edge\"",
+            "\"Flip pages on short edge\""
+          ],
+          [
+            "Adobe Reader",
+            "\"File\" > \"Print\", tick \"Print on both sides of paper\"",
+            "\"Flip on long edge\"",
+            "\"Flip on short edge\""
+          ],
+          [
+            "Chrome, Edge",
+            "Ctrl + P, \"More settings\", tick \"Print on both sides\"",
+            "\"Flip on long edge\"",
+            "\"Flip on short edge\""
+          ]
+        ]
+      },
+      "after": [
+        "A colleague's Chrome may be in Vietnamese. The same settings then read \"Chế độ cài đặt khác\" (More settings), \"In trên hai mặt\" (Print on both sides), \"Lật trên cạnh dài\" (long edge) and \"Lật trên cạnh ngắn\" (short edge).",
+        "Excel is different because it remembers the print settings of each sheet. If the first sheet is right and the next one still comes out upside down, open that sheet, go to \"File\", \"Print\" and choose again. Before you print a whole workbook in one go, check it sheet by sheet."
+      ]
+    },
+    {
+      "heading": "Ricoh, HP and Canon each ask in their own way",
+      "paragraphs": [
+        "Click \"Printer Properties\" under the printer's name to open the maker's own print window, where every maker words it differently. Some ask for the edge. Others ask directly whether you turn the page like a book or flip it up like a calendar, and with those the choice is the same for portrait and landscape."
+      ],
+      "image": {
+        "alt": "Four two-sided settings side by side. Ricoh MP 5054 and Canon LBP151 ask for the edge, Ricoh MP 6001 and the HP driver ask which way the page turns",
+        "caption": "The wording from four real printer drivers. Redrawn screens, to make them easier to read.",
+        "src": "/bai-viet/in-2-mat-bi-nguoc/so-do-4-en.webp"
+      },
+      "table": {
+        "head": [
+          "Machine",
+          "Two-sided setting",
+          "Like a book",
+          "Like a calendar"
+        ],
+        "rows": [
+          [
+            "Ricoh MP 5054, MP 7502",
+            "\"2 sided:\"",
+            "Portrait \"Long Edge Bind\", landscape \"Short Edge Bind\"",
+            "Portrait \"Short Edge Bind\", landscape \"Long Edge Bind\""
+          ],
+          [
+            "Canon LBP151",
+            "\"Binding Location:\"",
+            "The line with \"[Left]\"",
+            "The line with \"[Top]\""
+          ],
+          [
+            "Ricoh MP 6001",
+            "\"Duplex:\"",
+            "\"Open to Left\"",
+            "\"Open to Top\""
+          ],
+          [
+            "HP, Universal Printing driver",
+            "\"Print on both sides:\"",
+            "\"Yes, flip over\"",
+            "\"Yes, flip up\""
+          ]
+        ]
+      },
+      "after": [
+        "Ricoh also gives the binding side in brackets, as in \"Open to Left/Top\". \"Left\" means bound on the left and \"Top\" bound at the top. The first word is for portrait pages, the second for landscape."
+      ],
+      "sub": [
+        {
+          "heading": "Set your usual choice once",
+          "steps": [
+            {
+              "title": "Open \"Printing preferences\"",
+              "text": "On Windows 11: \"Settings\" > \"Bluetooth & devices\" > \"Printers & scanners\" > the printer's name > \"Printing preferences\"."
+            },
+            {
+              "title": "Choose the two-sided setting and click \"OK\"",
+              "text": "An office that mostly prints letters can leave it on long edge and change to short edge only when a landscape table comes along."
+            },
+            {
+              "title": "Close Word, Excel and the PDF reader, then open them again",
+              "text": "A program that's already open may still be using the old setting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Two pages on each side, or a sheet folded in half",
+      "paragraphs": [
+        "Put two pages next to each other on one side of A4 and the sheet itself becomes landscape, so choose the short edge. The same goes for a four-page contract printed on one sheet and folded in half.",
+        "A folded sheet also needs its pages in the right places. The front carries page 4 and page 1, the back page 2 and page 3. \"2 Pages Per Sheet\" in Word puts pages 1, 2 on one side and pages 3, 4 on the other, so once it's folded the pages are out of order. For folding, it has to be printed as a booklet."
+      ],
+      "image": {
+        "alt": "A landscape A4 sheet printed on both sides: page 4 and page 1 on the front, page 2 and page 3 on the back. Next to it, the same sheet folded into a four-page contract",
+        "caption": "Both sides of one A4 sheet, and the same sheet after folding. 3D rendering, the contract in it is a blank sample.",
+        "src": "/bai-viet/in-2-mat-bi-nguoc/so-do-5-en.webp"
+      },
+      "bullets": [
+        "Adobe Reader: save the contract as a PDF, then click the \"Booklet\" button in the print window. You still get all four pages, each reduced to half an A4 sheet, so the text is smaller. If the back is upside down, click \"Properties\" next to the printer's name and choose the short edge.",
+        "Word: \"Layout\" > \"Margins\" > \"Custom Margins\", then choose \"Book fold\" under \"Multiple pages\". When you print, choose \"Flip pages on short edge\". On A4 paper each page is only A5, so Word reflows the text and the contract gets longer. If your printer takes A3, choose A3 on the \"Paper\" tab and each page stays A4."
+      ],
+      "after": [
+        "If the file already has four pages laid out on one sheet, leave \"Book fold\" and \"Booklet\" off, or the pages get rearranged a second time. We print files like that at 100%, on both sides, short edge."
+      ]
+    },
+    {
+      "heading": "When the printer can't turn the paper itself",
+      "paragraphs": [
+        "A printer without a duplex unit (the part that turns the paper over inside the machine) has to print all the fronts first. You then load the same stack again and print the backs. In Word, choose \"Manually Print on Both Sides\", and once the fronts are done it asks you to reload the paper. Print the backs straight away, on the same machine. For the LBP6030, Canon says to load only one sheet at a time. Don't load old sheets that have already been used on one side, or sheets printed on another machine. They tend to curl and jam.",
+        "To do it yourself step by step, follow the list below. Every printer feeds paper its own way, so try it with two sheets first."
+      ],
+      "steps": [
+        {
+          "title": "Mark one sheet",
+          "text": "Pencil a letter A on the top side, at the end that lies furthest inside the tray, then print one page. The A shows you which side the printer prints on and which way the top of the page faces."
+        },
+        {
+          "title": "Print the odd pages",
+          "text": "In Word, click \"Print All Pages\" and choose \"Only Print Odd Pages\"."
+        },
+        {
+          "title": "Reload the stack so it prints on the blank side",
+          "text": "Compared with how the sheets lay in the tray, turn portrait pages along the long edge and landscape pages along the short edge. The Canon LBP2900 and LBP6030 print on the side facing up, so load the blank side up."
+        },
+        {
+          "title": "Print the even pages",
+          "text": "Choose \"Only Print Even Pages\". If the backs are upside down, rotate the stack half a turn. If they don't follow on from the fronts, reverse the order of the sheets."
+        }
+      ],
+      "after": [
+        "We once printed the backs of a stack of menus right after printing the covers. The first test sheet came out upside down, and because we'd tested first, only that one sheet was wasted."
+      ]
+    },
+    {
+      "heading": "Still upside down, or no two-sided setting",
+      "bullets": [
+        "Even pages already upside down in the preview: the problem is in the file, for example a two-sided scan made with the wrong page direction. Rotate those pages in the file or scan again before you print.",
+        "An HP that can print on both sides has the setting greyed out: Windows has installed a generic driver, often with \"Class Driver\" in its name. We came across this on a computer where Windows had just been reinstalled. Go to \"Printers & scanners\" > the printer's name > \"Printer properties\" > \"Device Settings\" tab, and set \"Duplex Unit\" to \"Installed\".",
+        "A Ricoh refuses to print on both sides: in the paper settings on the machine (\"Tray Paper Settings\"), the tray in use must have \"Apply Duplex\" turned on and the right paper type set.",
+        "Paper that's too thick, labels or transparencies: the machine can't turn them over. The MP 2555 to 6055 print on both sides of paper up to 256 g/m². The MP 6001 goes up to 128 g/m² and can't do it from the bypass tray (the fold-down tray on the side of the machine).",
+        "A PDF comes out on one side only: open it in Adobe Reader, check that \"Print on both sides of paper\" is ticked, then print one sheet again.",
+        "Copies made at the machine come out upside down on the back: change it on the photocopier's own screen, not on the computer. For the buttons on a Ricoh, see [how to use a Ricoh photocopier](/cach-dung-may-photocopy-ricoh)."
+      ],
+      "after": [
+        "If the photocopier has only just been connected to the computer, install the maker's own driver. See [setting up a photocopier for network printing](/cai-may-photocopy-in-qua-mang).",
+        "For a thick set, print one sheet, turn it over and look at it before you run the rest. If it still isn't right, take a screenshot of the print window and a photo of both sides of the sheet, and send them to us on Zalo 0966.228.133 (Zalo is Vietnam's most used messaging app). If someone needs to come to the machine, we do [photocopier repair](/sua-may-photocopy-an-duong) in the four wards of An Duong, An Hai, An Phong and Hong An (Hai Phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why is Word right and Excel upside down on the same printer?",
+      "answer": "Most Word documents are portrait, while Excel tables are often landscape. With both on long edge, the portrait pages are right and the landscape pages are upside down. Open that sheet and change it to \"Flip pages on short edge\"."
+    },
+    {
+      "question": "Which edge do I choose for a set with both portrait and landscape pages?",
+      "answer": "Go by where the whole set is bound. For a portrait set bound on the left, stay with the long edge. At a landscape page, the reader turns the set a quarter turn. Print just the part with the landscape pages first, before you print everything."
+    },
+    {
+      "question": "I pressed print for one side only and it's already running. How do I stop it?",
+      "answer": "Press \"Stop\" on the machine, then delete the job on the computer. Switching the photocopier off doesn't delete a job that's still in the computer, and it carries on printing when you switch it back on. The steps are in [when the printer won't print](/may-in-khong-nhan-lenh-in)."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Photocopier repair in An Duong"
+  },
+  "lienQuan": [
+    "cach-dung-may-photocopy-ricoh",
+    "cai-may-photocopy-in-qua-mang",
+    "cach-photo-a3-sang-a4"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 to 6000: When the Printing Result Is Not as Expected",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/printer_03.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: Printing on Both Sides of Sheets",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/printer/int/0011.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 to 6055: Other Printing Problems",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0061.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001: Printing on Both Sides of Sheets",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037578/view/printer/int/0056.htm"
+    },
+    {
+      "ten": "Microsoft: Print on both sides of the paper (duplex printing) in Word",
+      "url": "https://support.microsoft.com/en-us/word/print-on-both-sides-of-the-paper-duplex-printing-in-word"
+    },
+    {
+      "ten": "Microsoft: Create a booklet or book in Word",
+      "url": "https://support.microsoft.com/en-US/Word/create-a-booklet-or-book-in-word"
+    },
+    {
+      "ten": "Canon LBP6030: Loading Paper in the Multi-Purpose Tray",
+      "url": "https://oip.manual.canon/USRMA-0281-zz-SS-enUS/contents/03040010.html"
+    }
+  ],
+  "image": "/bai-viet/in-2-mat-bi-nguoc/so-do-1-en.webp",
+  "imageAlt": "Two landscape sets bound on the left. In the top one the back page is upside down and labelled long edge. In the lower one it reads the right way up and is labelled short edge",
+  "date": "2026-12-29",
+  "readingTime": "8 min read"
+}

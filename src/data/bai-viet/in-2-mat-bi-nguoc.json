@@ -1,0 +1,285 @@
+{
+  "slug": "in-2-mat-bi-nguoc",
+  "linhVuc": "sua-photocopy",
+  "category": "Máy photocopy",
+  "title": "In 2 mặt bị ngược: chọn lật cạnh dài hay lật cạnh ngắn",
+  "excerpt": "Mặt sau lộn đầu là do chọn nhầm cạnh lật. Bảng tra theo chỗ đóng gáy, kèm chỗ bấm trong Word, Excel, Adobe Reader, Chrome và trong hộp in của Ricoh, HP, Canon.",
+  "metaTitle": "In 2 mặt bị ngược: chọn lật cạnh dài hay cạnh ngắn",
+  "metaDescription": "In 2 mặt bị ngược là do chọn nhầm cạnh lật. Trang đứng lật như sách thì chọn cạnh dài, trang ngang chọn cạnh ngắn. Đang ngược thì đổi sang cạnh kia là xuôi.",
+  "imageCaption": "Cùng một bảng nằm ngang, gáy bên trái. Lật cạnh dài thì mặt sau lộn đầu, đổi sang cạnh ngắn là xuôi. Hình dựng 3D, số trong bảng là số ví dụ.",
+  "intro": [
+    "In 2 mặt bị ngược, lật tờ giấy sang mặt sau thấy chữ lộn đầu, là do chọn nhầm cạnh lật. Trong hộp in (cửa sổ hiện ra khi bấm in) chỉ có hai lựa chọn: lật cạnh dài và lật cạnh ngắn. Đang ngược thì đổi sang cạnh kia, in lại một tờ là xuôi.",
+    "Muốn trúng ngay từ tờ đầu thì nhìn chỗ đóng gáy, chỗ bấm ghim. Gáy nằm ở cạnh nào của tờ giấy thì chọn cạnh đó. Tập bấm một ghim ở góc trên bên trái thì coi như gáy bên trái."
+  ],
+  "tomTat": [
+    "Trang đứng lật như sách: chọn cạnh dài. Trang ngang lật như sách: chọn cạnh ngắn.",
+    "Hai trang cạnh nhau trên một mặt, tờ gấp đôi, tập ghim giữa: chọn cạnh ngắn.",
+    "Hộp in hỏi lật như sách hay lật lên như lịch thì trang đứng, trang ngang đều chọn như nhau.",
+    "Excel nhớ kiểu in của từng sheet, nên sheet này xuôi mà sheet sau vẫn có thể ngược."
+  ],
+  "sections": [
+    {
+      "heading": "Lật cạnh dài hay cạnh ngắn, nhìn chỗ đóng gáy",
+      "paragraphs": [
+        "Tờ A4 có cạnh dài 29,7 cm và cạnh ngắn 21 cm. Chọn cạnh nào thì lật giấy quanh cạnh đó, mặt sau đọc xuôi. Gáy sách, ghim bấm nằm ở cạnh nào thì tay mình lật quanh cạnh ấy, nên cứ theo gáy mà chọn."
+      ],
+      "image": {
+        "alt": "Bốn tập giấy đóng gáy xoắn đang mở, trang đứng và trang ngang, gáy bên trái hoặc ở trên, mỗi ô ghi chọn cạnh dài hay cạnh ngắn",
+        "caption": "Mũi tên vàng là chiều lật trang. Khổ A3, A5 cũng theo đúng luật này, chỉ khác số đo. Hình dựng 3D, số trong bảng là số ví dụ.",
+        "src": "/bai-viet/in-2-mat-bi-nguoc/so-do-2.webp"
+      },
+      "table": {
+        "head": [
+          "Trang giấy",
+          "Lật như sách, gáy bên trái",
+          "Lật lên như lịch, gáy ở trên"
+        ],
+        "rows": [
+          [
+            "Trang đứng",
+            "Cạnh dài",
+            "Cạnh ngắn"
+          ],
+          [
+            "Trang ngang",
+            "Cạnh ngắn",
+            "Cạnh dài"
+          ]
+        ]
+      },
+      "after": [
+        "Hai lựa chọn chỉ khác nhau ở chỗ mặt sau quay đi nửa vòng. Vì vậy đang ngược mà đổi cạnh thì thành xuôi, khỏi sửa gì trong tệp.",
+        "Driver (phần mềm điều khiển máy in) của nhiều máy Ricoh, như MP 5054, cài xong để sẵn in hai mặt, lật cạnh dài. Công văn in ra vẫn đẹp, tới bảng nằm ngang thì mặt sau lộn đầu. Máy không hỏng, trang ngang lật như sách thì phải chọn cạnh ngắn."
+      ]
+    },
+    {
+      "heading": "Chỗ chọn cạnh lật trong Word, Excel, PDF, Chrome",
+      "paragraphs": [
+        "Vào lệnh in, chọn đúng tên máy rồi tìm ô in hai mặt. Tên nút và chỗ của nút có thể khác theo đời máy và ngôn ngữ đang chọn."
+      ],
+      "image": {
+        "alt": "Hộp in của Word vẽ lại, bảng nằm ngang, ô hai mặt đang để Flip pages on short edge. Danh sách bên dưới tô đỏ nhạt dòng long edge, tô xanh nhạt dòng short edge",
+        "caption": "Hộp in của Word đang mở danh sách in hai mặt. Bảng nằm ngang nên ô đang để \"short edge\". Màn hình dựng lại, số trong bảng là số ví dụ.",
+        "src": "/bai-viet/in-2-mat-bi-nguoc/so-do-3.webp"
+      },
+      "table": {
+        "head": [
+          "Chương trình",
+          "Vào đâu",
+          "Lật cạnh dài",
+          "Lật cạnh ngắn"
+        ],
+        "rows": [
+          [
+            "Word, Excel",
+            "\"File\" > \"Print\", phần \"Settings\", bấm ô ghi \"Print One Sided\" hoặc \"Print on Both Sides\"",
+            "\"Flip pages on long edge\"",
+            "\"Flip pages on short edge\""
+          ],
+          [
+            "Adobe Reader",
+            "\"File\" > \"Print\", tích \"Print on both sides of paper\"",
+            "\"Flip on long edge\"",
+            "\"Flip on short edge\""
+          ],
+          [
+            "Chrome, Edge",
+            "Ctrl + P, \"More settings\", tích \"Print on both sides\"",
+            "\"Flip on long edge\"",
+            "\"Flip on short edge\""
+          ]
+        ]
+      },
+      "after": [
+        "Chrome tiếng Việt ghi \"Chế độ cài đặt khác\", \"In trên hai mặt\", \"Lật trên cạnh dài\", \"Lật trên cạnh ngắn\".",
+        "Riêng Excel nhớ kiểu in của từng sheet. Sheet đầu chọn đúng rồi mà sheet sau in ra vẫn ngược thì mở sheet đó, vào \"File\", \"Print\" chọn lại. Định in cả tệp một lượt thì xem từng sheet trước đã."
+      ]
+    },
+    {
+      "heading": "Hộp in của Ricoh, HP, Canon hỏi cạnh hay hỏi chiều lật",
+      "paragraphs": [
+        "Bấm \"Printer Properties\" dưới tên máy thì ra hộp in riêng của hãng máy, mỗi hãng ghi một kiểu. Có máy hỏi cạnh. Có máy hỏi thẳng là lật như sách hay lật lên như lịch, gặp máy này thì trang đứng, trang ngang đều chọn như nhau."
+      ],
+      "image": {
+        "alt": "Bốn ô chọn in hai mặt xếp cạnh nhau: Ricoh MP 5054 và Canon LBP151 hỏi cạnh dài hay cạnh ngắn, Ricoh MP 6001 và driver HP hỏi chiều lật",
+        "caption": "Chữ trong hộp in của bốn loại máy, chép từ driver thật. Màn hình dựng lại cho dễ đọc.",
+        "src": "/bai-viet/in-2-mat-bi-nguoc/so-do-4.webp"
+      },
+      "table": {
+        "head": [
+          "Máy",
+          "Ô in hai mặt",
+          "Lật như sách",
+          "Lật lên như lịch"
+        ],
+        "rows": [
+          [
+            "Ricoh MP 5054, MP 7502",
+            "\"2 sided:\"",
+            "Trang đứng \"Long Edge Bind\", trang ngang \"Short Edge Bind\"",
+            "Trang đứng \"Short Edge Bind\", trang ngang \"Long Edge Bind\""
+          ],
+          [
+            "Canon LBP151",
+            "\"Binding Location:\"",
+            "Dòng có chữ \"[Left]\"",
+            "Dòng có chữ \"[Top]\""
+          ],
+          [
+            "Ricoh MP 6001",
+            "\"Duplex:\"",
+            "\"Open to Left\"",
+            "\"Open to Top\""
+          ],
+          [
+            "HP, driver Universal Printing",
+            "\"Print on both sides:\"",
+            "\"Yes, flip over\"",
+            "\"Yes, flip up\""
+          ]
+        ]
+      },
+      "after": [
+        "Ricoh còn ghi sẵn chỗ gáy trong ngoặc, như \"Open to Left/Top\". \"Left\" là gáy trái, \"Top\" là gáy trên, chữ đầu cho trang đứng, chữ sau cho trang ngang."
+      ],
+      "sub": [
+        {
+          "heading": "Đặt sẵn kiểu hay dùng, khỏi chọn lại mỗi lần",
+          "steps": [
+            {
+              "title": "Mở \"Printing preferences\"",
+              "text": "Windows 11: \"Settings\" > \"Bluetooth & devices\" > \"Printers & scanners\" > tên máy > \"Printing preferences\"."
+            },
+            {
+              "title": "Chọn kiểu hai mặt rồi bấm \"OK\"",
+              "text": "Phòng in công văn là chính thì để cạnh dài, lúc nào in bảng nằm ngang mới đổi sang cạnh ngắn."
+            },
+            {
+              "title": "Đóng hẳn Word, Excel, trình đọc PDF rồi mở lại",
+              "text": "Chương trình đang mở có thể vẫn giữ kiểu cũ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "In hai trang một mặt, in tờ gấp đôi",
+      "paragraphs": [
+        "Hai trang nằm cạnh nhau trên một mặt A4 thì tờ giấy đã thành nằm ngang, nên lật cạnh ngắn. Hợp đồng bốn trang in trên một tờ rồi gấp đôi cũng chọn vậy.",
+        "Tờ gấp đôi còn phải xếp đúng trang. Mặt trước là trang 4 và trang 1, mặt sau là trang 2 và trang 3. Chọn \"2 Pages Per Sheet\" thì Word xếp trang 1, 2 một mặt, trang 3, 4 mặt kia, gấp lại đọc lộn xộn. Muốn gấp thì phải in kiểu quyển."
+      ],
+      "image": {
+        "alt": "Tờ A4 nằm ngang in hai mặt: mặt trước có trang 4 và trang 1, mặt sau có trang 2 và trang 3. Bên cạnh là tờ đó gấp đôi thành hợp đồng bốn trang",
+        "caption": "Hai mặt của cùng một tờ A4, và tờ đó sau khi gấp. Hình dựng 3D, hợp đồng trong hình là mẫu trống.",
+        "src": "/bai-viet/in-2-mat-bi-nguoc/so-do-5.webp"
+      },
+      "bullets": [
+        "Adobe Reader: lưu hợp đồng thành PDF, trong hộp in bấm nút \"Booklet\". Vẫn đủ bốn trang, mỗi trang thu còn nửa tờ A4 nên chữ nhỏ đi. Mặt sau ngược thì bấm \"Properties\" cạnh tên máy, chọn lật cạnh ngắn.",
+        "Word: \"Layout\" > \"Margins\" > \"Custom Margins\", mục \"Multiple pages\" chọn \"Book fold\". Lúc in chọn \"Flip pages on short edge\". Giấy A4 thì mỗi trang chỉ còn cỡ A5, chữ tự dàn lại nên hợp đồng dài ra. Máy in được A3 thì chọn A3 ở thẻ \"Paper\", mỗi trang vẫn là A4."
+      ],
+      "after": [
+        "Tệp đã dàn sẵn bốn trang trên một tờ thì đừng bật \"Book fold\" hay \"Booklet\" nữa, kẻo trang bị dàn thêm lần thứ hai. Tiệm in tệp loại này ở cỡ 100%, hai mặt, lật cạnh ngắn."
+      ]
+    },
+    {
+      "heading": "Máy in không tự lật giấy thì lật tay",
+      "paragraphs": [
+        "Máy không có bộ đảo mặt giấy (Duplex) thì in hết mặt trước, nạp xấp đó lại rồi in mặt sau. Trong Word chọn \"Manually Print on Both Sides\", in xong mặt trước là Word nhắc nạp giấy lại. In tiếp mặt sau luôn trên chính máy đó, riêng Canon LBP6030 hãng dặn mỗi lần chỉ nạp một tờ. Giấy đã in một mặt từ lâu hoặc ở máy khác thì đừng nạp, vì hay cong, dễ kẹt.",
+        "Tự làm thì theo bốn bước dưới. Mỗi máy kéo giấy một kiểu, nên thử với hai tờ trước."
+      ],
+      "steps": [
+        {
+          "title": "Đánh dấu một tờ giấy",
+          "text": "Lấy bút chì ghi chữ A lên mặt trên, ở đầu tờ nằm phía trong khay, rồi in một trang. Nhìn chữ A là biết máy in lên mặt nào, đầu trang quay về phía nào."
+        },
+        {
+          "title": "In các trang lẻ",
+          "text": "Trong Word, bấm ô \"Print All Pages\" rồi chọn \"Only Print Odd Pages\"."
+        },
+        {
+          "title": "Nạp lại cho máy in vào mặt trắng",
+          "text": "So với lúc nằm trong khay, trang đứng lật quanh cạnh dài, trang ngang lật quanh cạnh ngắn. Canon LBP2900, LBP6030 in lên mặt ngửa, nên mặt trắng phải ngửa lên."
+        },
+        {
+          "title": "In các trang chẵn",
+          "text": "Chọn \"Only Print Even Pages\". Mặt sau ngược đầu thì xoay xấp giấy nửa vòng, sai trang thì đảo lại thứ tự các tờ."
+        }
+      ],
+      "after": [
+        "Có lần tiệm in mặt sau cho một xấp thực đơn vừa in xong mặt bìa. Tờ thử đầu tiên ra ngược đầu, nhờ thử trước nên chỉ hỏng một tờ."
+      ]
+    },
+    {
+      "heading": "Đổi rồi mà in 2 mặt vẫn bị ngược, hoặc không có ô hai mặt",
+      "bullets": [
+        "Trang chẵn lộn đầu ngay trên màn hình xem trước: lỗi nằm ở tệp, chẳng hạn lúc scan hai mặt chọn sai chiều. Xoay trang trong tệp hoặc scan lại rồi mới in.",
+        "Máy HP in được hai mặt mà ô hai mặt mờ đi: Windows tự gắn driver chung, tên hay có chữ \"Class Driver\". Tiệm gặp ở một máy tính vừa cài lại Windows. Vào \"Printers & scanners\" > tên máy > \"Printer properties\" > thẻ \"Device Settings\", dòng \"Duplex Unit\" chọn \"Installed\".",
+        "Ricoh không chịu in hai mặt: vào phần khai giấy trên máy (\"Tray Paper Settings\"), khay đang dùng phải bật \"Apply Duplex\" và khai đúng loại giấy.",
+        "Giấy quá dày, nhãn, phim trong: máy không tự lật được. Dòng MP 2555 tới 6055 in hai mặt được giấy tới 256 g/m². MP 6001 tới 128 g/m², giấy lấy từ khay tay (Bypass, khay gập bên hông máy) thì không in hai mặt được.",
+        "Tệp PDF chỉ ra một mặt: mở bằng Adobe Reader, xem ô \"Print on both sides of paper\" đã tích chưa rồi in lại một tờ.",
+        "Photo ngay trên máy mà mặt sau ngược: chỉnh trên màn hình của máy photo, chỗ chọn trong máy tính không liên quan. Máy Ricoh bấm nút nào thì xem bài [cách dùng máy photocopy Ricoh](/cach-dung-may-photocopy-ricoh)."
+      ],
+      "after": [
+        "Máy photo vừa nối vào máy tính thì cài đúng driver của hãng, cách làm ở bài [cài máy photocopy in qua mạng](/cai-may-photocopy-in-qua-mang).",
+        "Tập dày thì in thử một tờ, lật xem rồi hãy chạy hết. Vẫn chưa ổn thì chụp màn hình hộp in và hai mặt tờ giấy, gửi Zalo 0966.228.133 cho tiệm xem. Cần người tới tận máy thì tiệm nhận [sửa máy photocopy](/sua-may-photocopy-an-duong) trong bốn phường An Dương, An Hải, An Phong, Hồng An (Hải Phòng)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Cùng một máy in, sao Word xuôi mà Excel lại ngược?",
+      "answer": "Văn bản Word phần lớn là trang đứng, bảng Excel hay để trang ngang. Cùng để lật cạnh dài thì trang đứng xuôi, trang ngang lộn đầu. Mở sheet đó ra, đổi sang \"Flip pages on short edge\"."
+    },
+    {
+      "question": "Một tập có cả trang đứng lẫn trang ngang thì chọn cạnh nào?",
+      "answer": "Chọn theo chỗ đóng gáy của cả tập. Tập đứng, gáy bên trái thì cứ để lật cạnh dài, tới trang ngang người đọc xoay quyển đi một góc. In thử riêng đoạn có trang ngang trước khi in hết."
+    },
+    {
+      "question": "Lỡ bấm in một mặt, máy đang chạy thì dừng thế nào?",
+      "answer": "Bấm \"Stop\" trên máy, rồi xóa lệnh trên máy tính. Tắt máy photo không xóa được lệnh còn nằm trong máy tính, bật lên là nó in tiếp. Cách xóa có ở bài [máy in không nhận lệnh in](/may-in-khong-nhan-lenh-in)."
+    }
+  ],
+  "serviceLink": {
+    "to": "/sua-may-photocopy-an-duong",
+    "label": "Trang sửa máy photocopy tại An Dương"
+  },
+  "lienQuan": [
+    "cach-dung-may-photocopy-ricoh",
+    "cai-may-photocopy-in-qua-mang",
+    "cach-photo-a3-sang-a4"
+  ],
+  "nguon": [
+    {
+      "ten": "Ricoh IM 2500 đến 6000: When the Printing Result Is Not as Expected",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001087/0001087344/view/trouble/int/printer_03.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: Printing on Both Sides of Sheets",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/printer/int/0011.htm"
+    },
+    {
+      "ten": "Ricoh MP 2555 đến 6055: Other Printing Problems",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001067/0001067100/view/trouble/int/0061.htm"
+    },
+    {
+      "ten": "Ricoh MP 6001: Printing on Both Sides of Sheets",
+      "url": "https://support.ricoh.com/bb_v1oi/pub_e/oi_view/0001037/0001037578/view/printer/int/0056.htm"
+    },
+    {
+      "ten": "Microsoft: in hai mặt trong Word",
+      "url": "https://support.microsoft.com/en-us/word/print-on-both-sides-of-the-paper-duplex-printing-in-word"
+    },
+    {
+      "ten": "Microsoft: làm quyển gấp đôi trong Word (Book fold)",
+      "url": "https://support.microsoft.com/en-US/Word/create-a-booklet-or-book-in-word"
+    },
+    {
+      "ten": "Canon LBP6030: Loading Paper in the Multi-Purpose Tray",
+      "url": "https://oip.manual.canon/USRMA-0281-zz-SS-enUS/contents/03040010.html"
+    }
+  ],
+  "image": "/bai-viet/in-2-mat-bi-nguoc/so-do-1.webp",
+  "imageAlt": "Hai tập giấy nằm ngang đóng gáy xoắn bên trái. Tập trên có mặt sau lộn đầu, ghi chọn cạnh dài. Tập dưới có mặt sau xuôi, ghi chọn cạnh ngắn",
+  "date": "2026-12-29",
+  "readingTime": "8 phút đọc"
+}
