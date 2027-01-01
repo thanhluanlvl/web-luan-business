@@ -7,11 +7,23 @@ import { ANH_DUYET_BIEN } from '../anhViec.js';
  */
 const A = (ten) => `/anh/${ten}.webp`;
 
+const ANH_BIEN_3D = [
+  { src: A('phoi-canh-3d-day-pho-ba-loai-bien-ban-ngay'), wide: true, alt: 'Hình dựng 3D dãy ba nhà mặt phố ban ngày: biển bạt đỏ, biển alu xanh chữ nổi vàng, biển hộp đèn trắng xanh', caption: 'Hình dựng 3D: ba loại biển cùng khổ 4,3 × 1,1 m, xem ban ngày' },
+  { src: A('phoi-canh-3d-bien-bat-khung-sat'), alt: 'Hình dựng 3D biển bạt căng khung sắt nền đỏ, hai đèn pha gắn tay đòn phía trên', caption: 'Hình dựng 3D: biển bạt căng khung sắt, đèn pha rọi từ trên' },
+  { src: A('phoi-canh-3d-bien-alu-chu-noi-ban-ngay'), alt: 'Hình dựng 3D biển alu xanh đậm gắn chữ nổi màu vàng, xem ban ngày', caption: 'Hình dựng 3D: mặt alu, chữ nổi, xem ban ngày' },
+  { src: A('phoi-canh-3d-day-pho-ba-loai-bien-len-den'), wide: true, alt: 'Hình dựng 3D cùng dãy phố lúc trời tối: biển bạt được đèn rọi, chữ nổi tự sáng, hộp đèn sáng cả mặt', caption: 'Hình dựng 3D: vẫn dãy phố đó lúc lên đèn' },
+  { src: A('phoi-canh-3d-bien-alu-chu-noi-len-den'), alt: 'Hình dựng 3D biển alu chữ nổi lúc tối, từng chữ tự sáng trên nền xanh đậm', caption: 'Hình dựng 3D: chữ nổi lúc lên đèn, chỉ chữ sáng' },
+  { src: A('phoi-canh-3d-bien-hop-den-len-den'), alt: 'Hình dựng 3D biển hộp đèn lúc tối, cả mặt biển sáng đều, có hộp vẫy hai mặt ở góc', caption: 'Hình dựng 3D: hộp đèn và hộp vẫy hai mặt lúc lên đèn' },
+];
+
 const ANH_BIEN_DA_LAM = [
   { src: A('phong-hoi-truong-tram-y-te'), wide: true, alt: 'Hội trường rèm đỏ xanh có logo ngành y tế, biển chữ vàng và bục phát biểu dán chữ', caption: 'Biển chữ và logo gắn trên rèm hội trường', position: '12% 50%' },
   { src: A('bien-chi-dan-phong'), alt: 'Biển chỉ dẫn nền xanh đậm chữ trắng có mũi tên gắn trên tường vàng', caption: 'Biển chỉ dẫn 60 × 30 cm gắn tường' },
   { src: A('chu-decal-vach-kinh-quay'), alt: 'Chữ decal đỏ cắt rời và số quầy trong vòng tròn dán trên vách kính', caption: 'Tên quầy bằng chữ cắt dán vách kính', position: '36% 50%' },
   { src: A('cong-co-dong-bat-cang-khung'), wide: true, alt: 'Cổng cơ quan treo băng rôn ngang và hai pano dọc ốp trụ, trời xanh', caption: 'Bạt căng khung trên cổng và hai pano ốp trụ' },
+  { src: A('chu-noi-sang-den-bien-co-quan'), alt: 'Chụp gần biển tên cơ quan lúc tối: chữ nổi sáng đèn vàng trên nền sẫm, có viền đèn', caption: 'Chữ nổi sáng đèn trên biển tên cơ quan, chụp lúc tối' },
+  { src: A('pano-bat-le-ra-quan-san-tru-so'), alt: 'Pano bạt lớn nền vàng mảng đỏ dựng ở sân trụ sở, chân pano in hình mặt đường', caption: 'Pano bạt dựng ở sân trụ sở cho một buổi lễ' },
+  { src: A('bien-bat-lan-can-ban-cong-tru-so'), wide: true, alt: 'Biển bạt ngang nền đỏ chữ vàng căng trên lan can ban công tầng hai của một trụ sở', caption: 'Biển bạt căng trên lan can ban công tầng hai' },
 ];
 
 export default {
@@ -26,9 +38,9 @@ export default {
   metaDescription: 'Thi công biển hiệu, biển quảng cáo tại An Dương, Hải Phòng: biển bạt khung sắt, alu chữ nổi, hộp đèn, biển cơ quan. Duyệt phối cảnh trên ảnh mặt tiền rồi mới làm.',
   title: 'Thi công biển hiệu, biển quảng cáo tại An\u00a0Dương, Hải\u00a0Phòng',
   lead: 'Tiệm ở 296 Đặng Cương, An Dương, nhận làm và lắp biển hiệu cửa hàng, biển tên cơ quan, hộp đèn, biển bạt khung sắt, biển chỉ dẫn. Anh chị gửi ảnh mặt tiền, tiệm ghép mẫu lên đúng chỗ treo, duyệt xong đội thi công mới làm.',
-  image: '/anh/phoi-canh-bien-hop-den-ban-ngay.webp',
-  imageAlt: 'Phối cảnh biển hộp đèn nền xanh chữ trắng gắn trên cổng trạm y tế, xem ban ngày',
-  imagePosition: '50% 0%',
+  image: '/anh/phoi-canh-3d-day-pho-ba-loai-bien-ban-ngay.webp',
+  imageAlt: 'Hình dựng 3D dãy ba nhà mặt phố: biển bạt khung sắt, biển alu chữ nổi và biển hộp đèn',
+  imagePosition: '50% 45%',
   baiViet: ['thi-cong-bien-hieu-an-duong', 'lam-bien-quang-cao-cua-hang-an-duong', 'treo-bang-ron-bien-quang-cao-hai-phong-can-biet', 'chon-vat-lieu-in-bat-decal-ngoai-troi', 'in-decal-an-duong'],
   blocks: [
     {
@@ -54,6 +66,21 @@ export default {
         'Chọn loại nào thì trả lời ba câu trước: treo bao lâu, buổi tối có cần sáng không, chữ có hay đổi không. Bài [các loại biển quảng cáo ngoài trời](/thi-cong-bien-hieu-an-duong) so kỹ từng loại, cả lúc hỏng thì sửa thế nào.',
       ],
       image: { src: '/anh/so-do-ba-loai-bien.webp', alt: 'Hình vẽ ba loại biển: bạt khung sắt, alu chữ nổi, hộp đèn, mỗi loại tách ra từng lớp', caption: 'Ba loại biển tách lớp: bạt khung sắt, alu chữ nổi, hộp đèn' },
+    },
+    {
+      kind: 'anh',
+      title: 'Cùng một dãy phố: ba loại biển ban ngày và lúc lên đèn',
+      intro: 'Tiệm dựng ba loại biển cùng khổ 4,3 × 1,1 m lên một dãy phố bằng hình 3D để anh chị so trước khi chọn. Chữ trên biển là tên nghề, không phải cửa hàng có thật.',
+      photos: ANH_BIEN_3D,
+    },
+    {
+      kind: 'chu',
+      title: 'Buổi tối mỗi loại biển sáng một kiểu',
+      paragraphs: [
+        'Biển bạt không tự sáng. Muốn tối vẫn đọc được thì gắn đèn pha trên tay đòn, rọi ngược vào mặt bạt. Đèn đặt sát quá thì mặt biển chỗ sáng chỗ tối, nên tay đòn phải vươn ra đủ xa.',
+        'Chữ nổi có đèn thì chỉ chữ sáng, nền biển chìm xuống. Nhìn gọn và sang, hợp tên ngắn, ít chữ.',
+        'Hộp đèn sáng đều cả mặt, chữ nhỏ cũng đọc được. Cửa hàng mở tới tối, nhà thuốc, quán ăn hay chọn loại này. Hộp vẫy hai mặt gắn vuông góc với tường để người đi dọc phố thấy từ xa.',
+      ],
     },
     {
       kind: 'anh',

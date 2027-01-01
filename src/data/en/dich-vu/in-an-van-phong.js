@@ -7,6 +7,9 @@ const A = (ten) => `/anh/${ten}.webp`;
 const ANH_IN_GIAY = [
   { src: A('phong-bi-in-theo-mau-co-quan'), wide: true, alt: 'White envelopes printed with an office name in blue, on a wooden desk next to a pen', caption: "Envelopes printed with an office name, matched to the customer's current design" },
   { src: A('bia-kep-ho-so-truong-hoc'), alt: 'A stack of blue document folders printed with a school name and emblem', caption: 'Folders printed with a school name and emblem' },
+  { src: A('minh-hoa-phong-bi-kep-file-tai-lieu'), wide: true, alt: 'Illustration: two open blue folders, a stack of white envelopes, a spiral-bound booklet and a glued booklet on a wooden desk', caption: 'Illustration: folders, envelopes and bound documents as one set' },
+  { src: A('minh-hoa-thiep-cuoi-do-nhu-vang'), alt: 'Illustration: deep red wedding cards with gold lotus patterns, a cream inner sheet and a matching envelope', caption: 'Illustration: wedding card, inner sheet and matching envelope' },
+  { src: A('minh-hoa-nhan-vo-hoc-sinh'), alt: 'Illustration: a sheet of ten name labels with animal pictures, three notebooks with labels on and some coloured pencils', caption: 'Illustration: a sheet of name labels and labelled notebooks' },
 ];
 
 export default {
@@ -39,7 +42,7 @@ export default {
         { ten: 'Banquet menus, slips and forms', moTa: 'Table menus for banquets, receipts, delivery notes and the everyday forms a shop uses.' },
       ],
     },
-    { kind: 'anh', title: 'Envelopes and folders we have printed', photos: ANH_IN_GIAY },
+    { kind: 'anh', title: 'Envelopes and folders we have printed, with illustrations of other items', photos: ANH_IN_GIAY },
     {
       kind: 'bang',
       title: 'Envelope and folder sizes we print most',
@@ -70,6 +73,36 @@ export default {
         ],
       },
       ghiChu: 'Please type lists of names and send them as text. A photo of a handwritten list makes accent marks easy to misread.',
+    },
+    {
+      kind: 'chu',
+      title: 'Wedding cards: check carefully before you confirm',
+      paragraphs: [
+        'One wrong word on a wedding card means reprinting the whole batch. We set your text on the design you choose and send a picture, so both families can read it before you confirm.',
+        'The usual mistakes are a solar date that does not match the lunar date, a weekday that does not match the date, and the middle names of the parents. The two families often print two versions with different names and venues, so send both.',
+        'Order a few cards more than your guest list, so a spoiled one can be replaced.',
+      ],
+      image: { src: '/anh/minh-hoa-thiep-cuoi-do-nhu-vang.webp', alt: 'Illustration: deep red wedding cards with gold lotus patterns and a blank cream inner sheet', caption: 'Illustration. We send real card designs on Zalo when you ask.' },
+    },
+    {
+      kind: 'chu',
+      title: 'Name labels for a whole class',
+      paragraphs: [
+        'Name labels come printed with the name, class, school and school year. Each child gets a sheet of labels to peel and stick on notebooks, books and pencil cases.',
+        'The teacher or the parents\' group sends the class list, typed in Zalo or as an Excel file. Check Vietnamese tone marks on the proof, because that is where mistakes happen most.',
+        'Tell us at the start whether the class shares one label style or each child picks a picture, so we can lay out everything in one go.',
+      ],
+      image: { src: '/anh/minh-hoa-nhan-vo-hoc-sinh.webp', alt: 'Illustration: a sheet of ten name labels with animal pictures and three labelled notebooks', caption: 'Illustration: one sheet of labels per child, ready to peel and stick' },
+    },
+    {
+      kind: 'chu',
+      title: 'Printing, copying and binding documents',
+      paragraphs: [
+        'A PDF prints page for page. A Word file can reflow on another computer, so we check the page count with you before printing.',
+        'Tell us four things: how many sets, single or double sided, which pages are in colour, and whether you want binding. For meeting papers and files for an office, we add a cover and a clear sheet.',
+        'If you bring paper originals to copy, take the staples out first and keep creased sheets apart. If the back of a double-sided print comes out upside down, see [double-sided printing upside down](/in-2-mat-bi-nguoc).',
+      ],
+      image: { src: '/anh/minh-hoa-phong-bi-kep-file-tai-lieu.webp', alt: 'Illustration: a spiral-bound booklet, a glued booklet, folders and envelopes on a wooden desk', caption: 'Illustration: bound documents with matching folders and envelopes' },
     },
     {
       kind: 'buoc',

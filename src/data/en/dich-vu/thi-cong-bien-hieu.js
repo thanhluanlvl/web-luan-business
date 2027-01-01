@@ -6,11 +6,23 @@ import { ANH_DUYET_BIEN } from '../anhViec.js';
  */
 const A = (ten) => `/anh/${ten}.webp`;
 
+const ANH_BIEN_3D = [
+  { src: A('phoi-canh-3d-day-pho-ba-loai-bien-ban-ngay'), wide: true, alt: '3D render of three shopfronts by day: a red banner sign, a green alu sign with raised gold letters, and a white and green lightbox', caption: '3D render: three sign types at the same 4.3 × 1.1 m size, by day' },
+  { src: A('phoi-canh-3d-bien-bat-khung-sat'), alt: '3D render of a red banner sign on a steel frame with two floodlights on arms above it', caption: '3D render: banner on a steel frame, lit from above' },
+  { src: A('phoi-canh-3d-bien-alu-chu-noi-ban-ngay'), alt: '3D render of a dark green alu sign with raised gold letters, daytime view', caption: '3D render: alu face with raised letters, by day' },
+  { src: A('phoi-canh-3d-day-pho-ba-loai-bien-len-den'), wide: true, alt: '3D render of the same street after dark: the banner is floodlit, the raised letters glow, the lightbox face is lit', caption: '3D render: the same street with the lights on' },
+  { src: A('phoi-canh-3d-bien-alu-chu-noi-len-den'), alt: '3D render of the raised-letter sign after dark, each letter glowing on the dark green face', caption: '3D render: raised letters after dark, only the letters glow' },
+  { src: A('phoi-canh-3d-bien-hop-den-len-den'), alt: '3D render of the lightbox after dark, the whole face evenly lit, with a double-sided projecting box at the corner', caption: '3D render: lightbox and projecting box after dark' },
+];
+
 const ANH_BIEN_DA_LAM = [
   { src: A('phong-hoi-truong-tram-y-te'), wide: true, alt: 'A hall with red and blue curtains, a health-service logo, gold lettering and a lectern with cut letters', caption: 'Lettering and a logo fixed to the curtain of a meeting hall', position: '12% 50%' },
   { src: A('bien-chi-dan-phong'), alt: 'A dark blue direction sign with white text and an arrow on a yellow wall', caption: 'A 60 × 30 cm direction sign on a wall' },
   { src: A('chu-decal-vach-kinh-quay'), alt: 'Red cut letters and a counter number in a circle on a glass partition', caption: 'Counter names in cut letters on glass', position: '36% 50%' },
   { src: A('cong-co-dong-bat-cang-khung'), wide: true, alt: 'An office gate with a wide banner across the top and two tall panels on the pillars, under a blue sky', caption: 'A framed banner over a gate and two panels on the pillars' },
+  { src: A('chu-noi-sang-den-bien-co-quan'), alt: 'Close view of an office name sign after dark: raised letters lit in warm yellow on a dark face with a lit border', caption: 'Lit raised letters on an office name sign, photographed after dark' },
+  { src: A('pano-bat-le-ra-quan-san-tru-so'), alt: 'Large yellow and red banner board standing in an office yard, with a road printed along its base', caption: 'Banner board set up in an office yard for a ceremony' },
+  { src: A('bien-bat-lan-can-ban-cong-tru-so'), wide: true, alt: 'Long red banner sign with yellow lettering stretched along a first-floor balcony rail of an office building', caption: 'Banner sign stretched along a first-floor balcony rail' },
 ];
 
 export default {
@@ -24,9 +36,9 @@ export default {
   metaDescription: 'Shop signs and advertising signs made and installed in An Duong, Hai Phong: banner signs on steel frames, raised letters, lightboxes. You approve a mock-up first.',
   title: 'Shop sign making and installation in An\u00a0Duong, Hai\u00a0Phong',
   lead: 'Our shop is at 296 Dang Cuong, An Duong. We make and install shop signs, name signs for offices, lightboxes, banner signs on steel frames and direction signs. Send a photo of the front of your building and we place the design on the exact spot. Our installers start only when you have approved it.',
-  image: '/anh/phoi-canh-bien-hop-den-ban-ngay.webp',
-  imageAlt: 'Mock-up of a blue lightbox sign with white text above the gate of a health station, daytime view',
-  imagePosition: '50% 0%',
+  image: '/anh/phoi-canh-3d-day-pho-ba-loai-bien-ban-ngay.webp',
+  imageAlt: '3D render of three shopfronts: a banner sign on a steel frame, an alu sign with raised letters, and a lightbox',
+  imagePosition: '50% 45%',
   baiViet: ['thi-cong-bien-hieu-an-duong', 'lam-bien-quang-cao-cua-hang-an-duong', 'treo-bang-ron-bien-quang-cao-hai-phong-can-biet', 'chon-vat-lieu-in-bat-decal-ngoai-troi', 'in-decal-an-duong'],
   blocks: [
     {
@@ -52,6 +64,21 @@ export default {
         'Before you choose, answer three questions: how long will it stay up, does it need to be lit at night, and will the wording change often? Our article on [types of outdoor signs](/thi-cong-bien-hieu-an-duong) compares each type in detail, including how each one is repaired.',
       ],
       image: { src: '/anh/so-do-ba-loai-bien-en.webp', alt: 'Drawing of three sign types, each split into layers: banner on a steel frame, raised letters on alu, and a lightbox', caption: 'Three sign types in layers: banner on a steel frame, raised letters on alu, lightbox' },
+    },
+    {
+      kind: 'anh',
+      title: 'One street, three sign types, by day and after dark',
+      intro: 'We built the three sign types at the same 4.3 × 1.1 m size on one street in 3D so you can compare before choosing. The wording on the signs is a trade, not a real shop.',
+      photos: ANH_BIEN_3D,
+    },
+    {
+      kind: 'chu',
+      title: 'After dark, each sign type lights up differently',
+      paragraphs: [
+        'A banner sign does not light itself. To keep it readable at night, floodlights go on arms above it and shine back onto the face. Lights set too close leave bright and dark patches, so the arms must reach out far enough.',
+        'With lit raised letters, only the letters glow and the face drops back. It looks neat and suits a short name with few words.',
+        'A lightbox lights the whole face evenly, so small text stays readable. Shops open into the evening, pharmacies and eateries often choose it. A double-sided projecting box sits at a right angle to the wall so people walking along the street see it from a distance.',
+      ],
     },
     {
       kind: 'anh',

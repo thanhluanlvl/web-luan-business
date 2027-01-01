@@ -8,6 +8,9 @@ const A = (ten) => `/anh/${ten}.webp`;
 const ANH_IN_GIAY = [
   { src: A('phong-bi-in-theo-mau-co-quan'), wide: true, alt: 'Phong bì trắng in tên cơ quan màu xanh dương đặt trên bàn gỗ cạnh cây bút', caption: 'Phong bì in tên cơ quan, làm theo mẫu khách đang dùng' },
   { src: A('bia-kep-ho-so-truong-hoc'), alt: 'Chồng bìa kẹp hồ sơ màu xanh in tên và biểu trưng trường học', caption: 'Kẹp file in tên và biểu trưng trường' },
+  { src: A('minh-hoa-phong-bi-kep-file-tai-lieu'), wide: true, alt: 'Ảnh minh họa: hai bìa kẹp hồ sơ xanh mở ra, chồng phong bì trắng, tập tài liệu gáy lò xo và tập dán gáy trên bàn gỗ', caption: 'Ảnh minh họa: kẹp file, phong bì, tài liệu đóng quyển đặt cùng một bộ' },
+  { src: A('minh-hoa-thiep-cuoi-do-nhu-vang'), alt: 'Ảnh minh họa: thiệp cưới đỏ đô họa tiết hoa sen nhũ vàng, ruột thiệp màu kem và phong bì cùng bộ', caption: 'Ảnh minh họa: thiệp cưới, ruột thiệp và phong bì cùng bộ' },
+  { src: A('minh-hoa-nhan-vo-hoc-sinh'), alt: 'Ảnh minh họa: tờ nhãn vở mười ô có hình con vật, ba cuốn vở đã dán nhãn và mấy cây bút chì màu', caption: 'Ảnh minh họa: một tờ nhãn vở và vở đã dán nhãn' },
 ];
 
 export default {
@@ -41,7 +44,7 @@ export default {
         { ten: 'Thực đơn tiệc, phiếu, biểu mẫu', moTa: 'Thực đơn đặt bàn tiệc, phiếu thu, phiếu giao hàng, biểu mẫu dùng hằng ngày của cửa hàng.' },
       ],
     },
-    { kind: 'anh', title: 'Phong bì, kẹp file tiệm đã in', photos: ANH_IN_GIAY },
+    { kind: 'anh', title: 'Phong bì, kẹp file tiệm đã in và hình minh họa các món khác', photos: ANH_IN_GIAY },
     {
       kind: 'bang',
       title: 'Khổ phong bì, kẹp file tiệm hay in',
@@ -72,6 +75,36 @@ export default {
         ],
       },
       ghiChu: 'Danh sách tên nên gõ thành chữ rồi gửi. Chụp ảnh tờ viết tay thì dễ đọc nhầm dấu.',
+    },
+    {
+      kind: 'chu',
+      title: 'In thiệp cưới: soát kỹ trước khi chốt',
+      paragraphs: [
+        'Thiệp cưới sai một chữ là phải in lại cả tập. Tiệm dàn chữ lên mẫu anh chị chọn rồi gửi ảnh, hai bên gia đình cùng xem rồi mới chốt.',
+        'Chỗ hay sai nhất là ngày dương không khớp ngày âm, thứ trong tuần lệch với ngày, và họ tên đệm của bố mẹ hai bên. Nhà trai, nhà gái thường in hai bản khác nhau ở phần tên và nơi đãi tiệc, nhớ gửi đủ cả hai.',
+        'Đặt thiệp nên tính dư vài tấm so với danh sách khách, viết hỏng còn có tấm thay.',
+      ],
+      image: { src: '/anh/minh-hoa-thiep-cuoi-do-nhu-vang.webp', alt: 'Ảnh minh họa: thiệp cưới đỏ đô họa tiết hoa sen nhũ vàng, ruột thiệp màu kem để trống', caption: 'Ảnh minh họa. Mẫu thiệp thật tiệm gửi qua Zalo khi anh chị hỏi.' },
+    },
+    {
+      kind: 'chu',
+      title: 'In nhãn vở cho cả lớp',
+      paragraphs: [
+        'Nhãn vở in sẵn tên, lớp, trường, năm học. Mỗi bé một tờ nhiều nhãn, về bóc ra dán lên vở, lên sách, lên hộp bút.',
+        'Cô giáo hoặc ban phụ huynh gửi danh sách cả lớp, gõ thành chữ trong Zalo hoặc tệp Excel. Tên có dấu hỏi, dấu ngã thì soát lại trên bản xem trước, vì đây là chỗ hay nhầm nhất.',
+        'Muốn cả lớp cùng một kiểu nhãn hay mỗi bé chọn một hình thì nói từ đầu để tiệm dàn một lượt.',
+      ],
+      image: { src: '/anh/minh-hoa-nhan-vo-hoc-sinh.webp', alt: 'Ảnh minh họa: tờ nhãn vở mười ô có hình con vật và ba cuốn vở đã dán nhãn', caption: 'Ảnh minh họa: mỗi bé một tờ nhãn, bóc ra là dán' },
+    },
+    {
+      kind: 'chu',
+      title: 'In, photo tài liệu và đóng quyển',
+      paragraphs: [
+        'Gửi tệp PDF thì trang nào ra trang nấy. Tệp Word mở trên máy khác có thể nhảy trang, nên tiệm soát lại số trang với anh chị trước khi in.',
+        'Nói rõ bốn thứ: mấy bộ, một mặt hay hai mặt, trang nào in màu, có đóng quyển không. Tài liệu hội nghị, hồ sơ nộp cơ quan thì thêm bìa và tờ bóng kính cho sạch.',
+        'Bản giấy mang tới tiệm photo thì tháo ghim trước, tờ nhàu để riêng. In hai mặt mà mặt sau bị lộn đầu thì xem bài [in hai mặt bị ngược](/in-2-mat-bi-nguoc).',
+      ],
+      image: { src: '/anh/minh-hoa-phong-bi-kep-file-tai-lieu.webp', alt: 'Ảnh minh họa: tập tài liệu gáy lò xo, tập dán gáy, kẹp file và phong bì trên bàn gỗ', caption: 'Ảnh minh họa: tài liệu đóng quyển đi cùng kẹp file, phong bì' },
     },
     {
       kind: 'buoc',
