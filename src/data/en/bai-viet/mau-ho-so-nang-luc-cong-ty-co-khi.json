@@ -1,0 +1,281 @@
+{
+  "slug": "mau-ho-so-nang-luc-cong-ty-co-khi",
+  "duongDan": "machine-shop-company-profile-sample",
+  "linhVuc": "ho-so-nang-luc",
+  "category": "Company profiles",
+  "title": "Machine shop company profile sample for a shop with a handful of machines",
+  "excerpt": "Four sample pages for a turning, milling and grinding shop: cover, machine list, parts made, measurement sheet. Also how to state sizes so buyers can see if a part fits.",
+  "metaTitle": "Machine shop company profile sample for small shops",
+  "metaDescription": "A machine shop company profile sample for small shops: a machine list with the largest part each one holds, parts already made, and a measurement sheet.",
+  "imageCaption": "Our own sample design. The company and figures are made up, and the photos are for illustration only.",
+  "intro": [
+    "This machine shop company profile sample is for a small shop: seven machines, no ISO certificate and no big projects to talk about. Its four pages are the cover, the machine list, the parts already made and a measurement sheet. After reading them, a buyer knows how large a workpiece the shop can hold and how accurately it works.",
+    "These pages are for viewing only, and there is no file to download. Click any picture to see it larger. A real profile (hồ sơ năng lực in Vietnamese) uses photos of your own machines, your own figures and the colours of your logo."
+  ],
+  "tomTat": [
+    "The machine list needs the largest part each machine holds and its usual work. With names alone, buyers still have to call and ask.",
+    "Give two diameters for a manual lathe, over the bed and over the cross slide. The smaller one is the limit for long shafts.",
+    "With no ISO certificate, show the measurement sheet of a part you have delivered and list your measuring tools.",
+    "If a part was made to a customer's drawing, ask the customer before you photograph it."
+  ],
+  "sections": [
+    {
+      "heading": "A machine shop company profile built on dimension lines",
+      "paragraphs": [
+        "Every drawing that reaches a machinist has dimension lines. This sample puts those same lines on the photos. On the cover, one gives the diameter of the shaft being turned. The next page shows how long a shaft the lathe can hold, and the page after that gives the size of each part. Even the page number sits in the middle of a dimension line.",
+        "The cover has few words and just one very large number: shafts turned up to 1,000 mm long. A buyer reads that and knows whether to turn the page."
+      ],
+      "image": {
+        "alt": "Cover of the machine shop sample: a steel shaft being turned, with coolant and a curl of swarf, a red tag reading Ø 80 h7 and two red panels cut at an angle",
+        "caption": "Sample cover. Your shop's name replaces the company name line, and the large number changes to suit your biggest machine.",
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-co-khi/so-do-2-en.webp"
+      }
+    },
+    {
+      "heading": "The machine list: largest part held and usual work",
+      "paragraphs": [
+        "A buyer already has a drawing in hand, and the first thing they need to know is whether your machine can hold the part. That is why every line in the sample gives the largest size the machine can take and the work the shop usually does on it. The make and year go in an appendix. If the page title says seven machines, the lines have to add up to exactly seven.",
+        "The manual lathes have three figures. Ø 400 over the bed is for discs and short flanges. A long shaft sits above the cross slide, so the limit there is Ø 220. The 1,000 mm between centres is the length of the shaft. If you give only the 400, sooner or later someone will send a drawing of a Ø 300 shaft a metre long, and you will have to call back and turn it down.",
+        "Each type of machine has its own figures to give. A CNC lathe needs only the largest diameter and length it can turn, Ø 250 × 500 mm in the sample. Don't give the diameter over the bed, which is a larger figure. Wire EDM, press brakes and laser cutters are not in the sample. If you have one, use the table below."
+      ],
+      "image": {
+        "alt": "Machine list page of the sample: a workshop with lathes, a radial drill and a CNC mill, above five lines of machines with their sizes and usual work",
+        "caption": "The machine list page. The number of machines and the sizes are example figures.",
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-co-khi/so-do-3-en.webp"
+      },
+      "table": {
+        "head": [
+          "Type of machine",
+          "Sizes you must give",
+          "Worth adding"
+        ],
+        "rows": [
+          [
+            "Manual lathe",
+            "Diameter over the bed, diameter over the cross slide, distance between centres",
+            "Spindle bore, so buyers know what size of bar will pass through"
+          ],
+          [
+            "CNC lathe",
+            "Largest diameter and length it can turn",
+            "Largest bar that will pass through the spindle"
+          ],
+          [
+            "CNC mill",
+            "X, Y and Z travel",
+            "How many kg the table can carry"
+          ],
+          [
+            "Cylindrical grinder",
+            "Diameter and length it can grind",
+            "Heaviest workpiece it holds between centres"
+          ],
+          [
+            "Radial drill",
+            "Largest hole it can drill",
+            "Reach of the arm"
+          ],
+          [
+            "Wire EDM",
+            "X and Y travel",
+            "Thickest and heaviest workpiece"
+          ],
+          [
+            "Press brake",
+            "Pressing force, bending length",
+            "Clear distance between the two columns"
+          ],
+          [
+            "Laser cutter",
+            "Table size",
+            "Thickest sheet it cuts in each material: steel, stainless steel, aluminium"
+          ]
+        ]
+      },
+      "sub": [
+        {
+          "heading": "Measuring an old lathe that has lost its manual",
+          "paragraphs": [
+            "Take the figures from the manual or from the maker's specification page for the exact model you have. If the manual is lost, switch the lathe off, isolate the power, then measure. Round every result down."
+          ],
+          "steps": [
+            {
+              "title": "Over the bed",
+              "text": "Fit a centre in the tailstock. Measure from its tip straight down to the highest point of the bed and double it."
+            },
+            {
+              "title": "Over the cross slide",
+              "text": "Bring the carriage under the tip of the centre. Measure from the tip down to the top of the cross slide, ignoring the tool post, and double it."
+            },
+            {
+              "title": "Between centres",
+              "text": "Slide the tailstock to the end of the bed and wind the quill in almost all the way. If you wind it right in, it pushes the centre out. Fit another centre in the spindle and measure between the two tips."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Parts already made, in place of a projects page",
+      "paragraphs": [
+        "Small shops rarely have a project that carries their own name. What they can show is the parts they have delivered: in the sample, a stepped shaft, a flange, a bush and a bearing block. Each one has its material, the quantity, the machines used and the tightest tolerance. The sizes are marked straight on the photos, as they would be on a drawing.",
+        "Choose parts like the work you want more of. If you want more shaft orders, put the batch of 120 shafts first. Leave out the eye-catching piece you make once a year."
+      ],
+      "image": {
+        "alt": "Parts page of the sample: a stepped steel shaft, a stainless steel flange, a brass bush and an aluminium bearing block, all with dimension lines",
+        "caption": "The page of parts already made. Materials, quantities and tolerances are example figures.",
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-co-khi/so-do-4-en.webp"
+      },
+      "note": "If a part was made to a customer's drawing, ask the customer before you take photos. If they haven't agreed yet, photograph something you made for your own use, such as a jig."
+    },
+    {
+      "heading": "With no ISO certificate, show a measurement sheet",
+      "paragraphs": [
+        "Buyers often worry that a part will arrive and not fit. A measurement sheet answers exactly that: what the drawing says, how far the size may vary and what was measured. In the sample, the shaft end Ø 48 k6 may be anywhere from 48.002 to 48.018 mm, and part 7 of the batch measured 48.009 mm.",
+        "At the foot of the page are the measuring tools, each with its range or its resolution. People in the trade read this line closely. When the allowed range is 0.016 mm wide, a calliper with 0.02 mm graduations can't check it. That takes a micrometer that reads to 0.001 mm."
+      ],
+      "image": {
+        "alt": "Inspection page of the sample: two hands measuring a steel shaft with a micrometer, and below them a measurement sheet with four lines and a row of four measuring tools",
+        "caption": "The inspection page. The figures on the sheet are examples.",
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-co-khi/so-do-5-en.webp"
+      },
+      "after": [
+        "For a real profile, use the sheet from a part you have delivered and cover the customer's name and the drawing number. If you haven't been certified, don't print an ISO mark. When a customer asks for a copy of the certificate, you will have nothing to send."
+      ]
+    },
+    {
+      "heading": "Which pages to drop and what to use instead",
+      "paragraphs": [
+        "General company profile templates have a few pages where a small shop can fill in only two lines. When you come to one of those, drop it or swap it."
+      ],
+      "table": {
+        "head": [
+          "Page",
+          "What a small shop should do",
+          "What to use instead"
+        ],
+        "rows": [
+          [
+            "Opening letter (thư ngỏ)",
+            "Drop it",
+            "Two sentences on the introduction page: what you make and the smallest batch you take"
+          ],
+          [
+            "Organisation chart",
+            "Drop it",
+            "One line: who reads the drawings, who checks the parts, which number to call"
+          ],
+          [
+            "ISO certificate",
+            "Drop it if you don't have one",
+            "A measurement sheet and a list of measuring tools"
+          ],
+          [
+            "Main projects",
+            "Swap it",
+            "Parts already made, with material, quantity and tolerance"
+          ],
+          [
+            "Partners",
+            "Drop it until someone agrees to be named",
+            "The kinds of parts you often make, for example pump shafts, welding fixtures and conveyor rollers"
+          ]
+        ]
+      },
+      "after": [
+        "Add an introduction, a list of the work you take on, your legal papers and contact details. With the four sample pages that makes eight, the right number for a booklet stapled through the fold. For what to write in each section, see [what goes in a company profile](/ho-so-nang-luc-gom-nhung-gi)."
+      ]
+    },
+    {
+      "heading": "Photographing machines and parts with a phone",
+      "bullets": [
+        "Switch the machine off and isolate the power. Sweep up the swarf with a brush, then wipe the machine down. Clear rags and customers' drawings out of the picture.",
+        "Photograph a machine from an angle, with the phone held sideways and the whole machine in the frame. Step back instead of using the ultra-wide lens, which can distort the machine. For the cover, take another with the phone upright.",
+        "Wipe the oil off a part and put it on a dark background beside a window, with the flash off. Oil steel parts again afterwards so that they don't rust.",
+        "Take one photo of each part square on and one at an angle. Square on means from the side for a shaft, and facing the holes for a flange. The dimension lines go on whichever photo shows the sizes better.",
+        "If you want a photo of a machine cutting, photograph a CNC machine through the window with its door closed. Photograph a manual lathe only when it has stopped."
+      ],
+      "after": [
+        "A photo that fills an A4 page needs at least 2,500 pixels along its long side. Send it as a file on Zalo, Vietnam's most used messaging app, so that it isn't compressed."
+      ]
+    },
+    {
+      "heading": "What your shop needs to send us",
+      "paragraphs": [
+        "Copy the text below into Zalo and fill it in for the machines you have. Leave out any figure you don't have and we'll ask."
+      ],
+      "mau": [
+        "Manual lathes: [how many], [number] mm over the bed, [number] mm over the cross slide, [number] mm between centres\nCNC lathes: [how many], diameter up to [number] mm, length up to [number] mm\nMills: [how many], travel [X × Y × Z] mm, table carries [number] kg\nOther machines: [name, how many, largest size]\nUsual work: [for example shafts, bushes, flanges, fixtures]\nBatch size: from [number] to [number] pieces\nParts delivered: [name, material, quantity, tightest tolerance]\nCustomer agreed to photos: [yes, not asked yet]\nMeasuring tools: [name, range, resolution]\nWork sent elsewhere: [for example heat treatment, plating]"
+      ],
+      "after": [
+        "Send it on Zalo to 0966.228.133 with your photos, papers and logo. We take on this work for shops anywhere in Hai Phong. We lay out the first few pages for you to look at, then do the rest of the booklet. Design and printing prices are on our page about [company profile design in Hai Phong](/thiet-ke-ho-so-nang-luc).",
+        "For other trades, see our samples for a [transport company](/mau-ho-so-nang-luc-cong-ty-van-tai) and a [construction and foundation company](/mau-ho-so-nang-luc-cong-ty-hai-phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What tolerance should the profile give for an older machine?",
+      "answer": "Give what the shop can hold across a whole batch, with a measurement sheet to back it up. The figure in the manual dates from when the machine was new. Your best ever part shouldn't be the standard either."
+    },
+    {
+      "question": "Should the profile say that heat treatment or plating is done elsewhere?",
+      "answer": "Yes. Say which work is sent out and who in your shop measures the parts again before delivery. A customer who visits and sees no furnace won't be puzzled."
+    },
+    {
+      "question": "Can a welding or structural steel shop use this approach?",
+      "answer": "Yes. Keep the layout and change the figures. The machine list says how many tonnes the overhead crane lifts and what size the cutting machines and press brake can handle. The measurement sheet becomes a record of weld inspection and paint thickness."
+    },
+    {
+      "question": "What about an English version for a foreign-owned factory?",
+      "answer": "Symbols such as Ø 80 h7 stay the same, but the points and commas in numbers swap places. A Vietnamese 1.000 mm has to become 1,000 mm and 48,009 has to become 48.009, or one metre will read as one millimetre. Send us the translation and we lay it out as a separate booklet with the same design."
+    }
+  ],
+  "serviceLink": {
+    "to": "/thiet-ke-ho-so-nang-luc",
+    "label": "Company profile design in Hai Phong"
+  },
+  "lienQuan": [
+    "ho-so-nang-luc-gom-nhung-gi",
+    "mau-ho-so-nang-luc-cong-ty-van-tai",
+    "mau-ho-so-nang-luc-cong-ty-hai-phong"
+  ],
+  "nguon": [
+    {
+      "ten": "Specification page for the V-Turn 410 Pro lathe, Knuth",
+      "url": "https://www.knuth.com/en/v-turn-410-pro-300822"
+    },
+    {
+      "ten": "Specification page for the Roturn 402 C CNC lathe, Knuth",
+      "url": "https://www.knuth.com/en/roturn-402-c-180628"
+    },
+    {
+      "ten": "Specification page for the X.mill 800 CNC mill, Knuth",
+      "url": "https://www.knuth.com/en/x-mill-800-181451"
+    },
+    {
+      "ten": "Specification page for the RSM C cylindrical grinders, Knuth",
+      "url": "https://www.knuth.com/en/machines/grinding/cylindrical-grinders/rsm-c-s12102"
+    },
+    {
+      "ten": "Specification page for the R 40 V radial drill, Knuth",
+      "url": "https://www.knuth.com/en/r-40-v-101557"
+    },
+    {
+      "ten": "Specification page for the NeoSpark T 500 wire EDM machine, Knuth",
+      "url": "https://www.knuth.com/en/neospark-t-500-180563"
+    },
+    {
+      "ten": "Specification page for the AHK V 30135 CNC press brake, Knuth",
+      "url": "https://www.knuth.com/en/ahk-v-30135-cnc-182651"
+    },
+    {
+      "ten": "Specification page for the ACE Laser ST 3015 6.0R laser cutter, Knuth",
+      "url": "https://www.knuth.com/en/ace-laser-st-3015-6-0r-141204"
+    }
+  ],
+  "image": "/bai-viet/mau-ho-so-nang-luc-cong-ty-co-khi/so-do-1-en.webp",
+  "imageAlt": "Four sample pages for a machine shop on a brushed steel background: a red cover with a steel shaft being turned, the machine list, parts made, and a measurement sheet",
+  "date": "2027-01-01",
+  "readingTime": "8 min read"
+}

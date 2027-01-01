@@ -1,0 +1,280 @@
+{
+  "slug": "mau-ho-so-nang-luc-cong-ty-co-khi",
+  "linhVuc": "ho-so-nang-luc",
+  "category": "Hồ sơ năng lực",
+  "title": "Mẫu hồ sơ năng lực công ty cơ khí cho xưởng chỉ có năm, bảy máy",
+  "excerpt": "Bốn trang mẫu cho xưởng tiện, phay, mài: bìa, bảng máy, chi tiết đã làm, phiếu đo. Kèm cách ghi cỡ máy để khách tự biết chi tiết của họ có gá được không.",
+  "metaTitle": "Mẫu hồ sơ năng lực công ty cơ khí cho xưởng nhỏ",
+  "metaDescription": "Mẫu hồ sơ năng lực công ty cơ khí cho xưởng nhỏ: bảng máy ghi cỡ lớn nhất gá được, trang chi tiết đã làm, phiếu đo kích thước. Xem để biết cần gom số nào trước.",
+  "imageCaption": "Mẫu tiệm tự thiết kế. Công ty và số liệu là giả định, ảnh là ảnh minh họa.",
+  "intro": [
+    "Mẫu hồ sơ năng lực công ty cơ khí này làm cho xưởng nhỏ: bảy máy, chưa có ISO, chưa có công trình lớn để kể. Bốn trang gồm bìa, bảng máy, chi tiết đã làm và phiếu đo. Người đặt hàng xem xong là biết xưởng gá được phôi cỡ nào, làm chính xác tới đâu.",
+    "Đây là trang để xem, không có tệp tải về. Bấm vào hình nào thì hình đó mở ra cỡ lớn. Cuốn thật dùng ảnh máy, số đo và màu logo của chính xưởng anh chị."
+  ],
+  "tomTat": [
+    "Bảng máy cần cỡ lớn nhất gá được và việc hay nhận. Chỉ ghi tên máy thì khách vẫn phải gọi hỏi.",
+    "Máy tiện vạn năng ghi hai đường kính, qua băng và qua bàn dao. Trục dài chỉ nhận được theo số nhỏ.",
+    "Chưa có ISO thì đưa phiếu đo của một món đã giao, kèm danh sách dụng cụ đo.",
+    "Món làm theo bản vẽ của khách thì hỏi khách trước rồi mới chụp."
+  ],
+  "sections": [
+    {
+      "heading": "Mẫu hồ sơ năng lực công ty cơ khí lấy ý từ đường ghi kích thước",
+      "paragraphs": [
+        "Bản vẽ nào tới tay thợ cũng có đường ghi kích thước. Mẫu này vẽ đúng đường đó lên ảnh: bìa đo đường kính trục đang tiện, trang sau đo chiều dài trục gá được, trang nữa đo từng chi tiết. Số trang cũng nằm giữa một đường kích thước.",
+        "Bìa ít chữ, chỉ một con số thật to: nhận tiện trục dài tới 1.000 mm. Người đặt hàng đọc số đó là biết có nên lật tiếp không."
+      ],
+      "image": {
+        "alt": "Bìa hồ sơ mẫu ngành cơ khí: trục thép đang tiện có nước tưới và phoi xoắn, thẻ đỏ ghi Ø 80 h7, hai mảng đỏ cắt chéo",
+        "caption": "Bìa mẫu. Tên công ty thay bằng tên xưởng anh chị, con số to đổi theo máy lớn nhất đang có.",
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-co-khi/so-do-2.webp"
+      }
+    },
+    {
+      "heading": "Bảng máy: cỡ lớn nhất gá được và việc hay nhận",
+      "paragraphs": [
+        "Người đặt hàng cầm sẵn bản vẽ, điều đầu tiên họ cần biết là máy có gá được không. Vì thế mỗi dòng trong mẫu có cỡ lớn nhất làm được và việc xưởng hay nhận. Hãng máy, năm máy để ở phụ lục. Tên trang ghi bảy máy thì cộng các dòng phải ra đúng bảy.",
+        "Máy tiện vạn năng ghi ba số. Ø 400 qua băng dành cho đĩa, mặt bích ngắn. Trục dài nằm phía trên bàn dao nên chỉ nhận tới Ø 220. Chống tâm 1.000 mm là chiều dài trục. Ghi mỗi số 400 thì sẽ có khách gửi bản vẽ trục Ø 300 dài một mét, xưởng lại phải gọi điện từ chối.",
+        "Mỗi loại máy có số riêng phải ghi. Máy tiện CNC chỉ cần đường kính và chiều dài lớn nhất tiện được, trong mẫu là Ø 250 × 500 mm. Đừng lấy đường kính qua băng, số đó lớn hơn. Cắt dây, chấn tôn, cắt laser không có trong mẫu, xưởng nào có thì ghi theo bảng dưới."
+      ],
+      "image": {
+        "alt": "Trang bảng máy của hồ sơ mẫu: ảnh xưởng có máy tiện, khoan cần, phay CNC, bên dưới là năm dòng máy kèm cỡ lớn nhất và việc hay nhận",
+        "caption": "Trang bảng máy. Số máy và cỡ máy là số ví dụ.",
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-co-khi/so-do-3.webp"
+      },
+      "table": {
+        "head": [
+          "Loại máy",
+          "Cỡ phải ghi",
+          "Nên ghi thêm"
+        ],
+        "rows": [
+          [
+            "Tiện vạn năng",
+            "Đường kính qua băng, qua bàn dao, khoảng chống tâm",
+            "Lỗ trục chính, để biết phôi thanh luồn qua được cỡ nào"
+          ],
+          [
+            "Tiện CNC",
+            "Đường kính, chiều dài lớn nhất tiện được",
+            "Phôi thanh lớn nhất luồn qua được trục chính"
+          ],
+          [
+            "Phay CNC",
+            "Hành trình X, Y, Z",
+            "Bàn máy chịu được bao nhiêu kg"
+          ],
+          [
+            "Mài tròn",
+            "Đường kính, chiều dài mài được",
+            "Phôi nặng nhất gá được giữa hai mũi tâm"
+          ],
+          [
+            "Khoan cần",
+            "Lỗ lớn nhất khoan được",
+            "Tầm với của cần"
+          ],
+          [
+            "Cắt dây",
+            "Hành trình X, Y",
+            "Phôi dày nhất, nặng nhất"
+          ],
+          [
+            "Chấn tôn",
+            "Lực ép, chiều dài chấn",
+            "Khoảng lọt giữa hai trụ"
+          ],
+          [
+            "Cắt laser",
+            "Khổ bàn",
+            "Chiều dày cắt được của từng loại: thép, inox, nhôm"
+          ]
+        ]
+      },
+      "sub": [
+        {
+          "heading": "Máy tiện cũ mất sách thì tự đo",
+          "paragraphs": [
+            "Số lấy ở sách máy hoặc trang thông số của hãng, đúng đời máy đang có. Mất sách thì tắt máy, ngắt điện rồi đo, được bao nhiêu làm tròn xuống."
+          ],
+          "steps": [
+            {
+              "title": "Qua băng",
+              "text": "Lắp mũi chống tâm vào ụ động, đo từ đầu mũi thẳng xuống chỗ cao nhất của băng máy, nhân đôi."
+            },
+            {
+              "title": "Qua bàn dao",
+              "text": "Đưa bàn dao tới dưới mũi chống tâm, đo từ đầu mũi xuống mặt bàn trượt ngang, không tính ổ dao, nhân đôi."
+            },
+            {
+              "title": "Khoảng chống tâm",
+              "text": "Kéo ụ động ra cuối băng, thụt nòng vào gần hết, thụt hết thì mũi tâm bật ra. Lắp thêm một mũi tâm ở trục chính, đo giữa hai đầu mũi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Trang chi tiết đã làm thay cho trang dự án",
+      "paragraphs": [
+        "Xưởng nhỏ ít khi có công trình mang tên mình. Thứ kể được là món đã giao, trong mẫu là trục bậc, mặt bích, bạc lót, gối đỡ. Mỗi món ghi vật liệu, số lượng, làm trên máy nào, dung sai chặt nhất. Kích thước đặt thẳng lên ảnh như trên bản vẽ.",
+        "Chọn món giống việc đang muốn nhận thêm. Cần thêm đơn trục thì để lô trục 120 cái lên đầu. Món lạ mắt mà cả năm làm một lần thì thôi."
+      ],
+      "image": {
+        "alt": "Trang chi tiết đã làm của hồ sơ mẫu: trục bậc thép, mặt bích inox, bạc lót đồng, gối đỡ nhôm, món nào cũng có đường ghi kích thước",
+        "caption": "Trang chi tiết đã làm. Vật liệu, số lượng, dung sai là số ví dụ.",
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-co-khi/so-do-4.webp"
+      },
+      "note": "Món làm theo bản vẽ của khách thì hỏi khách trước khi chụp. Chưa được đồng ý thì chụp món xưởng tự làm để dùng, như đồ gá."
+    },
+    {
+      "heading": "Chưa có ISO thì đưa phiếu đo",
+      "paragraphs": [
+        "Người đặt hàng hay lo hàng giao tới lắp không vừa. Phiếu đo trả lời đúng chỗ đó: bản vẽ ghi bao nhiêu, được lệch tới đâu, đo ra bao nhiêu. Trong mẫu, đầu trục Ø 48 k6 được phép từ 48,002 tới 48,018 mm, cái số 7 trong lô đo ra 48,009 mm.",
+        "Cuối trang là dụng cụ đo, ghi kèm tầm đo hoặc độ chia nhỏ nhất. Người trong nghề đọc kỹ dòng này: khoảng cho phép rộng 0,016 mm thì thước cặp vạch 0,02 mm không kiểm được, phải có panme đọc tới 0,001 mm."
+      ],
+      "image": {
+        "alt": "Trang kiểm kích thước của hồ sơ mẫu: hai bàn tay cầm panme đo trục thép, bên dưới là phiếu đo bốn dòng và bốn dụng cụ đo",
+        "caption": "Trang kiểm kích thước. Số trong phiếu là số ví dụ.",
+        "src": "/bai-viet/mau-ho-so-nang-luc-cong-ty-co-khi/so-do-5.webp"
+      },
+      "after": [
+        "Làm thật thì lấy phiếu của một món đã giao, che tên khách và số bản vẽ. Chưa được cấp chứng nhận thì đừng in dấu ISO, khách hỏi bản chụp là không có để đưa."
+      ]
+    },
+    {
+      "heading": "Chưa có dự án lớn thì bỏ trang nào, thay bằng gì",
+      "paragraphs": [
+        "Mẫu hồ sơ chung có mấy trang mà xưởng nhỏ điền vào chỉ được hai dòng. Gặp trang như vậy thì bỏ hoặc đổi."
+      ],
+      "table": {
+        "head": [
+          "Trang",
+          "Xưởng nhỏ nên",
+          "Thay bằng"
+        ],
+        "rows": [
+          [
+            "Thư ngỏ",
+            "Bỏ",
+            "Hai câu ở trang giới thiệu: làm việc gì, nhận lô từ mấy cái"
+          ],
+          [
+            "Sơ đồ tổ chức",
+            "Bỏ",
+            "Một dòng: ai đọc bản vẽ, ai kiểm hàng, gọi số nào"
+          ],
+          [
+            "Chứng nhận ISO",
+            "Chưa có thì bỏ",
+            "Phiếu đo, danh sách dụng cụ đo"
+          ],
+          [
+            "Dự án tiêu biểu",
+            "Đổi",
+            "Chi tiết đã làm, kèm vật liệu, số lượng, dung sai"
+          ],
+          [
+            "Đối tác",
+            "Bỏ khi chưa ai đồng ý cho nêu tên",
+            "Nhóm hàng hay làm, ví dụ trục bơm, đồ gá hàn, con lăn băng tải"
+          ]
+        ]
+      },
+      "after": [
+        "Bốn trang mẫu, thêm giới thiệu, việc nhận làm, giấy tờ và liên hệ là đủ tám trang, vừa một cuốn đóng ghim giữa. Từng mục viết gì thì xem bài [hồ sơ năng lực gồm những gì](/ho-so-nang-luc-gom-nhung-gi)."
+      ]
+    },
+    {
+      "heading": "Chụp máy và chi tiết bằng điện thoại",
+      "bullets": [
+        "Tắt máy, ngắt điện, quét phoi bằng chổi rồi mới lau. Cất giẻ và bản vẽ của khách ra khỏi khung hình.",
+        "Chụp máy thì đứng chếch một góc, điện thoại nằm ngang, lấy trọn máy. Lùi ra xa chứ đừng bật góc siêu rộng, máy dễ bị méo. Ảnh làm bìa thì xoay dọc điện thoại, chụp thêm một tấm.",
+        "Chi tiết lau khô dầu, đặt trên nền tối cạnh cửa sổ, tắt đèn flash. Chụp xong bôi dầu lại cho thép khỏi gỉ.",
+        "Mỗi món chụp một tấm nhìn thẳng, một tấm nhìn chếch. Trục thì nhìn thẳng từ bên hông, mặt bích thì nhìn thẳng vào mặt có lỗ. Đường kích thước vẽ lên tấm nào rõ chỗ đo hơn.",
+        "Muốn có tấm máy đang cắt thì chụp máy CNC qua kính, cửa vẫn đóng. Máy tiện vạn năng chỉ chụp lúc đã dừng."
+      ],
+      "after": [
+        "Muốn in tràn cả trang A4 thì cạnh dài tấm ảnh phải từ 2.500 điểm ảnh. Gửi dạng tệp qua Zalo cho khỏi bị nén."
+      ]
+    },
+    {
+      "heading": "Xưởng cần gửi những gì",
+      "paragraphs": [
+        "Chép khung dưới vào Zalo, điền theo máy đang có. Thiếu số nào thì để trống, tiệm hỏi thêm."
+      ],
+      "mau": [
+        "Máy tiện vạn năng: [số máy], qua băng [số] mm, qua bàn dao [số] mm, chống tâm [số] mm\nMáy tiện CNC: [số máy], đường kính tới [số] mm, dài tới [số] mm\nMáy phay: [số máy], hành trình [X × Y × Z] mm, bàn chịu [số] kg\nMáy khác: [tên máy, số máy, cỡ lớn nhất]\nViệc hay nhận: [ví dụ trục, bạc, mặt bích, đồ gá]\nMột lô ít nhất [số] cái, nhiều nhất [số] cái\nMón đã giao: [tên món, vật liệu, số lượng, dung sai chặt nhất]\nKhách cho chụp chưa: [rồi, chưa hỏi]\nDụng cụ đo: [tên, tầm đo, độ chia nhỏ nhất]\nPhần gửi nơi khác làm: [ví dụ nhiệt luyện, mạ]"
+      ],
+      "after": [
+        "Gửi kèm ảnh, giấy tờ, logo qua Zalo 0966.228.133. Tiệm nhận làm cho xưởng khắp Hải Phòng, dàn vài trang đầu cho anh chị xem trước rồi mới làm hết cuốn. Giá từng phần ghi rõ ở trang [thiết kế hồ sơ năng lực tại Hải Phòng](/thiet-ke-ho-so-nang-luc).",
+        "Ngành khác thì xem mẫu [công ty vận tải](/mau-ho-so-nang-luc-cong-ty-van-tai) và [công ty xây dựng, nền móng](/mau-ho-so-nang-luc-cong-ty-hai-phong)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Máy cũ rồi thì dung sai ghi tới mức nào?",
+      "answer": "Ghi mức xưởng làm đều được cả lô và có phiếu đo. Số trong sách là của lúc máy còn mới. Cái đẹp nhất từng làm được cũng đừng lấy làm chuẩn."
+    },
+    {
+      "question": "Nhiệt luyện, mạ phải gửi nơi khác làm thì có ghi không?",
+      "answer": "Có. Ghi phần nào gửi nơi khác, và ai ở xưởng đo lại trước khi giao. Khách tới xem xưởng không thấy lò cũng không thắc mắc."
+    },
+    {
+      "question": "Xưởng hàn, làm kết cấu thép có dùng cách này được không?",
+      "answer": "Được. Cách xếp giữ nguyên, số thì đổi. Bảng máy ghi cẩu trục nâng được mấy tấn, máy cắt và máy chấn làm tới cỡ nào. Trang phiếu đo đổi thành phiếu kiểm mối hàn và chiều dày lớp sơn."
+    },
+    {
+      "question": "Khách là nhà máy nước ngoài thì làm bản tiếng Anh ra sao?",
+      "answer": "Ký hiệu như Ø 80 h7 giữ nguyên, còn dấu chấm và dấu phẩy trong số phải đổi chỗ cho nhau. Viết 1.000 mm thành 1,000 mm và 48,009 thành 48.009, để nguyên thì người đọc hiểu một mét thành một milimét. Anh chị gửi bản dịch, tiệm dàn thành cuốn riêng theo cùng bố cục."
+    }
+  ],
+  "serviceLink": {
+    "to": "/thiet-ke-ho-so-nang-luc",
+    "label": "Trang thiết kế hồ sơ năng lực tại Hải Phòng"
+  },
+  "lienQuan": [
+    "ho-so-nang-luc-gom-nhung-gi",
+    "mau-ho-so-nang-luc-cong-ty-van-tai",
+    "mau-ho-so-nang-luc-cong-ty-hai-phong"
+  ],
+  "nguon": [
+    {
+      "ten": "Trang thông số máy tiện V-Turn 410 Pro, hãng Knuth (tiếng Anh)",
+      "url": "https://www.knuth.com/en/v-turn-410-pro-300822"
+    },
+    {
+      "ten": "Trang thông số máy tiện CNC Roturn 402 C, hãng Knuth (tiếng Anh)",
+      "url": "https://www.knuth.com/en/roturn-402-c-180628"
+    },
+    {
+      "ten": "Trang thông số máy phay CNC X.mill 800, hãng Knuth (tiếng Anh)",
+      "url": "https://www.knuth.com/en/x-mill-800-181451"
+    },
+    {
+      "ten": "Trang thông số máy mài tròn dòng RSM C, hãng Knuth (tiếng Anh)",
+      "url": "https://www.knuth.com/en/machines/grinding/cylindrical-grinders/rsm-c-s12102"
+    },
+    {
+      "ten": "Trang thông số máy khoan cần R 40 V, hãng Knuth (tiếng Anh)",
+      "url": "https://www.knuth.com/en/r-40-v-101557"
+    },
+    {
+      "ten": "Trang thông số máy cắt dây NeoSpark T 500, hãng Knuth (tiếng Anh)",
+      "url": "https://www.knuth.com/en/neospark-t-500-180563"
+    },
+    {
+      "ten": "Trang thông số máy chấn AHK V 30135 CNC, hãng Knuth (tiếng Anh)",
+      "url": "https://www.knuth.com/en/ahk-v-30135-cnc-182651"
+    },
+    {
+      "ten": "Trang thông số máy cắt laser ACE Laser ST 3015 6.0R, hãng Knuth (tiếng Anh)",
+      "url": "https://www.knuth.com/en/ace-laser-st-3015-6-0r-141204"
+    }
+  ],
+  "image": "/bai-viet/mau-ho-so-nang-luc-cong-ty-co-khi/so-do-1.webp",
+  "imageAlt": "Bốn trang hồ sơ mẫu ngành cơ khí trên nền thép xước: bìa đỏ có trục thép đang tiện, bảng máy, chi tiết đã làm, phiếu đo",
+  "date": "2027-01-01",
+  "readingTime": "8 phút đọc"
+}
