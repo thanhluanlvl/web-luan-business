@@ -1,9 +1,19 @@
 /* Bản tiếng Anh của src/data/phanMem.js: cùng địa chỉ tải, cùng thứ tự. */
 export const PHAN_MEM = [
   {
-    name: 'IT HelpDesk',
+    name: 'IT HelpDesk for Windows 10 and 11',
     description: 'Install it so that we can repair your computer or printer remotely. Use it when we ask you to.',
     url: 'https://rustdesk.suamayinanduong.com/hd',
+  },
+  {
+    name: 'IT HelpDesk for Windows 7 and 32-bit PCs',
+    description: 'A lightweight edition of IT HelpDesk that stays installed. It runs on Windows 7 through Windows 11, including 32-bit machines. Use it on older computers that cannot take the version above. If you are not sure which Windows you have, choose this one.',
+    url: 'https://rustdesk.suamayinanduong.com/dl-it/LuanHelpdesk-Win7-x86.zip',
+  },
+  {
+    name: 'IT HelpDesk, one-time use',
+    description: 'Nothing is installed. Open it and we can connect to help you. When we finish, it removes itself. Runs on Windows 7 through Windows 11.',
+    url: 'https://rustdesk.suamayinanduong.com/dl-it/LuanHelpdesk-1lan.zip',
   },
   {
     name: 'Ricoh Scan Setup',

@@ -6,9 +6,19 @@
  */
 export const PHAN_MEM = [
   {
-    name: 'IT HelpDesk',
+    name: 'IT HelpDesk cho Windows 10, 11',
     description: 'Cài vào máy để tiệm hỗ trợ sửa máy tính, máy in từ xa. Dùng khi tiệm nhắn anh chị cài.',
     url: 'https://rustdesk.suamayinanduong.com/hd',
+  },
+  {
+    name: 'IT HelpDesk cho Windows 7, máy 32-bit',
+    description: 'Bản nhẹ của IT HelpDesk, cài cố định, chạy được từ Windows 7 tới Windows 11, cả máy 32-bit. Dùng cho máy cũ không cài được bản trên. Không rõ máy Windows mấy thì tải bản này.',
+    url: 'https://rustdesk.suamayinanduong.com/dl-it/LuanHelpdesk-Win7-x86.zip',
+  },
+  {
+    name: 'IT HelpDesk dùng một lần',
+    description: 'Không cài vào máy: mở lên là tiệm vào hỗ trợ được, sửa xong tự gỡ, tự xoá. Chạy được từ Windows 7 tới Windows 11.',
+    url: 'https://rustdesk.suamayinanduong.com/dl-it/LuanHelpdesk-1lan.zip',
   },
   {
     name: 'Ricoh Scan Setup',
