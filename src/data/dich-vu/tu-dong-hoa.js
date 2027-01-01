@@ -5,22 +5,33 @@
  */
 export default {
   slug: 'tu-dong-hoa-doanh-nghiep-hai-phong',
-  updated: '2026-12-27',
+  updated: '2027-01-01',
   crumb: 'Tự động hóa công việc',
   linhVuc: 'tu-dong-hoa',
   vung: 'hai-phong',
   tenDichVu: 'Tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng',
-  tomTat: 'Trợ lý AI nhận tin Zalo, giao và nhắc việc, nhập phiếu mua hàng, dò tiền về, theo dõi công nợ.',
+  tomTat: 'Doanh nghiệp một người: một người chủ cùng trợ lý AI lo phần văn phòng. Nhận tin Zalo, nhắc việc, nhập phiếu mua hàng, dò tiền về, theo dõi công nợ.',
   metaTitle: 'Tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng',
-  metaDescription: 'Tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng: trợ lý AI đọc tin Zalo, nhắc việc, nhập phiếu, dò tiền về, báo cáo cuối ngày. Zalo 0966.228.133.',
+  metaDescription: 'Tự động hóa cho doanh nghiệp một người, văn phòng, cửa hàng tại Hải Phòng: trợ lý AI đọc tin Zalo, nhắc việc, nhập phiếu, dò tiền về. Zalo 0966.228.133.',
   title: 'Tự động hóa công việc văn phòng, cửa hàng tại Hải\u00a0Phòng',
-  lead: 'Tiệm ở 296 Đặng Cương, An Dương, nhận làm tự động hóa cho văn phòng, cửa hàng khắp Hải Phòng: giao cho máy việc nhận tin khách, nhắc lịch, nhập phiếu, dò tiền về. Chốt giá, ký hóa đơn, chuyển tiền vẫn là người. Tiệm đang dùng cách này cho chính việc của mình.',
-  image: '/anh/tu-dong-hoa-tro-ly-zalo.webp',
-  imageAlt: 'Màn hình trợ lý AI trả lời tin Zalo của khách, dựng lại với tên giả',
+  lead: 'Doanh nghiệp một người: một người chủ cùng trợ lý AI làm phần việc của cả một văn phòng. Trợ lý nhận tin khách, nhắc việc, nhập phiếu, dò tiền về, gom sổ cuối ngày. Chốt giá, ký hóa đơn, chuyển tiền vẫn là người chủ. Tiệm ở 296 Đặng Cương, An Dương đang chạy phần văn phòng của mình theo cách này, và nhận làm cho văn phòng, cửa hàng khắp Hải Phòng.',
+  image: '/anh/doanh-nghiep-mot-nguoi-nam-vai-van-phong.webp',
+  imageAlt: 'Hình minh họa doanh nghiệp một người: người chủ ở giữa, xung quanh là năm vai lễ tân, điều phối, thủ kho, thư ký, kế toán giao cho trợ lý AI',
   imageRatio: '8 / 5',
   baiViet: ['tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong', 'chatbot-zalo-ai-cho-cua-hang', 'giao-viec-tren-nhom-zalo', 'doi-chieu-chuyen-khoan-cong-no', 'thong-bao-doanh-thu-ho-kinh-doanh-2026', 'chuyen-so-thanh-chu-excel'],
   soBai: 7,
   blocks: [
+    {
+      kind: 'chu',
+      title: 'Doanh nghiệp một người: một người chủ, việc của cả văn phòng',
+      paragraphs: [
+        'Cửa hàng nhỏ, hộ kinh doanh thường không có lễ tân, thư ký, thủ kho hay kế toán riêng. Mọi vai đó dồn vào một người là người chủ. Ban ngày đi làm, gặp khách. Tối ngồi lại trả lời tin, chép sổ, dò tiền.',
+        'Doanh nghiệp một người là cách làm khác: những vai đó giao cho trợ lý AI, người chủ chỉ giữ phần phải quyết. Tin khách tới có máy đọc và ghi thành việc. Phiếu mua hàng chụp ảnh là vào kho. Tiền về có máy dò với công nợ. Cuối ngày một tin báo cáo gửi tới điện thoại.',
+        'Một người không có nghĩa là một mình làm hết. Ở tiệm, thợ vẫn đi in, đi lắp, đi sửa máy. Phần văn phòng thì chỉ có chủ tiệm và trợ lý AI.',
+        'Nơi đã có nhân viên văn phòng cũng dùng được: máy nhận phần chép tay, nhắc miệng, dò số, người dành thì giờ cho khách.',
+      ],
+      image: { src: '/anh/minh-hoa-mot-nguoi-chu-van-phong-tu-chay.webp', alt: 'Ảnh minh họa: một người ngồi quay lưng ở bàn giữa văn phòng buổi tối, tay cầm điện thoại, bốn bàn xung quanh không có người nhưng màn hình vẫn sáng', caption: 'Ảnh minh họa. Một người chủ, các bàn còn lại do máy làm.' },
+    },
     {
       kind: 'viec',
       laDichVu: true,
@@ -39,18 +50,28 @@ export default {
     },
     {
       kind: 'bang',
-      title: 'Máy làm tới đâu, người giữ phần nào',
-      intro: 'Việc nào sai mà khó gỡ thì máy dừng lại hỏi. Danh sách này anh chị tự đặt.',
+      title: 'Năm vai văn phòng giao cho trợ lý AI, người chủ giữ phần quyết',
+      intro: 'Mỗi vai một dòng. Việc nào sai mà khó gỡ thì máy dừng lại hỏi. Danh sách này anh chị tự đặt.',
       table: {
-        head: ['Việc', 'Máy làm', 'Người quyết'],
+        head: ['Vai trong văn phòng', 'Trợ lý AI làm', 'Người chủ quyết'],
         rows: [
-          ['Tin nhắn của khách', 'Đọc, hỏi thêm chỗ còn thiếu, ghi thành việc, nhắc khi chưa ai làm', 'Chốt giá, giảm giá, nhận việc lớn, gặp khách đang bực'],
-          ['Việc của thợ', 'Ghi mã, xếp theo khu vực, nhắc việc quá hẹn', 'Cử ai đi, đổi lịch'],
-          ['Phiếu mua hàng', 'Đọc ảnh, khớp mã hàng, đối tổng, nhập kho', 'Duyệt trả tiền, xem phiếu lệch và món lạ'],
-          ['Tiền về', 'Dò khoản chuyển vào với công nợ, ghi khoản khớp', 'Gỡ khoản chưa khớp, duyệt bảng nợ trước khi gửi'],
-          ['Hóa đơn', 'Lấy hóa đơn mua vào, soạn nháp bán ra', 'Quyết xuất cho ai, ký phát hành'],
+          ['Lễ tân: tin nhắn của khách', 'Đọc, hỏi thêm chỗ còn thiếu, ghi thành việc, nhắc khi chưa ai làm', 'Chốt giá, giảm giá, nhận việc lớn, gặp khách đang bực'],
+          ['Điều phối: việc của thợ', 'Ghi mã, xếp theo khu vực, nhắc việc quá hẹn', 'Cử ai đi, đổi lịch'],
+          ['Thủ kho: phiếu mua hàng', 'Đọc ảnh, khớp mã hàng, đối tổng, nhập kho', 'Duyệt trả tiền, xem phiếu lệch và món lạ'],
+          ['Kế toán: tiền về, công nợ', 'Dò khoản chuyển vào với công nợ, ghi khoản khớp', 'Gỡ khoản chưa khớp, duyệt bảng nợ trước khi gửi'],
+          ['Thư ký: hóa đơn, báo cáo', 'Lấy hóa đơn mua vào, soạn nháp bán ra, gom báo cáo cuối ngày', 'Quyết xuất cho ai, ký phát hành'],
         ],
       },
+    },
+    {
+      kind: 'chu',
+      title: 'Một ngày của doanh nghiệp một người',
+      paragraphs: [
+        'Đây là một ngày ở tiệm, kể riêng phần văn phòng. Sáng, trợ lý gửi danh sách việc trong ngày xếp theo khu vực, chủ tiệm chỉ còn cử người đi. Trong ngày, tin khách và ảnh phiếu mua tới lúc nào máy ghi lúc đó.',
+        'Chiều máy dò khoản chuyển vào với công nợ. Tối gom một tin báo cáo. Cuối tháng máy chốt số máy photocopy, gom bảng nợ từng khách, chủ duyệt rồi mới gửi.',
+        'Ngày nào cũng có câu máy hỏi lại: khoản tiền chưa rõ của ai, phiếu cộng không khớp, khách hỏi giá. Những câu đó vẫn cần người chủ trả lời.',
+      ],
+      image: { src: '/anh/mot-ngay-cua-doanh-nghiep-mot-nguoi.webp', alt: 'Hình minh họa một ngày của doanh nghiệp một người: năm cột sáng, trong ngày, chiều, tối, cuối tháng, mỗi cột ghi việc trợ lý AI làm và việc người chủ làm', caption: 'Hình minh họa phần văn phòng trong một ngày ở tiệm.' },
     },
     {
       kind: 'chu',
@@ -70,6 +91,7 @@ export default {
       table: {
         head: ['Loại hình', 'Nên làm trước', 'Làm tiếp'],
         rows: [
+          ['Một người tự làm chủ: bán hàng qua mạng, thợ tự do, dịch vụ tại nhà', 'Nhận tin khách, nhắc hẹn', 'Sổ thu chi, công nợ'],
           ['Tiệm in, quảng cáo, thiết kế', 'Giữ tệp khách gửi, giao việc cho thợ', 'Nhận tin khách'],
           ['Sửa chữa, lắp đặt', 'Giao việc, ghi sổ việc đã xong', 'Nhận tin khách'],
           ['Vật liệu, văn phòng phẩm, linh kiện', 'Nhập phiếu mua, theo dõi công nợ', 'Canh hóa đơn mua vào'],
@@ -106,6 +128,8 @@ export default {
     },
   ],
   faqs: [
+    { question: 'Doanh nghiệp một người là gì?', answer: 'Là cửa hàng, hộ kinh doanh, công ty nhỏ mà phần văn phòng chỉ có một người chủ. Việc của lễ tân, thư ký, thủ kho, kế toán công nợ giao cho phần mềm và trợ lý AI. Người chủ giữ phần quyết: giá, tiền, hóa đơn.' },
+    { question: 'Một mình tôi, không rành máy tính thì có dùng được không?', answer: 'Ở tiệm, mọi thứ đi qua Zalo: nhắn tin, chụp ảnh, đọc tin báo cáo. Dựng và chăm máy là việc của tiệm. Anh chị vẫn phải bỏ công lúc đầu: kể cách đang làm, soát danh sách khách, danh mục hàng, và trả lời khi máy hỏi.' },
     { question: 'Tự động hóa doanh nghiệp là gì?', answer: 'Là để phần mềm và trợ lý AI làm những việc lặp lại, có quy tắc rõ: nhận tin, nhắc việc, nhập phiếu, dò tiền về, gom số liệu. Người giữ phần cần quyết định.' },
     { question: 'Tiệm có làm tự động hóa nhà máy, PLC, robot không?', answer: 'Không. Tiệm làm phần giấy tờ, tin nhắn, sổ sách của văn phòng, cửa hàng, hộ kinh doanh.' },
     { question: 'Máy trả lời sai thì sao?', answer: 'Giá, tiền, hóa đơn sai thì khó gỡ nên máy không tự quyết, phải hỏi người. Những việc còn lại sai thì sửa, rồi ghi thành quy tắc để lần sau không lặp lại.' },
@@ -117,5 +141,5 @@ export default {
     { question: 'Cửa hàng nhỏ, mỗi ngày vài tin thì có nên làm không?', answer: 'Chưa cần. Trả lời kịp bằng tay thì lên gói zBusiness miễn phí, bật [phần trả lời tự động của Zalo](/tra-loi-tin-nhan-zalo-tu-dong) là đủ. Nên làm khi ngày nào cũng sót tin, sót phiếu, hoặc tối nào cũng phải ngồi lại ghi sổ.' },
     { question: 'Ở ngoài An Dương có làm được không?', answer: 'Được. Tiệm nhận tự động hóa cho doanh nghiệp, cửa hàng, hộ kinh doanh khắp Hải Phòng. Cần gặp để xem quy trình thì hẹn trước qua Zalo.' },
   ],
-  band: { title: 'Việc nào đang làm anh chị mất thời gian nhất?', text: 'Kể qua Zalo hoặc gọi 0966.228.133. Tiệm nói thật việc đó giao được cho máy hay chưa.' },
+  band: { title: 'Một mình anh chị đang ôm những việc gì?', text: 'Kể qua Zalo hoặc gọi 0966.228.133. Tiệm nói thật việc nào giao được cho trợ lý AI, việc nào chưa.' },
 };

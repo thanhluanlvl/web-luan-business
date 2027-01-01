@@ -75,7 +75,7 @@ export const MANG = [
   {
     title: 'Tự động hóa công việc tại Hải Phòng',
     to: '/tu-dong-hoa-doanh-nghiep-hai-phong',
-    text: 'Việc lặp lại thì để máy làm: ghi đơn từ tin Zalo, nhắc việc, nhập phiếu mua hàng, dò tiền về. Cuối tháng máy chốt số máy photocopy, gom bảng công nợ, chủ xem rồi mới gửi.',
+    text: 'Doanh nghiệp một người: một người chủ cùng trợ lý AI lo phần văn phòng. Máy ghi đơn từ tin Zalo, nhắc việc, nhập phiếu mua hàng, dò tiền về. Cuối tháng máy chốt số máy photocopy, gom bảng công nợ, chủ xem rồi mới gửi.',
     links: [
       { to: '/chatbot-zalo-ai-cho-cua-hang', label: 'Chatbot Zalo AI cho cửa hàng' },
       { to: '/thong-bao-doanh-thu-ho-kinh-doanh-2026', label: 'Hộ kinh doanh thông báo doanh thu 2026' },

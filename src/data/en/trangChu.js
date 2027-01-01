@@ -75,7 +75,7 @@ export const MANG = [
   {
     title: 'Business automation in Hai Phong',
     to: '/tu-dong-hoa-doanh-nghiep-hai-phong',
-    text: 'Hand the repeat work to software: writing down orders from Zalo messages, sending reminders, entering purchase slips, matching incoming payments. At the end of the month it takes the photocopier counter readings and puts together the list of who owes what. The owner checks it before anything is sent.',
+    text: 'The one-person business: one owner and an AI assistant run the office side. Software takes on writing down orders from Zalo messages, sending reminders, entering purchase slips, matching incoming payments. At the end of the month it takes the photocopier counter readings and puts together the list of who owes what. The owner checks it before anything is sent.',
     links: [
       { to: '/chatbot-zalo-ai-cho-cua-hang', label: 'Zalo AI chatbots for shops' },
       { to: '/thong-bao-doanh-thu-ho-kinh-doanh-2026', label: 'Household businesses: reporting your 2026 revenue' },

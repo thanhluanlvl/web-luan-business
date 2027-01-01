@@ -1,22 +1,33 @@
 /* Bản tiếng Anh của trang tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng (src/data/dich-vu/tu-dong-hoa.js). Đổi nội dung bản tiếng Việt thì đổi cả ở đây. */
 export default {
   slug: 'tu-dong-hoa-doanh-nghiep-hai-phong',
-  updated: '2026-12-28',
+  updated: '2027-01-01',
   crumb: 'Business automation',
   linhVuc: 'tu-dong-hoa',
   vung: 'hai-phong',
   tenDichVu: 'Business automation for offices and shops in Hai Phong',
-  tomTat: 'An AI assistant that takes Zalo messages, assigns jobs and sends reminders, enters purchase slips, matches incoming payments and keeps track of unpaid balances.',
+  tomTat: 'The one-person business: one owner and an AI assistant run the office side. It takes Zalo messages, sends reminders, enters purchase slips, matches incoming payments and tracks unpaid balances.',
   metaTitle: 'Business automation for offices and shops in Hai Phong',
-  metaDescription: 'Office and shop automation in Hai Phong: AI reads Zalo messages, reminds staff, enters purchase slips, matches payments and sums up the day. Zalo 0966.228.133.',
+  metaDescription: 'Automation for one-person businesses, offices and shops in Hai Phong: an AI assistant reads Zalo messages, enters slips, matches payments. Zalo 0966.228.133.',
   title: 'Business automation for offices and shops in Hai\u00a0Phong',
-  lead: 'From our shop at 296 Dang Cuong, An Duong, we set up automation for offices and shops anywhere in Hai Phong. Software takes messages from customers, sends reminders, enters purchase slips and matches incoming payments. People still set the final price, sign invoices and transfer money. We run our own shop this way.',
-  image: '/anh/tu-dong-hoa-tro-ly-zalo-en.webp',
-  imageAlt: "Screen showing an AI assistant answering a customer's Zalo messages, redrawn with made-up names",
+  lead: 'The one-person business: one owner and an AI assistant doing the work of a whole office. The assistant takes customer messages, sends reminders, enters purchase slips, matches incoming payments and sums up the day. The owner still sets the final price, signs invoices and transfers money. Our shop at 296 Dang Cuong, An Duong runs its own office this way, and we set it up for offices and shops anywhere in Hai Phong.',
+  image: '/anh/doanh-nghiep-mot-nguoi-nam-vai-van-phong-en.webp',
+  imageAlt: 'Diagram of a one-person business: the owner in the middle, with five roles around, reception, dispatch, stock, secretary and accounts, handed to an AI assistant',
   imageRatio: '8 / 5',
   baiViet: ['tu-dong-hoa-doanh-nghiep-tro-ly-ai-hai-phong', 'chatbot-zalo-ai-cho-cua-hang', 'giao-viec-tren-nhom-zalo', 'doi-chieu-chuyen-khoan-cong-no', 'thong-bao-doanh-thu-ho-kinh-doanh-2026', 'chuyen-so-thanh-chu-excel'],
   soBai: 7,
   blocks: [
+    {
+      kind: 'chu',
+      title: 'The one-person business: one owner, a whole office of work',
+      paragraphs: [
+        'A small shop or household business rarely has its own receptionist, secretary, stock keeper or bookkeeper. All of those roles land on one person, the owner. Out on jobs and with customers by day, then answering messages, copying figures and checking payments at night.',
+        'A one-person business works differently. Those roles go to an AI assistant and the owner keeps only the decisions. Customer messages are read and logged as jobs. A photo of a purchase slip goes into stock. Incoming payments are matched to what is owed. At the end of the day one report arrives on the phone.',
+        'One person does not mean doing everything alone. In our shop the technicians still go out to print, install and repair. The office side is just the owner and the AI assistant.',
+        'It also works where you already have office staff. The software takes the copying, reminding and checking, and your people spend their time on customers.',
+      ],
+      image: { src: '/anh/minh-hoa-mot-nguoi-chu-van-phong-tu-chay.webp', alt: 'Illustration: a person seen from behind at a desk in an office at night, phone in hand, four empty desks around with their screens still lit', caption: 'Illustration. One owner; the other desks are run by software.' },
+    },
     {
       kind: 'viec',
       laDichVu: true,
@@ -35,18 +46,28 @@ export default {
     },
     {
       kind: 'bang',
-      title: 'What the software does, and what stays with people',
-      intro: 'Where a mistake would be hard to undo, the software stops and asks. You decide which cases those are.',
+      title: 'Five office roles for the AI assistant, the decisions for the owner',
+      intro: 'One row for each role. Where a mistake would be hard to undo, the software stops and asks. You decide which cases those are.',
       table: {
-        head: ['Work', 'The software', 'A person'],
+        head: ['Office role', 'The AI assistant', 'The owner'],
         rows: [
-          ['Customer messages', 'Reads them, asks for missing details, records the job, sends a reminder if nobody has started on it', 'Sets the final price, gives discounts, accepts large jobs, deals with an upset customer'],
-          ["Technicians' jobs", 'Numbers them, groups them by area, sends reminders about overdue jobs', 'Decides who goes, changes the schedule'],
-          ['Purchase slips', 'Reads the photo, matches item codes, checks the total, adds the goods to stock', "Approves payment, looks at slips that don't add up and items the software doesn't recognise"],
-          ['Incoming payments', 'Compares transfers with unpaid balances and records the ones that match', "Sorts out payments that don't match, approves statements before they are sent"],
-          ['Invoices', 'Collects purchase invoices, drafts sales invoices', 'Decides who to invoice, signs and issues the invoice'],
+          ['Reception: customer messages', 'Reads them, asks for missing details, records the job, sends a reminder if nobody has started on it', 'Sets the final price, gives discounts, accepts large jobs, deals with an upset customer'],
+          ["Dispatch: technicians' jobs", 'Numbers them, groups them by area, sends reminders about overdue jobs', 'Decides who goes, changes the schedule'],
+          ['Stock: purchase slips', 'Reads the photo, matches item codes, checks the total, adds the goods to stock', "Approves payment, looks at slips that don't add up and items the software doesn't recognise"],
+          ['Accounts: payments and unpaid balances', 'Compares transfers with unpaid balances and records the ones that match', "Sorts out payments that don't match, approves statements before they are sent"],
+          ['Secretary: invoices and reports', 'Collects purchase invoices, drafts sales invoices, puts together the end-of-day report', 'Decides who to invoice, signs and issues the invoice'],
         ],
       },
+    },
+    {
+      kind: 'chu',
+      title: 'A day in a one-person business',
+      paragraphs: [
+        "This is a day in our shop, office side only. In the morning the assistant sends the day's job list grouped by area, and the owner only has to decide who goes. During the day, customer messages and photos of purchase slips are logged as they arrive.",
+        'In the afternoon the software matches incoming transfers to what is owed. In the evening it sends one report. At the end of the month it takes the photocopier counter readings and lists what each customer owes. The owner checks the list before it goes out.',
+        "Every day the software comes back with questions: a payment it cannot place, a slip that doesn't add up, a customer asking for a price. Those still need the owner.",
+      ],
+      image: { src: '/anh/mot-ngay-cua-doanh-nghiep-mot-nguoi-en.webp', alt: 'Diagram of a day in a one-person business: five columns for morning, during the day, afternoon, evening and month end, each showing what the AI assistant does and what the owner does', caption: 'The office side of a day in our shop.' },
     },
     {
       kind: 'chu',
@@ -66,6 +87,7 @@ export default {
       table: {
         head: ['Type of business', 'Do this first', 'Then this'],
         rows: [
+          ['Working for yourself: online selling, a trade, home services', 'Taking customer messages, appointment reminders', 'Income and expense records, unpaid balances'],
           ['Printing, advertising and design', 'Keeping the files customers send, assigning jobs to technicians', 'Taking customer messages'],
           ['Repairs and installation', 'Assigning jobs, recording finished jobs', 'Taking customer messages'],
           ['Materials, stationery and spare parts', 'Entering purchase slips, tracking unpaid balances', 'Watching for purchase invoices'],
@@ -102,6 +124,8 @@ export default {
     },
   ],
   faqs: [
+    { question: 'What is a one-person business?', answer: 'A shop, household business or small company where the office side is just the owner. The work of a receptionist, secretary, stock keeper and bookkeeper goes to software and an AI assistant. The owner keeps the decisions: prices, money, invoices.' },
+    { question: "I work alone and I'm not good with computers. Can I use it?", answer: 'In our shop everything goes through Zalo: sending messages, taking photos, reading the report. Setting the software up and looking after it is our job. You still have to put in time at the start: explain how you work now, check the customer list and product list, and answer when the software asks.' },
     { question: 'What is business automation?', answer: 'It means letting software and an AI assistant do repetitive work that has clear rules: taking messages, sending reminders, entering slips, matching payments, gathering figures. People keep the parts that need a decision.' },
     { question: 'Do you do factory automation, PLCs or robots?', answer: 'No. We work on the paperwork, messages and records of offices, shops and household businesses.' },
     { question: 'What if the software gets something wrong?', answer: "Mistakes with prices, money and invoices are hard to undo, so the software doesn't decide those on its own. It has to ask a person. If anything else goes wrong, we correct it and write it down as a rule so that it doesn't happen again." },
@@ -113,5 +137,5 @@ export default {
     { question: 'Is it worth it for a small shop that gets a few messages a day?', answer: "Not yet. If you can keep up with replies by hand, upgrade to the free zBusiness plan (Zalo's business account) and turn on [Zalo's own automatic replies](/tra-loi-tin-nhan-zalo-tu-dong). That is enough. Automation makes sense when messages or slips get missed every day, or when you have to sit down every evening to write up the books." },
     { question: 'Do you do this outside An Duong?', answer: 'Yes. We take on automation for companies, shops and household businesses anywhere in Hai Phong. If we need to meet to see how you work, we arrange a time on Zalo first.' },
   ],
-  band: { title: 'Tell us which job takes most of your time', text: "Describe it on Zalo or call 0966.228.133. We'll tell you honestly whether it can be handed over to software yet." },
+  band: { title: 'What are you carrying on your own?', text: "Describe it on Zalo or call 0966.228.133. We'll tell you honestly which jobs an AI assistant can take and which it can't yet." },
 };
