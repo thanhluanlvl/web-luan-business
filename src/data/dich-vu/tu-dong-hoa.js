@@ -14,7 +14,7 @@ export default {
   metaTitle: 'Tự động hóa công việc văn phòng, cửa hàng tại Hải Phòng',
   metaDescription: 'Tự động hóa cho doanh nghiệp một người, văn phòng, cửa hàng tại Hải Phòng: trợ lý AI đọc tin Zalo, nhắc việc, nhập phiếu, dò tiền về. Zalo 0966.228.133.',
   title: 'Tự động hóa công việc văn phòng, cửa hàng tại Hải\u00a0Phòng',
-  lead: 'Doanh nghiệp một người: một người chủ cùng trợ lý AI làm phần việc của cả một văn phòng. Trợ lý nhận tin khách, nhắc việc, nhập phiếu, dò tiền về, gom sổ cuối ngày. Chốt giá, ký hóa đơn, chuyển tiền vẫn là người chủ. Tiệm ở 296 Đặng Cương, An Dương đang chạy phần văn phòng của mình theo cách này, và nhận làm cho văn phòng, cửa hàng khắp Hải Phòng.',
+  lead: 'Doanh nghiệp một người: một người chủ cùng trợ lý AI làm phần việc của cả một văn phòng. Trợ lý nhận tin khách, nhắc việc, nhập phiếu, dò tiền về, gom sổ cuối ngày. Chốt giá, ký hóa đơn, chuyển tiền vẫn là người chủ. Tiệm ở 296 Đặng Cương, An Dương đang dùng cách này cho chính việc của mình, và nhận làm cho văn phòng, cửa hàng khắp Hải Phòng.',
   image: '/anh/doanh-nghiep-mot-nguoi-nam-vai-van-phong.webp',
   imageAlt: 'Hình minh họa doanh nghiệp một người: người chủ ở giữa, xung quanh là năm vai lễ tân, điều phối, thủ kho, thư ký, kế toán giao cho trợ lý AI',
   imageRatio: '8 / 5',
@@ -27,7 +27,7 @@ export default {
       paragraphs: [
         'Cửa hàng nhỏ, hộ kinh doanh thường không có lễ tân, thư ký, thủ kho hay kế toán riêng. Mọi vai đó dồn vào một người là người chủ. Ban ngày đi làm, gặp khách. Tối ngồi lại trả lời tin, chép sổ, dò tiền.',
         'Doanh nghiệp một người là cách làm khác: những vai đó giao cho trợ lý AI, người chủ chỉ giữ phần phải quyết. Tin khách tới có máy đọc và ghi thành việc. Phiếu mua hàng chụp ảnh là vào kho. Tiền về có máy dò với công nợ. Cuối ngày một tin báo cáo gửi tới điện thoại.',
-        'Một người không có nghĩa là một mình làm hết. Ở tiệm, thợ vẫn đi in, đi lắp, đi sửa máy. Phần văn phòng thì chỉ có chủ tiệm và trợ lý AI.',
+        'Một người không có nghĩa là một mình làm hết. Thợ vẫn đi làm, người chủ vẫn gặp khách. Chỉ phần văn phòng là giao cho trợ lý AI.',
         'Nơi đã có nhân viên văn phòng cũng dùng được: máy nhận phần chép tay, nhắc miệng, dò số, người dành thì giờ cho khách.',
       ],
       image: { src: '/anh/minh-hoa-mot-nguoi-chu-van-phong-tu-chay.webp', alt: 'Ảnh minh họa: một người ngồi quay lưng ở bàn giữa văn phòng buổi tối, tay cầm điện thoại, bốn bàn xung quanh không có người nhưng màn hình vẫn sáng', caption: 'Ảnh minh họa. Một người chủ, các bàn còn lại do máy làm.' },

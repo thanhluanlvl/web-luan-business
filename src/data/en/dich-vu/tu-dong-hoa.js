@@ -10,7 +10,7 @@ export default {
   metaTitle: 'Business automation for offices and shops in Hai Phong',
   metaDescription: 'Automation for one-person businesses, offices and shops in Hai Phong: an AI assistant reads Zalo messages, enters slips, matches payments. Zalo 0966.228.133.',
   title: 'Business automation for offices and shops in Hai\u00a0Phong',
-  lead: 'The one-person business: one owner and an AI assistant doing the work of a whole office. The assistant takes customer messages, sends reminders, enters purchase slips, matches incoming payments and sums up the day. The owner still sets the final price, signs invoices and transfers money. Our shop at 296 Dang Cuong, An Duong runs its own office this way, and we set it up for offices and shops anywhere in Hai Phong.',
+  lead: 'The one-person business: one owner and an AI assistant doing the work of a whole office. The assistant takes customer messages, sends reminders, enters purchase slips, matches incoming payments and sums up the day. The owner still sets the final price, signs invoices and transfers money. Our shop at 296 Dang Cuong, An Duong uses this for its own work, and we set it up for offices and shops anywhere in Hai Phong.',
   image: '/anh/doanh-nghiep-mot-nguoi-nam-vai-van-phong-en.webp',
   imageAlt: 'Diagram of a one-person business: the owner in the middle, with five roles around, reception, dispatch, stock, secretary and accounts, handed to an AI assistant',
   imageRatio: '8 / 5',
@@ -23,7 +23,7 @@ export default {
       paragraphs: [
         'A small shop or household business rarely has its own receptionist, secretary, stock keeper or bookkeeper. All of those roles land on one person, the owner. Out on jobs and with customers by day, then answering messages, copying figures and checking payments at night.',
         'A one-person business works differently. Those roles go to an AI assistant and the owner keeps only the decisions. Customer messages are read and logged as jobs. A photo of a purchase slip goes into stock. Incoming payments are matched to what is owed. At the end of the day one report arrives on the phone.',
-        'One person does not mean doing everything alone. In our shop the technicians still go out to print, install and repair. The office side is just the owner and the AI assistant.',
+        'One person does not mean doing everything alone. Technicians still go out on jobs and the owner still meets customers. Only the office side goes to the AI assistant.',
         'It also works where you already have office staff. The software takes the copying, reminding and checking, and your people spend their time on customers.',
       ],
       image: { src: '/anh/minh-hoa-mot-nguoi-chu-van-phong-tu-chay.webp', alt: 'Illustration: a person seen from behind at a desk in an office at night, phone in hand, four empty desks around with their screens still lit', caption: 'Illustration. One owner; the other desks are run by software.' },
