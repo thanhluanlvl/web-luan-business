@@ -64,6 +64,8 @@ export const MANG = [
     text: 'Băng rôn, phông sân khấu, backdrop, pano khung sắt, hộp bạt. Thiết kế, in, căng khung rồi lắp tại chỗ.',
     links: [
       { to: '/dich-vu-in-an-quang-cao-an-duong', label: 'Làm biển quảng cáo, decal, in ấn' },
+      { to: '/thi-cong-bien-hieu-bien-quang-cao-an-duong', label: 'Thi công biển hiệu, biển quảng cáo An Dương' },
+      { to: '/in-phong-bi-kep-file-thiep-cuoi-an-duong', label: 'In phong bì, kẹp file, thiệp cưới, nhãn vở' },
       { to: '/thiet-ke-ho-so-nang-luc', label: 'Thiết kế hồ sơ năng lực' },
       { to: '/do-the-thao-giai-bong-da', label: 'In áo bóng đá, cúp, huy chương' },
       { to: '/dat-in-bat-tai-hai-phong-qua-zalo', label: 'In băng rôn tại Hải Phòng, đặt qua Zalo' },

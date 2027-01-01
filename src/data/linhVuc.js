@@ -63,6 +63,8 @@ export const DICH_VU_KHAC = [
   { to: '/sua-may-tinh-an-duong', label: 'Sửa máy tính, laptop' },
   { to: '/lap-camera-mang-wifi-an-duong', label: 'Camera, mạng, Wi-Fi' },
   { to: '/dich-vu-in-an-quang-cao-an-duong', label: 'Làm biển, decal, in ấn' },
+  { to: '/thi-cong-bien-hieu-bien-quang-cao-an-duong', label: 'Thi công biển hiệu' },
+  { to: '/in-phong-bi-kep-file-thiep-cuoi-an-duong', label: 'In phong bì, kẹp file, thiệp cưới' },
   { to: '/thiet-ke-ho-so-nang-luc', label: 'Thiết kế hồ sơ năng lực' },
   { to: '/do-the-thao-giai-bong-da', label: 'Áo bóng đá, cúp, huy chương' },
 ];

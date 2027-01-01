@@ -32,7 +32,7 @@ export default {
         { ten: 'Decals for glass and vehicles', moTa: "Frosted film for privacy, cut letters for glass doors, and your organisation's name and phone number on both sides of a vehicle. We draw the design to the real size of each pane and leave space for the handle.", to: '/in-decal-an-duong' },
         { ten: 'Banner stands for entrances and lobbies', moTa: 'Called standees in Vietnam, usually 0.8 × 1.6 m or 0.8 × 1.8 m. Put one in front of a shop, at a welcome desk or at the entrance to a hall. Bring it indoors when the wind is strong.' },
         { ten: 'Labels and stickers cut to shape', moTa: 'Stickers for boxes and bottles, and warranty seals. Send the size and a photo of the product they go on.' },
-        { ten: 'Invitations, award certificates, envelopes and folders', moTa: "Printed to your organisation's own template or to a new design. If you have last year's version, send a photo and we'll make the new one match." },
+        { ten: 'Invitations, award certificates, envelopes and folders', moTa: "Printed to your organisation's own template or to a new design. If you have last year's version, send a photo and we'll make the new one match.", to: '/in-phong-bi-kep-file-thiep-cuoi-an-duong' },
         { ten: 'Commemorative frames, plaques and gift bags', moTa: 'Photo frames, desk plaques and paper bags with your logo, for ceremonies, end-of-year events and gifts for guests.' },
       ],
     },
@@ -49,7 +49,7 @@ export default {
           ['Projecting sign', 'A building right beside the traffic', 'It sticks out from the front of the building, so you must ask the ward office (the local authority) first'],
         ],
       },
-      ghiChu: '[Types of outdoor signs](/thi-cong-bien-hieu-an-duong) compares them in detail and explains how to read a quotation.',
+      ghiChu: '[Types of outdoor signs](/thi-cong-bien-hieu-an-duong) compares them in detail and explains how to read a quotation. The steps for measuring, mock-ups and fitting are on our [sign making and installation](/thi-cong-bien-hieu-bien-quang-cao-an-duong) page.',
     },
     {
       kind: 'bang',

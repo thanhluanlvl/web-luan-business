@@ -7,7 +7,7 @@ import { ANH_DUYET_BIEN, ANH_IN_AN } from '../anhViec.js';
  */
 export default {
   slug: 'dich-vu-in-an-quang-cao-an-duong',
-  updated: '2026-12-27',
+  updated: '2027-01-01',
   crumb: 'Làm biển, decal, in ấn',
   linhVuc: 'in-bat',
   vung: 'hai-phong',
@@ -33,7 +33,7 @@ export default {
         { ten: 'Decal kính, decal xe', moTa: 'Decal mờ che tầm nhìn, chữ cắt dán cửa kính, tên đơn vị và số điện thoại dán hai bên hông xe. Vẽ mẫu theo đúng ô kính thật, chừa tay nắm.', to: '/in-decal-an-duong' },
         { ten: 'Standee đứng cửa, đứng sảnh', moTa: 'Khổ hay làm 0,8 × 1,6 m và 0,8 × 1,8 m. Đặt trước cửa hàng, bàn đón khách, lối vào hội trường. Gió to thì cất vào trong.' },
         { ten: 'Tem nhãn, tem cắt theo đường viền', moTa: 'Tem dán hộp, dán chai, tem bảo hành. Gửi kích thước và ảnh sản phẩm cần dán.' },
-        { ten: 'Giấy mời, giấy khen, phong bì, bìa hồ sơ', moTa: 'In theo mẫu của đơn vị hoặc thiết kế mới. Còn mẫu năm trước thì gửi ảnh, tiệm làm lại cho khớp.' },
+        { ten: 'Giấy mời, giấy khen, phong bì, bìa hồ sơ', moTa: 'In theo mẫu của đơn vị hoặc thiết kế mới. Còn mẫu năm trước thì gửi ảnh, tiệm làm lại cho khớp.', to: '/in-phong-bi-kep-file-thiep-cuoi-an-duong' },
         { ten: 'Khung kỷ niệm, biểu trưng, túi quà', moTa: 'Khung ảnh, biểu trưng để bàn, túi giấy in logo cho dịp lễ, tổng kết, tặng khách.' },
       ],
     },
@@ -50,7 +50,7 @@ export default {
           ['Biển vẫy', 'Nhà sát làn xe', 'Nhô ra khỏi mặt nhà nên phải hỏi phường trước'],
         ],
       },
-      ghiChu: 'So kỹ từng loại và cách đọc báo giá có ở bài [các loại biển quảng cáo](/thi-cong-bien-hieu-an-duong).',
+      ghiChu: 'So kỹ từng loại và cách đọc báo giá có ở bài [các loại biển quảng cáo](/thi-cong-bien-hieu-an-duong). Các bước đo, lên phối cảnh, lắp biển có ở trang [thi công biển hiệu, biển quảng cáo tại An Dương](/thi-cong-bien-hieu-bien-quang-cao-an-duong).',
     },
     {
       kind: 'bang',

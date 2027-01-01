@@ -64,6 +64,8 @@ export const MANG = [
     text: 'Banners, stage and event backdrops, framed panels, box displays. We design, print, stretch the banner over a frame and install it on site.',
     links: [
       { to: '/dich-vu-in-an-quang-cao-an-duong', label: 'Shop signs, decals, printing' },
+      { to: '/thi-cong-bien-hieu-bien-quang-cao-an-duong', label: 'Sign making and installation in An Duong' },
+      { to: '/in-phong-bi-kep-file-thiep-cuoi-an-duong', label: 'Envelopes, folders, wedding cards, name labels' },
       { to: '/thiet-ke-ho-so-nang-luc', label: 'Company profile design' },
       { to: '/do-the-thao-giai-bong-da', label: 'Football kits, trophies, medals' },
       { to: '/dat-in-bat-tai-hai-phong-qua-zalo', label: 'Order a banner in Hai Phong through Zalo' },

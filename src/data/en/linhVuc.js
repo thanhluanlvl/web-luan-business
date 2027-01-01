@@ -57,6 +57,8 @@ export const DICH_VU_KHAC = [
   { to: '/sua-may-tinh-an-duong', label: 'Computer and laptop repair' },
   { to: '/lap-camera-mang-wifi-an-duong', label: 'Cameras, networks, Wi-Fi' },
   { to: '/dich-vu-in-an-quang-cao-an-duong', label: 'Signs, decals, printing' },
+  { to: '/thi-cong-bien-hieu-bien-quang-cao-an-duong', label: 'Sign making, installation' },
+  { to: '/in-phong-bi-kep-file-thiep-cuoi-an-duong', label: 'Envelopes, folders, wedding cards' },
   { to: '/thiet-ke-ho-so-nang-luc', label: 'Company profile design' },
   { to: '/do-the-thao-giai-bong-da', label: 'Football kits, trophies, medals' },
 ];
