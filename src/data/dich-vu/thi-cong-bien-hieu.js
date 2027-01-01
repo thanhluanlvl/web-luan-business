@@ -8,7 +8,7 @@ import { ANH_DUYET_BIEN } from '../anhViec.js';
 const A = (ten) => `/anh/${ten}.webp`;
 
 const ANH_BIEN_3D = [
-  { src: A('phoi-canh-3d-day-pho-ba-loai-bien-ban-ngay'), wide: true, alt: 'Hình dựng 3D dãy ba nhà mặt phố ban ngày: biển bạt đỏ, biển alu xanh chữ nổi vàng, biển hộp đèn trắng xanh', caption: 'Hình dựng 3D bằng SketchUp: ba loại biển cùng khổ 4,3 × 1,1 m, xem ban ngày' },
+  { src: A('phoi-canh-3d-day-pho-ba-loai-bien-ban-ngay'), wide: true, alt: 'Hình dựng 3D dãy ba nhà mặt phố ban ngày: biển bạt đỏ, biển alu xanh chữ nổi vàng, biển hộp đèn trắng xanh', caption: 'Hình dựng 3D: ba loại biển cùng khổ 4,3 × 1,1 m, xem ban ngày' },
   { src: A('phoi-canh-3d-bien-bat-khung-sat'), alt: 'Hình dựng 3D biển bạt căng khung sắt nền đỏ, hai đèn pha gắn tay đòn phía trên', caption: 'Hình dựng 3D: biển bạt căng khung sắt, đèn pha rọi từ trên' },
   { src: A('phoi-canh-3d-bien-alu-chu-noi-ban-ngay'), alt: 'Hình dựng 3D biển alu xanh đậm gắn chữ nổi màu vàng, xem ban ngày', caption: 'Hình dựng 3D: mặt alu, chữ nổi, xem ban ngày' },
   { src: A('phoi-canh-3d-day-pho-ba-loai-bien-len-den'), wide: true, alt: 'Hình dựng 3D cùng dãy phố lúc trời tối: biển bạt được đèn rọi, chữ nổi tự sáng, hộp đèn sáng cả mặt', caption: 'Hình dựng 3D: vẫn dãy phố đó lúc lên đèn' },
@@ -70,7 +70,7 @@ export default {
     {
       kind: 'anh',
       title: 'Cùng một dãy phố: ba loại biển ban ngày và lúc lên đèn',
-      intro: 'Tiệm dựng ba loại biển cùng khổ 4,3 × 1,1 m lên một dãy phố bằng SketchUp để anh chị so trước khi chọn, hình lúc lên đèn dựng thêm ánh sáng. Chữ trên biển là tên nghề, không phải cửa hàng có thật.',
+      intro: 'Tiệm dựng ba loại biển cùng khổ 4,3 × 1,1 m lên một dãy phố bằng hình 3D để anh chị so trước khi chọn. Chữ trên biển là tên nghề, không phải cửa hàng có thật.',
       photos: ANH_BIEN_3D,
     },
     {
@@ -81,6 +81,15 @@ export default {
         'Chữ nổi có đèn thì chỉ chữ sáng, nền biển chìm xuống. Nhìn gọn và sang, hợp tên ngắn, ít chữ.',
         'Hộp đèn sáng đều cả mặt, chữ nhỏ cũng đọc được. Cửa hàng mở tới tối, nhà thuốc, quán ăn hay chọn loại này. Hộp vẫy hai mặt gắn vuông góc với tường để người đi dọc phố thấy từ xa.',
       ],
+    },
+    {
+      kind: 'chu',
+      title: 'Bản mặt đứng có ghi kích thước',
+      paragraphs: [
+        'Phối cảnh để xem đẹp hay chưa. Bản mặt đứng để xem vừa hay chưa: biển rộng bao nhiêu, cao bao nhiêu, mép dưới cách nền mấy mét, có che cửa sổ tầng trên không.',
+        'Tiệm dựng mô hình theo đúng số đo mặt tiền nên hai bản ra từ cùng một mô hình, số đo trên hình tự khớp với phối cảnh. Thợ cầm bản này đi đo lại tại chỗ trước khi cắt khung.',
+      ],
+      image: { src: '/anh/mat-dung-3d-ba-loai-bien-co-kich-thuoc.webp', alt: 'Hình dựng 3D mặt đứng dãy ba nhà mặt phố có đường ghi kích thước: mỗi biển 4,30 × 1,10 m, mép dưới biển cách nền 3,35 m, mỗi nhà rộng 4,60 m', caption: 'Hình dựng 3D mặt đứng, kích thước ghi bằng mét. Đây là dãy phố mẫu, không phải công trình thật.' },
     },
     {
       kind: 'anh',

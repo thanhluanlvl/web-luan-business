@@ -7,7 +7,7 @@ import { ANH_DUYET_BIEN } from '../anhViec.js';
 const A = (ten) => `/anh/${ten}.webp`;
 
 const ANH_BIEN_3D = [
-  { src: A('phoi-canh-3d-day-pho-ba-loai-bien-ban-ngay'), wide: true, alt: '3D render of three shopfronts by day: a red banner sign, a green alu sign with raised gold letters, and a white and green lightbox', caption: '3D model in SketchUp: three sign types at the same 4.3 × 1.1 m size, by day' },
+  { src: A('phoi-canh-3d-day-pho-ba-loai-bien-ban-ngay'), wide: true, alt: '3D render of three shopfronts by day: a red banner sign, a green alu sign with raised gold letters, and a white and green lightbox', caption: '3D render: three sign types at the same 4.3 × 1.1 m size, by day' },
   { src: A('phoi-canh-3d-bien-bat-khung-sat'), alt: '3D render of a red banner sign on a steel frame with two floodlights on arms above it', caption: '3D render: banner on a steel frame, lit from above' },
   { src: A('phoi-canh-3d-bien-alu-chu-noi-ban-ngay'), alt: '3D render of a dark green alu sign with raised gold letters, daytime view', caption: '3D render: alu face with raised letters, by day' },
   { src: A('phoi-canh-3d-day-pho-ba-loai-bien-len-den'), wide: true, alt: '3D render of the same street after dark: the banner is floodlit, the raised letters glow, the lightbox face is lit', caption: '3D render: the same street with the lights on' },
@@ -68,7 +68,7 @@ export default {
     {
       kind: 'anh',
       title: 'One street, three sign types, by day and after dark',
-      intro: 'We built the three sign types at the same 4.3 × 1.1 m size on one street in SketchUp so you can compare before choosing, then added lighting for the after-dark views. The wording on the signs is a trade, not a real shop.',
+      intro: 'We built the three sign types at the same 4.3 × 1.1 m size on one street in 3D so you can compare before choosing. The wording on the signs is a trade, not a real shop.',
       photos: ANH_BIEN_3D,
     },
     {
@@ -79,6 +79,15 @@ export default {
         'With lit raised letters, only the letters glow and the face drops back. It looks neat and suits a short name with few words.',
         'A lightbox lights the whole face evenly, so small text stays readable. Shops open into the evening, pharmacies and eateries often choose it. A double-sided projecting box sits at a right angle to the wall so people walking along the street see it from a distance.',
       ],
+    },
+    {
+      kind: 'chu',
+      title: 'A front elevation with dimensions',
+      paragraphs: [
+        'The perspective view shows whether the sign looks right. The front elevation shows whether it fits: how wide and tall the sign is, how far its lower edge sits above the ground, and whether it covers the window above.',
+        'We build the model from the measurements of your shopfront, so both views come from one model and the figures match the perspective. The fitter takes this drawing on site and measures again before cutting the frame.',
+      ],
+      image: { src: '/anh/mat-dung-3d-ba-loai-bien-co-kich-thuoc.webp', alt: '3D front elevation of three shopfronts with dimension lines: each sign 4.30 × 1.10 m, lower edge 3.35 m above the ground, each building 4.60 m wide', caption: '3D front elevation, dimensions in metres (labels in Vietnamese). This is a sample street, not a real job.' },
     },
     {
       kind: 'anh',
