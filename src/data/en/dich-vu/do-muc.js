@@ -4,7 +4,7 @@ import { VUNG_AN_DUONG } from './chung.js';
 /* Bản tiếng Anh của trang đổ mực máy in tại An Dương (src/data/dich-vu/do-muc.js). Đổi nội dung bản tiếng Việt thì đổi cả ở đây. */
 export default {
   slug: 'do-muc-may-in-an-duong',
-  updated: '2026-12-28',
+  updated: '2027-01-02',
   crumb: 'Toner refills',
   linhVuc: 'sua-may-in',
   vung: 'an-duong',
@@ -98,6 +98,7 @@ export default {
     { question: 'How should I wrap a cartridge to bring it in?', answer: "Wrap it completely in paper or a dark bag, keep it level, and don't touch the shiny surface of the drum. Message us first to check that a technician will be in the shop." },
     { question: 'My new printer went faint after a few hundred pages. Is it faulty?', answer: 'Usually not. The cartridge that comes with a new printer holds less toner than one sold separately. Canon rates the cartridge supplied with the LBP6030 at about 700 pages and the one sold separately at about 1,600 pages. Both figures are for a sample page with little text on it.' },
     { question: 'Can you refill colour printers?', answer: "Inkjets with tanks are topped up with liquid ink, the right colour in each tank. Don't let any tank drop below the lower line. Colour lasers have four separate cartridges, and only the colour that has run out needs doing. Send a photo of the label so that we can check the type of ink or toner before we agree a time." },
+    { question: 'Who do I call for a toner refill in An Duong?', answer: 'Call or message us on Zalo at 0966.228.133. The shop is at 296 Dang Cuong, An Duong ward. We refill toner on site for homes, shops, offices and schools.' },
     { question: 'Can you refill the toner at my home?', answer: "Yes, in the four wards of An Duong, An Hai, An Phong and Hong An. Send us the printer model, a photo of a printed page and your address, and we'll agree a time to come." },
     { question: 'Can our office get an invoice for a refill?', answer: "Yes. Give us your organisation's name and tax code (mã số thuế) beforehand, so that we can prepare the quotation, the invoice and the paperwork that goes with them." },
     { question: 'Is toner powder toxic?', answer: "Canon's and Brother's safety data sheets don't class toner as hazardous, but they do say to avoid breathing in the dust. Don't blow on it, and don't shake a cartridge that is open. If it gets on your hands, wash them with soap and cold water, because hot water makes it stick harder. If a lot falls on the floor, wipe it up with a damp cloth. Don't use a household vacuum cleaner." },

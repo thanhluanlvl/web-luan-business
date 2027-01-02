@@ -32,7 +32,7 @@ export default {
       intro: 'Mỗi loại máy có một trang riêng, ghi bệnh hay gặp và mấy bước tự thử được. Bấm vào đúng máy của anh chị.',
       items: [
         { ten: 'Sửa máy in', moTa: 'Bấm in không chạy, kẹt giấy, kéo cả tập, in mờ, có sọc. Máy để bàn Canon, HP, Brother, Ricoh.', to: '/sua-may-in-an-duong' },
-        { ten: 'Đổ mực máy in', moTa: 'Bản in nhạt dần, hoặc máy đòi thay hộp mực. Xem hộp trước, chỗ nào mòn thì nói rồi mới đổ.', to: '/do-muc-may-in-an-duong' },
+        { ten: 'Đổ mực in, đổ mực máy in', moTa: 'Bản in nhạt dần, hoặc máy đòi thay hộp mực. Xem hộp trước, chỗ nào mòn thì nói rồi mới đổ.', to: '/do-muc-may-in-an-duong' },
         { ten: 'Sửa máy photocopy', moTa: 'Photo sọc, mờ, kẹt giấy, báo mã SC, scan không về máy tính.', to: '/sua-may-photocopy-an-duong' },
         { ten: 'Sửa máy tính, laptop', moTa: 'Chạy chậm, bấm nguồn không lên, màn hình xanh, cài lại Windows, thay ổ SSD.', to: '/sua-may-tinh-an-duong' },
         { ten: 'Lắp, sửa mạng, Wi-Fi, camera', moTa: 'Wi-Fi yếu ở phòng trong, cả phòng rớt mạng, camera giật hoặc mất hình.', to: '/lap-camera-mang-wifi-an-duong' },

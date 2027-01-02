@@ -58,7 +58,7 @@ export const MENU_CHINH = [
 
 export const DICH_VU_KHAC = [
   { to: '/dich-vu-sua-chua-thiet-bi-an-duong', label: 'Sửa máy tận nơi, An Dương' },
-  { to: '/do-muc-may-in-an-duong', label: 'Đổ mực máy in' },
+  { to: '/do-muc-may-in-an-duong', label: 'Đổ mực in An Dương' },
   { to: '/cho-thue-may-photocopy-an-duong', label: 'Cho thuê máy photocopy' },
   { to: '/sua-may-tinh-an-duong', label: 'Sửa máy tính, laptop' },
   { to: '/lap-camera-mang-wifi-an-duong', label: 'Camera, mạng, Wi-Fi' },

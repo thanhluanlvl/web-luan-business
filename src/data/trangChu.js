@@ -40,7 +40,7 @@ export const MANG = [
     text: 'Máy kẹt giấy, in mờ, sọc đen, báo lỗi, máy tính không nhận. Nhận tại tiệm hoặc đến tận nhà, tận cơ quan trong bốn phường An Dương, An Hải, An Phong, Hồng An.',
     links: [
       { to: '/dich-vu-sua-chua-thiet-bi-an-duong', label: 'Sửa máy tính, máy in, máy photo tận nơi' },
-      { to: '/do-muc-may-in-an-duong', label: 'Đổ mực máy in' },
+      { to: '/do-muc-may-in-an-duong', label: 'Đổ mực in An Dương' },
       { to: '/sua-may-tinh-an-duong', label: 'Sửa máy tính, laptop' },
       { to: '/may-in-khong-nhan-lenh-in', label: 'Bấm in mà máy không in, xem chỗ nào trước' },
       { to: '/may-in-bi-mo-soc-lem-muc', label: 'Bản in mờ, sọc, lem: nhìn vết đoán chỗ hỏng' },
