@@ -84,7 +84,7 @@ for (const trang of ROUTES) {
     `<meta name="robots" content="${seo.noindex || trang.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'}" />`,
     `<link rel="canonical" href="${esc(url)}" />`,
     // Người dùng tiếng khác (Hàn, Nhật, Trung…) thì đưa sang bản tiếng Anh
-    ...(ban ? [['vi', ban.vi], ['en', ban.en], ['x-default', ban.en]].map(([tieng, dich]) => `<link rel="alternate" hreflang="${tieng}" href="${tuyetDoi(dich)}" />`) : []),
+    ...(ban ? [['vi', ban.vi], ['en', ban.en], ['x-default', ban.vi]].map(([tieng, dich]) => `<link rel="alternate" hreflang="${tieng}" href="${tuyetDoi(dich)}" />`) : []),
     `<meta property="og:type" content="${seo.type}" />`,
     `<meta property="og:locale" content="${ma === 'en' ? 'en_US' : 'vi_VN'}" />`,
     ...(ban ? [`<meta property="og:locale:alternate" content="${ma === 'en' ? 'vi_VN' : 'en_US'}" />`] : []),
